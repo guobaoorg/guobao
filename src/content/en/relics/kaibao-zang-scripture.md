@@ -2,14 +2,14 @@
 id: kaibao-zang-scripture
 name: "Kaibao Zang scripture"
 era: "Northern Song"
-category: "Ancient Book"
+category: "Rare Books"
 museum: "National Library of China"
 province: beijing
 provinceName: "Beijing"
 batch: 3
 protection: "Grade I"
 excavation: ""
-tags: ["Ancient Book","Northern Song","Forbidden from Export"]
+tags: ["Rare Books", "Northern Song", "Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "National Library of China notes on the Fo Shuo Awei Yuezhi Zhe Jing", "National Taiwan University Buddhist library article on newly identified Kaibao Zang fragments", "Survey of surviving Kaibao Zang scrolls"]

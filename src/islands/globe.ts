@@ -20,6 +20,12 @@ interface GlobeItem {
   province?: string;
   provinceName?: string;
   museum?: string;
+  museumId?: string;
+  collectionType?: string;
+  city?: string;
+  cityEn?: string;
+  country?: string;
+  countryEn?: string;
   distribution?: string;
   origin?: string;
   href: string;
@@ -544,35 +550,93 @@ export async function initGlobe(root: HTMLElement, data: GlobeData) {
 
   const openPopover = (entry: PointEntry, themeKey: ThemeKey) => {
     if (!popover) return;
+    const st = states[themeKey];
+    const eraDisabled = themeKey === 'nature' || themeKey === 'craft';
+    const activeIdx = activeEra === 'all' || eraDisabled ? -1 : (ERA_INDEX.get(activeEra) ?? -1);
+    const group = (st?.entries || []).filter((e) => {
+      if (activeIdx >= 0 && e.eraIdx !== activeIdx) return false;
+      return e.vector.distanceTo(entry.vector) < 0.0008;
+    });
+    const grouped = group.length > 1;
     const item = entry.item;
     const meta = THEMES[themeKey];
     const primary = lang === 'en' ? (item.nameEn || item.name) : item.name;
     const secondary = lang === 'en' ? item.name : (item.nameEn || '');
     if (popoverBadge) {
-      popoverBadge.textContent = `${meta.key === 'sites' ? '🏛️' : meta.key === 'relics' ? '🏺' : meta.key === 'nature' ? '🌿' : '🎭'} ${themeLabel(themeKey)}`;
+      const overseas = item.collectionType === 'overseas';
+      const badgeLabel = themeKey === 'relics' && overseas
+        ? (lang === 'zh' ? '国宝文物 · 海外馆藏' : 'Artifacts · Overseas Collection')
+        : themeLabel(themeKey);
+      popoverBadge.textContent = `${meta.key === 'sites' ? '🏛️' : meta.key === 'relics' ? '🏺' : meta.key === 'nature' ? '🌿' : '🎭'} ${badgeLabel}`;
       popoverBadge.style.color = meta.color;
       popoverBadge.style.borderColor = `${meta.color}55`;
       popoverBadge.style.background = `${meta.color}18`;
     }
-    if (popoverTitle) popoverTitle.textContent = primary;
-    if (popoverSubtitle) {
-      popoverSubtitle.textContent = secondary && secondary !== primary ? secondary : '';
-      popoverSubtitle.hidden = !secondary || secondary === primary;
+    if (grouped) {
+      const place = item.museum || (lang === 'en' ? (item.cityEn || item.city) : item.city) || primary;
+      if (popoverTitle) popoverTitle.textContent = place;
+      if (popoverSubtitle) {
+        popoverSubtitle.textContent = lang === 'zh'
+          ? `同址收藏 ${group.length} 件 · ${(meta.key === 'relics' && item.collectionType === 'overseas') ? (item.city || '') : (item.provinceName || '')}`.trim()
+          : `${group.length} items at this location${item.city ? ` · ${item.cityEn || item.city}` : ''}`;
+        popoverSubtitle.hidden = false;
+      }
+    } else {
+      if (popoverTitle) popoverTitle.textContent = primary;
+      if (popoverSubtitle) {
+        popoverSubtitle.textContent = secondary && secondary !== primary ? secondary : '';
+        popoverSubtitle.hidden = !secondary || secondary === primary;
+      }
     }
     if (popoverMeta) {
-      const rows: [string, string][] = [];
-      const eraText = item.era || '';
-      if (eraText) rows.push([lang === 'zh' ? '年代' : 'Era', eraText]);
-      if (item.category) rows.push([lang === 'zh' ? '类别' : 'Category', item.category]);
-      if (item.provinceName) rows.push([lang === 'zh' ? '省份' : 'Province', item.provinceName]);
-      if (item.museum) rows.push([lang === 'zh' ? '收藏' : 'Collection', item.museum]);
-      if (item.distribution) rows.push([lang === 'zh' ? '分布' : 'Range', item.distribution]);
-      if (item.origin) rows.push([lang === 'zh' ? '发源地' : 'Origin', item.origin]);
-      popoverMeta.innerHTML = rows
-        .map(([k, v]) => `<div class="globe-popover__row"><dt>${escapeHtml(k)}</dt><dd>${escapeHtml(v)}</dd></div>`)
-        .join('');
+      if (grouped) {
+        popoverMeta.innerHTML = '';
+        popoverMeta.hidden = true;
+      } else {
+        popoverMeta.hidden = false;
+        const rows: [string, string][] = [];
+        const eraText = item.era || '';
+        if (eraText) rows.push([lang === 'zh' ? '年代' : 'Era', eraText]);
+        if (item.category) rows.push([lang === 'zh' ? '类别' : 'Category', item.category]);
+        if (item.provinceName) rows.push([lang === 'zh' ? '省份' : 'Province', item.provinceName]);
+        if (item.museum) rows.push([lang === 'zh' ? '收藏' : 'Collection', item.museum]);
+        const city = lang === 'en' ? (item.cityEn || item.city || '') : (item.city || '');
+        const country = lang === 'en' ? (item.countryEn || item.country || '') : (item.country || '');
+        if (item.collectionType === 'overseas' && (city || country)) {
+          rows.push([lang === 'zh' ? '馆址' : 'Location', [city, country].filter(Boolean).join(' · ')]);
+        }
+        if (item.distribution) rows.push([lang === 'zh' ? '分布' : 'Range', item.distribution]);
+        if (item.origin) rows.push([lang === 'zh' ? '发源地' : 'Origin', item.origin]);
+        popoverMeta.innerHTML = rows
+          .map(([k, v]) => `<div class="globe-popover__row"><dt>${escapeHtml(k)}</dt><dd>${escapeHtml(v)}</dd></div>`)
+          .join('');
+      }
+    }
+    let listEl = popover.querySelector<HTMLElement>('#globePopoverList');
+    if (!listEl) {
+      listEl = document.createElement('div');
+      listEl.id = 'globePopoverList';
+      listEl.className = 'globe-popover__list';
+      popover.insertBefore(listEl, popoverLink || null);
+    }
+    if (grouped) {
+      listEl.hidden = false;
+      const sorted = [...group].sort((a, b) => {
+        const an = lang === 'en' ? (a.item.nameEn || a.item.name) : a.item.name;
+        const bn = lang === 'en' ? (b.item.nameEn || b.item.name) : b.item.name;
+        return an.localeCompare(bn, lang === 'zh' ? 'zh-Hans-CN' : 'en');
+      });
+      listEl.innerHTML = sorted.map((e) => {
+        const nm = lang === 'en' ? (e.item.nameEn || e.item.name) : e.item.name;
+        const bits = [e.item.era, e.item.category].filter(Boolean).join(' · ');
+        return `<a class="globe-popover__item" href="${escapeHtml(e.item.href)}"><span class="globe-popover__item-name">${escapeHtml(nm)}</span><span class="globe-popover__item-meta">${escapeHtml(bits)}</span></a>`;
+      }).join('');
+    } else {
+      listEl.hidden = true;
+      listEl.innerHTML = '';
     }
     if (popoverLink) {
+      popoverLink.hidden = grouped;
       popoverLink.href = item.href;
       popoverLink.textContent = lang === 'zh' ? '查看详情 →' : 'View details →';
     }
@@ -741,10 +805,90 @@ export async function initGlobe(root: HTMLElement, data: GlobeData) {
     if (pointers.size === 0) hideTooltip();
   });
 
+  // ---------- 街区级卫星视图（放大到地球极限后无缝接管） ----------
+  const satelliteEl = root.querySelector<HTMLElement>('#globeSatellite');
+  const satelliteBack = root.querySelector<HTMLButtonElement>('#globeSatelliteBack');
+  let satelliteMap: any = null;
+  let satelliteActive = false;
+
+  const getCenterLatLon = () => {
+    const tilt = globeTilt.rotation.x;
+    const spin = globeSpin.rotation.y;
+    const cosT = Math.cos(tilt), sinT = Math.sin(tilt);
+    const cosS = Math.cos(spin), sinS = Math.sin(spin);
+    // 相机视线 (0,0,1) 依次逆旋转 tilt(X) 与 spin(Y)，落回地球表面坐标
+    const vx = -cosT * sinS;
+    const vy = sinT;
+    const vz = cosT * cosS;
+    const lat = Math.asin(clamp(vy, -1, 1)) * 180 / Math.PI;
+    let lon = Math.atan2(vz, -vx) * 180 / Math.PI - 180;
+    while (lon < -180) lon += 360;
+    while (lon > 180) lon -= 360;
+    return { lat: clamp(lat, -85, 85), lon };
+  };
+
+  const openSatellite = async () => {
+    if (satelliteActive || !satelliteEl) return;
+    satelliteActive = true;
+    const { lat, lon } = getCenterLatLon();
+    closePopover();
+    hideTooltip();
+    root.classList.add('is-satellite');
+    satelliteEl.hidden = false;
+    satelliteEl.setAttribute('aria-hidden', 'false');
+    try {
+      const leafletMod = await import('leaflet');
+      await import('leaflet/dist/leaflet.css');
+      const L = (leafletMod as any).default || leafletMod;
+      if (!satelliteMap) {
+        satelliteMap = L.map('globeSatelliteMap', {
+          center: [lat, lon],
+          zoom: 18,
+          minZoom: 3,
+          maxZoom: 20,
+          zoomControl: true,
+          wheelDebounceTime: 20,
+          wheelPxPerZoomLevel: 90,
+          worldCopyJump: true,
+          attributionControl: true,
+        });
+        L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', {
+          maxZoom: 20,
+          maxNativeZoom: 19,
+          tileSize: 256,
+          detectRetina: false,
+          attribution: 'Imagery © Esri — World Imagery (Source: Esri, Maxar, Earthstar Geographics)',
+        }).addTo(satelliteMap);
+      } else {
+        satelliteMap.setView([lat, lon], 18, { animate: false });
+      }
+      setTimeout(() => {
+        try { satelliteMap?.invalidateSize(); } catch {}
+      }, 80);
+    } catch (err) {
+      console.error('卫星街区视图加载失败', err);
+    }
+  };
+
+  const closeSatellite = () => {
+    if (!satelliteActive) return;
+    satelliteActive = false;
+    satelliteEl?.setAttribute('aria-hidden', 'true');
+    if (satelliteEl) satelliteEl.hidden = true;
+    root.classList.remove('is-satellite');
+    lastInteraction = performance.now();
+  };
+  satelliteBack?.addEventListener('click', closeSatellite);
+
   canvas.addEventListener('wheel', (e) => {
     e.preventDefault();
     const factor = Math.exp(e.deltaY * 0.0011);
-    targetDist = clamp(targetDist * factor, MIN_DIST, maxDist);
+    const nextDist = targetDist * factor;
+    if (e.deltaY < 0 && (nextDist <= MIN_DIST * 1.01 || targetDist <= MIN_DIST * 1.015)) {
+      openSatellite();
+      return;
+    }
+    targetDist = clamp(nextDist, MIN_DIST, maxDist);
     zoomRatio = targetDist / fitDist;
     userInteracted = true;
     lastInteraction = performance.now();
@@ -752,7 +896,13 @@ export async function initGlobe(root: HTMLElement, data: GlobeData) {
     hideTooltip();
   }, { passive: false });
 
+  canvas.addEventListener('dblclick', () => openSatellite());
+
   const zoomBy = (factor: number) => {
+    if (factor < 1 && (targetDist * factor <= MIN_DIST * 1.01 || targetDist <= MIN_DIST * 1.015)) {
+      openSatellite();
+      return;
+    }
     targetDist = clamp(targetDist * factor, MIN_DIST, maxDist);
     zoomRatio = targetDist / fitDist;
     userInteracted = true;

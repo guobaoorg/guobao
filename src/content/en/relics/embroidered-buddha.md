@@ -2,14 +2,14 @@
 id: embroidered-buddha
 name: "Embroidered Buddha"
 era: "Northern Wei"
-category: "Textile"
+category: "Textiles & Embroidery"
 museum: "Dunhuang Academy"
 province: gansu
 provinceName: "Gansu"
 batch: 3
 protection: "Grade I"
 excavation: "Excavated in 1965 from a crevice between Caves 125 and 126, Mogao Caves, Dunhuang, Gansu"
-tags: ["Textile","Northern Wei","Forbidden from Export"]
+tags: ["Textiles & Embroidery", "Northern Wei", "Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Dunhuang Academy notes on the Northern Wei embroidered Buddha and donors", "The Paper report on Dunhuang national treasures shown in Wuhan", "China Youth Daily Online feature on the Dunhuang exhibition"]

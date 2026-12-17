@@ -2,14 +2,14 @@
 id: silver-pot-in-leather-bag-shape
 name: "Silver Pot in Leather Bag Shape with Dancing Horses"
 era: "Tang"
-category: "Gold and Silver"
+category: "Gold & Silver"
 museum: "Shaanxi History Museum"
 province: shaanxi
 provinceName: "Shaanxi"
 batch: 1
 protection: "Grade I"
 excavation: "Unearthed in 1970 from the Tang cache at Hejiacun, south of Xi'an, Shaanxi"
-tags: ["Gold and Silver","Tang","Forbidden from Export"]
+tags: ["Gold & Silver", "Tang", "Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["National Cultural Heritage Administration, 'First Batch of Cultural Relics Prohibited from Overseas Exhibition' (2002)", "Shaanxi History Museum, 'Gilt Silver Pot with Dancing Horses' collection page", "Shaanxi Provincial Museum, brief report on the Tang cache discovered at Hejiacun south of Xi'an"]

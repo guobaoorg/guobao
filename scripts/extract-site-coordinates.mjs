@@ -10,7 +10,9 @@ import { fileURLToPath } from 'node:url';
 import matter from 'gray-matter';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const MUSEUM_COORDS = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/museum-coordinates.json'), 'utf-8')).museums;
+const MUSEUM_DATA = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/museum-coordinates.json'), 'utf-8'));
+const MUSEUM_COORDS = MUSEUM_DATA.museums;
+const MUSEUM_BY_ID = MUSEUM_DATA.byId || {};
 
 // nature 分布区中心坐标（省份 → approximate 中心）
 const PROVINCE_CENTER = {
@@ -89,10 +91,12 @@ function main() {
   let relicsOk = 0;
   for (const r of relics) {
     const museum = r.museum;
-    const coord = MUSEUM_COORDS[museum];
+    const coord = (r.museumId && MUSEUM_BY_ID[r.museumId]) || MUSEUM_COORDS[museum];
     if (coord && r.id) {
       allCoords.push({ site: 'relics', id: r.id, lng: coord.lng, lat: coord.lat });
       relicsOk++;
+    } else if (r.id) {
+      console.warn(`  relics 缺坐标：${r.id} (${r.museumId || museum || '未填写馆名'})`);
     }
   }
   console.log(`  relics: ${relicsOk}/${relics.length} 条有博物馆坐标`);

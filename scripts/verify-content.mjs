@@ -117,7 +117,7 @@ const ERA_CATEGORY_RULES = [
   { eraKeywords: ['战国', '春秋', '西周', '商', '夏'], allowedCategories: ['青铜器', '玉器', '陶器', '漆器', '石刻', '骨角器', '象牙器', '玻璃器', '简牍', '书画', '金银器', '古籍'] },
   { eraKeywords: ['唐'], allowedCategories: ['青铜器', '金银器', '书画', '石刻', '壁画', '瓷器', '陶器', '织绣', '漆器', '古籍', '碑帖', '玉器'] },
   { eraKeywords: ['宋', '辽', '金'], allowedCategories: ['瓷器', '书画', '金银器', '石刻', '织绣', '古籍', '碑帖', '漆器'] },
-  { eraKeywords: ['明', '清'], allowedCategories: ['瓷器', '书画', '金银器', '漆器', '织绣', '古籍', '碑帖', '玉器', '石刻'] },
+  { eraKeywords: ['明', '清'], allowedCategories: ['瓷器', '书画', '金银器', '漆器', '织绣', '古籍', '碑帖', '玉器', '石刻', '竹木器', '象牙器'] },
   { eraKeywords: ['新石器'], allowedCategories: ['陶器', '玉器', '骨角器', '石刻', '漆器'] },
 ];
 
@@ -152,6 +152,17 @@ const RELIC_REF_ALL = [
   ...FACT_REF.forbiddenExportRelics.batch3_2013,
 ];
 const NATURE_REF_ALL = [...FACT_REF.nationalParks, ...FACT_REF.worldNaturalHeritage, ...FACT_REF.flagshipSpecies, ...(FACT_REF.ancientTrees || [])];
+
+// 海外馆藏博物馆登记表与候选台账
+const MUSEUM_DATA = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/museum-coordinates.json'), 'utf-8'));
+const MUSEUM_BY_ID = MUSEUM_DATA.byId || {};
+let OVERSEAS_LEDGER = {};
+try {
+  const ledger = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/overseas-relic-candidates.json'), 'utf-8'));
+  for (const it of ledger.items || []) OVERSEAS_LEDGER[it.id] = it;
+} catch {
+  OVERSEAS_LEDGER = {};
+}
 
 // 分级（阶段 4 生成；当前不存在时 buildings 一律按 B 级）
 let CONTENT_TIERS = {};
@@ -363,7 +374,9 @@ function checkStructureAndSpecificity(site, item, lang, cfg, thresholds) {
   const full = sectionTexts.join('\n');
 
   // 字段必填
+  const isOverseasRelic = site === 'relics' && d.collectionType === 'overseas';
   for (const f of cfg.required) {
+    if (isOverseasRelic && f === 'province') continue;
     const v = d[f];
     if (v === undefined || v === null || v === '' || (Array.isArray(v) && v.length === 0)) {
       issues.push(issue('fail', 'structure', 'missing_field', `缺字段 ${f}`));
@@ -451,7 +464,29 @@ function checkFactConsistency(site, item, lang) {
   const d = item.data;
   const name = String(d.name || '');
 
-  if (site === 'relics') {
+  if (site === 'relics' && d.collectionType === 'overseas') {
+    // 海外馆藏：不走 195 件禁出文物名录
+    const museum = MUSEUM_BY_ID[d.museumId];
+    if (!d.museumId || !museum) {
+      issues.push(issue('fail', 'fact', 'museum_registry_missing', `海外馆藏 museumId 不在博物馆登记表：${d.museumId || '空'}`));
+    } else {
+      if (d.museum && d.museum !== museum.nameZh) {
+        issues.push(issue('warn', 'fact', 'museum_mismatch', `中文馆名与登记表不一致："${d.museum}" vs "${museum.nameZh}"`));
+      }
+    }
+    if (Number(d.batch) !== 0) {
+      issues.push(issue('fail', 'fact', 'overseas_batch', `海外馆藏 batch 必须为 0（当前 ${d.batch}）`));
+    }
+    if (d.protection) {
+      issues.push(issue('fail', 'fact', 'overseas_protection', `海外馆藏不应填写国内保护级别：${d.protection}`));
+    }
+    if (d.province || d.provinceName) {
+      issues.push(issue('warn', 'fact', 'overseas_province', '海外馆藏不应填写国内省份'));
+    }
+    if (Object.keys(OVERSEAS_LEDGER).length && !OVERSEAS_LEDGER[d.id]) {
+      issues.push(issue('fail', 'fact', 'overseas_not_in_ledger', '海外馆藏条目不在候选台账 data/overseas-relic-candidates.json 中'));
+    }
+  } else if (site === 'relics') {
     const ref = RELIC_REF_ALL.find((r) => r.name === name || name.includes(r.name) || r.name.includes(name));
     if (!ref) {
       issues.push(issue('fail', 'fact', 'not_in_reference', '不在 195 件禁出文物名录中（名称未匹配）'));
@@ -639,7 +674,17 @@ for (const site of SITES) {
       if (!c) {
         if (status === 'published') issues.push(issue('fail', 'coord', 'coord_missing', 'published 条目缺少坐标'));
       } else {
-        if (!(c.lng >= 73 && c.lng <= 136 && c.lat >= 3 && c.lat <= 54)) {
+        const zEntry = z;
+        const isOverseas = site === 'relics' && zEntry && zEntry.data.collectionType === 'overseas';
+        if (isOverseas) {
+          if (!(c.lng >= -180 && c.lng <= 180 && c.lat >= -90 && c.lat <= 90)) {
+            issues.push(issue('fail', 'coord', 'coord_range', `海外坐标越界：(${c.lng}, ${c.lat})`));
+          }
+          const mus = MUSEUM_BY_ID[zEntry.data.museumId];
+          if (mus && (Math.abs(mus.lng - c.lng) > 0.0005 || Math.abs(mus.lat - c.lat) > 0.0005)) {
+            issues.push(issue('fail', 'coord', 'coord_museum_mismatch', '坐标与博物馆登记表不一致'));
+          }
+        } else if (!(c.lng >= 73 && c.lng <= 136 && c.lat >= 3 && c.lat <= 54)) {
           issues.push(issue('fail', 'coord', 'coord_range', `坐标越界：(${c.lng}, ${c.lat})`));
         }
         if (site === 'buildings') {
@@ -726,6 +771,12 @@ const reasonLabel = {
   museum_mismatch: '藏地与名录不符',
   province_mismatch: '省份与参照表不符',
   museum_province: '博物馆省份不一致',
+  museum_registry_missing: '海外馆藏博物馆未登记',
+  overseas_batch: '海外馆藏禁出批次非0',
+  overseas_protection: '海外馆藏误填国内保护级别',
+  overseas_province: '海外馆藏误填国内省份',
+  overseas_not_in_ledger: '海外馆藏不在候选台账',
+  coord_museum_mismatch: '坐标与博物馆登记表不一致',
   era_category: '年代×类别可疑',
   sci_name_mismatch: '学名与参照表不符',
   protection_odd: '保护级别可疑',

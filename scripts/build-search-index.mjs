@@ -11,6 +11,10 @@ import matter from 'gray-matter';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const OUT_PATH = path.join(ROOT, 'public/search-index.json');
+const MUSEUMS_PATH = path.join(ROOT, 'data/museum-coordinates.json');
+const MUSEUM_BY_ID = (() => {
+  try { return JSON.parse(fs.readFileSync(MUSEUMS_PATH, 'utf8')).byId || {}; } catch { return {}; }
+})();
 
 /** 从正文提取指定标题的段落内容 */
 function extractSection(body, title) {
@@ -61,6 +65,10 @@ function buildItem(site, lang, file, data, content) {
   else if (site === 'trails') route = `/trail/${data.id || rel}`;
   if (lang === 'en') route = `/en${route}`;
 
+  const museum = data.collectionType === 'overseas' ? (MUSEUM_BY_ID[data.museumId] || null) : null;
+  const museumText = data.collectionType === 'overseas'
+    ? [data.museum, museum?.nameZh, museum?.nameEn, museum?.cityZh, museum?.cityEn, museum?.countryZh, museum?.countryEn, '海外馆藏', 'Overseas collection'].filter(Boolean).join(' ')
+    : '';
   return {
     id: data.id || rel,
     site,
@@ -68,11 +76,16 @@ function buildItem(site, lang, file, data, content) {
     name,
     province: data.province || '',
     provinceName: data.provinceName || '',
-    city: data.city || '',
+    city: data.city || museum?.cityZh || museum?.cityEn || '',
     district: data.district || '',
     category: data.category || data.type || (site === 'trails' ? '路线' : ''),
     era: data.era || data.dynasty || data.batch || data.protection || '',
     batch: data.batch || '',
+    collectionType: data.collectionType || 'domestic',
+    museum: data.museum || '',
+    museumId: data.museumId || '',
+    country: museum?.countryZh || museum?.countryEn || '',
+    museumText: museumText,
     tags: data.tags || [],
     desc,
     lang,

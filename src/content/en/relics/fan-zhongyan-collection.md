@@ -2,14 +2,14 @@
 id: fan-zhongyan-collection
 name: "Fan Zhongyan collection"
 era: "Northern Song"
-category: "Ancient Book"
+category: "Rare Books"
 museum: "National Library of China"
 province: beijing
 provinceName: "Beijing"
 batch: 3
 protection: "Grade I"
 excavation: ""
-tags: ["Ancient Book","Northern Song","Forbidden from Export"]
+tags: ["Rare Books", "Northern Song", "Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "National Library of China notes on the Fan Zhongyan Collection", "National Library of China Press introduction to the Song edition of Fan Zhongyan's collected works", "National Library of China Press edition notes for the nine-volume facsimile", "National Library of China open course introduction to the collected works"]

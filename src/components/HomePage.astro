@@ -7,6 +7,7 @@ import { getCollection } from 'astro:content';
 import { eras, eraColors, getEarliestDynasty } from '../utils/config';
 import PageLayout from '../layouts/PageLayout.astro';
 import { t, localePath, type Lang } from '../utils/i18n';
+import { getMuseumById } from '../utils/museums';
 
 interface Props {
   lang: Lang;
@@ -45,16 +46,25 @@ const homeMapData = {
     provinceName: e.data.provinceName || e.data.province || '',
     href: `${prefix}/building/${e.data.province}/${e.data.id}/`,
   })),
-  relics: (relicsEntries as any[]).map((e) => ({
-    id: e.data.id,
-    name: e.data.name,
-    nameEn: e.data.nameEn || '',
-    era: e.data.era || '',
-    category: e.data.category || '',
-    provinceName: e.data.provinceName || '',
-    museum: e.data.museum || '',
-    href: `${prefix}/relics/${e.data.id}/`,
-  })),
+  relics: (relicsEntries as any[]).map((e) => {
+    const mus = getMuseumById(e.data.museumId);
+    return {
+      id: e.data.id,
+      name: e.data.name,
+      nameEn: e.data.nameEn || '',
+      era: e.data.era || '',
+      category: e.data.category || '',
+      provinceName: e.data.provinceName || '',
+      museum: e.data.museum || '',
+      museumId: e.data.museumId || '',
+      collectionType: e.data.collectionType || 'domestic',
+      city: mus?.cityZh || '',
+      cityEn: mus?.cityEn || '',
+      country: mus?.countryZh || '',
+      countryEn: mus?.countryEn || '',
+      href: `${prefix}/relics/${e.data.id}/`,
+    };
+  }),
   nature: (natureEntries as any[]).map((e) => ({
     id: e.data.id,
     name: e.data.name,
@@ -87,6 +97,19 @@ const homeMapJson = JSON.stringify(homeMapData).replace(/</g, '\\u003c');
     <h1 class="sr-only">{t('site.name', lang)} — {t('site.slogan', lang)}</h1>
 
     <div id="globeStage" class="globe-stage"></div>
+
+    <div id="globeSatellite" class="globe-satellite" hidden aria-hidden="true">
+      <div id="globeSatelliteMap" class="globe-satellite__map"></div>
+      <div class="globe-satellite__bar glass">
+        <div class="globe-satellite__text">
+          <strong>{lang === 'zh' ? '卫星街区视图' : 'Satellite street view'}</strong>
+          <span>{lang === 'zh' ? '滚轮继续放大，最高可至 20 级街区影像' : 'Scroll to zoom in up to street-level imagery (z20)'}</span>
+        </div>
+        <button id="globeSatelliteBack" type="button">
+          {lang === 'zh' ? '↩ 返回 3D 地球' : '↩ Back to 3D globe'}
+        </button>
+      </div>
+    </div>
     <div class="globe-scrim globe-scrim--top" aria-hidden="true"></div>
     <div class="globe-scrim globe-scrim--bottom" aria-hidden="true"></div>
 
@@ -832,4 +855,51 @@ const homeMapJson = JSON.stringify(homeMapData).replace(/</g, '\\u003c');
     .globe-era__reset { display: none; }
     .globe-theme { padding: 7px 8px; font-size: 12px; }
   }
+</style>
+
+<style is:global>
+  .globe-satellite {
+    position: absolute; inset: 0; z-index: 20; background: #03060d;
+  }
+  .globe-satellite[hidden] { display: none; }
+  .globe-satellite__map { position: absolute; inset: 0; width: 100%; height: 100%; background: #071321; }
+  .globe-satellite__bar {
+    position: absolute; top: 72px; left: 50%; transform: translateX(-50%);
+    z-index: 500; display: flex; align-items: center; gap: 18px;
+    padding: 10px 14px 10px 18px; border-radius: 14px; max-width: calc(100vw - 24px);
+  }
+  .globe-satellite .leaflet-top.leaflet-left { top: auto; bottom: 30px; left: 12px; }
+  .globe-satellite__text { display: flex; flex-direction: column; gap: 2px; line-height: 1.3; }
+  .globe-satellite__text strong { font-size: 0.9rem; color: var(--text-primary); letter-spacing: 0.02em; }
+  .globe-satellite__text span { font-size: 0.72rem; color: var(--text-secondary); }
+  .globe-satellite__bar button {
+    flex: none; border: 1px solid var(--border-color); background: var(--bg-card);
+    color: var(--text-primary); border-radius: 999px; padding: 0.5rem 0.9rem; font-size: 0.8rem;
+    cursor: pointer; transition: border-color 0.15s, transform 0.15s;
+  }
+  .globe-satellite__bar button:hover { border-color: var(--accent-color); transform: translateY(-1px); }
+  .globe-app.is-satellite .globe-themes,
+  .globe-app.is-satellite .globe-controls,
+  .globe-app.is-satellite .globe-era,
+  .globe-app.is-satellite .globe-tagline,
+  .globe-app.is-satellite .globe-tooltip,
+  .globe-app.is-satellite .globe-popover { opacity: 0 !important; pointer-events: none !important; }
+  .globe-satellite .leaflet-container { background: #071321; font-family: inherit; }
+  .globe-satellite .leaflet-control-attribution { font-size: 10px; background: rgba(3,6,13,0.72); color: #b9c6d8; }
+  .globe-satellite .leaflet-control-attribution a { color: #d7e4f7; }
+  .globe-satellite .leaflet-bar a { background: rgba(8,15,28,0.86); color: #f4f7fb; border-bottom-color: rgba(255,255,255,0.12); }
+  @media (max-width: 640px) {
+    .globe-satellite__bar { top: 64px; gap: 10px; padding: 8px 10px 8px 12px; }
+    .globe-satellite__text span { display: none; }
+    .globe-satellite__bar button { padding: 0.42rem 0.72rem; font-size: 0.74rem; }
+  }
+</style>
+
+<style is:global>
+  .globe-popover__list { max-height: 280px; overflow-y: auto; margin: 8px 0 4px; padding-right: 4px; display: flex; flex-direction: column; gap: 4px; }
+  .globe-popover__list[hidden] { display: none; }
+  .globe-popover__item { display: flex; flex-direction: column; gap: 1px; padding: 6px 8px; border-radius: 8px; text-decoration: none; color: var(--text-primary); border: 1px solid transparent; }
+  .globe-popover__item:hover { background: rgba(255,255,255,0.06); border-color: var(--border-color); }
+  .globe-popover__item-name { font-size: 0.82rem; line-height: 1.35; }
+  .globe-popover__item-meta { font-size: 0.68rem; color: var(--text-secondary); }
 </style>

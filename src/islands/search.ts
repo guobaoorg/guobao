@@ -17,6 +17,11 @@ interface SearchItem {
   category: string;
   era: string;
   batch: string;
+  collectionType?: string;
+  museum?: string;
+  museumId?: string;
+  country?: string;
+  museumText?: string;
   tags: string[];
   desc: string;
   lang: 'zh' | 'en';
@@ -107,6 +112,9 @@ function initFuse() {
       { name: 'city', weight: 1 },
       { name: 'provinceName', weight: 1 },
       { name: 'district', weight: 1 },
+      { name: 'museumText', weight: 1.5 },
+      { name: 'museum', weight: 1.5 },
+      { name: 'country', weight: 1 },
       { name: 'desc', weight: 0.5 },
     ],
     threshold: 0.35,
@@ -135,6 +143,9 @@ function getMatchReasons(item: SearchItem, matches: any[] | undefined, lang: 'zh
     city: ['城市', 'City'],
     provinceName: ['省份', 'Province'],
     district: ['区县', 'District'],
+    museumText: ['博物馆', 'Museum'],
+    museum: ['博物馆', 'Museum'],
+    country: ['国家', 'Country'],
     desc: ['简介', 'Description'],
   };
   if (matches) {
@@ -181,6 +192,7 @@ function doSearch(query: string) {
       const metaBits: string[] = [];
       if (item.era) metaBits.push(`📅 ${item.era}`);
       if (item.provinceName || item.city) metaBits.push(`📍 ${item.provinceName} ${item.city}`.trim());
+    if (item.collectionType === 'overseas' && item.museum) metaBits.push(`🏛️ ${item.museum}${item.country ? ` · ${item.country}` : ''}`);
       if (reasons.length) metaBits.push(`匹配：${reasons.join('、')}`);
       return `
         <a href="${detailUrl}" class="search-result-item">

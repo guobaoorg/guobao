@@ -2,14 +2,14 @@
 id: phoenix-crown
 name: "Phoenix Crown"
 era: "Ming"
-category: "Gold and Silver"
+category: "Gold & Silver"
 museum: "National Museum of China"
 province: beijing
 provinceName: "Beijing"
 batch: 1
 protection: "Grade I"
 excavation: "Unearthed in 1957 from Dingling, Changping, Beijing"
-tags: ["Gold and Silver","Ming","Forbidden from Export"]
+tags: ["Gold & Silver", "Ming", "Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["National Cultural Heritage Administration, 'First Batch of Cultural Relics Prohibited from Overseas Exhibition' (2002)", "National Museum of China, 'Phoenix Crown of Empress Xiaoduan' collection page", "Institute of Archaeology, Chinese Academy of Social Sciences, Dingling excavation report"]

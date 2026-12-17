@@ -1,6 +1,6 @@
 {
   "_comment": "博物馆坐标参照表（relics 藏地坐标用）。坐标为博物馆所在地 approximate 位置，用于地图标点。",
-  "version": 1,
+  "version": 2,
   "museums": {
     "中国国家博物馆": {
       "lng": 116.402,
@@ -321,6 +321,47 @@
       "lng": 114.522,
       "lat": 38.036,
       "city": "石家庄"
+    }
+  },
+  "byId": {
+    "met-new-york": {
+      "nameZh": "大都会艺术博物馆",
+      "nameEn": "The Metropolitan Museum of Art",
+      "cityZh": "纽约",
+      "cityEn": "New York",
+      "countryCode": "US",
+      "countryZh": "美国",
+      "countryEn": "United States",
+      "lng": -73.9632,
+      "lat": 40.7794,
+      "officialUrl": "https://www.metmuseum.org/",
+      "imagePolicy": "Open Access (CC0)"
+    },
+    "cleveland-museum": {
+      "nameZh": "克利夫兰艺术博物馆",
+      "nameEn": "The Cleveland Museum of Art",
+      "cityZh": "克利夫兰",
+      "cityEn": "Cleveland",
+      "countryCode": "US",
+      "countryZh": "美国",
+      "countryEn": "United States",
+      "lng": -81.6116,
+      "lat": 41.5089,
+      "officialUrl": "https://www.clevelandart.org/",
+      "imagePolicy": "Open Access (CC0)"
+    },
+    "aic-chicago": {
+      "nameZh": "芝加哥艺术博物馆",
+      "nameEn": "The Art Institute of Chicago",
+      "cityZh": "芝加哥",
+      "cityEn": "Chicago",
+      "countryCode": "US",
+      "countryZh": "美国",
+      "countryEn": "United States",
+      "lng": -87.6237,
+      "lat": 41.8796,
+      "officialUrl": "https://www.artic.edu/",
+      "imagePolicy": "Open Access (CC0 for public-domain works)"
     }
   }
 }

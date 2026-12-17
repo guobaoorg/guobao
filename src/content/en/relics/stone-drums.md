@@ -2,14 +2,14 @@
 id: stone-drums
 name: "Stone Drums"
 era: "Warring States"
-category: "Stone Carving"
+category: "Stone Sculpture"
 museum: "Palace Museum"
 province: beijing
 provinceName: "Beijing"
 batch: 3
 protection: "Grade I"
 excavation: "Discovered in the early Tang near Chencang in Fufeng Prefecture, Shaanxi"
-tags: ["Stone Carving","Warring States","Forbidden from Export"]
+tags: ["Stone Sculpture", "Warring States", "Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Palace Museum display notes on the Stone Drum Gallery", "China Association for Conservation of Cultural Relics article on the Stone Drums and their conservation", "Tencent feature on why the Stone Drums are called the first ancient relic"]

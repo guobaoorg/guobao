@@ -24,6 +24,21 @@ const DIST = path.join(ROOT, 'dist');
 const OUT_ROOT = path.join(ROOT, '.deploy', 'subsites');
 const MAIN_ORIGIN = (process.env.SUBSITE_MAIN_ORIGIN || 'https://test.guobao.org').replace(/\/$/, '');
 
+// 动态统计文物条目（国内禁出 + 海外馆藏）
+const relicCounts = (() => {
+  const dir = path.join(ROOT, 'src/content/zh/relics');
+  let total = 0, overseas = 0;
+  if (fs.existsSync(dir)) {
+    for (const f of fs.readdirSync(dir)) {
+      if (!f.endsWith('.md')) continue;
+      const txt = fs.readFileSync(path.join(dir, f), 'utf8');
+      total++;
+      if (/^collectionType:\s*["']?overseas/m.test(txt)) overseas++;
+    }
+  }
+  return { total, overseas, domestic: total - overseas };
+})();
+
 const CONTENT_SITES = [
   {
     key: 'sites',
@@ -40,8 +55,8 @@ const CONTENT_SITES = [
     host: 'relics.guobao.org',
     label: '国宝文物',
     labelEn: 'National Treasures',
-    desc: '195 件不可出境与镇馆级文物：青铜、陶瓷、书画、玉器、织绣等，附收藏机构与出土信息。',
-    descEn: '195 nationally treasured relics — bronzes, ceramics, painting, jade and textiles — with museum and excavation records.',
+    desc: `${relicCounts.total} 件馆藏文物：国内禁出文物 ${relicCounts.domestic} 件 + 海外博物馆馆藏 ${relicCounts.overseas} 件，涵盖青铜、陶瓷、书画、玉器、织绣等。`,
+    descEn: `${relicCounts.total} treasures — ${relicCounts.domestic} domestic relics restricted from export and ${relicCounts.overseas} Chinese masterpieces in museums worldwide, spanning bronzes, ceramics, painting, jade and textiles.`,
   },
   {
     key: 'nature',

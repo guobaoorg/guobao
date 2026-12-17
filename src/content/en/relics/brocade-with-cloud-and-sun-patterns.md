@@ -2,14 +2,14 @@
 id: brocade-with-cloud-and-sun-patterns
 name: "Brocade with Cloud and Sun Patterns"
 era: "Northern Dynasties"
-category: "Textile"
+category: "Textiles & Embroidery"
 museum: "Qinghai Provincial Institute of Cultural Relics and Archaeology"
 province: qinghai
 provinceName: "Qinghai"
 batch: 1
 protection: "Grade I"
 excavation: "Tibetan (Tubo) tomb at Xuewei, Reshui Township, Dulan County, Qinghai, excavated in 1983"
-tags: ["Textile","Northern Dynasties","Forbidden from Export"]
+tags: ["Textiles & Embroidery", "Northern Dynasties", "Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Qinghai Provincial Institute of Cultural Relics and Archaeology, Catalogue of Silk Textiles Unearthed at Dulan","National Cultural Heritage Administration, First List of Cultural Relics Prohibited from Exhibition Abroad","Studies on silk textiles from the Dulan Tubo tombs, Wenwu (Cultural Relics)"]

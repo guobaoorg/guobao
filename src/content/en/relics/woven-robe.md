@@ -2,14 +2,14 @@
 id: woven-robe
 name: "Woven Robe"
 era: "Han Dynasty"
-category: "Textile"
+category: "Textiles & Embroidery"
 museum: "Xinjiang Uygur Autonomous Region Institute of Cultural Relics and Archaeology"
 province: xinjiang
 provinceName: "Xinjiang"
 batch: 3
 protection: "Grade I"
 excavation: "Excavated in 1995 from Tomb 15 at Yingpan, Yuli, Xinjiang"
-tags: ["Textile","Han Dynasty","Forbidden from Export"]
+tags: ["Textiles & Embroidery", "Han Dynasty", "Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Xinjiang Institute of Cultural Relics and Archaeology notes on the red-ground woven robe with human, animal and tree motifs", "China Ethnic Cultural Resources Network feature on the robe as evidence of East-West exchange", "Guangming Daily report on Silk Road national treasures"]

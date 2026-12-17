@@ -2,14 +2,14 @@
 id: nirvana-stele
 name: "Nirvana Stele"
 era: "Tang"
-category: "Stone Carving"
+category: "Stone Sculpture"
 museum: "Shanxi Art Museum (Chunyang Palace)"
 province: shanxi
 provinceName: "Shanxi"
 batch: 1
 protection: "Grade I"
 excavation: "Originally kept at Dayun Temple, Linyi, Shanxi; moved to Chunyang Palace, Taiyuan, in 1957"
-tags: ["Stone Carving","Tang","Forbidden from Export"]
+tags: ["Stone Sculpture", "Tang", "Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["National Cultural Heritage Administration, 'First Batch of Cultural Relics Prohibited from Overseas Exhibition' (2002)", "Shanxi Art Museum, 'Nirvana Stele' collection page", "Shanxi Provincial Cultural Heritage Administration, introduction to the Nirvana Stele at Taiyuan Chunyang Palace"]

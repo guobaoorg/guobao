@@ -2,14 +2,14 @@
 id: nestorian-stele
 name: "Nestorian Stele"
 era: "Tang"
-category: "Stone Carving"
+category: "Stone Sculpture"
 museum: "Xi'an Beilin Museum (Forest of Stone Steles)"
 province: shaanxi
 provinceName: "Shaanxi"
 batch: 1
 protection: "Grade I"
 excavation: "Erected in 781; unearthed in Xi'an during the Tianqi reign of the Ming; now in the Stele Forest Museum, Xi'an"
-tags: ["Stone Carving","Tang","Forbidden from Export"]
+tags: ["Stone Sculpture", "Tang", "Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["National Cultural Heritage Administration, 'First Batch of Cultural Relics Prohibited from Overseas Exhibition' (2002)", "Stele Forest Museum, 'Nestorian Stele' collection page", "Text of the Nestorian Stele and research literature from the Stele Forest Museum"]

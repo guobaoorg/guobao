@@ -51,11 +51,13 @@ const relicSchema = z.object({
   name: z.string(),
   era: z.string(), // 年代
   category: z.string(), // 类别（青铜器/瓷器/书画…）
+  collectionType: z.enum(['domestic', 'overseas']).default('domestic'), // 国内馆藏 / 海外馆藏
+  museumId: z.string().optional(), // 海外馆藏博物馆稳定 id（对应 museum-coordinates.json 的 byId）
   museum: z.string().default(''), // 藏地博物馆
-  province: z.string().default(''), // 藏地省份 id
+  province: z.string().default(''), // 藏地省份 id（海外馆藏留空）
   provinceName: z.string().default(''),
   batch: z.number().default(0), // 禁出批次（1/2/3，0=非禁出）
-  protection: z.string().default('一级'), // 保护级别
+  protection: z.string().default(''), // 保护级别（海外馆藏留空，不使用国内定级）
   excavation: z.string().default(''), // 出土信息
   tags: z.array(z.string()).default([]),
   confidence: z.enum(['high', 'medium', 'low']).default('high'), // AI 验证置信度

@@ -29,11 +29,11 @@ const OWNER = 'guobaoorg';
 
 const SITES = [
   { repo: 'sites', host: 'sites.guobao.org', desc: '国宝地图 · 国保建筑分站（5,469 处全国重点文物保护单位）' },
-  { repo: 'relics', host: 'relics.guobao.org', desc: '国宝地图 · 国宝文物分站（195 件）' },
+  { repo: 'relics', host: 'relics.guobao.org', desc: '国宝地图 · 国宝文物分站（305 件：国内禁出文物 195 件 + 海外馆藏 110 件）' },
   { repo: 'nature', host: 'nature.guobao.org', desc: '国宝地图 · 国宝自然分站（100 种）' },
   { repo: 'craft', host: 'craft.guobao.org', desc: '国宝地图 · 国宝技艺分站（300 项）' },
   { repo: 'sitesimg', host: 'sitesimg.guobao.org', desc: '国宝地图 · 建筑影像分站' },
-  { repo: 'relicsimg', host: 'relicsimg.guobao.org', desc: '国宝地图 · 文物影像分站（157 张）' },
+  { repo: 'relicsimg', host: 'relicsimg.guobao.org', desc: '国宝地图 · 文物影像分站（305 件馆藏文物官方影像）' },
   { repo: 'natureimg', host: 'natureimg.guobao.org', desc: '国宝地图 · 自然影像分站（100 张）' },
   { repo: 'craftimg', host: 'craftimg.guobao.org', desc: '国宝地图 · 非遗影像分站（299 张）' },
 ];

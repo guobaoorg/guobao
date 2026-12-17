@@ -14,7 +14,12 @@ const buildings = (await getCollection((lang === 'zh' ? 'buildings-zh' : 'buildi
   .map((e: any) => ({ id: e.data.id, name: e.data.name, nameEn: e.data.nameEn || e.data.name, t: e.data.category, g: e.data.tags || [], era: e.data.era, category: e.data.category, province: e.data.province, desc: e.data.sections?.desc || '' }));
 
 const relics = (await getCollection((lang === 'zh' ? 'relics-zh' : 'relics-en') as any))
-  .map((e: any) => ({ id: e.data.id, name: e.data.name, nameEn: e.data.nameEn || e.data.name, era: e.data.era, category: e.data.category }));
+  .map((e: any) => ({
+    id: e.data.id, name: e.data.name, nameEn: e.data.nameEn || e.data.name,
+    era: e.data.era, category: e.data.category,
+    collectionType: e.data.collectionType || 'domestic',
+    museumId: e.data.museumId || '', museum: e.data.museum || '',
+  }));
 
 const nature = (await getCollection((lang === 'zh' ? 'nature-zh' : 'nature-en') as any))
   .map((e: any) => ({ id: e.data.id, name: e.data.name, nameEn: e.data.nameEn || e.data.name, category: e.data.category }));

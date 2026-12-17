@@ -2,14 +2,14 @@
 id: plain-gauze-gown
 name: "Plain Gauze Gown"
 era: "Western Han"
-category: "Textile"
+category: "Textiles & Embroidery"
 museum: "Hunan Museum"
 province: hunan
 provinceName: "Hunan"
 batch: 1
 protection: "Grade I"
 excavation: "Han Tomb M1 at Mawangdui, Changsha, Hunan, excavated in 1972"
-tags: ["Textile","Western Han","Forbidden from Export"]
+tags: ["Textiles & Embroidery", "Western Han", "Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Hunan Museum official website, collection introduction to the straight-front plain gauze gown","National Cultural Heritage Administration, First List of Cultural Relics Prohibited from Exhibition Abroad","Archaeological Excavation Report of Han Tomb No. 1 at Mawangdui, Changsha"]

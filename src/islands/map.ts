@@ -201,14 +201,16 @@ function initMap() {
     center: [35.5, 105.0],
     zoom: 5,
     minZoom: 3,
-    maxZoom: 18,
+    maxZoom: 20,
     layers: [
       L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', {
-        maxZoom: 18,
+        maxZoom: 20,
+        maxNativeZoom: 19,
         attribution: 'Imagery © Esri — Source: Esri, Maxar, Earthstar Geographics',
       }),
       L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}', {
-        maxZoom: 18,
+        maxZoom: 20,
+        maxNativeZoom: 18,
         attribution: '',
       }),
     ],
@@ -292,8 +294,11 @@ function createMarker(item: any, point: GeoPoint, theme: string, lang: 'zh' | 'e
   const detailUrl = getDetailUrl(item, theme, lang);
   const detailLabel = mapLang === 'en' ? 'View details →' : '查看详情 →';
   const eraText = item.era || item.category || '';
+  const extra = theme === 'relics' && item.collectionType === 'overseas'
+    ? `<div class="map__popup-overseas">${mapLang === 'en' ? 'Overseas collection' : '海外馆藏'}${item.museum ? ` · ${item.museum}` : ''}</div>`
+    : '';
   marker.bindPopup(
-    `<div class="map__popup"><div class="map__popup-header" style="border-left:3px solid ${color};padding-left:8px;"><strong>${icon} ${displayName}</strong></div><div class="map__popup-body"><div class="map__popup-info"><span class="map__popup-era">${eraText}</span></div>${detailUrl ? `<a href="${detailUrl}" target="_blank" class="map__popup-link">${detailLabel}</a>` : ''}</div></div>`,
+    `<div class="map__popup"><div class="map__popup-header" style="border-left:3px solid ${color};padding-left:8px;"><strong>${icon} ${displayName}</strong></div><div class="map__popup-body"><div class="map__popup-info"><span class="map__popup-era">${eraText}</span>${extra}</div>${detailUrl ? `<a href="${detailUrl}" target="_blank" class="map__popup-link">${detailLabel}</a>` : ''}</div></div>`,
     { maxWidth: 280, className: 'map__popup-container' }
   );
 

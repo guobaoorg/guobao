@@ -14,7 +14,7 @@ fs.mkdirSync(OUT, { recursive: true });
 const cards = [
   { file: 'og-default.png', accent: '#9B1B1B', kicker: 'GUOBAO.ORG', title: '国宝地图', sub: '国保建筑 · 国宝文物 · 国宝自然 · 国宝技艺' },
   { file: 'og-building.png', accent: '#8C4A2F', kicker: 'GUOBAO.ORG · HERITAGE SITES', title: '国保建筑', sub: '5469 处全国重点文物保护单位' },
-  { file: 'og-relics.png', accent: '#A67C00', kicker: 'GUOBAO.ORG · NATIONAL TREASURES', title: '国宝文物', sub: '195 件禁止出境展览文物' },
+  { file: 'og-relics.png', accent: '#A67C00', kicker: 'GUOBAO.ORG · NATIONAL TREASURES', title: '国宝文物', sub: '305 件馆藏文物 · 195 件禁止出境 · 110 件海外馆藏' },
   { file: 'og-nature.png', accent: '#2E6B4F', kicker: 'GUOBAO.ORG · NATURAL HERITAGE', title: '国宝自然', sub: '旗舰物种 · 国家公园 · 世界遗产 · 古树名木' },
   { file: 'og-craft.png', accent: '#6A3D9A', kicker: 'GUOBAO.ORG · INTANGIBLE HERITAGE', title: '国宝技艺', sub: '国家级非物质文化遗产' },
 ];

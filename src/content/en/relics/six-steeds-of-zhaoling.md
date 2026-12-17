@@ -2,14 +2,14 @@
 id: six-steeds-of-zhaoling
 name: "Six Steeds of Zhaoling"
 era: "Tang Dynasty"
-category: "Stone Carving"
+category: "Stone Sculpture"
 museum: "Xi'an Beilin Museum (Forest of Stone Steles)"
 province: shaanxi
 provinceName: "Shaanxi"
 batch: 3
 protection: "Grade I"
 excavation: "Set up in 636 at the north altar of Zhaoling, Liquan, Shaanxi"
-tags: ["Stone Carving","Tang Dynasty","Forbidden from Export"]
+tags: ["Stone Sculpture", "Tang Dynasty", "Forbidden from Export"]
 confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Xi'an Beilin Museum notes on the Six Steeds of Zhaoling", "People's Daily Online Shaanxi report on the Tang dynasty spirit of the Six Steeds", "Guangming Daily feature on the fate of the two Zhaoling steeds", "CCTV News report on the two Zhaoling steeds in the United States"]
