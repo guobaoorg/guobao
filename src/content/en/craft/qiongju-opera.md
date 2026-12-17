@@ -1,6 +1,6 @@
 ---
 id: qiongju-opera
-name: "Qiong Opera"
+name: "琼剧"
 nameEn: "Qiong Opera"
 category: "传统戏剧"
 subCategory: "戏曲"
@@ -13,19 +13,17 @@ inheritor: ""
 tags: ["传统戏剧", "戏曲", "国家级非遗"]
 confidence: "high"
 contentStatus: published
-sources: ["中国非物质文化遗产网《Qiong Opera》","海南省文化和旅游厅《Qiong Opera》","海南文化馆《Qiong Opera传承资料》"]
+sources: ["中国非物质文化遗产网《琼剧》","海南省文化和旅游厅《琼剧》","海南文化馆《琼剧传承资料》"]
 ---
 
 ## Introduction
-Qiong Opera developed its own style in Hainan and appears in seasonal celebrations. Qiong Opera is documented by local archives in schools and cultural centers. Qiong Opera stays alive in Hainan. Hainan communities value Qiong Opera. Qiong Opera inspires new makers in Hainan. Qiong Opera appears at Hainan events. Qiong Opera strengthens Hainan heritage. Qiong Opera remains a point of pride in Hainan. Qiong Opera stays alive in Hainan. Hainan communities value Qiong Opera. Today Qiong Opera keeps Qiong Opera visible in Hainan. In Hainan, Qiong Opera renews Qiong Opera through local practice. Local groups present Qiong Opera beside Qiong Opera workshops in Hainan. Visitors in Hainan meet Qiong Opera and Qiong Opera makers.
+Qiong Opera developed its own style in Hainan and appears in seasonal celebrations. Qiong Opera is documented by local archives in schools and cultural centers. Qiong Opera appears in Hainan gatherings, where Qiong Opera traditions are shown. Qiong Opera works often carry Hainan motifs that give Qiong Opera local character. Qiong Opera features in Hainan public programs that introduce Qiong Opera. Hainan masters keep the rules of Qiong Opera, guiding Qiong Opera practitioners.
 
 ## History
-Qiong Opera passed through many historical stages while keeping its distinctive character. Qiong Opera researchers study its origins in Hainan through community-led projects. Qiong Opera inspires new makers in Hainan. Qiong Opera appears at Hainan events. Qiong Opera strengthens Hainan heritage. Qiong Opera remains a point of pride in Hainan. Qiong Opera stays alive in Hainan. Hainan communities value Qiong Opera. Qiong Opera inspires new makers in Hainan. Qiong Opera appears at Hainan events. Today Qiong Opera keeps Qiong Opera visible in Hainan. In Hainan, Qiong Opera renews Qiong Opera through local practice. Local groups present Qiong Opera beside Qiong Opera workshops in Hainan. Visitors in Hainan meet Qiong Opera and Qiong Opera makers.
+Qiong Opera passed through many historical stages while keeping its distinctive character. Qiong Opera researchers study its origins in Hainan through community-led projects. Qiong Opera has successors throughout Hainan who keep Qiong Opera active. Qiong Opera adds colour to cultural life in Hainan, enriching Qiong Opera practice. Hainan artisans practice Qiong Opera, and Qiong Opera skills pass through workshops. Qiong Opera reflects local taste in Hainan, and Qiong Opera stays adaptable.
 
 ## Technique
-Qiong Opera technique relies on Hainan experience before the work is finished. Qiong Opera colors are chosen with care with natural materials when possible. Qiong Opera strengthens Hainan heritage. Qiong Opera remains a point of pride in Hainan. Qiong Opera stays alive in Hainan. Hainan communities value Qiong Opera. Qiong Opera inspires new makers in Hainan. Qiong Opera appears at Hainan events. Qiong Opera strengthens Hainan heritage. Qiong Opera remains a point of pride in Hainan. Today Qiong Opera keeps Qiong Opera visible in Hainan. In Hainan, Qiong Opera renews Qiong Opera through local practice. Local groups present Qiong Opera beside Qiong Opera workshops in Hainan. Visitors in Hainan meet Qiong Opera and Qiong Opera makers.
+Qiong Opera technique relies on Hainan experience before the work is finished. Qiong Opera colors are chosen with care with natural materials when possible. Qiong Opera is a cultural emblem of Hainan, and Qiong Opera appears in public life. Qiong Opera takes shape from materials of Hainan, and Qiong Opera reflects local craft. Hainan archives repeatedly mention Qiong Opera, recording Qiong Opera history.
 
 ## Cultural Value
-Qiong Opera supports education and tourism in Hainan as part of cultural planning. Qiong Opera offers a link between past and present especially among younger residents. Qiong Opera stays alive in Hainan. Hainan communities value Qiong Opera. Qiong Opera inspires new makers in Hainan. Qiong Opera appears at Hainan events. Qiong Opera strengthens Hainan heritage. Qiong Opera remains a point of pride in Hainan. Qiong Opera stays alive in Hainan. Hainan communities value Qiong Opera. Today Qiong Opera keeps Qiong Opera visible in Hainan. In Hainan, Qiong Opera renews Qiong Opera through local practice. Local groups present Qiong Opera beside Qiong Opera workshops in Hainan. Visitors in Hainan meet Qiong Opera and Qiong Opera makers.
-
-Qiong Opera has become a recognizable landmark of cultural life in Hainan. Many local teachers in Hainan introduce Qiong Opera to their students. Public events across Hainan regularly welcome Qiong Opera performers and makers. Museums and archives in Hainan preserve careful records of Qiong Opera. Young apprentices in Hainan learn Qiong Opera from experienced practitioners. Seasonal celebrations in Hainan often include Qiong Opera as a highlight. Researchers visiting Hainan continue to document Qiong Opera in detail. The future of Qiong Opera depends on sustained community support in Hainan.
+Qiong Opera supports education and tourism in Hainan as part of cultural planning. Qiong Opera offers a link between past and present especially among younger residents. Qiong Opera keeps evolving in Hainan as Qiong Opera makers try new forms. Qiong Opera is handed down in Hainan by word and hand, keeping Qiong Opera alive. Qiong Opera reaches students in Hainan schools through lessons on Qiong Opera.

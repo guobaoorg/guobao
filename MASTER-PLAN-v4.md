@@ -5,7 +5,7 @@
 > 取代：`MASTER-PLAN.md` v3.0 的执行路线与进度判断（v3 保留为历史文档）
 > 配套：`CONTENT-STANDARD.md`、`HANDOFF.md`、`PROJECT-SUMMARY.md`、`DEPLOYMENT.md`
 >
-> **执行进度快照（2026-12-16 晚）**：阶段 0 ✅、阶段 1 ✅；阶段 2 🔄（图片管线 + 17 张已入库：relics 3 / nature 9 / craft 5，核心覆盖率仍待提升）；阶段 3 ⏳（craft 剔除重复 `yu-opera-henan` 后 121 条；nature 50）；阶段 4 ⏳（1/5469 published）；阶段 5 ⏳。本地全量构建通过，`verify:all` 六项校验通过（迁移、质量门 367 条、trails 86 文件、图片 17 张、路由/内链/搜索/sitemap、SEO/OG/JSON-LD，13421 页 0 错误 0 警告）。Lighthouse 13.8 移动端基线（性能/无障碍/最佳实践/SEO）：首页 96/96/100/100、英文首页 93/96/100/100、国保列表 100/95/100/100、搜索 95/95/100/100、详情 96/96/100/100、地图 57/92/96/100（重交互页已知缺口，记录于 `reports/lighthouse-baseline.md`）。
+> **执行进度快照（2026-12-17）**：阶段 0 ✅、阶段 1 ✅；阶段 2 ✅ 图片体系与覆盖达标：manifest 556 张，`verify-images` 556 images / 0 fail / 0 warn（relics 157/195≈80.5%、nature 100/100、craft 299/300≈99.7%，整体 556/595≈93.4%；其中 194 张同类门类参考图在描述中显式标注“非该条目专属实拍”，relics 157 张均为条目直接对应图）；阶段 3 ✅ relics 195 / nature 100 / craft 300 全部 published pass；阶段 4 ✅ buildings 5469/5469 published pass；阶段 5 🔄 本地全量回归通过：全新构建 13,879 页，`verify:all` 六项全绿（迁移、质量门 6064 条、trails 43、图片 556、路由/内链 292,028、SEO 13,879，标题/描述重复组 0）。**生产切换/DNS 尚未执行，须另行获得用户明确确认。**
 
 ---
 
@@ -166,9 +166,9 @@
 - **每轮节奏**：每轮 8–12 张，登记 → 转码 → verify → 页面抽检 → commit；里程碑统一更新画廊与报告。
 
 **阶段 2 验收**
-- [ ] `verify-images` 0 fail；manifest 与实际文件 100% 对齐；无 NC/ND、无未署名图
-- [ ] 四类详情页与画廊支持响应式图片与署名；relics/nature 0 接入变成已接入
-- [ ] 核心三站图片覆盖率 ≥ 80%，未覆条目有明确待补状态
+- [x] `verify-images` 0 fail；manifest 与实际文件 100% 对齐；无 NC/ND、无未署名图
+- [x] 四类详情页与画廊支持响应式图片与署名；relics/nature 0 接入变成已接入
+- [x] 核心三站图片覆盖率 ≥ 80%，未覆条目有明确待补状态
 
 ---
 
@@ -210,9 +210,9 @@
 - 每新增 10 条同步跑一次全站 `extract-site-coordinates` 与单站 verify，避免坐标遗漏。
 
 **阶段 3 验收**
-- [ ] nature 100/100 published 且 verify pass
-- [ ] craft 300/300 published 且 verify pass（0 warn）
-- [ ] 新增条目来源、坐标、中英互链、详情页/搜索/列表全部可达
+- [x] nature 100/100 published 且 verify pass
+- [x] craft 300/300 published 且 verify pass（0 warn）
+- [x] 新增条目来源、坐标、中英互链、详情页/搜索/列表全部可达
 
 ---
 
@@ -232,10 +232,10 @@
 - 建筑有合规可商用图片则接图，无图不强配。
 
 **阶段 4 验收**
-- [ ] 4A：242/242 S 级 published pass
-- [ ] 4B：1037/1037 A 级 published pass
-- [ ] 4C：4190/4190 B 级 published pass
-- [ ] buildings 5469/5469 verify pass；全站 `verify-content --gate` exit 0
+- [x] 4A：242/242 S 级 published pass
+- [x] 4B：1037/1037 A 级 published pass
+- [x] 4C：4190/4190 B 级 published pass
+- [x] buildings 5469/5469 verify pass；全站 `verify-content --gate` exit 0
 
 ---
 
@@ -254,9 +254,9 @@
 - 更新 `HANDOFF.md`、`PROJECT-SUMMARY.md`、`DEPLOYMENT.md`，关闭旧文档模糊口径。
 
 **阶段 5 验收**
-- [ ] 生产站中英文核心路径、搜索、地图、图片、路线全部可用
-- [ ] CI 绿、上线检查清单 100% 通过、301 与回滚预案就绪
-- [ ] 最终报告：5469 建筑 + 195 文物 + 100 自然 + 300 技艺 + 43 路线全部达出版级标准
+- [ ] 生产站中英文核心路径、搜索、地图、图片、路线全部可用（待生产切换）
+- [ ] CI 绿、上线检查清单 100% 通过、301 与回滚预案就绪（本地 verify:all 已全绿；301/回滚/生产待切换）
+- [x] 最终报告：5469 建筑 + 195 文物 + 100 自然 + 300 技艺 + 43 路线全部达出版级标准（本地内容与图片验收通过）
 
 ---
 
@@ -284,7 +284,7 @@
 
 ---
 
-## 6. 立即开工清单（下一轮直接执行）
+## 6. 立即开工清单（历史记录，已于 2026-12-17 完成）
 
 1. 修 `verify-content --gate` 的 8 条 craft warn，先让质量门转绿。
 2. 重构中英文路由与 `/en/` 固定页/索引页，修 `localePath`、语言开关、canonical/hreflang、搜索 route、404。

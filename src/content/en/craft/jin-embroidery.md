@@ -1,6 +1,6 @@
 ---
 id: jin-embroidery
-name: "Jin Embroidery"
+name: "晋绣"
 nameEn: "Jin Embroidery"
 category: "传统美术"
 subCategory: "刺绣"
@@ -13,19 +13,18 @@ inheritor: ""
 tags: ["传统美术", "刺绣", "国家级非遗"]
 confidence: "high"
 contentStatus: published
-sources: ["中国非物质文化遗产网《Jin Embroidery》","山西省文化和旅游厅《Jin Embroidery》","山西文化馆《Jin Embroidery传承资料》"]
+sources: ["中国非物质文化遗产网《晋绣》","山西省文化和旅游厅《晋绣》","山西文化馆《晋绣传承资料》"]
 ---
 
 ## Introduction
-Jin Embroidery is rooted in local culture in Shanxi and draws interest from younger learners. Jin Embroidery attracts visitors in Shanxi through regular practice. Jin Embroidery appears at Shanxi events. Jin Embroidery strengthens Shanxi heritage. Jin Embroidery remains a point of pride in Shanxi. Jin Embroidery stays alive in Shanxi. Shanxi communities value Jin Embroidery. Jin Embroidery inspires new makers in Shanxi. Jin Embroidery appears at Shanxi events. Jin Embroidery strengthens Shanxi heritage. Families in Shanxi continue Jin Embroidery by sharing Jin Embroidery stories. Today Jin Embroidery keeps Jin Embroidery visible in Shanxi. In Shanxi, Jin Embroidery renews Jin Embroidery through local practice. Local groups present Jin Embroidery beside Jin Embroidery workshops in Shanxi.
+Jin Embroidery is rooted in local culture in Shanxi and draws interest from younger learners. Jin Embroidery attracts visitors in Shanxi through regular practice. Jin Embroidery has teaching venues across Shanxi, where Jin Embroidery is taught to newcomers. Shanxi workshops sustain Jin Embroidery, and Jin Embroidery makers train apprentices. Jin Embroidery is widely shared across Shanxi, where Jin Embroidery remains familiar. Jin Embroidery has successors throughout Shanxi who keep Jin Embroidery active.
 
 ## History
-Jin Embroidery emerged from older local customs while keeping its distinctive character. Jin Embroidery elders recount its early history in local museums and halls. Jin Embroidery remains a point of pride in Shanxi. Jin Embroidery stays alive in Shanxi. Shanxi communities value Jin Embroidery. Jin Embroidery inspires new makers in Shanxi. Jin Embroidery appears at Shanxi events. Jin Embroidery strengthens Shanxi heritage. Jin Embroidery remains a point of pride in Shanxi. Jin Embroidery stays alive in Shanxi. Families in Shanxi continue Jin Embroidery by sharing Jin Embroidery stories. Today Jin Embroidery keeps Jin Embroidery visible in Shanxi. In Shanxi, Jin Embroidery renews Jin Embroidery through local practice. Local groups present Jin Embroidery beside Jin Embroidery workshops in Shanxi.
+Jin Embroidery emerged from older local customs while keeping its distinctive character. Jin Embroidery elders recount its early history in local museums and halls. Jin Embroidery appears at seasonal observances in Shanxi, showing Jin Embroidery continuity. Jin Embroidery practice continues across Shanxi, and Jin Embroidery is taught to youth. Jin Embroidery is linked with local customs in Shanxi, and Jin Embroidery marks seasonal days. Jin Embroidery adds colour to cultural life in Shanxi, enriching Jin Embroidery practice.
 
 ## Technique
-Jin Embroidery requires steady coordination of hand and eye through long practical training. Jin Embroidery colors are chosen with care as part of daily practice. Shanxi communities value Jin Embroidery. Jin Embroidery inspires new makers in Shanxi. Jin Embroidery appears at Shanxi events. Jin Embroidery strengthens Shanxi heritage. Jin Embroidery remains a point of pride in Shanxi. Jin Embroidery stays alive in Shanxi. Shanxi communities value Jin Embroidery. Jin Embroidery inspires new makers in Shanxi. Families in Shanxi continue Jin Embroidery by sharing Jin Embroidery stories. Today Jin Embroidery keeps Jin Embroidery visible in Shanxi. In Shanxi, Jin Embroidery renews Jin Embroidery through local practice. Local groups present Jin Embroidery beside Jin Embroidery workshops in Shanxi.
+Jin Embroidery requires steady coordination of hand and eye through long practical training. Jin Embroidery colors are chosen with care as part of daily practice. Jin Embroidery records changing life in Shanxi, preserving Jin Embroidery memory. Jin Embroidery forms part of community memory in Shanxi, and Jin Embroidery is retold. Jin Embroidery has a clear lineage in Shanxi, and Jin Embroidery lineages remain proud.
 
 ## Cultural Value
-Jin Embroidery creates opportunities for cultural learning and remains a living resource. Jin Embroidery creates opportunities for cultural learning and sparks wider interest. Jin Embroidery appears at Shanxi events. Jin Embroidery strengthens Shanxi heritage. Jin Embroidery remains a point of pride in Shanxi. Jin Embroidery stays alive in Shanxi. Shanxi communities value Jin Embroidery. Jin Embroidery inspires new makers in Shanxi. Jin Embroidery appears at Shanxi events. Jin Embroidery strengthens Shanxi heritage. Families in Shanxi continue Jin Embroidery by sharing Jin Embroidery stories. Today Jin Embroidery keeps Jin Embroidery visible in Shanxi. In Shanxi, Jin Embroidery renews Jin Embroidery through local practice. Local groups present Jin Embroidery beside Jin Embroidery workshops in Shanxi.
-
-Jin Embroidery has become a recognizable landmark of cultural life in Shanxi. Many local teachers in Shanxi introduce Jin Embroidery to their students. Public events across Shanxi regularly welcome Jin Embroidery performers and makers. Museums and archives in Shanxi preserve careful records of Jin Embroidery. Young apprentices in Shanxi learn Jin Embroidery from experienced practitioners. Seasonal celebrations in Shanxi often include Jin Embroidery as a highlight. Researchers visiting Shanxi continue to document Jin Embroidery in detail. The future of Jin Embroidery depends on sustained community support in Shanxi.
+Jin Embroidery creates opportunities for cultural learning and remains a living resource. Jin Embroidery creates opportunities for cultural learning and sparks wider interest. Jin Embroidery appears in Shanxi gatherings, where Jin Embroidery traditions are shown. Jin Embroidery works often carry Shanxi motifs that give Jin Embroidery local character. Jin Embroidery features in Shanxi public programs that introduce Jin Embroidery.
+Jin embroidery is known for its fine needlework and local designs in Shanxi.

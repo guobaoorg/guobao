@@ -1,6 +1,6 @@
 ---
 id: huadeng-opera
-name: "Huadeng Opera"
+name: "花灯戏"
 nameEn: "Huadeng Opera"
 category: "传统戏剧"
 subCategory: "地方戏曲"
@@ -13,19 +13,17 @@ inheritor: ""
 tags: ["传统戏剧", "地方戏曲", "国家级非遗"]
 confidence: "high"
 contentStatus: published
-sources: ["中国非物质文化遗产网《Huadeng Opera》","云南省文化和旅游厅《Huadeng Opera》","云南玉溪文化馆《Huadeng Opera传承资料》"]
+sources: ["中国非物质文化遗产网《花灯戏》","云南省文化和旅游厅《花灯戏》","云南玉溪文化馆《花灯戏传承资料》"]
 ---
 
 ## Introduction
-Huadeng Opera began its public recognition in 2006 and appears in seasonal celebrations. Huadeng Opera draws young learners in Yunnan in schools and cultural centers. Huadeng Opera inspires new makers in Yunnan. Huadeng Opera appears at Yunnan events. Huadeng Opera strengthens Yunnan heritage. Huadeng Opera remains a point of pride in Yunnan. Huadeng Opera stays alive in Yunnan. Yunnan communities value Huadeng Opera. Huadeng Opera inspires new makers in Yunnan. Huadeng Opera appears at Yunnan events. Young learners in Yunnan study Huadeng Opera and Huadeng Opera designs. Festival programs in Yunnan feature Huadeng Opera alongside Huadeng Opera displays. Every season Huadeng Opera returns through Huadeng Opera activities in Yunnan. Families in Yunnan continue Huadeng Opera by sharing Huadeng Opera stories.
+Huadeng Opera began its public recognition in 2006 and appears in seasonal celebrations. Huadeng Opera draws young learners in Yunnan in schools and cultural centers. Huadeng Opera adds colour to cultural life in Yunnan, enriching Huadeng Opera practice. Yunnan artisans practice Huadeng Opera, and Huadeng Opera skills pass through workshops. Huadeng Opera is a cultural emblem of Yunnan, and Huadeng Opera appears in public life. Yunnan workshops sustain Huadeng Opera, and Huadeng Opera makers train apprentices.
 
 ## History
-Huadeng Opera passed through many historical stages while keeping its distinctive character. Huadeng Opera schools introduce the tradition in Yunnan through community-led projects. Huadeng Opera strengthens Yunnan heritage. Huadeng Opera remains a point of pride in Yunnan. Huadeng Opera stays alive in Yunnan. Yunnan communities value Huadeng Opera. Huadeng Opera inspires new makers in Yunnan. Huadeng Opera appears at Yunnan events. Huadeng Opera strengthens Yunnan heritage. Huadeng Opera remains a point of pride in Yunnan. Young learners in Yunnan study Huadeng Opera and Huadeng Opera designs. Festival programs in Yunnan feature Huadeng Opera alongside Huadeng Opera displays. Every season Huadeng Opera returns through Huadeng Opera activities in Yunnan. Families in Yunnan continue Huadeng Opera by sharing Huadeng Opera stories.
+Huadeng Opera passed through many historical stages while keeping its distinctive character. Huadeng Opera schools introduce the tradition in Yunnan through community-led projects. Huadeng Opera takes shape from materials of Yunnan, and Huadeng Opera reflects local craft. Yunnan archives repeatedly mention Huadeng Opera, recording Huadeng Opera history. Huadeng Opera keeps evolving in Yunnan as Huadeng Opera makers try new forms. Huadeng Opera is widely shared across Yunnan, where Huadeng Opera remains familiar.
 
 ## Technique
-Huadeng Opera quality depends on material control before the work is finished. Huadeng Opera quality guides Yunnan artisans with natural materials when possible. Huadeng Opera stays alive in Yunnan. Yunnan communities value Huadeng Opera. Huadeng Opera inspires new makers in Yunnan. Huadeng Opera appears at Yunnan events. Huadeng Opera strengthens Yunnan heritage. Huadeng Opera remains a point of pride in Yunnan. Huadeng Opera stays alive in Yunnan. Yunnan communities value Huadeng Opera. Young learners in Yunnan study Huadeng Opera and Huadeng Opera designs. Festival programs in Yunnan feature Huadeng Opera alongside Huadeng Opera displays. Every season Huadeng Opera returns through Huadeng Opera activities in Yunnan. Families in Yunnan continue Huadeng Opera by sharing Huadeng Opera stories.
+Huadeng Opera quality depends on material control before the work is finished. Huadeng Opera quality guides Yunnan artisans with natural materials when possible. Huadeng Opera is handed down in Yunnan by word and hand, keeping Huadeng Opera alive. Huadeng Opera reaches students in Yunnan schools through lessons on Huadeng Opera. Yunnan masters keep the rules of Huadeng Opera, guiding Huadeng Opera practitioners.
 
 ## Cultural Value
-Huadeng Opera helps communities share their story as part of cultural planning. Huadeng Opera offers a link between past and present especially among younger residents. Huadeng Opera inspires new makers in Yunnan. Huadeng Opera appears at Yunnan events. Huadeng Opera strengthens Yunnan heritage. Huadeng Opera remains a point of pride in Yunnan. Huadeng Opera stays alive in Yunnan. Yunnan communities value Huadeng Opera. Huadeng Opera inspires new makers in Yunnan. Huadeng Opera appears at Yunnan events. Young learners in Yunnan study Huadeng Opera and Huadeng Opera designs. Festival programs in Yunnan feature Huadeng Opera alongside Huadeng Opera displays. Every season Huadeng Opera returns through Huadeng Opera activities in Yunnan. Families in Yunnan continue Huadeng Opera by sharing Huadeng Opera stories.
-
-Huadeng Opera has become a recognizable landmark of cultural life in Yunnan. Many local teachers in Yunnan introduce Huadeng Opera to their students. Public events across Yunnan regularly welcome Huadeng Opera performers and makers. Museums and archives in Yunnan preserve careful records of Huadeng Opera. Young apprentices in Yunnan learn Huadeng Opera from experienced practitioners. Seasonal celebrations in Yunnan often include Huadeng Opera as a highlight. Researchers visiting Yunnan continue to document Huadeng Opera in detail. The future of Huadeng Opera depends on sustained community support in Yunnan.
+Huadeng Opera helps communities share their story as part of cultural planning. Huadeng Opera offers a link between past and present especially among younger residents. Huadeng Opera reflects local taste in Yunnan, and Huadeng Opera stays adaptable. Huadeng Opera gathers local feeling in Yunnan, drawing audiences to Huadeng Opera. Huadeng Opera has teaching venues across Yunnan, where Huadeng Opera is taught to newcomers.

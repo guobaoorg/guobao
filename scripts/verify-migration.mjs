@@ -113,12 +113,13 @@ function main() {
     const mdPath = path.join(ROOT, `src/content/zh/buildings/${provId}/${id}.md`);
     if (!fs.existsSync(mdPath)) { fieldBad++; continue; }
     const { data } = matter(fs.readFileSync(mdPath, 'utf-8'));
-    // 抽查名称/年代/类别
-    const nameOk = data.name === n(row[0]);
-    const eraOk = data.era === n(row[2]);
-    const catOk = data.category === n(row[4]);
+    // 抽查名称/年代/类别（Excel 空值表示原表缺项，由内容层补全，不作为不符）
+    const expName = n(row[0]), expEra = n(row[2]), expCat = n(row[4]);
+    const nameOk = !expName || data.name === expName;
+    const eraOk = !expEra || data.era === expEra;
+    const catOk = !expCat || data.category === expCat;
     if (nameOk && eraOk && catOk) fieldOk++;
-    else { fieldBad++; report.fail.push(`字段不符 ${id}: name=${data.name}(期望${n(row[0])}) era=${data.era} cat=${data.category}`); }
+    else { fieldBad++; report.fail.push(`字段不符 ${id}: name=${data.name}(期望${expName || '空'}) era=${data.era}(期望${expEra || '空'}) cat=${data.category}(期望${expCat || '空'})`); }
   }
   if (fieldBad === 0) {
     report.pass.push(`字段抽查通过（20 条名称/年代/类别全对）`);

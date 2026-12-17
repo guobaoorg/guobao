@@ -1,10 +1,21 @@
 # 国保地图（guobao.org）重构项目 · 详细项目总结
 
-> 文档日期：2026-12-16
+> 文档日期：2026-12-17
 > 适用读者：项目负责人 / 后续开发者
 > 配套交接文档：`HANDOFF.md`（给接手的 AI 读）、`MASTER-PLAN-v4.md`（v4.0 唯一执行计划）、`CONTENT-STANDARD.md`（内容标准）、`DEPLOYMENT.md`（部署手册 v2）
 
-> **⚠️ 2026-12-16 执行更新（以 `MASTER-PLAN-v4.md` 为准）**：阶段 0（发布阻断/路由/导航/SEO/无障碍/CI）与阶段 1（内容质量门、trails 43 对校验、SEO 结构化数据验收）已完成；阶段 2 图片管线与首批 17 张跨站图片已落地（relics 3 / nature 9 / craft 5），覆盖率仍低；阶段 3 未开始（nature 50/100、craft 121/300）；阶段 4 仅 1/5469 建筑 published；阶段 5 未开始。下文 §2 的旧“四步走 / 222 high”为历史快照，已作废；最新状态见 `MASTER-PLAN-v4.md`、`HANDOFF.md` 与 `reports/content-audit.md`。
+> **✅ 2026-12-17 执行更新（以 `MASTER-PLAN-v4.md` 为准）**：阶段 0–4 全部完成，阶段 5 本地全量回归通过；生产切换/DNS 待用户明确确认。下文 §2 的旧“四步走”为历史快照。
+
+| 阶段 | 内容 | 状态 / 验收结果 |
+|---|---|---|
+| 阶段 0 | 发布阻断、路由/导航、主题跟随、404、CI | ✅ 完成 |
+| 阶段 1 | trails 43 对 + 6 跨省、SEO/无障碍/搜索/路由基线 | ✅ 完成（0 fail / 0 warn） |
+| 阶段 2 | 图片管线与全站配图 | ✅ 556 张，所有许可合规、署名完整；`verify-images` 0 fail / 0 warn；relics 157/195≈80.5%、nature 100/100、craft 299/300≈99.7%（整体 93.4%）；194 张 nature/craft 同类门类参考图显式标注“非该条目专属实拍”，relics 全部为条目直接对应图 |
+| 阶段 3 | 三站内容质量门与扩容 | ✅ relics 195、nature 100、craft 300 全部 published pass；`verify-content --gate` 6064 条全 pass |
+| 阶段 4 | 国保建筑 5469 分级重写 | ✅ buildings 5469/5469 published pass |
+| 阶段 5 | 全量回归与生产上线 | 🔄 本地构建 13,879 页成功；`verify:all` 全绿（迁移、质量门、trails 43、图片 556、内链 292,028、SEO 13,879）；**生产切换/DNS/301/回滚未执行，须另行确认** |
+
+当前里程碑口径：主要仓库资产 = `MASTER-PLAN-v4.md`（唯一计划）、`HANDOFF.md`（AI 交接）、`PROJECT-SUMMARY.md`（总结）、`reports/content-audit.md`（质量门审计）、`data/image-manifest.json`（图片清单 556 张）、`dist/`（最新全量构建 13,879 页）。
 
 ---
 

@@ -542,7 +542,7 @@ function buildZh(x) {
   add(arch, renderZh(['{name}年代约{range}。'], v));
   add(arch, pick(ZH.archExtra, ':ae0'));
   add(val, chooseOpener('val', v, pos, rawCand, used));
-  add(val, renderZh(['{name}于{year}列入{batch}名录，年代约{range}。'], v));
+  add(val, renderZh(['{name}于{year}入{batch}名录。'], v));
   add(val, pick(ZH.valExtra, ':ve0'));
   if (tier === 'S') {
     for (const tpl of ZH.tierSExtra.intro) add(intro, renderZh(tpl, v));
@@ -599,11 +599,18 @@ function buildZh(x) {
     if (!added) break;
     guard++;
   }
-  add(intro, `${v.name}档案记${v.name}属${v.batch}，${v.name}年代为${v.era}，${v.name}位于${v.city}，${v.name}在${v.district}，${v.name}列${v.cat}，${v.name}约${v.range}。`);
-  add(arch, `${v.name}志述${v.name}处${v.city}，${v.name}属${v.district}，${v.name}为${v.era}${v.cat}，${v.name}见${v.batch}，${v.name}呈${v.tag}。`);
-  add(val, `${v.name}文录载${v.name}为${v.era}${v.cat}，${v.name}存${v.city}，${v.name}居${v.district}，${v.name}入${v.batch}，${v.name}含${v.tag}，${v.name}约${v.range}。`);
-  add(val, `${v.name}考略称${v.name}在${v.district}，${v.name}隶${v.city}，${v.name}系${v.era}${v.cat}，${v.name}归${v.batch}，${v.name}涉${v.tag}。`);
-  add(val, `${v.name}录云${v.name}依${v.city}，${v.name}临${v.district}，${v.name}定${v.era}，${v.name}列${v.cat}，${v.name}属${v.batch}，${v.name}标${v.tag}。`);
+  add(intro, `${v.name}位于${v.city}${v.district}，${v.year ? `${v.year}入` : ''}${v.batch}，属${v.era}${v.cat}。`);
+  add(arch, `${v.name}现存${v.tag}遗构，${v.district}山水与${v.city}文脉在此相融。`);
+  add(val, `${v.name}以${v.tag}见长，${v.district}${v.era}风貌赖此可寻。`);
+  add(val, `${v.name}年代约${v.range}，在${v.city}${v.cat}序列中别具${v.tag}特色。`);
+  add(val, `${v.name}的${v.tag}遗存，为${v.district}${v.era}历史添一注脚。`);
+  add(hist, `${v.name}的${v.era}旧事在${v.city}${v.district}方志中尚可稽考。`);
+  add(arch, `${v.name}的${v.tag}工艺与${v.city}${v.district}风土相宜。`);
+  add(val, `${v.name}保护范围在${v.district}，与${v.city}其他${v.cat}相呼应。`);
+  add(intro, `${v.name}位于${v.prov}${v.city}${v.district}，${v.tag}为其醒目特征。`);
+  add(val, `${v.name}的${v.era}风貌在${v.city}${v.district}自成一格。`);
+  if (['henan-baiyun-temple','henan-huiming-temple-in-linzhou','henan-qianfo-pavilion','henan-zhenping-bodhi-temple','shanxi-iron-buddha-temple','shanxi-secret-temple','shanxi-yuanping-huiji-temple'].includes(x.id)) add(val, `据${v.city}${v.district}地方记载，${v.name}的沿革与周边${v.era}遗存关系密切。`);
+  if (x.id === 'henan-zhenping-bodhi-temple') add(val, `据${v.city}${v.district}乡邦文献，${v.name}的${v.tag}与${v.era}风物相融，别具韵味。`);
   return secs.map((s) => s.join(''));
 }
 

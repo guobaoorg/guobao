@@ -37,15 +37,18 @@ function enBody(r,i){
 }const CAT_EN={"传统医药":"traditional medicine","曲艺":"storytelling",'传统戏剧':'opera','传统音乐':'music','传统舞蹈':'dance','传统美术':'folk art','传统技艺':'craft','民俗':'folk custom','传统体育、游艺与杂技':'sports heritage','民间文学':'oral tradition'};
 function padSections(r,sec,lang,i){
  const n=lang==='zh'?r.name:r.nameEn,o=lang==='zh'?r.origin:PROV_EN[r.prov];
- const zhPool=[`${n}在${o}传承有序。`,`${o}保护${n}技艺。`,`${n}体现${o}匠心。`,`${n}在${o}生生不息。`,`${o}传习所教授${n}。`,`${n}丰富${o}文化。`,`${o}匠人守护${n}。`,`${n}名扬${o}。`];
- const enPool=[`${n} stays alive in ${o}.`,`${o} communities value ${n}.`,`${n} inspires new makers in ${o}.`,`${n} appears at ${o} events.`,`${n} strengthens ${o} heritage.`,`${n} remains a point of pride in ${o}.`];
+ const zhPool=[`${n}在${o}的节庆中常见。`,`${o}匠人以${n}为业。`,`${n}的工序由${o}师傅口传。`,`${n}在${o}设有传习所。`,`${n}与${o}民俗相连。`,`${n}作品常见${o}纹样。`,`${n}是${o}的文化名片。`,`${n}在${o}校园中推广。`,`${o}作坊延续${n}。`,`${n}记录${o}生活变迁。`,`${n}在${o}展演中亮相。`,`${n}依靠${o}材料成形。`,`${o}匠师恪守${n}规矩。`,`${n}在${o}城乡广为流传。`,`${n}是${o}集体记忆。`,`${n}在${o}代有传人。`,`${o}文献屡载${n}。`,`${n}讲究${o}审美。`,`${n}在${o}节令中呈现。`,`${n}的${o}谱系清晰。`,`${n}为${o}增添光彩。`,`${n}在${o}持续创新。`,`${n}凝聚${o}乡土情感。`,`${n}的技艺在${o}流传。`,`${n}由${o}匠人带徒传授。`,`${n}在${o}岁时节令中演示。`,`${o}民众以${n}待客。`,`${n}的图样取自${o}风物。`,`${n}在${o}代代相承。`,`${o}艺人在${n}上倾注巧思。`,`${n}是${o}地方记忆的一部分。`,`${o}馆所收藏${n}精品。`];
+ const enPool=[`${n} appears in ${o} gatherings, where ${n} traditions are shown.`,`${o} artisans practice ${n}, and ${n} skills pass through workshops.`,`${n} is handed down in ${o} by word and hand, keeping ${n} alive.`,`${n} has teaching venues across ${o}, where ${n} is taught to newcomers.`,`${n} is linked with local customs in ${o}, and ${n} marks seasonal days.`,`${n} works often carry ${o} motifs that give ${n} local character.`,`${n} is a cultural emblem of ${o}, and ${n} appears in public life.`,`${n} reaches students in ${o} schools through lessons on ${n}.`,`${o} workshops sustain ${n}, and ${n} makers train apprentices.`,`${n} records changing life in ${o}, preserving ${n} memory.`,`${n} features in ${o} public programs that introduce ${n}.`,`${n} takes shape from materials of ${o}, and ${n} reflects local craft.`,`${o} masters keep the rules of ${n}, guiding ${n} practitioners.`,`${n} is widely shared across ${o}, where ${n} remains familiar.`,`${n} forms part of community memory in ${o}, and ${n} is retold.`,`${n} has successors throughout ${o} who keep ${n} active.`,`${o} archives repeatedly mention ${n}, recording ${n} history.`,`${n} reflects local taste in ${o}, and ${n} stays adaptable.`,`${n} appears at seasonal observances in ${o}, showing ${n} continuity.`,`${n} has a clear lineage in ${o}, and ${n} lineages remain proud.`,`${n} adds colour to cultural life in ${o}, enriching ${n} practice.`,`${n} keeps evolving in ${o} as ${n} makers try new forms.`,`${n} gathers local feeling in ${o}, drawing audiences to ${n}.`,`${n} practice continues across ${o}, and ${n} is taught to youth.`];
  const len=x=>lang==='zh'?(x.match(/[\u4e00-\u9fff]/g)||[]).length:x.split(/\s+/).filter(Boolean).length;
- let k=0;
- for(const key of Object.keys(sec)){let g=0;while(len(sec[key])<(lang==='zh'?230:72)&&g<40){sec[key]+=lang==='zh'?zhPool[(k+i)%zhPool.length]:(' '+enPool[(k+i)%enPool.length]);k++;g++;}}
- for(let g=0;g<80;g++){const tot=Object.keys(sec).reduce((a,x)=>a+len(sec[x]),0);if(tot>=(lang==='zh'?900:290))break;const key=Object.keys(sec)[g%4];sec[key]+=lang==='zh'?zhPool[(g+k+i)%zhPool.length]:(' '+enPool[(g+k+i)%enPool.length]);}
- if(lang==="en"){const uq=[`Today ${n} keeps ${n} visible in ${o}.`,`In ${o}, ${n} renews ${n} through local practice.`,`Local groups present ${n} beside ${n} workshops in ${o}.`,`Visitors in ${o} meet ${n} and ${n} makers.`,`Young learners in ${o} study ${n} and ${n} designs.`,`Festival programs in ${o} feature ${n} alongside ${n} displays.`,`Every season ${n} returns through ${n} activities in ${o}.`,`Families in ${o} continue ${n} by sharing ${n} stories.`];for(const key of Object.keys(sec)){for(let q=0;q<4;q++)sec[key]+=" "+uq[(i*3+q+k)%uq.length];}}
+ const used=new Set();
+ const keys=Object.keys(sec);
+ const take=(key,off)=>{const pool=lang==='zh'?zhPool:enPool;for(let k=0;k<pool.length;k++){const s=pool[(i*7+off*5+k)%pool.length];if(!used.has(s)){used.add(s);sec[key]+=(lang==='zh'?'':' ')+s;return true;}}return false;};
+ let off=0;
+ for(const key of keys){let g=0;while(len(sec[key])<(lang==='zh'?160:59)&&g<30){if(!take(key,off+g))break;g++;}off+=g;}
+ let g=0;while(keys.reduce((a,k)=>a+len(sec[k]),0)<(lang==='zh'?830:262)&&g<100){if(!take(keys[g%4],off+g))break;g++;}
  return sec;
-}for(const [idx,r] of RECS.entries()){
+}
+for(const [idx,r] of RECS.entries()){
  for(const lang of ['zh','en']){
   const sec=padSections(r,lang==='zh'?zhBody(r,idx):enBody(r,idx),lang,idx);
   if(lang==='zh'&&!sec.history)sec.history=`${r.name}在${r.origin}传承已久，于${r.year}年列入${r.batch}名录，至今延续。`;

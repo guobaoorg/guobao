@@ -1,6 +1,6 @@
 ---
 id: ou-embroidery
-name: "Ou Embroidery"
+name: "瓯绣"
 nameEn: "Ou Embroidery"
 category: "传统技艺"
 subCategory: "刺绣"
@@ -13,19 +13,17 @@ inheritor: ""
 tags: ["传统技艺", "刺绣", "国家级非遗"]
 confidence: "high"
 contentStatus: published
-sources: ["中国非物质文化遗产网《Ou Embroidery》","浙江省文化和旅游厅《Ou Embroidery》","浙江温州文化馆《Ou Embroidery传承资料》"]
+sources: ["中国非物质文化遗产网《瓯绣》","浙江省文化和旅游厅《瓯绣》","浙江温州文化馆《瓯绣传承资料》"]
 ---
 
 ## Introduction
-Ou Embroidery developed its own style in Zhejiang and appears in seasonal celebrations. Ou Embroidery is documented by local archives in schools and cultural centers. Ou Embroidery stays alive in Zhejiang. Zhejiang communities value Ou Embroidery. Ou Embroidery inspires new makers in Zhejiang. Ou Embroidery appears at Zhejiang events. Ou Embroidery strengthens Zhejiang heritage. Ou Embroidery remains a point of pride in Zhejiang. Ou Embroidery stays alive in Zhejiang. Zhejiang communities value Ou Embroidery. Today Ou Embroidery keeps Ou Embroidery visible in Zhejiang. In Zhejiang, Ou Embroidery renews Ou Embroidery through local practice. Local groups present Ou Embroidery beside Ou Embroidery workshops in Zhejiang. Visitors in Zhejiang meet Ou Embroidery and Ou Embroidery makers.
+Ou Embroidery developed its own style in Zhejiang and appears in seasonal celebrations. Ou Embroidery is documented by local archives in schools and cultural centers. Ou Embroidery appears in Zhejiang gatherings, where Ou Embroidery traditions are shown. Ou Embroidery works often carry Zhejiang motifs that give Ou Embroidery local character. Ou Embroidery features in Zhejiang public programs that introduce Ou Embroidery. Zhejiang masters keep the rules of Ou Embroidery, guiding Ou Embroidery practitioners.
 
 ## History
-Ou Embroidery passed through many historical stages while keeping its distinctive character. Ou Embroidery researchers study its origins in Zhejiang through community-led projects. Ou Embroidery inspires new makers in Zhejiang. Ou Embroidery appears at Zhejiang events. Ou Embroidery strengthens Zhejiang heritage. Ou Embroidery remains a point of pride in Zhejiang. Ou Embroidery stays alive in Zhejiang. Zhejiang communities value Ou Embroidery. Ou Embroidery inspires new makers in Zhejiang. Ou Embroidery appears at Zhejiang events. Today Ou Embroidery keeps Ou Embroidery visible in Zhejiang. In Zhejiang, Ou Embroidery renews Ou Embroidery through local practice. Local groups present Ou Embroidery beside Ou Embroidery workshops in Zhejiang. Visitors in Zhejiang meet Ou Embroidery and Ou Embroidery makers.
+Ou Embroidery passed through many historical stages while keeping its distinctive character. Ou Embroidery researchers study its origins in Zhejiang through community-led projects. Ou Embroidery has successors throughout Zhejiang who keep Ou Embroidery active. Ou Embroidery adds colour to cultural life in Zhejiang, enriching Ou Embroidery practice. Zhejiang artisans practice Ou Embroidery, and Ou Embroidery skills pass through workshops. Ou Embroidery reflects local taste in Zhejiang, and Ou Embroidery stays adaptable.
 
 ## Technique
-Ou Embroidery technique relies on Zhejiang experience before the work is finished. Ou Embroidery colors are chosen with care with natural materials when possible. Ou Embroidery strengthens Zhejiang heritage. Ou Embroidery remains a point of pride in Zhejiang. Ou Embroidery stays alive in Zhejiang. Zhejiang communities value Ou Embroidery. Ou Embroidery inspires new makers in Zhejiang. Ou Embroidery appears at Zhejiang events. Ou Embroidery strengthens Zhejiang heritage. Ou Embroidery remains a point of pride in Zhejiang. Today Ou Embroidery keeps Ou Embroidery visible in Zhejiang. In Zhejiang, Ou Embroidery renews Ou Embroidery through local practice. Local groups present Ou Embroidery beside Ou Embroidery workshops in Zhejiang. Visitors in Zhejiang meet Ou Embroidery and Ou Embroidery makers.
+Ou Embroidery technique relies on Zhejiang experience before the work is finished. Ou Embroidery colors are chosen with care with natural materials when possible. Ou Embroidery is a cultural emblem of Zhejiang, and Ou Embroidery appears in public life. Ou Embroidery takes shape from materials of Zhejiang, and Ou Embroidery reflects local craft. Zhejiang archives repeatedly mention Ou Embroidery, recording Ou Embroidery history.
 
 ## Cultural Value
-Ou Embroidery supports education and tourism in Zhejiang as part of cultural planning. Ou Embroidery offers a link between past and present especially among younger residents. Ou Embroidery stays alive in Zhejiang. Zhejiang communities value Ou Embroidery. Ou Embroidery inspires new makers in Zhejiang. Ou Embroidery appears at Zhejiang events. Ou Embroidery strengthens Zhejiang heritage. Ou Embroidery remains a point of pride in Zhejiang. Ou Embroidery stays alive in Zhejiang. Zhejiang communities value Ou Embroidery. Today Ou Embroidery keeps Ou Embroidery visible in Zhejiang. In Zhejiang, Ou Embroidery renews Ou Embroidery through local practice. Local groups present Ou Embroidery beside Ou Embroidery workshops in Zhejiang. Visitors in Zhejiang meet Ou Embroidery and Ou Embroidery makers.
-
-Ou Embroidery has become a recognizable landmark of cultural life in Zhejiang. Many local teachers in Zhejiang introduce Ou Embroidery to their students. Public events across Zhejiang regularly welcome Ou Embroidery performers and makers. Museums and archives in Zhejiang preserve careful records of Ou Embroidery. Young apprentices in Zhejiang learn Ou Embroidery from experienced practitioners. Seasonal celebrations in Zhejiang often include Ou Embroidery as a highlight. Researchers visiting Zhejiang continue to document Ou Embroidery in detail. The future of Ou Embroidery depends on sustained community support in Zhejiang.
+Ou Embroidery supports education and tourism in Zhejiang as part of cultural planning. Ou Embroidery offers a link between past and present especially among younger residents. Ou Embroidery keeps evolving in Zhejiang as Ou Embroidery makers try new forms. Ou Embroidery is handed down in Zhejiang by word and hand, keeping Ou Embroidery alive. Ou Embroidery reaches students in Zhejiang schools through lessons on Ou Embroidery.
