@@ -25,7 +25,7 @@ npm run verify:all         # 迁移 + 质量门 + trails + images + routes + SEO
 - 阶段 3 ✅ 内容扩容与质量门：relics 195、nature 100、craft 300、buildings 5469 全部 published pass；`verify-content --gate` 6064 条全 pass、0 warn / 0 fail；`scripts/verify-migration.mjs` 已修复 Excel 空期望值误报。
 - 阶段 4 ✅ 国保建筑 5469/5469 published pass（去模板化重写通过质量门）。
 - 阶段 5 🔄 本地全量回归通过：全新 `npm run build` 生成 **13,879 页**；`npm run verify:all` exit 0（迁移 4 项、质量门 6064、trails 43、图片 556、路由/内链 292,028、SEO 13,879、标题/描述重复组 0）。**生产 `guobao.org` 仍由旧仓库 `guobaoorg/www` 提供，DNS/生产切换、301 与回滚预案尚未执行，勿动，须用户明确确认。**
-- 未提交改动仍较多（src/content 批量重写、新图片、脚本与文档）；本轮完成后将统一提交推送 `main` 与 `test`。
+- 里程碑提交：`65c22350`（内容+556 图）→ `bd68442a`（全站 UI 审计与英文本地化）→ `cfd220d6`（交接文档）；均已推送 `main` 与 `test`。
 ---
 
 ## 1. 这个项目的「用户已确认的硬规则」（不要推翻）
@@ -164,7 +164,7 @@ data/.geo-key（64位hex，不进git）
 - [x] 阶段 4：buildings 5469 全量 published pass；trails 43 对中英 + 6 cross 校验 0 fail
 - [x] 本地构建 13,879 页，`verify:all` 全绿；已推送里程碑 `65c22350` 到 `main` 与 `test`
 
-### 全站 UI 审计（2026-12-17，已完成并待提交）
+### 全站 UI 审计（2026-12-17，已完成并提交推送）
 | 问题 | 修复 | 验证 |
 |---|---|---|
 | Leaflet CSS 从未引入，地图页/首页地图布局损坏（`scrollWidth=2427`、页高 ~5000px） | `BaseLayout.astro` import Leaflet + MarkerCluster CSS；全部地图样式移入 `global.css`，flex/绝对定位/视口高度重写 | 桌面 `/map/` `sw=1440, sh=1234`，地图区 1374×914；移动 `sw=390, sh=930` |
