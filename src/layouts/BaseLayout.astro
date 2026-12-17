@@ -63,7 +63,7 @@ const fallbackDesc = lang === 'en'
       ? `${rawTitle} — a Guobao Atlas page connecting Chinese heritage sites, relics, nature and craft entries with locations, dates and source-based context.`
       : t('meta.description', lang))
   : (rawTitle
-      ? `${rawTitle}——国保地图专题页面，汇总相关全国重点文物保护单位与文化遗产条目的地点、年代、批次与延伸阅读。`
+      ? `${rawTitle}——国宝地图专题页面，汇总相关全国重点文物保护单位与文化遗产条目的地点、年代、批次与延伸阅读。`
       : t('meta.description', lang));
 const pageDesc = truncateText(description || fallbackDesc, 158);
 const site = Astro.site || new URL('https://guobao.org');
@@ -89,7 +89,7 @@ const websiteNode = {
   '@type': 'WebSite',
   '@id': `${origin}/#website`,
   name: siteName,
-  alternateName: lang === 'en' ? 'China Heritage Atlas' : '国保地图',
+  alternateName: lang === 'en' ? 'China Heritage Atlas' : '国宝地图',
   url: `${origin}${lang === 'en' ? '/en/' : '/'}`,
   inLanguage,
 };

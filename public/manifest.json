@@ -1,8 +1,8 @@
 {
-  "name": "国保地图 - 全国重点文物保护单位查询",
-  "short_name": "国保地图",
-  "description": "收录全国34个省级行政区5000+处全国重点文物保护单位，提供国保查询、GIS地理分布地图、历史文化故事与主题旅行路线。",
-  "start_url": "/map",
+  "name": "国宝地图 - 全国重点文物保护单位查询",
+  "short_name": "国宝地图",
+  "description": "国宝地图收录全国34个省级行政区5000+处全国重点文物保护单位，提供国保查询、GIS地理分布地图、历史文化故事与主题旅行路线。",
+  "start_url": "/",
   "scope": "/",
   "display": "standalone",
   "display_override": ["standalone", "minimal-ui"],

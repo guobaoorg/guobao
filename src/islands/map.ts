@@ -200,12 +200,16 @@ function initMap() {
   map = L.map(el.mapFull, {
     center: [35.5, 105.0],
     zoom: 5,
+    minZoom: 3,
+    maxZoom: 18,
     layers: [
       L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
         attribution: '© OpenStreetMap contributors',
       }),
     ],
   });
+  // 初始视野覆盖整个中国范围，确保首页顶部一眼看全国
+  map.fitBounds([[18.0, 73.5], [54.0, 135.5]], { padding: [12, 12] });
 
   markerCluster = (L as any).markerClusterGroup({
     maxClusterRadius: 50,

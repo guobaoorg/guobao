@@ -207,7 +207,7 @@ function makeManifest(cfg) {
   }
   return {
     ...src,
-    name: `国保地图 · ${cfg.label}`,
+    name: `国宝地图 · ${cfg.label}`,
     short_name: cfg.label,
     description: `${cfg.desc} ${cfg.descEn}`,
     start_url: '/',
@@ -230,7 +230,7 @@ function make404(cfg) {
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>页面未找到 · ${escHtml(label)} · 国保地图</title>
+<title>页面未找到 · ${escHtml(label)} · 国宝地图</title>
 <meta name="robots" content="noindex">
 <style>
   :root { color-scheme: light dark; --bg:#FAF8F3; --card:#FDFCFA; --text:#2D2416; --muted:#756855; --accent:#B22222; --border:#E5E0D5; }
@@ -250,10 +250,10 @@ function make404(cfg) {
 <main>
   <div class="code">404</div>
   <h1>这个页面不在这座分站上</h1>
-  <p>Page not found on ${escHtml(labelEn)}.<br>你可以回到${escHtml(label)}首页，或前往国保地图主站继续浏览。</p>
+  <p>Page not found on ${escHtml(labelEn)}.<br>你可以回到${escHtml(label)}首页，或前往国宝地图主站继续浏览。</p>
   <div class="actions">
     <a class="btn" href="https://${escHtml(host)}/">${escHtml(label)}首页</a>
-    <a class="btn ghost" href="${escHtml(MAIN_ORIGIN)}/">前往国保地图主站</a>
+    <a class="btn ghost" href="${escHtml(MAIN_ORIGIN)}/">前往国宝地图主站</a>
   </div>
 </main>
 </body>
@@ -418,7 +418,7 @@ function imageSiteShell({ key, host, title, description, body, extraScript = '' 
 <meta property="og:description" content="${escHtml(description)}">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://${escHtml(host)}/">
-<meta property="og:site_name" content="国保地图">
+<meta property="og:site_name" content="国宝地图">
 <meta name="theme-color" content="#B22222">
 <style>${IMG_CSS}</style>
 <script>${THEME_INIT}</script>
@@ -435,7 +435,7 @@ function imageSiteShell({ key, host, title, description, body, extraScript = '' 
 ${body}
 <footer>
   图片版权归原作者所有，均按各图标注的许可协议（CC BY / CC BY-SA / 公有领域等）使用；署名与原始来源见每张图片卡片。<br>
-  <a href="https://test.guobao.org/gallery/">国保地图总画廊</a> · <a href="https://test.guobao.org/">国保地图主站</a> · <a href="https://test.guobao.org/map/">全国国保地图</a>
+  <a href="https://test.guobao.org/gallery/">国宝地图总画廊</a> · <a href="https://test.guobao.org/">国宝地图主站</a> · <a href="https://test.guobao.org/map/">全国国宝地图</a>
 </footer>
 <script>
 (function(){var b=document.getElementById('themeToggle');if(b){b.addEventListener('click',function(){var d=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',d);try{localStorage.setItem('guobao_theme',d);}catch(e){}});}})();
@@ -534,7 +534,7 @@ function buildImageSite(cfg, allImages) {
     <span class="eyebrow">Guobao Images · ${escHtml(labelEn)}</span>
     <h1>${escHtml(label)}</h1>
     <p class="en">${escHtml(labelEn)}</p>
-    <p class="desc">收录 ${images.length} 张已核验可免费商用的图片：全部标注作者、许可协议与原始来源页，并提供多尺寸 WebP 下载。点击图片可前往对应的国保地图分站条目。</p>
+    <p class="desc">收录 ${images.length} 张已核验可免费商用的图片：全部标注作者、许可协议与原始来源页，并提供多尺寸 WebP 下载。点击图片可前往对应的国宝地图分站条目。</p>
     <p class="note">图片均为免费商用许可（CC BY / CC BY-SA / CC0 / Public Domain）；标注“同类题材参考图”者为该门类参考影像，非该条目专属实拍。</p>
   </section>
   <div class="toolbar">
@@ -571,12 +571,12 @@ ${cards}
   }
 
   const description = images.length
-    ? `${label}（${labelEn}）：${images.length} 张国保地图已核验免费商用图片，附作者、许可与来源。`
+    ? `${label}（${labelEn}）：${images.length} 张国宝地图已核验免费商用图片，附作者、许可与来源。`
     : `国保建筑影像分站（${labelEn}）：建筑影像采集中，可前往国保建筑分站浏览。`;
   const extraScript = images.length
     ? `(function(){var q=document.getElementById('imgSearch'),cards=Array.prototype.slice.call(document.querySelectorAll('.card')),count=document.getElementById('imgCount'),empty=document.getElementById('imgEmpty');if(!q)return;q.addEventListener('input',function(){var s=q.value.trim().toLowerCase(),n=0;cards.forEach(function(c){var hit=!s||(c.getAttribute('data-search')||'').indexOf(s)!==-1;c.hidden=!hit;if(hit)n++;});count.textContent='共 '+n+' 张';if(empty)empty.hidden=n!==0;});})();`
     : '';
-  write(path.join(out, 'index.html'), imageSiteShell({ key, host, title: `${label} · ${labelEn} · 国保地图影像分站`, description, body, extraScript }));
+  write(path.join(out, 'index.html'), imageSiteShell({ key, host, title: `${label} · ${labelEn} · 国宝地图影像分站`, description, body, extraScript }));
   write(path.join(out, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: https://${host}/sitemap.xml\n`);
   write(path.join(out, 'sitemap.xml'), makeSitemap(host, ['/']));
   write(path.join(out, 'CNAME'), host + '\n');
