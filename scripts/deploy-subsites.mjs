@@ -125,7 +125,8 @@ async function ensureDeployKey(site) {
   let pubText = fs.readFileSync(pub, 'utf8').trim();
 
   const keys = await api('GET', `/repos/${OWNER}/${site.repo}/keys`);
-  const found = keys.find((k) => (k.key || '').trim() === pubText);
+  const normKey = (s) => String(s || '').trim().split(/\s+/).slice(0, 2).join(' ');
+  const found = keys.find((k) => normKey(k.key) === normKey(pubText));
   if (found) {
     console.log(`  · deploy key 已存在（${found.title}）`);
     return priv;
