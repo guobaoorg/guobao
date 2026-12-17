@@ -1,5 +1,5 @@
 ---
-id: nüwa-ceremony
+id: nuwa-ceremony
 name: "女娲祭典"
 nameEn: "Nuwa Ceremony"
 category: "民俗"
