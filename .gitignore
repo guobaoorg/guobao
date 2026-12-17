@@ -4,6 +4,7 @@ node_modules/
 # 构建产物
 dist/
 .astro/
+.deploy/
 
 # 数据构建产物（由 scripts/build-data.mjs 生成）
 public/data/

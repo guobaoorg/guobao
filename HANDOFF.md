@@ -176,16 +176,23 @@ data/.geo-key（64位hex，不进git）
 | 画廊页初始高度 29,442px，图片全部一次性加载 | 中英画廊 `PAGE_SIZE=36` 渐进加载 + “加载更多图片 / Load more images”；筛选重置 36 | 初始 36 项 sh=4329，点击后 72 项 |
 | 建筑详情位置标签重复（市=区县或区=区县，436 页） | zh/en building 详情模板对 `provinceName/city/district` 去重 | 英文 City Hall：`Hong Kong Special Administrative Region Zhongxi District` 不再重复 |
 
-### 仍待处理 / 已知限制
-1. **生产切换 / DNS / 301 / 回滚**：`guobao.org` 仍由旧仓库 `guobaoorg/www` 提供，须用户明确确认后再动
-2. **性能复测**：本轮未重跑 Lighthouse；`/map/` 一次加载全部 6064 点位、TBT 偏高（旧基线 57/92/96/100），是下一步重点优化项
-3. **小触控控件**：首页/详情页 28–32px 控件通过 WCAG 24px 最低线但低于 44px 推荐值
-4. **长列表**：en/zh craft 300 卡在 390px 下页高约 36k px，尚未分页；gallery 已有渐进加载
-5. **英文 craft 部分正文模板化**：不属 UI 范畴，但以“出版级”标准可继续精修
-6. **本轮修复已提交推送**：`bd68442a` 已推送到 `ssh-origin main` 与 `main:test`（触发 test 部署）
+### 三级域名分站（2026-12-17，已全部上线）
+- [x] 用 `scripts/build-subsites.mjs` 从 `dist/` 派生 8 个静态分站，`scripts/deploy-subsites.mjs` 创建仓库/专用 deploy key/Pages 并推送
+- [x] 内容分站：`sites.guobao.org`、`relics.guobao.org`、`nature.guobao.org`、`craft.guobao.org`（分站根路径、canonical/OG/JSON-LD 改写、图片指向 `https://{theme}img.guobao.org`）
+- [x] 图片分站：`relicsimg.guobao.org`（157 张）、`natureimg.guobao.org`（100 张）、`craftimg.guobao.org`（299 张）、`sitesimg.guobao.org`（0 张说明页）；卡片标题取条目 frontmatter `name`，`/data/images.json` 正常
+- [x] 8 个分站域名全部实测 200；本地静态链接 0 broken；390px 移动端无横向溢出
+- [x] 详见 `DEPLOYMENT.md` §1/§7（含增量更新方式与专用密钥路径）
 
-详见 `PROJECT-SUMMARY.md` §7/§9 与 `MASTER-PLAN-v4.md` 顶部执行快照。
-7. 阶段 5 体验/SEO/404/搜索收口 → `guobao.org` 正式切换
+### 仍待处理 / 已知限制
+1. **生产切换 / DNS / 301 / 回滚**：`guobao.org` 仍由旧仓库 `guobaoorg/www` 提供，须用户明确确认后再动；正式切换时还需将分站生成的主站跨站链接从 `https://test.guobao.org` 改为 `https://guobao.org` 并重建推送
+2. **`sitesimg.guobao.org` 无图**：manifest 暂无建筑图片，为诚实说明页；后续补图后重新生成该图片分站即可
+3. **性能复测**：本轮未重跑 Lighthouse；`/map/` 一次加载全部 6064 点位、TBT 偏高（旧基线 57/92/96/100），是下一步重点优化项
+4. **小触控控件**：首页/详情页 28–32px 控件通过 WCAG 24px 最低线但低于 44px 推荐值
+5. **长列表**：en/zh craft 300 卡在 390px 下页高约 36k px，尚未分页；gallery 已有渐进加载
+6. **英文 craft 部分正文模板化**：不属 UI 范畴，但以“出版级”标准可继续精修
+7. **主仓库脚本改动**：本轮新增 `scripts/build-subsites.mjs`、`scripts/deploy-subsites.mjs`、`package.json` 的 `subsites:build/deploy`、`.gitignore` 的 `.deploy/` 已提交并推送 `main`/`test`
+
+详见 `PROJECT-SUMMARY.md` §7/§8/§9 与 `MASTER-PLAN-v4.md` 顶部执行快照。
 
 ---
 

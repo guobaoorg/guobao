@@ -26,7 +26,9 @@
     "verify:trails": "node scripts/verify-trails.mjs",
     "images:optimize": "node scripts/optimize-images.mjs",
     "images:ingest": "node scripts/ingest-image.mjs",
-    "verify:seo": "node scripts/verify-seo.mjs"
+    "verify:seo": "node scripts/verify-seo.mjs",
+    "subsites:build": "node scripts/build-subsites.mjs",
+    "subsites:deploy": "node scripts/deploy-subsites.mjs"
   },
   "dependencies": {
     "@msgpack/msgpack": "^3.1.3",

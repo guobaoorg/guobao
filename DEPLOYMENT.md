@@ -1,20 +1,32 @@
-# 部署手册（DEPLOYMENT.md）v2
+# 部署手册（DEPLOYMENT.md）v3
 
-> 更新日期：2026-12-16
-> 配套：`MASTER-PLAN.md` v3.0 阶段 0 / 阶段 5
-> 状态：阶段 0 新站通路已打通（新仓库 + Actions + Pages + Secrets 已配置，`test.guobao.org` 已上线验收）
-
+> 更新日期：2026-12-17
+> 状态：主站 `test.guobao.org` + 8 个三级域名分站（4 内容分站 + 4 图片分站）已全部上线并验证 200
+ 
 ---
 
-## 1. 当前部署结构（两个仓库）
+## 1. 当前部署结构（9 个站点）
 
 | 环境 | 域名 | 仓库 / 分支 | 部署方式 | 说明 |
 |---|---|---|---|---|
-| 生产（旧站） | `guobao.org` | `guobaoorg/www`（`main`） | Pages legacy | **线上生产站，不要动**；阶段 5 之前保持不变 |
-| 新站验收 | `test.guobao.org` | `guobaoorg/guobao`（`test`） | GitHub Actions → GitHub Pages | 新站唯一在线验收环境；push 自动构建并部署 |
-| 新站构建校验 | — | `guobaoorg/guobao`（`main`） | GitHub Actions（不部署） | push 仅跑校验 + 构建，确保主干可复现构建 |
+| 生产（旧站） | `guobao.org` | `guobaoorg/www`（`main`） | Pages legacy | **线上生产站，不要动**；正式切换前保持不变 |
+| 主站验收 | `test.guobao.org` | `guobaoorg/guobao`（`test`） | GitHub Actions → GitHub Pages | 完整门户 + 全路径页面，push 自动构建部署 |
+| 主站构建校验 | — | `guobaoorg/guobao`（`main`） | GitHub Actions（不部署） | push 仅跑校验 + 构建 |
+| 建筑分站 | `sites.guobao.org` | `guobaoorg/sites`（`main`） | Pages legacy（静态产物） | 国保建筑（5469 条，中英） |
+| 文物分站 | `relics.guobao.org` | `guobaoorg/relics`（`main`） | Pages legacy（静态产物） | 国宝文物（195 条，中英） |
+| 自然分站 | `nature.guobao.org` | `guobaoorg/nature`（`main`） | Pages legacy（静态产物） | 自然遗产/物种（100 条，中英） |
+| 非遗分站 | `craft.guobao.org` | `guobaoorg/craft`（`main`） | Pages legacy（静态产物） | 非物质文化遗产（300 条，中英） |
+| 建筑图片站 | `sitesimg.guobao.org` | `guobaoorg/sitesimg`（`main`） | Pages legacy（静态产物） | 暂无建筑图片，说明页（0 张） |
+| 文物图片站 | `relicsimg.guobao.org` | `guobaoorg/relicsimg`（`main`） | Pages legacy（静态产物） | 157 张瀑布流图库 |
+| 自然图片站 | `natureimg.guobao.org` | `guobaoorg/natureimg`（`main`） | Pages legacy（静态产物） | 100 张瀑布流图库 |
+| 非遗图片站 | `craftimg.guobao.org` | `guobaoorg/craftimg`（`main`） | Pages legacy（静态产物） | 299 张瀑布流图库 |
 
-**阶段 5 正式切换时**才把 `guobao.org` 切到新站：新仓库 Pages 自定义域名由 `test.guobao.org` 改为 `guobao.org`、`SITE_URL/SITE_DOMAIN` 默认值即生产、在 `main` 启用部署 job（届时同步修改 workflow 与 `CNAME`）。
+分站由 `scripts/build-subsites.mjs` 从主站 `dist/` 与 `data/image-manifest.json` 派生到 `.deploy/subsites/<repo>/`：
+- 内容分站去掉本分区路径前缀（`/relics/id/` → `/id/`，`/en/relics/id/` → `/en/id/`），跨站链接指向 `https://test.guobao.org`，canonical/hreflang/OG/JSON-LD 中本分站 URL 改写为对应三级域名，图片 URL 指向 `https://{theme}img.guobao.org/images/{theme}/...`；
+- 图片分站读取 `data/image-manifest.json`，卡片标题取对应条目中英 frontmatter `name`，保留署名/许可/来源链接、多尺寸 WebP 与原图下载，并提供 `/data/images.json` 数据文件；
+- 每个分站生成 `manifest.json`、`robots.txt`、`sitemap.xml`、`404.html`、`CNAME`、`.nojekyll`。
+
+**所有分站均绑定到 Cloudflare 代理的 GitHub Pages**；生产 `guobao.org` 仍由 `guobaoorg/www` 提供、未改动。
 
 ---
 
@@ -112,9 +124,20 @@ npx --yes lighthouse@13.8.0 http://127.0.0.1:4321/ `
 
 ---
 
-## 7. 二期子域名（不阻塞上线）
+## 7. 三级域名分站（已上线，2026-12-17）
 
-| 子域名 | 说明 |
-|---|---|
-| `sites/relics/nature/craft.guobao.org` | 三站独立子域名拆分（当前单仓库路径分区 `/relics/` `/nature/` `/craft/`） |
-| `sitesimg/relicsimg/natureimg/craftimg.guobao.org` | 独立图片仓库 + 瀑布流画廊（阶段 3 落地） |
+详见 §1 表格。维护流程：
+
+```powershell
+cd C:\Users\yuyan\Desktop\guobao
+npm run build                          # 先构建主站 dist/
+npm run subsites:build                 # 全量生成 8 个分站到 .deploy/subsites/
+node scripts/build-subsites.mjs relicsimg natureimg craftimg sitesimg   # 也可只重建指定分站（保留 .git）
+npm run subsites:deploy                # 首次创建仓库/密钥/Pages（幂等，已存在会跳过）
+```
+
+- **部署脚本**：`scripts/deploy-subsites.mjs` 读取 `C:\Users\yuyan\Desktop\gh_api_env\guobao.org.env`（不写入仓库），创建/复用 8 个公开仓库；每个分站仓库在 `C:\Users\yuyan\Desktop\gh_api_env\subsites_deploy\<repo>_ed25519(.pub)` 有专用 SSH deploy key（登记在各仓库 Deploy keys；共享 key 不可复用到其他仓库）。
+- **增量更新**：首次部署后，`.deploy/subsites/<repo>/.git` 保留历史；重新生成后只需在该目录内 `git add -A && git commit && git push ssh-origin main`（SSH 命令用对应专用 key，模板见 `deploy-subsites.mjs` 的 `gitPush`）。请勿对图片分站频繁 force push，避免重复上传 600MB+ 图片。
+- **主站跨站链接**：分站生成时默认指向 `https://test.guobao.org`，可用 `SUBSITE_MAIN_ORIGIN` 覆盖；正式切换生产时需同步改写。
+- **已检**：8 个分站全部域名 200；内容分站本地引用 0 broken；图片分站 `/data/images.json` 与抽样图片 200；390px 移动端无横向溢出。
+- **已知限制**：`sitesimg.guobao.org` 无建筑图片，为 0 图说明页；GitHub Pages `https_enforced` 暂为 False（HTTPS 由 Cloudflare 代理提供）；Cloudflare 可能缓存旧图片 404，带 `?v=` 可刷新缓存。

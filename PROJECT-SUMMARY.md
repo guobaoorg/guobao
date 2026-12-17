@@ -237,8 +237,14 @@ Markdown 正文按 `##` 标题切分为 `sections` 字段：
 
 ---
 
-## 8. 部署现状（2026-12-16 更新）
+## 8. 部署现状（2026-12-17 更新）
 
+- **主站验收**：`test.guobao.org`（`guobaoorg/guobao` 的 `test` 分支，GitHub Actions → Pages）
+- **8 个三级域名分站已全部上线**（独立仓库 `guobaoorg/<repo>`，main 静态产物，Pages legacy + Cloudflare 代理）：
+  - 内容分站：`sites.guobao.org`（建筑 5469）、`relics.guobao.org`（文物 195）、`nature.guobao.org`（自然 100）、`craft.guobao.org`（非遗 300）
+  - 图片分站：`sitesimg.guobao.org`（0 张说明页）、`relicsimg.guobao.org`（157 张）、`natureimg.guobao.org`（100 张）、`craftimg.guobao.org`（299 张）
+- **生成/部署脚本**：`scripts/build-subsites.mjs`（`npm run subsites:build`，可带分站 key 参数局部重建）、`scripts/deploy-subsites.mjs`（`npm run subsites:deploy`）；分站专用 deploy key 存于 `gh_api_env\subsites_deploy\`（不进仓库）；详见 `DEPLOYMENT.md` §1/§7
+- **验证**：8 个域名与抽样页面/图片/JSON 全部 200；内容分站本地链接 0 broken；390px 移动端无横向溢出
 - **新仓库**：`guobaoorg/guobao`（public），已推送 `main` 与 `test` 分支
 - **GitHub Actions**（`.github/workflows/deploy.yml`）：
   - `push main` → 构建校验：`verify-migration` + `verify-content --gate` + `npm run build`（不部署）
@@ -246,7 +252,7 @@ Markdown 正文按 `##` 标题切分为 `sections` 字段：
   - Secrets：`GEO_KEY`、`GEO_KEY_TEST`（均与本地 `data/.geo-key` 一致）
   - `SITE_URL` / `SITE_DOMAIN` 在 test 分支自动注入为 `https://test.guobao.org` / `test.guobao.org`
 - **Pages**：build_type=workflow，自定义域名 `test.guobao.org`；`github-pages` 环境已允许 `main` 与 `test` 分支
-- **生产 `guobao.org`**：仍由旧仓库 `guobaoorg/www` 提供，**未改动**；阶段 5 才切换
+- **生产 `guobao.org`**：仍由旧仓库 `guobaoorg/www` 提供，**未改动**；正式切换时需同步把分站跨站链接改回 `https://guobao.org`
 - **本地推送注意**：当前环境 `github.com:443` 直连不稳定，已配置 `ssh-origin`（`ssh://git@ssh.github.com:443/guobaoorg/guobao.git`）并使用临时 deploy key 推送
 
 ---
@@ -255,7 +261,8 @@ Markdown 正文按 `##` 标题切分为 `sections` 字段：
 
 | # | 问题 | 说明 |
 |---|------|------|
-| 1 | 生产切换未执行 | `guobao.org` 仍由 `guobaoorg/www` 提供；DNS / 301 / 回滚须用户明确确认 |
+| 1 | 生产切换未执行 | `guobao.org` 仍由 `guobaoorg/www` 提供；DNS / 301 / 回滚及分站跨站链接切换须用户明确确认 |
+| 1b | `sitesimg.guobao.org` 暂无图 | manifest 无建筑图片，当前为诚实说明页（0 张）；后续补建筑图片后重建该分站即可 |
 | 2 | `/map/` 性能 | 一次加载 6064 点位，TBT 偏高（旧 Lighthouse 性能 57）；本轮修复 CSS/布局/对比度但未重跑 Lighthouse，下一步可按区域/缩放聚合延迟加载 |
 | 3 | 小触控控件 | 首页/详情页 28–32px 控件通过 WCAG 24px 最低线，低于 44px 推荐值 |
 | 4 | craft 列表超长 | 300 卡在 390px 下页高约 36k px，尚未分页；gallery 已做 36 项渐进加载 |
@@ -274,7 +281,7 @@ Markdown 正文按 `##` 标题切分为 `sections` 字段：
 | `CONTENT-STANDARD.md` | 内容写作与验收标准 v1.0 | 做内容时 |
 | `REFACTOR-PLAN.md` | v2.0 总体计划（设计依据，路线部分已被 MASTER-PLAN 取代） | 理解设计背景 |
 | `NEW-SITES-CONTENT-PLAN.md` | 三分站内容计划（验收部分已被取代） | 做内容参考 |
-| `DEPLOYMENT.md` | 部署手册 v2（新仓库 / test 环境 / Secrets / CI 流程） | 部署时 |
+| `DEPLOYMENT.md` | 部署手册 v3（主站 + 8 个分站 / test 环境 / Secrets / CI 流程 / 分站增量更新） | 部署时 |
 | `PROJECT-SUMMARY.md` | 本文件（项目总结） | 了解现状 |
 | `HANDOFF.md` | **AI 交接文档**（新 AI 先读这个） | **接手第一步** |
 | `reports/content-audit.md` | 内容质量审计报告（自动生成） | 查验证状态 |

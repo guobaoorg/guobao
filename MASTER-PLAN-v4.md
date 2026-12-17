@@ -6,6 +6,8 @@
 > 配套：`CONTENT-STANDARD.md`、`HANDOFF.md`、`PROJECT-SUMMARY.md`、`DEPLOYMENT.md`
 >
 > **执行进度快照（2026-12-17 最终）**：阶段 0 ✅、阶段 1 ✅；阶段 2 ✅ 图片体系与覆盖达标：manifest 556 张，`verify-images` 556 images / 0 fail / 0 warn（relics 157/195≈80.5%、nature 100/100、craft 299/300≈99.7%，整体 556/595≈93.4%；其中 194 张同类门类参考图在描述中显式标注“非该条目专属实拍”，relics 157 张均为条目直接对应图）；阶段 3 ✅ relics 195 / nature 100 / craft 300 全部 published pass；阶段 4 ✅ buildings 5469/5469 published pass；**全站 UI 审计 ✅ 已追加完成**（见文末 §7：修复 Leaflet CSS 缺失导致的地图损坏、英文元数据/模板混中文、194 张 fallback 描述 `undefined`、暗亮对比度、画廊 29k px 超长页、英文 404、建筑位置重复等）；阶段 5 🔄 本地全量回归通过：干净构建 13,879 页，`verify:all` 六项全绿（迁移、质量门 6064 条、trails 43、图片 556、路由/内链 292,028、SEO 13,879，标题/描述重复组 0）；preview 实测地图桌面/移动无横向溢出、主题持久化、画廊渐进加载、en 404 跳转正常。**生产切换/DNS 尚未执行，须另行获得用户明确确认。**
+>
+> **追加（2026-12-17 分站上线）**：`test.guobao.org` + 8 个三级域名分站（`sites/relics/nature/craft.guobao.org` 与 `sitesimg/relicsimg/natureimg/craftimg.guobao.org`）已全部部署并验证 200；生成器 `scripts/build-subsites.mjs`、部署器 `scripts/deploy-subsites.mjs` 已落库；详见 `DEPLOYMENT.md` §1/§7。剩余：生产切换（用户确认后）、`sitesimg` 暂无建筑图片、`/map/` 性能复测。
 
 ---
 
