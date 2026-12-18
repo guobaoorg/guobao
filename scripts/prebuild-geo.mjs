@@ -45,6 +45,15 @@ function main() {
   // 4b. 生成图片台账（data/image-ledger.json + public/data/image-ledger.{json,csv} + reports/IMAGE-LEDGER.md）
   run('build-image-ledger.mjs');
 
+  // 4c. 复制 MapLibre worker（首页地球 MapLibre 6.x 的 worker 需独立静态文件，供 setWorkerUrl 指向）
+  const workerSrc = path.join(ROOT, 'node_modules/maplibre-gl/dist/maplibre-gl-worker.mjs');
+  const workerDest = path.join(ROOT, 'public/vendor/maplibre-gl-worker.js');
+  if (fs.existsSync(workerSrc)) {
+    fs.mkdirSync(path.dirname(workerDest), { recursive: true });
+    fs.copyFileSync(workerSrc, workerDest);
+    console.log(`\n▶ 复制 MapLibre worker → public/vendor/maplibre-gl-worker.js`);
+  }
+
   // 5. 写入 public/CNAME（GitHub Pages 自定义域名；test 环境可用 SITE_DOMAIN 覆盖）
   const cnameSrc = path.join(ROOT, 'CNAME');
   const cnameDest = path.join(ROOT, 'public/CNAME');

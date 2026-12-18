@@ -1,12 +1,13 @@
 // ============================================================
-// 首页 3D 卫星地球（Three.js + Esri World Imagery）
-// - 全屏可旋转地球，空闲自动缓慢转动；支持拖拽、滚轮/双指缩放
+// 首页交互式卫星地球（MapLibre GL JS · Globe projection + Esri World Imagery）
+// - 单张 WebGL 画布，从全球视角连续缩放到 20 级街区卫星影像，无视图切换/跳变
 // - 四主题 + 年代两层筛选，点位来自加密坐标文件（运行时解密）
-// - 光点使用自定义 Shader 绘制，支持悬停提示与点击详情卡
+// - 支持拖拽旋转、滚轮/双指连续缩放、悬停提示、点击详情卡与自动缓慢旋转
 // ============================================================
-import * as THREE from 'three';
+import * as maplibregl from 'maplibre-gl';
+import 'maplibre-gl/dist/maplibre-gl.css';
 import { decryptCoordinates, buildGeoIndex } from '../utils/geo-decrypt';
-import { eras, eraColors, getEarliestDynasty } from '../utils/config';
+import { eras, getEarliestDynasty } from '../utils/config';
 
 type ThemeKey = 'sites' | 'relics' | 'nature' | 'craft';
 type Lang = 'zh' | 'en';
@@ -49,13 +50,15 @@ interface ThemeMeta {
 
 interface PointEntry {
   item: GlobeItem;
-  vector: THREE.Vector3;
+  lng: number;
+  lat: number;
   eraIdx: number;
 }
 
 interface ThemeState {
-  points: THREE.Points;
-  material: THREE.ShaderMaterial;
+  sourceId: string;
+  haloId: string;
+  dotId: string;
   entries: PointEntry[];
   counts: Map<string, number>;
   total: number;
@@ -72,25 +75,12 @@ const THEME_KEYS: ThemeKey[] = ['sites', 'relics', 'nature', 'craft'];
 const VISIBLE_ERAS = eras.filter((e: any) => e.timeline !== false);
 const ERA_INDEX = new Map<string, number>(VISIBLE_ERAS.map((e: any, i: number) => [e.id, i]));
 const ERA_NAME = new Map<string, { zh: string; en: string }>(VISIBLE_ERAS.map((e: any) => [e.id, { zh: e.name, en: e.nameEn || e.name }]));
-const EARTH_RADIUS = 1;
-const POINT_RADIUS = 1.012;
 const INITIAL_LON = 104;
 const INITIAL_LAT = 35;
-
-function latLonToVector3(lat: number, lon: number, radius = EARTH_RADIUS): THREE.Vector3 {
-  const phi = (90 - lat) * (Math.PI / 180);
-  const theta = (lon + 180) * (Math.PI / 180);
-  return new THREE.Vector3(
-    -radius * Math.sin(phi) * Math.cos(theta),
-    radius * Math.cos(phi),
-    radius * Math.sin(phi) * Math.sin(theta)
-  );
-}
-
-function spinForLongitude(lon: number): number {
-  const p = latLonToVector3(0, lon, 1);
-  return Math.atan2(-p.x, p.z);
-}
+const ESRI_TILES = 'https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}';
+const ESRI_ATTRIBUTION = 'Imagery © Esri — World Imagery · Source: Esri, Maxar, Earthstar Geographics';
+// 同一地点（约 5 km 内）合并展示；与旧版球面弦长阈值 0.0008 rad 对齐
+const SAME_PLACE_DEG = (0.0008 * 180) / Math.PI;
 
 function clamp(v: number, lo: number, hi: number) {
   return Math.max(lo, Math.min(hi, v));
@@ -98,6 +88,13 @@ function clamp(v: number, lo: number, hi: number) {
 
 function escapeHtml(s: string): string {
   return String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+}
+
+function wrapLon(lon: number): number {
+  let v = lon;
+  while (v > 180) v -= 360;
+  while (v < -180) v += 360;
+  return v;
 }
 
 export async function initGlobe(root: HTMLElement, data: GlobeData) {
@@ -140,231 +137,33 @@ export async function initGlobe(root: HTMLElement, data: GlobeData) {
     return found ? (lang === 'zh' ? found.name : found.nameEn) : id;
   };
 
-  // ---------- 初始化 WebGL ----------
-  let renderer: THREE.WebGLRenderer;
-  try {
-    renderer = new THREE.WebGLRenderer({ antialias: true, alpha: false, powerPreference: 'high-performance' });
-  } catch (err) {
-    console.error('WebGL 初始化失败', err);
-    showFallback();
-    return;
-  }
-  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
-  renderer.setClearColor(0x03060d, 1);
-  renderer.outputColorSpace = THREE.SRGBColorSpace;
-  renderer.toneMapping = THREE.NoToneMapping;
-  renderer.domElement.className = 'globe-canvas';
-  stage.appendChild(renderer.domElement);
-
-  const scene = new THREE.Scene();
-  const camera = new THREE.PerspectiveCamera(35, 1, 0.1, 300);
-  camera.position.set(0, 0, 4);
-
-  // 星空背景
-  const makeStars = (count: number, radiusMin: number, radiusMax: number, size: number, opacity: number) => {
-    const positions = new Float32Array(count * 3);
-    for (let i = 0; i < count; i++) {
-      const u = Math.random();
-      const v = Math.random();
-      const theta = u * Math.PI * 2;
-      const phi = Math.acos(2 * v - 1);
-      const r = radiusMin + Math.random() * (radiusMax - radiusMin);
-      positions[i * 3] = r * Math.sin(phi) * Math.cos(theta);
-      positions[i * 3 + 1] = r * Math.cos(phi);
-      positions[i * 3 + 2] = r * Math.sin(phi) * Math.sin(theta);
-    }
-    const geo = new THREE.BufferGeometry();
-    geo.setAttribute('position', new THREE.BufferAttribute(positions, 3));
-    const mat = new THREE.PointsMaterial({
-      color: 0xd6e5ff,
-      size,
-      sizeAttenuation: false,
-      transparent: true,
-      opacity,
-      depthWrite: false,
-    });
-    return new THREE.Points(geo, mat);
-  };
-  const starsFar = makeStars(1600, 38, 85, 1.05, 0.55);
-  const starsNear = makeStars(180, 30, 70, 1.8, 0.85);
-  scene.add(starsFar, starsNear);
-
-  // 地球（绕倾斜轴旋转）
-  const globeTilt = new THREE.Group();
-  const globeSpin = new THREE.Group();
-  scene.add(globeTilt);
-  globeTilt.add(globeSpin);
-
-  const initialSpin = spinForLongitude(INITIAL_LON);
-  globeSpin.rotation.y = initialSpin;
-  globeTilt.rotation.x = THREE.MathUtils.degToRad(INITIAL_LAT);
-
-  const earthGeo = new THREE.SphereGeometry(EARTH_RADIUS, 96, 64);
-  const earthMat = new THREE.MeshPhongMaterial({
-    color: 0xffffff,
-    shininess: 6,
-    specular: new THREE.Color(0x18202e),
-  });
-  const earth = new THREE.Mesh(earthGeo, earthMat);
-  globeSpin.add(earth);
-
-  const ambient = new THREE.AmbientLight(0xffffff, 1.25);
-  const keyLight = new THREE.DirectionalLight(0xfff5e8, 2.1);
-  keyLight.position.set(2.4, 1.8, 4.5);
-  const rimLight = new THREE.DirectionalLight(0x5d8fff, 1.15);
-  rimLight.position.set(-4.5, -1.5, -1.0);
-  scene.add(ambient, keyLight, rimLight);
-
-  // 大气层光晕
-  const atmosphere = new THREE.Mesh(
-    new THREE.SphereGeometry(1.04, 64, 64),
-    new THREE.ShaderMaterial({
-      vertexShader: `
-        varying vec3 vNormal;
-        void main() {
-          vNormal = normalize(normalMatrix * normal);
-          gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0);
-        }
-      `,
-      fragmentShader: `
-        varying vec3 vNormal;
-        void main() {
-          float intensity = pow(clamp(0.66 - dot(vNormal, vec3(0.0, 0.0, 1.0)), 0.0, 1.0), 2.6);
-          gl_FragColor = vec4(0.34, 0.64, 1.0, 1.0) * intensity * 0.95;
-        }
-      `,
-      side: THREE.BackSide,
-      blending: THREE.AdditiveBlending,
-      transparent: true,
-      depthWrite: false,
-    })
-  );
-  scene.add(atmosphere);
-
-  // 计算合适距离，让整颗地球在任意屏幕比例下完整呈现
-  const computeFitDistance = (aspect: number) => {
-    const tanHalf = Math.tan(THREE.MathUtils.degToRad(camera.fov / 2));
-    const targetNdc = 0.92 * Math.min(1, aspect);
-    const ang = Math.atan(targetNdc * tanHalf);
-    return 1 / Math.sin(ang);
-  };
-
-  let fitDist = computeFitDistance(1);
-  let zoomRatio = 1;
-  let targetDist = fitDist;
-  let currentDist = fitDist;
-  const MIN_DIST = 1.72;
-  let maxDist = fitDist * 1.3;
-
-  const updateProjectionScale = () => {
-    const halfFovTan = Math.tan(THREE.MathUtils.degToRad(camera.fov / 2));
-    const scale = renderer.domElement.height / (2 * halfFovTan);
-    for (const key of THEME_KEYS) {
-      const st = states[key];
-      if (st) st.material.uniforms.uScale.value = scale;
-    }
-  };
-
-  const resize = () => {
-    const w = root.clientWidth || window.innerWidth;
-    const h = root.clientHeight || window.innerHeight;
-    renderer.setSize(w, h, false);
-    camera.aspect = w / h;
-    camera.updateProjectionMatrix();
-    const prevFit = fitDist;
-    fitDist = computeFitDistance(camera.aspect);
-    if (prevFit > 0) zoomRatio = targetDist / prevFit;
-    maxDist = fitDist * 1.3;
-    targetDist = clamp(fitDist * zoomRatio, MIN_DIST, maxDist);
-    if (!userInteracted) currentDist = targetDist;
-    updateProjectionScale();
-  };
-
-  // ---------- 纹理 + 坐标数据 ----------
-  const textureLoader = new THREE.TextureLoader();
-  const texturePromise = new Promise<THREE.Texture>((resolve, reject) => {
-    textureLoader.load(
-      '/textures/esri-world-imagery-4096.webp',
-      (tex) => resolve(tex),
-      undefined,
-      (err) => reject(err)
-    );
-  });
-
+  // ---------- 读取坐标并生成四主题点位 ----------
   let geoIndex = new Map<string, { id: string; lng: number; lat: number }>();
   let siteIndex = new Map<string, { id: string; lng: number; lat: number }>();
-  const coordsPromise = Promise.all([
-    decryptCoordinates('/data/coordinates.enc.json').catch((e) => { console.warn('建筑坐标解密失败', e); return []; }),
-    decryptCoordinates('/data/site-coordinates.enc.json').catch((e) => { console.warn('三站坐标解密失败', e); return []; }),
-  ]).then(([a, b]) => {
+  try {
+    const [a, b] = await Promise.all([
+      decryptCoordinates('/data/coordinates.enc.json').catch((e) => { console.warn('建筑坐标解密失败', e); return []; }),
+      decryptCoordinates('/data/site-coordinates.enc.json').catch((e) => { console.warn('三站坐标解密失败', e); return []; }),
+    ]);
     geoIndex = buildGeoIndex(a);
     siteIndex = buildGeoIndex(b);
-  });
-
-  try {
-    const [texture] = await Promise.all([texturePromise, coordsPromise]);
-    texture.colorSpace = THREE.SRGBColorSpace;
-    texture.anisotropy = Math.min(8, renderer.capabilities.getMaxAnisotropy());
-    earthMat.map = texture;
-    earthMat.needsUpdate = true;
   } catch (err) {
-    console.error('地球纹理加载失败', err);
-    showFallback();
-    return;
+    console.warn('坐标数据加载失败', err);
   }
 
-  // ---------- 点位（每主题一个 Points，Shader 按年代过滤） ----------
-  const vertexShader = `
-    uniform float uEraIndex;
-    uniform float uTime;
-    uniform float uScale;
-    uniform float uSize;
-    attribute float aSize;
-    attribute float aEra;
-    attribute float aPhase;
-    varying float vAlpha;
-    void main() {
-      vec4 mvPosition = modelViewMatrix * vec4(position, 1.0);
-      float visible = 1.0;
-      if (uEraIndex >= 0.0 && abs(aEra - uEraIndex) > 0.5) visible = 0.0;
-      float twinkle = 0.8 + 0.2 * sin(uTime * 1.7 + aPhase);
-      gl_PointSize = visible * uSize * aSize * uScale / max(0.1, -mvPosition.z);
-      vAlpha = visible * twinkle;
-      gl_Position = projectionMatrix * mvPosition;
-    }
-  `;
-  const fragmentShader = `
-    uniform vec3 uColor;
-    uniform float uOpacity;
-    varying float vAlpha;
-    void main() {
-      vec2 c = gl_PointCoord - vec2(0.5);
-      float d = length(c);
-      if (d > 0.5 || vAlpha <= 0.001) discard;
-      float core = smoothstep(0.18, 0.0, d);
-      float halo = smoothstep(0.5, 0.06, d);
-      float alpha = clamp((halo * 0.55 + core * 0.9) * vAlpha * uOpacity, 0.0, 1.0);
-      vec3 col = mix(uColor, vec3(1.0, 0.98, 0.94), core * 0.42);
-      gl_FragColor = vec4(col, alpha);
-      #include <colorspace_fragment>
-    }
-  `;
-
+  const featureSources: Record<string, any> = {};
   let totalPointsPlaced = 0;
+
   for (const key of THEME_KEYS) {
     const items = data[key] || [];
     const meta = THEMES[key];
-    const positions: number[] = [];
-    const sizes: number[] = [];
-    const erasArr: number[] = [];
-    const phases: number[] = [];
     const entries: PointEntry[] = [];
+    const features: any[] = [];
     const counts = new Map<string, number>();
 
     for (const item of items) {
       const coord = key === 'sites' ? geoIndex.get(item.id) : siteIndex.get(item.id);
       if (!coord || !isFinite(coord.lat) || !isFinite(coord.lng)) continue;
-      const vec = latLonToVector3(coord.lat, coord.lng, POINT_RADIUS);
       let eraIdx = -1;
       let eraId: string | null = null;
       if (key === 'sites' || key === 'relics') {
@@ -374,52 +173,197 @@ export async function initGlobe(root: HTMLElement, data: GlobeData) {
           counts.set(eraId, (counts.get(eraId) || 0) + 1);
         }
       }
-      positions.push(vec.x, vec.y, vec.z);
-      const sizeRand = 0.78 + Math.random() * 0.44 + (key === 'sites' ? 0 : 0.18);
-      sizes.push(sizeRand);
-      erasArr.push(eraIdx);
-      phases.push(Math.random() * Math.PI * 2);
-      entries.push({ item, vector: vec, eraIdx });
+      const entry: PointEntry = { item, lng: coord.lng, lat: coord.lat, eraIdx };
+      const idx = entries.length;
+      entries.push(entry);
+      features.push({
+        type: 'Feature',
+        properties: { idx, eraIdx },
+        geometry: { type: 'Point', coordinates: [coord.lng, coord.lat] },
+      });
     }
 
-    const geometry = new THREE.BufferGeometry();
-    geometry.setAttribute('position', new THREE.Float32BufferAttribute(positions, 3));
-    geometry.setAttribute('aSize', new THREE.Float32BufferAttribute(sizes, 1));
-    geometry.setAttribute('aEra', new THREE.Float32BufferAttribute(erasArr, 1));
-    geometry.setAttribute('aPhase', new THREE.Float32BufferAttribute(phases, 1));
-
-    const material = new THREE.ShaderMaterial({
-      uniforms: {
-        uColor: { value: new THREE.Color(meta.color) },
-        uOpacity: { value: meta.opacity },
-        uEraIndex: { value: -1 },
-        uTime: { value: 0 },
-        uSize: { value: meta.size },
-        uScale: { value: 1000 },
-      },
-      vertexShader,
-      fragmentShader,
-      transparent: true,
-      depthWrite: false,
-      depthTest: true,
-      blending: THREE.NormalBlending,
-    });
-
-    const points = new THREE.Points(geometry, material);
-    points.frustumCulled = false;
-    points.renderOrder = 4;
-    points.visible = key === 'sites';
-    globeSpin.add(points);
-    states[key] = { points, material, entries, counts, total: entries.length };
+    const sourceId = `globe-${key}`;
+    featureSources[sourceId] = {
+      type: 'geojson',
+      data: { type: 'FeatureCollection', features },
+      tolerance: 0,
+    };
+    states[key] = {
+      sourceId,
+      haloId: `globe-${key}-halo`,
+      dotId: `globe-${key}-dot`,
+      entries,
+      counts,
+      total: entries.length,
+    };
     totalPointsPlaced += entries.length;
   }
+  if (totalPointsPlaced === 0) {
+    // 坐标尚未解密成功时仍展示地球，但给出提示而不是空白
+    console.warn('首页地球未找到可展示点位');
+  }
 
-  // ---------- 初始尺寸 ----------
-  const prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  let autoRotate = !prefersReduced;
-  let userInteracted = false;
+  // ---------- 初始化 MapLibre 地球 ----------
+  const mapContainer = document.createElement('div');
+  mapContainer.className = 'globe-map';
+  stage.appendChild(mapContainer);
+
+  const mapStyle: any = {
+    version: 8,
+    projection: { type: 'globe' },
+    sources: {
+      'esri-imagery': {
+        type: 'raster',
+        tiles: [ESRI_TILES],
+        tileSize: 256,
+        minzoom: 0,
+        maxzoom: 19,
+        attribution: ESRI_ATTRIBUTION,
+      },
+      ...featureSources,
+    },
+    layers: [
+      {
+        id: 'globe-background',
+        type: 'background',
+        paint: { 'background-color': '#03060d' },
+      },
+      {
+        id: 'esri-imagery',
+        type: 'raster',
+        source: 'esri-imagery',
+        paint: {
+          'raster-fade-duration': 140,
+          'raster-resampling': 'linear',
+          'raster-opacity': 1,
+        },
+      },
+      ...THEME_KEYS.flatMap((key) => {
+        const meta = THEMES[key];
+        const st = states[key]!;
+        const base = 2.5 + meta.size * 62;
+        return [
+          {
+            id: st.haloId,
+            type: 'circle',
+            source: st.sourceId,
+            layout: { visibility: key === activeTheme ? 'visible' : 'none' },
+            paint: {
+              'circle-color': meta.color,
+              'circle-radius': ['interpolate', ['linear'], ['zoom'], 0, base * 2.35, 8, base * 2.0, 18, base * 1.85],
+              'circle-blur': 1,
+              'circle-opacity': 0.34,
+            },
+          },
+          {
+            id: st.dotId,
+            type: 'circle',
+            source: st.sourceId,
+            layout: { visibility: key === activeTheme ? 'visible' : 'none' },
+            paint: {
+              'circle-color': meta.color,
+              'circle-radius': ['interpolate', ['linear'], ['zoom'], 0, base, 8, base * 1.12, 18, base * 1.08],
+              'circle-opacity': 0.96,
+              'circle-stroke-color': '#fff4df',
+              'circle-stroke-width': 0.65,
+              'circle-stroke-opacity': 0.55,
+            },
+          },
+        ];
+      }),
+    ],
+    sky: {
+      'sky-color': '#03060d',
+      'sky-horizon-blend': 0.6,
+      'horizon-color': '#5d8fff',
+      'horizon-fog-blend': 0.5,
+      'fog-color': '#03060d',
+      'fog-ground-blend': 0.5,
+      'atmosphere-blend': 1,
+    },
+  };
+
+  let map: any;
+  try {
+    // MapLibre 6.x 默认按 import.meta.url 推断 worker 路径，Vite 分包后该路径不可用；
+    // 显式指向 public/vendor 下随 prebuild 同步的独立 worker 文件。
+    if (typeof (maplibregl as any).setWorkerUrl === 'function') {
+      (maplibregl as any).setWorkerUrl('/vendor/maplibre-gl-worker.js');
+    }
+    map = new maplibregl.Map({
+      container: mapContainer,
+      center: [INITIAL_LON, INITIAL_LAT],
+      zoom: 2.2,
+      minZoom: 0,
+      maxZoom: 20,
+      style: mapStyle,
+      attributionControl: false,
+      dragRotate: false,
+      pitchWithRotate: false,
+      touchPitch: false,
+      maxPitch: 0,
+      fadeDuration: 140,
+      // 让 globe 投影的初始惯性/缩放更顺滑
+      dragPan: true,
+      scrollZoom: true,
+      doubleClickZoom: true,
+      touchZoomRotate: true,
+      keyboard: true,
+    });
+  } catch (err) {
+    console.error('卫星地球初始化失败', err);
+    showFallback();
+    return;
+  }
+
+  if (import.meta.env.DEV) (window as any).__globeMap = map;
+
+  // 默认滚轮速率（1/450）过于迟缓，从全球放大到街区需要数十次滚轮；
+  // 调至 1/160，每档滚轮约 0.6–0.75 级，既连续顺滑又容易一路放大到街区级。
+  try { map.scrollZoom.setWheelZoomRate(1 / 160); } catch {}
+
+  map.on('error', (e: any) => {
+    // 单个瓦片失败不应触发降级；只记录便于排查
+    const msg = e?.error?.message || '';
+    if (msg && !/Failed to fetch|AJAXError|tile/i.test(msg)) console.warn('地图事件错误', msg);
+  });
+
+  const canvas = map.getCanvas();
+  canvas.setAttribute('aria-label', lang === 'zh'
+    ? '国宝地图卫星地球，可拖动旋转、滚轮连续缩放至街区卫星影像'
+    : 'Guobao Map satellite globe. Drag to rotate and scroll to zoom continuously to street-level imagery.');
+  canvas.setAttribute('role', 'application');
+  canvas.tabIndex = 0;
+
+  // ---------- 视图缩放与自适应 ----------
+  let mapLoaded = false;
+  let fitZoom = 2.2;
+  let globeRadiusZoom1 = 145.42;
   let lastInteraction = performance.now();
-  resize();
+  let dragMoved = false;
+  const prefersReduced = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+  let autoRotate = !prefersReduced;
+
+  const measureRadiusAtZoom1 = () => {
+    const prevCenter = map.getCenter();
+    const prevZoom = map.getZoom();
+    map.jumpTo({ center: [0, 0], zoom: 1, bearing: 0, pitch: 0 });
+    const p0 = map.project([0, 0]);
+    const p1 = map.project([90, 0]);
+    const r = Math.abs(p1.x - p0.x);
+    map.jumpTo({ center: prevCenter, zoom: prevZoom, bearing: 0, pitch: 0 });
+    return r > 10 ? r : 145.42;
+  };
+
+  const calcFitZoom = () => {
+    const w = stage.clientWidth || window.innerWidth;
+    const h = stage.clientHeight || window.innerHeight;
+    const desiredR = 0.44 * Math.min(w, h);
+    return 1 + Math.log2(Math.max(0.5, desiredR / globeRadiusZoom1));
+  };
+
+  const minAllowedZoom = () => Math.max(0, fitZoom - 0.9);
 
   // ---------- 主题 / 年代 UI ----------
   const getActiveState = () => states[activeTheme];
@@ -447,7 +391,7 @@ export async function initGlobe(root: HTMLElement, data: GlobeData) {
     if (eraHint) {
       eraHint.textContent = eraDisabled
         ? (lang === 'zh' ? '该主题按分布地展示，不设年代筛选' : 'Shown by location; no era filter for this theme')
-        : (lang === 'zh' ? '拖动旋转 · 滚轮缩放 · 点击光点查看详情' : 'Drag to rotate · Scroll to zoom · Click a point');
+        : (lang === 'zh' ? '拖动旋转 · 滚轮连续缩放至街区 · 点击光点查看详情' : 'Drag to rotate · Scroll to zoom into streets · Click a point');
     }
     if (eraRail) {
       const chips = Array.from(eraRail.querySelectorAll<HTMLButtonElement>('.globe-era__chip'));
@@ -471,29 +415,54 @@ export async function initGlobe(root: HTMLElement, data: GlobeData) {
     }
   };
 
-  const applyEra = () => {
+  const applyEraFilter = () => {
     const st = getActiveState();
     if (!st) return;
     const eraDisabled = activeTheme === 'nature' || activeTheme === 'craft';
     if (eraDisabled) activeEra = 'all';
     const idx = activeEra === 'all' || eraDisabled ? -1 : (ERA_INDEX.get(activeEra) ?? -1);
-    st.material.uniforms.uEraIndex.value = idx;
+    if (mapLoaded) {
+      const filter = idx >= 0 ? ['==', ['get', 'eraIdx'], idx] : null;
+      try {
+        map.setFilter(st.dotId, filter);
+        map.setFilter(st.haloId, filter);
+      } catch (err) {
+        console.warn('更新年代筛选失败', err);
+      }
+    }
     updateEraUI();
+  };
+
+  const applyThemeVisibility = () => {
+    if (!mapLoaded) return;
+    for (const k of THEME_KEYS) {
+      const st = states[k];
+      if (!st) continue;
+      const vis = k === activeTheme ? 'visible' : 'none';
+      try {
+        map.setLayoutProperty(st.dotId, 'visibility', vis);
+        map.setLayoutProperty(st.haloId, 'visibility', vis);
+      } catch {}
+    }
+  };
+
+  const closePopover = () => {
+    pausedByPopover = false;
+    if (!popover) return;
+    popover.classList.remove('is-open');
+    popover.setAttribute('aria-hidden', 'true');
   };
 
   const setTheme = (key: ThemeKey) => {
     if (!THEMES[key] || key === activeTheme) return;
     activeTheme = key;
     activeEra = 'all';
-    for (const k of THEME_KEYS) {
-      const st = states[k];
-      if (st) st.points.visible = k === key;
-    }
+    applyThemeVisibility();
     closePopover();
     hideTooltip();
     lastInteraction = performance.now();
     updateThemeButtons();
-    applyEra();
+    applyEraFilter();
   };
 
   themeButtons.forEach((btn) => {
@@ -509,14 +478,14 @@ export async function initGlobe(root: HTMLElement, data: GlobeData) {
     const eraId = chip.dataset.era || 'all';
     activeEra = eraId;
     lastInteraction = performance.now();
-    applyEra();
+    applyEraFilter();
     chip.scrollIntoView({ inline: 'center', block: 'nearest', behavior: 'smooth' });
   });
 
   eraReset?.addEventListener('click', () => {
     activeEra = 'all';
     lastInteraction = performance.now();
-    applyEra();
+    applyEraFilter();
     const allChip = eraRail?.querySelector<HTMLElement>('.globe-era__chip[data-era="all"]');
     allChip?.scrollIntoView({ inline: 'start', block: 'nearest', behavior: 'smooth' });
   });
@@ -537,15 +506,17 @@ export async function initGlobe(root: HTMLElement, data: GlobeData) {
   const popoverMeta = popover?.querySelector<HTMLElement>('#globePopoverMeta');
   const popoverLink = popover?.querySelector<HTMLAnchorElement>('#globePopoverLink');
 
-  const closePopover = () => {
-    pausedByPopover = false;
-    if (!popover) return;
-    popover.classList.remove('is-open');
-    popover.setAttribute('aria-hidden', 'true');
-  };
   const hideTooltip = () => {
     tooltip?.classList.remove('is-visible');
-    renderer.domElement.style.cursor = '';
+    if (canvas) canvas.style.cursor = '';
+  };
+
+  const isSamePlace = (a: PointEntry, b: PointEntry) => {
+    const dLat = Math.abs(a.lat - b.lat);
+    let dLng = Math.abs(a.lng - b.lng);
+    if (dLng > 180) dLng = 360 - dLng;
+    const cosLat = Math.cos(((a.lat + b.lat) * 0.5 * Math.PI) / 180);
+    return Math.hypot(dLat, dLng * Math.max(0.05, cosLat)) < SAME_PLACE_DEG;
   };
 
   const openPopover = (entry: PointEntry, themeKey: ThemeKey) => {
@@ -555,7 +526,7 @@ export async function initGlobe(root: HTMLElement, data: GlobeData) {
     const activeIdx = activeEra === 'all' || eraDisabled ? -1 : (ERA_INDEX.get(activeEra) ?? -1);
     const group = (st?.entries || []).filter((e) => {
       if (activeIdx >= 0 && e.eraIdx !== activeIdx) return false;
-      return e.vector.distanceTo(entry.vector) < 0.0008;
+      return isSamePlace(e, entry);
     });
     const grouped = group.length > 1;
     const item = entry.item;
@@ -650,290 +621,113 @@ export async function initGlobe(root: HTMLElement, data: GlobeData) {
     if (e.key === 'Escape') closePopover();
   });
 
-  // ---------- 拾取 ----------
-  const projected = new THREE.Vector3();
-  const worldVec = new THREE.Vector3();
-  const pickPoint = (clientX: number, clientY: number): { entry: PointEntry; theme: ThemeKey; sx: number; sy: number } | null => {
+  // ---------- 交互：悬停 / 点击拾取 ----------
+  let hoverRaf = 0;
+  let hoverPoint = { x: 0, y: 0 };
+
+  const queryHit = (px: number, py: number): PointEntry | null => {
+    if (!mapLoaded) return null;
     const st = getActiveState();
-    if (!st || !st.points.visible) return null;
-    const rect = stage.getBoundingClientRect();
-    const x = clientX - rect.left;
-    const y = clientY - rect.top;
-    const threshold = window.innerWidth <= 768 ? 22 : 16;
-    const threshold2 = threshold * threshold;
-    const eraDisabled = activeTheme === 'nature' || activeTheme === 'craft';
-    const activeIdx = activeEra === 'all' || eraDisabled ? -1 : (ERA_INDEX.get(activeEra) ?? -1);
-    st.points.updateWorldMatrix(true, false);
-    const matrix = st.points.matrixWorld;
-    let best: { entry: PointEntry; theme: ThemeKey; sx: number; sy: number } | null = null;
-    let bestD2 = threshold2;
-    for (const entry of st.entries) {
-      if (activeIdx >= 0 && entry.eraIdx !== activeIdx) continue;
-      worldVec.copy(entry.vector).applyMatrix4(matrix);
-      if (worldVec.z <= 0.01) continue;
-      projected.copy(worldVec).project(camera);
-      const sx = (projected.x * 0.5 + 0.5) * rect.width;
-      const sy = (-projected.y * 0.5 + 0.5) * rect.height;
-      const d2 = (sx - x) * (sx - x) + (sy - y) * (sy - y);
-      if (d2 < bestD2) {
-        bestD2 = d2;
-        best = { entry, theme: activeTheme, sx, sy };
-      }
+    if (!st) return null;
+    try {
+      const feats = map.queryRenderedFeatures([[px - 8, py - 8], [px + 8, py + 8]], { layers: [st.dotId] });
+      if (!feats || !feats.length) return null;
+      const idx = Number(feats[0].properties?.idx);
+      if (!Number.isFinite(idx)) return null;
+      return st.entries[idx] || null;
+    } catch {
+      return null;
     }
-    return best;
   };
 
-  // ---------- 交互：拖拽、缩放、自动旋转 ----------
-  const pointers = new Map<number, { x: number; y: number }>();
-  let dragging = false;
-  let moved = 0;
-  let lastX = 0;
-  let lastY = 0;
-  let pinchDist = 0;
-  let viewTween: { fromSpin: number; toSpin: number; fromTilt: number; toTilt: number; fromDist: number; toDist: number; start: number; duration: number } | null = null;
-
-  const pointerDistance = () => {
-    const pts = [...pointers.values()];
-    if (pts.length < 2) return 0;
-    return Math.hypot(pts[0].x - pts[1].x, pts[0].y - pts[1].y);
+  const updateHover = () => {
+    hoverRaf = 0;
+    if (dragMoved || !mapLoaded) return;
+    const entry = queryHit(hoverPoint.x, hoverPoint.y);
+    if (!entry) {
+      hideTooltip();
+      return;
+    }
+    if (tooltip) {
+      const title = lang === 'en' ? (entry.item.nameEn || entry.item.name) : entry.item.name;
+      tooltip.textContent = title;
+      const rootRect = root.getBoundingClientRect();
+      const stageRect = stage.getBoundingClientRect();
+      const fx = ((hoverPoint.x + stageRect.left - rootRect.left) / rootRect.width) * 100;
+      const fy = ((hoverPoint.y + stageRect.top - rootRect.top) / rootRect.height) * 100;
+      tooltip.style.left = `${fx}%`;
+      tooltip.style.top = `${fy}%`;
+      tooltip.classList.add('is-visible');
+    }
+    canvas.style.cursor = 'pointer';
   };
 
+  map.on('mousemove', (e: any) => {
+    if (dragMoved) return;
+    hoverPoint = { x: e.point.x, y: e.point.y };
+    if (!hoverRaf) hoverRaf = requestAnimationFrame(updateHover);
+  });
+  canvas.addEventListener('mouseleave', () => hideTooltip());
+
+  map.on('click', (e: any) => {
+    if (dragMoved || !mapLoaded) return;
+    markInteraction();
+    const entry = queryHit(e.point.x, e.point.y);
+    if (entry) openPopover(entry, activeTheme);
+    else closePopover();
+  });
+
+  // ---------- 交互：缩放 / 拖拽 / 自动旋转 ----------
   const markInteraction = () => {
     lastInteraction = performance.now();
-    userInteracted = true;
-    viewTween = null;
   };
 
-  const canvas = renderer.domElement;
-  canvas.addEventListener('pointerdown', (e) => {
-    if (e.pointerType === 'mouse' && e.button !== 0) return;
-    pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
-    try { canvas.setPointerCapture(e.pointerId); } catch {}
-    if (pointers.size === 1) {
-      dragging = true;
-      moved = 0;
-      lastX = e.clientX;
-      lastY = e.clientY;
-    } else if (pointers.size === 2) {
-      dragging = false;
-      pinchDist = pointerDistance();
-    }
-    lastInteraction = performance.now();
+  map.on('dragstart', () => {
+    dragMoved = true;
+    markInteraction();
     hideTooltip();
   });
-
-  let hoverRaf = 0;
-  let lastMouse = { x: 0, y: 0 };
-  canvas.addEventListener('pointermove', (e) => {
-    const ptr = pointers.get(e.pointerId);
-    if (ptr) {
-      ptr.x = e.clientX;
-      ptr.y = e.clientY;
-    }
-    if (pointers.size === 2) {
-      const d = pointerDistance();
-      if (pinchDist > 0 && d > 0) {
-        targetDist = clamp(targetDist * (pinchDist / d), MIN_DIST, maxDist);
-        zoomRatio = targetDist / fitDist;
-        userInteracted = true;
-        lastInteraction = performance.now();
-      }
-      pinchDist = d;
-      return;
-    }
-    if (dragging && pointers.size === 1) {
-      const dx = e.clientX - lastX;
-      const dy = e.clientY - lastY;
-      lastX = e.clientX;
-      lastY = e.clientY;
-      moved += Math.abs(dx) + Math.abs(dy);
-      globeSpin.rotation.y += dx * 0.0042;
-      globeTilt.rotation.x = clamp(globeTilt.rotation.x + dy * 0.0042, -1.05, 1.15);
-      markInteraction();
-      return;
-    }
-    if (e.pointerType === 'mouse' && pointers.size === 0) {
-      lastMouse = { x: e.clientX, y: e.clientY };
-      if (!hoverRaf) {
-        hoverRaf = requestAnimationFrame(() => {
-          hoverRaf = 0;
-          const hit = pickPoint(lastMouse.x, lastMouse.y);
-          if (hit) {
-            if (tooltip) {
-              const title = lang === 'en' ? (hit.entry.item.nameEn || hit.entry.item.name) : hit.entry.item.name;
-              tooltip.textContent = title;
-              const rootRect = root.getBoundingClientRect();
-              const rect = stage.getBoundingClientRect();
-              const fx = ((hit.sx + rect.left - rootRect.left) / rootRect.width) * 100;
-              const fy = ((hit.sy + rect.top - rootRect.top) / rootRect.height) * 100;
-              tooltip.style.left = `${fx}%`;
-              tooltip.style.top = `${fy}%`;
-              tooltip.classList.add('is-visible');
-            }
-            canvas.style.cursor = 'pointer';
-          } else {
-            hideTooltip();
-          }
-        });
-      }
-    }
+  map.on('dragend', () => {
+    markInteraction();
+    setTimeout(() => { dragMoved = false; }, 80);
   });
-
-  const endPointer = (e: PointerEvent) => {
-    const wasDragging = dragging;
-    const movedAmount = moved;
-    pointers.delete(e.pointerId);
-    try { canvas.releasePointerCapture(e.pointerId); } catch {}
-    if (pointers.size === 0) dragging = false;
-    lastInteraction = performance.now();
-    if (wasDragging && movedAmount < 6 && e.pointerType !== 'touch') {
-      const hit = pickPoint(e.clientX, e.clientY);
-      if (hit) openPopover(hit.entry, hit.theme);
-      else closePopover();
-    } else if (e.pointerType === 'touch' && movedAmount < 10 && pointers.size === 0) {
-      const hit = pickPoint(e.clientX, e.clientY);
-      if (hit) openPopover(hit.entry, hit.theme);
-      else closePopover();
-    }
-  };
-  canvas.addEventListener('pointerup', endPointer);
-  canvas.addEventListener('pointercancel', (e) => {
-    pointers.delete(e.pointerId);
-    dragging = false;
-  });
-  canvas.addEventListener('pointerleave', () => {
-    if (pointers.size === 0) hideTooltip();
-  });
-
-  // ---------- 街区级卫星视图（放大到地球极限后无缝接管） ----------
-  const satelliteEl = root.querySelector<HTMLElement>('#globeSatellite');
-  const satelliteBack = root.querySelector<HTMLButtonElement>('#globeSatelliteBack');
-  let satelliteMap: any = null;
-  let satelliteActive = false;
-
-  const getCenterLatLon = () => {
-    const tilt = globeTilt.rotation.x;
-    const spin = globeSpin.rotation.y;
-    const cosT = Math.cos(tilt), sinT = Math.sin(tilt);
-    const cosS = Math.cos(spin), sinS = Math.sin(spin);
-    // 相机视线 (0,0,1) 依次逆旋转 tilt(X) 与 spin(Y)，落回地球表面坐标
-    const vx = -cosT * sinS;
-    const vy = sinT;
-    const vz = cosT * cosS;
-    const lat = Math.asin(clamp(vy, -1, 1)) * 180 / Math.PI;
-    let lon = Math.atan2(vz, -vx) * 180 / Math.PI - 180;
-    while (lon < -180) lon += 360;
-    while (lon > 180) lon -= 360;
-    return { lat: clamp(lat, -85, 85), lon };
-  };
-
-  const openSatellite = async () => {
-    if (satelliteActive || !satelliteEl) return;
-    satelliteActive = true;
-    const { lat, lon } = getCenterLatLon();
-    closePopover();
+  map.on('zoomstart', () => {
+    markInteraction();
     hideTooltip();
-    root.classList.add('is-satellite');
-    satelliteEl.hidden = false;
-    satelliteEl.setAttribute('aria-hidden', 'false');
-    try {
-      const leafletMod = await import('leaflet');
-      await import('leaflet/dist/leaflet.css');
-      const L = (leafletMod as any).default || leafletMod;
-      if (!satelliteMap) {
-        satelliteMap = L.map('globeSatelliteMap', {
-          center: [lat, lon],
-          zoom: 18,
-          minZoom: 3,
-          maxZoom: 20,
-          zoomControl: true,
-          wheelDebounceTime: 20,
-          wheelPxPerZoomLevel: 90,
-          worldCopyJump: true,
-          attributionControl: true,
-        });
-        L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', {
-          maxZoom: 20,
-          maxNativeZoom: 19,
-          tileSize: 256,
-          detectRetina: false,
-          attribution: 'Imagery © Esri — World Imagery (Source: Esri, Maxar, Earthstar Geographics)',
-        }).addTo(satelliteMap);
-      } else {
-        satelliteMap.setView([lat, lon], 18, { animate: false });
-      }
-      setTimeout(() => {
-        try { satelliteMap?.invalidateSize(); } catch {}
-      }, 80);
-    } catch (err) {
-      console.error('卫星街区视图加载失败', err);
-    }
-  };
+  });
+  map.on('zoom', () => {
+    markInteraction();
+  });
+  map.on('touchstart', () => markInteraction());
+  stage.addEventListener('wheel', markInteraction, { passive: true });
 
-  const closeSatellite = () => {
-    if (!satelliteActive) return;
-    satelliteActive = false;
-    satelliteEl?.setAttribute('aria-hidden', 'true');
-    if (satelliteEl) satelliteEl.hidden = true;
-    root.classList.remove('is-satellite');
-    lastInteraction = performance.now();
-  };
-  satelliteBack?.addEventListener('click', closeSatellite);
+  // 滚轮/双指由 MapLibre 原生连续缩放处理；从全球到 20 级街区均在同一个视图内完成
 
-  canvas.addEventListener('wheel', (e) => {
-    e.preventDefault();
-    const factor = Math.exp(e.deltaY * 0.0011);
-    const nextDist = targetDist * factor;
-    if (e.deltaY < 0 && (nextDist <= MIN_DIST * 1.01 || targetDist <= MIN_DIST * 1.015)) {
-      openSatellite();
-      return;
-    }
-    targetDist = clamp(nextDist, MIN_DIST, maxDist);
-    zoomRatio = targetDist / fitDist;
-    userInteracted = true;
-    lastInteraction = performance.now();
-    viewTween = null;
-    hideTooltip();
-  }, { passive: false });
-
-  canvas.addEventListener('dblclick', () => openSatellite());
+  const dblClickZoom = () => markInteraction();
+  map.on('dblclick', dblClickZoom);
 
   const zoomBy = (factor: number) => {
-    if (factor < 1 && (targetDist * factor <= MIN_DIST * 1.01 || targetDist <= MIN_DIST * 1.015)) {
-      openSatellite();
-      return;
-    }
-    targetDist = clamp(targetDist * factor, MIN_DIST, maxDist);
-    zoomRatio = targetDist / fitDist;
-    userInteracted = true;
-    lastInteraction = performance.now();
-    viewTween = null;
+    if (!mapLoaded) return;
+    markInteraction();
+    hideTooltip();
+    const nextZoom = clamp(map.getZoom() + Math.log2(1 / factor), minAllowedZoom(), map.getMaxZoom());
+    map.easeTo({ zoom: nextZoom, duration: prefersReduced ? 0 : 260, essential: true });
   };
   root.querySelector<HTMLButtonElement>('#globeZoomIn')?.addEventListener('click', () => zoomBy(0.8));
   root.querySelector<HTMLButtonElement>('#globeZoomOut')?.addEventListener('click', () => zoomBy(1.25));
 
   const resetView = () => {
-    // 选择最短旋转方向回到中国上空
-    const twoPi = Math.PI * 2;
-    const fromSpin = globeSpin.rotation.y;
-    let delta = (initialSpin - fromSpin) % twoPi;
-    if (delta > Math.PI) delta -= twoPi;
-    if (delta < -Math.PI) delta += twoPi;
-    const toSpin = fromSpin + delta;
-    zoomRatio = 1;
-    viewTween = {
-      fromSpin,
-      toSpin,
-      fromTilt: globeTilt.rotation.x,
-      toTilt: THREE.MathUtils.degToRad(INITIAL_LAT),
-      fromDist: targetDist,
-      toDist: fitDist,
-      start: performance.now(),
-      duration: 700,
-    };
-    userInteracted = true;
-    lastInteraction = performance.now();
+    if (!mapLoaded) return;
     closePopover();
+    markInteraction();
+    map.flyTo({
+      center: [INITIAL_LON, INITIAL_LAT],
+      zoom: fitZoom,
+      bearing: 0,
+      pitch: 0,
+      duration: prefersReduced ? 0 : 900,
+      essential: true,
+    });
   };
   root.querySelector<HTMLButtonElement>('#globeReset')?.addEventListener('click', resetView);
 
@@ -954,52 +748,97 @@ export async function initGlobe(root: HTMLElement, data: GlobeData) {
     syncRotateBtn();
   });
 
-  // ---------- 渲染循环 ----------
+  // ---------- 渲染循环：仅负责空闲时缓慢旋转，缩放与瓦片由 MapLibre 连续渲染 ----------
   let lastTime = performance.now();
   let disposed = false;
-
   const animate = (now: number) => {
     if (disposed) return;
     requestAnimationFrame(animate);
     const dt = Math.min(0.05, Math.max(0.001, (now - lastTime) / 1000));
     lastTime = now;
+    if (!mapLoaded) return;
 
-    if (viewTween) {
-      const t = clamp((now - viewTween.start) / viewTween.duration, 0, 1);
-      const ease = 1 - Math.pow(1 - t, 3);
-      globeSpin.rotation.y = viewTween.fromSpin + (viewTween.toSpin - viewTween.fromSpin) * ease;
-      globeTilt.rotation.x = viewTween.fromTilt + (viewTween.toTilt - viewTween.fromTilt) * ease;
-      targetDist = viewTween.fromDist + (viewTween.toDist - viewTween.fromDist) * ease;
-      if (t >= 1) viewTween = null;
-    } else if (autoRotate && !pausedByPopover && !document.hidden && now - lastInteraction > 2800) {
-      globeSpin.rotation.y += dt * 0.022;
+    const idle = now - lastInteraction > 2800;
+    if (
+      autoRotate &&
+      !pausedByPopover &&
+      !document.hidden &&
+      idle &&
+      !dragMoved &&
+      !map.isMoving() &&
+      map.getZoom() <= fitZoom + 0.9
+    ) {
+      const c = map.getCenter();
+      const zoomFactor = Math.max(0.35, Math.pow(2, map.getZoom() - fitZoom));
+      const nextLon = wrapLon(c.lng + (dt * 1.5) / zoomFactor);
+      map.jumpTo({ center: [nextLon, c.lat] });
     }
-
-    currentDist += (targetDist - currentDist) * Math.min(1, dt * 7);
-    camera.position.z = currentDist;
-
-    const tSec = now / 1000;
-    starsFar.rotation.y = tSec * 0.0025;
-    starsNear.rotation.y = tSec * -0.004;
-    for (const key of THEME_KEYS) {
-      const st = states[key];
-      if (st) st.material.uniforms.uTime.value = tSec;
-    }
-
-    renderer.render(scene, camera);
   };
 
-  window.addEventListener('resize', resize);
-  document.addEventListener('visibilitychange', () => { lastTime = performance.now(); });
+  // ---------- 自适应：窗口变化时保持当前相对缩放级别 ----------
+  let resizeRaf = 0;
+  const onResize = () => {
+    if (!mapLoaded) return;
+    if (resizeRaf) cancelAnimationFrame(resizeRaf);
+    resizeRaf = requestAnimationFrame(() => {
+      resizeRaf = 0;
+      const prevFit = fitZoom;
+      const prevOffset = map.getZoom() - prevFit;
+      const center = map.getCenter();
+      map.resize();
+      fitZoom = calcFitZoom();
+      map.setMinZoom(minAllowedZoom());
+      const nextZoom = clamp(fitZoom + prevOffset, minAllowedZoom(), map.getMaxZoom());
+      map.jumpTo({ center, zoom: nextZoom });
+    });
+  };
+  window.addEventListener('resize', onResize);
+  if (typeof ResizeObserver !== 'undefined') {
+    let lastW = stage.clientWidth;
+    let lastH = stage.clientHeight;
+    const ro = new ResizeObserver(() => {
+      if (stage.clientWidth === lastW && stage.clientHeight === lastH) return;
+      lastW = stage.clientWidth;
+      lastH = stage.clientHeight;
+      onResize();
+    });
+    ro.observe(stage);
+  }
 
-  // 首次显示
+  document.addEventListener('visibilitychange', () => {
+    lastTime = performance.now();
+    if (!document.hidden) lastInteraction = performance.now();
+  });
+
+  // 首次 UI 状态（地图 style 加载前也保持一致）
   updateThemeButtons();
   updateEraUI();
-  resize();
-  requestAnimationFrame(animate);
 
-  // 纹理就绪后淡出 loading
-  setTimeout(() => loadingEl?.classList.add('is-hidden'), 260);
+  let fallbackTimer: number | undefined;
+  map.on('load', () => {
+    if (fallbackTimer) window.clearTimeout(fallbackTimer);
+    globeRadiusZoom1 = measureRadiusAtZoom1();
+    fitZoom = calcFitZoom();
+    map.jumpTo({ center: [INITIAL_LON, INITIAL_LAT], zoom: fitZoom, bearing: 0, pitch: 0 });
+    map.setMinZoom(minAllowedZoom());
+    mapLoaded = true;
+    applyThemeVisibility();
+    applyEraFilter();
+    updateThemeButtons();
+    updateEraUI();
+    lastInteraction = performance.now();
+    setTimeout(() => loadingEl?.classList.add('is-hidden'), 180);
+    requestAnimationFrame(animate);
+  });
+
+  // 若 WebGL / 样式初始化异常缓慢，超时后回退到普通卫星地图页
+  fallbackTimer = window.setTimeout(() => {
+    if (!mapLoaded) {
+      console.error('卫星地球加载超时');
+      try { map.remove(); } catch {}
+      showFallback();
+    }
+  }, 15000);
 }
 
 export function initGlobeFallback(root: HTMLElement) {
@@ -1009,4 +848,3 @@ export function initGlobeFallback(root: HTMLElement) {
   const fallback = root.querySelector<HTMLElement>('#globeFallback');
   if (fallback) fallback.hidden = false;
 }
-
