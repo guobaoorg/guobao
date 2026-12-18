@@ -42,6 +42,9 @@ function main() {
   // 4. 生成搜索索引
   run('build-search-index.mjs');
 
+  // 4b. 生成图片台账（data/image-ledger.json + public/data/image-ledger.{json,csv} + reports/IMAGE-LEDGER.md）
+  run('build-image-ledger.mjs');
+
   // 5. 写入 public/CNAME（GitHub Pages 自定义域名；test 环境可用 SITE_DOMAIN 覆盖）
   const cnameSrc = path.join(ROOT, 'CNAME');
   const cnameDest = path.join(ROOT, 'public/CNAME');
