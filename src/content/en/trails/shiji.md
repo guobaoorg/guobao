@@ -7,17 +7,17 @@ icon: "📜"
 color: "#3E2723"
 description: "\"Records of the Grand Historian\" (Shiji), written by Sima Qian of the Western Han dynasty, is China's first comprehensive biographical history. The entire work comprises 130 chapters and over 526,000 "
 stopCount: 8
+sources: ["Sima Qian, Records of the Grand Historian (Zhonghua Book Company, 1959)","Takigawa Kametaro, Critical Notes on the Records of the Grand Historian, Shanghai Classics Publishing House, 1986"]
 ---
 
-## 简介
+## Introduction
 "Records of the Grand Historian" (Shiji), written by Sima Qian of the Western Han dynasty, is China's first comprehensive biographical history. The entire work comprises 130 chapters and over 526,000 characters, recording more than three thousand years of history from the legendary Yellow Emperor to the early years of Emperor Wu of Han. Lu Xun praised it as "the greatest work of history, a Li Sao without rhyme." This route follows the Grand Historian's footsteps, traversing the historical stages from high antiquity to the early Han.
 
-## 路线
-
+## Route
 ### Stop One: The Yellow Emperor's Mausoleum: The First Light of Civilization
 The "Records of the Grand Historian" opens with the "Basic Annals of the Five Emperors," beginning with the Yellow Emperor. Sima Qian states plainly: "The Yellow Emperor was the son of Shaodian. His surname was Gongsun, and his given name was Xuanyuan." He tells us that the Yellow Emperor cultivated virtue, strengthened his armies, pacified the myriad peoples, and brought order to the four quarters—and after the Battle of Zhuolu against Yandi and Chiyou, he laid the first foundation stone of Chinese civilization.
 
-Bridge Mountain is lush, the Ju River flows broad. The <a href="/en/building/shaanxi/shaanxi-yellow-emperor-s-mausoleum/">Yellow Emperor's Mausoleum</a> stands atop Bridge Mountain in Huangling County, Shaanxi, surrounded by millenary cypresses that guard the resting place of this primal ancestor of Chinese civilization. The "cypress planted by the Yellow Emperor himself" before the mausoleum is said to be five thousand years old; seven people linking arms cannot encircle its trunk. It has been called the "Father of All Cypresses in the World." Within the Xuanyuan Temple, stelae of every dynasty stand in endless succession—from Emperor Wu of Han to Sun Yat-sen, from Mao Zedong to the present day. The sacrifice to the Yellow Emperor is an unbroken testimony to the continuity of Chinese civilization.
+Bridge Mountain is lush, the Ju River flows broad. The <a href="/en/building/shaanxi/shaanxi-yellow-emperor-s-mausoleum/">Yellow Emperor's Mausoleum</a> stands atop Bridge Mountain in Huangling County, Shaanxi, surrounded by millenary cypresses that guard the resting place of this primal ancestor of Chinese civilization. The "cypress planted by the Yellow Emperor himself" before the mausoleum is said to be five thousand years old; seven people linking arms cannot encircle its trunk. It has been called the "Father of All Cypresses in the World." Within the Xuanyuan Temple, stelae of every dynasty stand in endless succession—from Emperor Wu of Han to Sun Yat-sen, from Mao Zedong to the present day. The sacrifice to the Yellow Emperor is a long-standing symbol of historical memory and ancestral veneration in Chinese culture.
 
 Whether Sima Qian himself ever came to Bridge Mountain is unknown. But he gathered the words of a hundred schools, transforming myth into reliable history, making the Yellow Emperor from a legendary figure into a flesh-and-blood ancestor of civilization. Standing before the Yellow Emperor's Mausoleum, you cannot help but think: the Grand Historian began his work here because he knew that the story of Chinese civilization should begin where the light first shone.
 

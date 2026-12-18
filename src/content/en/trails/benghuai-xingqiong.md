@@ -7,13 +7,13 @@ icon: "🚂"
 color: "#1565C0"
 description: "Honkai: Star Rail is a space fantasy role-playing game developed by miHoYo. Players board the 'Astral Express' and travel across the galaxy, embarking on adventures among many civilized planets. The C"
 stopCount: 6
+sources: ["miHoYo, Honkai: Star Rail official website","Anhui Provincial Department of Culture and Tourism, Huizhou Cultural Ecology Protection Area Master Plan"]
 ---
 
-## 简介
+## Introduction
 Honkai: Star Rail is a space fantasy role-playing game developed by miHoYo. Players board the 'Astral Express' and travel across the galaxy, embarking on adventures among many civilized planets. The China-inspired 'Xianzhou Luofu' — a colossal celestial ark traversing the stars — boldly fuses the white walls and black tiles of Huizhou architecture, the winding corridors and latticed windows of Suzhou gardens, the circular settlements of Fujian tulou, and cyberpunk technology, creating a visual marvel of 'Chinese sci-fi' that amazes players worldwide.
 
-## 路线
-
+## Route
 ### Stop 1: Exalting Sanctum — The Cosmic Scale of Huizhou Architecture
 When you first land in the Exalting Sanctum — the central port district of the Xianzhou Luofu — your first reaction might not be 'so sci-fi' but 'so familiar.'
 

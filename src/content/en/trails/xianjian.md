@@ -7,13 +7,13 @@ icon: "🗡️"
 color: "#7B1FA2"
 description: "The Legend of Sword and Fairy series, produced by Softstar Entertainment, has walked a legendary path of thirty years since its first installment in 1995. As a foundational work of Chinese role-playin"
 stopCount: 6
+sources: ["Softstar Entertainment, The Legend of Sword and Fairy official website","National Cultural Heritage Administration, Atlas of Chinese Cultural Relics: Sichuan Volume"]
 ---
 
-## 简介
+## Introduction
 The Legend of Sword and Fairy series, produced by Softstar Entertainment, has walked a legendary path of thirty years since its first installment in 1995. As a foundational work of Chinese role-playing games, the series not only moved generations of players with the stories of characters like Li Xiaoyao, Zhao Ling'er, Jing Tian, and Yun Tianhe, but also, with its steadfast dedication to depicting China's real mountains, waters, and ancient architecture, left in the digital world a 'National Geographic' of its own, created by Chinese game developers. This article follows in the footsteps of protagonists across the generations, traversing the divine land's mountains, rivers, and millennium-old heritage sites woven into the Sword and Fairy series.
 
-## 路线
-
+## Route
 ### Stop 1: Yuhang Town — West Lake's Misty Rain Drifting into Dreams
 Opening The Legend of Sword and Fairy I, the first scene is 'Yuhang Town' — a quiet little town by West Lake. The morning mist has not yet dissipated; a few fishing boats drift slowly across the lake, the distant mountain shadows pale as if washed by water. In just such a waterfront inn, Li Xiaoyao is awakened by his aunt's frying pan.
 

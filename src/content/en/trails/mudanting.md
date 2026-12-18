@@ -7,13 +7,13 @@ icon: "🌸"
 color: "#C2185B"
 description: "\"The Peony Pavilion,\" full title \"The Soul's Return at the Peony Pavilion,\" is a Ming-dynasty play by Tang Xianzu. Together with \"The Story of the Western Wing,\" \"The Injustice to Dou E,\" and \"The Pal"
 stopCount: 6
+sources: ["Tang Xianzu, The Peony Pavilion (People Literature Publishing House, 2005)","National Cultural Heritage Administration, Atlas of Chinese Cultural Relics: Jiangxi Volume"]
 ---
 
-## 简介
+## Introduction
 "The Peony Pavilion," full title "The Soul's Return at the Peony Pavilion," is a Ming-dynasty play by Tang Xianzu. Together with "The Story of the Western Wing," "The Injustice to Dou E," and "The Palace of Eternal Youth," it is counted among the Four Great Classical Chinese Dramas. In fifty-five scenes, it tells the fantastical story of Du Linian, who falls in love through a dream, dies for love, and is resurrected through love—a tale ofconsummate romance that captures the human heart's irrepressible longing for beauty and love.
 
-## 路线
-
+## Route
 ### Stop One: A Dream by the Peony Pavilion
 In the Shaoxing reign of the Southern Song dynasty, Du Liniang, the sixteen-year-old daughter of Du Bao, the prefect of Nan'an, lived deep within the women's quarters. Her father hired the old scholar Chen Zuiliang to teach her the "Book of Songs." When he came to the lines "Guan-guan go the ospreys, on the islet in the river," the old pedant recited the orthodox gloss about "the virtue of the empress," but Liniang keenly sensed the surging emotion hidden in the poem. She quietly asked her maid Chunxiang, "Is all the sage's feeling revealed here?" In one question, she pierced through the truth obscured by centuries of propriety.
 

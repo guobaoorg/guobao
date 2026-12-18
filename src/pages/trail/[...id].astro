@@ -2,6 +2,8 @@
 // 路线详情页：完整渲染分段正文、上一站/下一站、返回列表
 import { getCollection } from 'astro:content';
 import PageLayout from '../../layouts/PageLayout.astro';
+import FactCard from '../../components/FactCard.astro';
+import RelatedItems from '../../components/RelatedItems.astro';
 import { useTranslations, localePath } from '../../utils/i18n';
 
 export async function getStaticPaths() {
@@ -51,6 +53,7 @@ const lbl = lang === 'zh'
         {data.subtitle && <p class="trail-detail__subtitle">{data.subtitle}</p>}
         <div class="trail-detail__meta">📍 {stops.length || data.stopCount} {lang === 'zh' ? '站' : 'stops'}</div>
       </header>
+      <FactCard site="trails" data={data} lang={lang} />
 
       {sections.desc && (
         <section class="trail-detail__intro" aria-label={lbl.source}>
@@ -78,7 +81,8 @@ const lbl = lang === 'zh'
                 <h3 class="stop-item__title">{stop.title}</h3>
                 <div class="stop-item__content trail-prose" set:html={stop.content} />
               </div>
-            </article>
+                  <RelatedItems site="trails" id={data.id} lang={lang} />
+    </article>
           ))}
         </div>
       </section>

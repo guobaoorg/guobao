@@ -3,6 +3,8 @@
 import { getCollection } from 'astro:content';
 import PageLayout from '../../layouts/PageLayout.astro';
 import ItemGallery from '../../components/ItemGallery.astro';
+import FactCard from '../../components/FactCard.astro';
+import RelatedItems from '../../components/RelatedItems.astro';
 import { getLangFromUrl, localePath, type Lang } from '../../utils/i18n';
 
 export async function getStaticPaths() {
@@ -43,6 +45,7 @@ const sectionLabels = lang === 'zh'
         </div>
       </header>
       <ItemGallery site="nature" itemId={data.id} title={data.name} lang={lang} />
+      <FactCard site="nature" data={data} lang={lang} />
 
 
       <div class="nature-detail__content">
@@ -57,6 +60,7 @@ const sectionLabels = lang === 'zh'
           <strong>{lang === 'zh' ? '分布区域' : 'Distribution'}：</strong>{data.distribution}
         </footer>
       )}
+          <RelatedItems site="nature" id={data.id} lang={lang} />
     </article>
   </div>
 </PageLayout>

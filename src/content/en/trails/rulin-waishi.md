@@ -7,13 +7,13 @@ icon: "🎓"
 color: "#283593"
 description: "The Scholars is a full-length satirical novel by the Qing-dynasty writer Wu Jingzi, comprising fifty-six chapters. It is the pinnacle of classical Chinese satirical literature. Set against the backdro"
 stopCount: 6
+sources: ["Wu Jingzi, The Scholars (People Literature Publishing House, 1958)","National Cultural Heritage Administration, Atlas of Chinese Cultural Relics: Jiangsu Volume"]
 ---
 
-## 简介
+## Introduction
 The Scholars is a full-length satirical novel by the Qing-dynasty writer Wu Jingzi, comprising fifty-six chapters. It is the pinnacle of classical Chinese satirical literature. Set against the backdrop of the Ming dynasty, the novel unfolds through a series of relatively independent yet interconnected stories, exposing the corrosive effect of the imperial examination system on the souls of scholars — Fan Jin going mad upon passing the provincial exam, Yan Jiansheng picking at his lamp wick on his deathbed, Kuang Chaoren's moral degeneration and ingratitude. Each image is a mirror of satire, reflecting the collective predicament of the literati in the twilight of the feudal age.
 
-## 路线
-
+## Route
 ### Stop One: Nanjing · The Many Faces of the Jiangnan Examination Hall
 Chapter Three of The Scholars, "Fan Jin Passes the Provincial Exam," contains the most classic satirical passage in Chinese literary history. Fan Jin, a fifty-four-year-old lifelong candidate whose family was so poor the pot could not even boil, suddenly passes the provincial exam. When the good news arrives, he cries out — "Yi! Wonderful! I passed!" — and before the words are out, he has gone mad. After being slapped back to his senses by the butcher his father-in-law, Fan Jin transforms from a poverty-stricken scholar no one respected into a successful candidate everyone curries favor with. The magic of the examination system is laid bare in this absurd scene.
 

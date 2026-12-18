@@ -7,13 +7,13 @@ icon: "🛕"
 color: "#4A148C"
 description: "Yang Xuanzhi, a native of Beiping of the Northern Wei with little known of his life. In the fifth year of the Eastern Wei Wuding reign (547), he revisited Luoyang and witnessed the desolation of its B"
 stopCount: 6
+sources: ["Yang Xuanzhi, A Record of Buddhist Monasteries in Luoyang (annotated by Zhou Zumo, Zhonghua Book Company, 1963)","National Cultural Heritage Administration, Atlas of Chinese Cultural Relics: Henan Volume"]
 ---
 
-## 简介
+## Introduction
 Yang Xuanzhi, a native of Beiping of the Northern Wei with little known of his life. In the fifth year of the Eastern Wei Wuding reign (547), he revisited Luoyang and witnessed the desolation of its Buddhist temples after the Northern Wei capital had been moved to Yecheng. Recalling the former splendor, he wrote the five-volume A Record of Buddhist Monasteries in Luoyang, documenting the founding origins, architectural scale, and human stories of 1,367 Buddhist temples in the Northern Wei capital. It is the finest historical record of a city's temples in ancient China. This route follows the famous monastery sites that once made Luoyang a Buddhist holy land.
 
-## 路线
-
+## Route
 ### Stop One: Yongning Temple—The Tallest Wooden Pagoda in Chinese History
 The first temple in the first volume of A Record of Buddhist Monasteries in Luoyang is Yongning Temple. Yang Xuanzhi gave it his most intense ink, for it was the symbol of Northern Wei Luoyang—the Yongning Temple Pagoda, nine stories high, "visible from a hundred li outside the capital," was the tallest wooden structure in Chinese history, bar none.
 

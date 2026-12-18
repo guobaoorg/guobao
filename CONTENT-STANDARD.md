@@ -1,6 +1,6 @@
-# 国保地图 · 内容标准（CONTENT-STANDARD）v1.0
+# 国宝地图 · 内容标准（CONTENT-STANDARD）v1.1
 
-> 制定日期：2026-12-16
+> 制定日期：2026-12-16 · 修订：2026-12-18（v1.1 增补编辑质量维度与审计模式）
 > 配套：`MASTER-PLAN.md` v3.0 阶段 1 · 质量门脚本 `scripts/verify-content.mjs`
 > 定位：所有内容（relics / nature / craft / buildings 重写）必须按本标准撰写，并通过 `verify-content.mjs` 才可标记 `contentStatus: published`。
 
@@ -126,3 +126,30 @@ published（必须 pass；warn/fail 均不放行）
 - [ ] `sources` ≥ 2 条具体来源
 - [ ] `npm run build` 通过
 - [ ] 提交并推送 `test` 分支，`test.guobao.org` 验证页面
+
+---
+
+## 11. v1.1 增补：编辑质量维度与审计模式
+
+### 11.1 编辑质量（relics / nature / craft / trails）
+
+除结构、反模板、具体性、事实一致、双语、坐标、图片外，v1.1 新增「编辑质量」维度，对中英文分别计算：
+
+| 指标 | 含义 | warn 阈值 | fail 阈值 |
+|---|---|---|---|
+| titleRep 条目名复述率 | 正文中条目名出现次数 / 句子数 | > 35% | > 45% |
+| templateRep 跨条目模板长句占比 | 与其他 ≥3 条共享的句子 / 总句子数 | > 8% | > 15% |
+| nearDup 同篇近义重复句占比 | 同篇近义重复句 / 总句子数 | > 10% | > 20% |
+
+### 11.2 门槛分层（现行）
+
+- **craft**：中文 ≥1000 字、单段 ≥180 字、英文 ≥300 词、硬事实 ≥6、≥2 段含硬事实。
+- **trails**：中文 ≥1000 字、单段 ≥80 字、英文 ≥300 词、硬事实 ≥6、≥1 段含硬事实；中英文各 49 条均须通过。
+- **curated（relics / nature 存量精修）**：中文 ≥800 字、单段 ≥150 字、英文 ≥250 词、硬事实 ≥5、≥2 段含硬事实。
+- **buildings**：沿用分级（S/A/B）基线，不属本轮升级范围。
+
+### 11.3 审计模式与校验命令
+
+- `node scripts/verify-content.mjs --site=<craft|nature|relics|trails> --audit-only`：只输出审计报告，不修改内容状态；`--gate` 时任何 warn/fail 均阻断发布。
+- `node scripts/verify-trails.mjs`：按语言识别 `## 简介/## 路线` 与 `## Introduction/## Route`，独立校验站点链接、站数、来源与双语一致性。
+- 每张图片必须进入 `data/image-manifest.json` 并由 `scripts/build-image-ledger.mjs` 生成可检索台账（字段含来源、许可、作者、获取日期、原图页、许可链接与风险等级），新增图片需通过 `verify-images.mjs`（0 fail / 0 warn）。

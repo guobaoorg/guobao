@@ -7,13 +7,13 @@ icon: "🏮"
 color: "#E53935"
 description: "Justice is a massively multiplayer online role-playing game developed by Thunder Fire Studio under NetEase Games, set in the Northern Song dynasty. Based on the Along the River During the Qingming Fes"
 stopCount: 6
+sources: ["NetEase Leihuo, Justice Online official website","Meng Yuanlao, Dongjing Meng Hua Lu (annotated by Deng Zhicheng, Zhonghua Book Company, 1982)"]
 ---
 
-## 简介
+## Introduction
 Justice is a massively multiplayer online role-playing game developed by Thunder Fire Studio under NetEase Games, set in the Northern Song dynasty. Based on the Along the River During the Qingming Festival's depiction of Bianliang, the game strives to recreate a freely explorable Northern Song eastern capital. More notably, the game launched the 'Great Song Architecture Restoration Project' — collaborating with the Palace Museum, the Henan Provincial Institute of Cultural Heritage and Archaeology, and other institutions tonumerous collect survey andimagery data of Song dynasty heritage buildings, using digital technology to bring vanished or endangered Song structures back to life.
 
-## 路线
-
+## Route
 ### Stop 1: Bianjing Daxiangguo Temple — The Buddha's Grand Bazaar of Ten Thousand Traders
 The most central landmark in the game's Bianjing — and the social hub where players most often gather — is Daxiangguo Temple.
 

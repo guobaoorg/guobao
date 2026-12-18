@@ -312,3 +312,9 @@ button {
 .home-map__island .map__themes { padding: 0.5rem 0.6rem; }
 .home-map__island .map__theme-btn { padding: 0.3rem 0.7rem; font-size: 0.75rem; }
 .home-map__island .map__stats-bar { padding: 0.35rem 0.6rem; font-size: 0.75rem; }
+/* —— 地图无障碍补充：button 图例重置与键盘焦点可见 —— */
+button.map__legend-item { border: 0; background: transparent; font-family: inherit; line-height: 1.5; }
+button.map__legend-item.active { background: var(--accent-soft, #FDE8E8); color: var(--accent-color); }
+.map__theme-btn:focus-visible, .map__legend-item:focus-visible, #mapFull:focus-visible, .era-timeline-all:focus-visible, .era-timeline-block:focus-visible {
+  outline: 2px solid var(--accent-color, #B22222); outline-offset: 2px;
+}

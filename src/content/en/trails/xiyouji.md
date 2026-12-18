@@ -7,13 +7,13 @@ icon: "🐒"
 color: "#E65100"
 description: "Journey to the West is a romantic fantasy novel by the Ming-dynasty writer Wu Cheng'en, and one of the Four Great Classical Novels of Chinese literature. Built on the historical framework of the Tang "
 stopCount: 6
+sources: ["Wu Cheng'en, Journey to the West (People Literature Publishing House, 1980)","National Cultural Heritage Administration, Atlas of Chinese Cultural Relics: Jiangsu Volume"]
 ---
 
-## 简介
+## Introduction
 Journey to the West is a romantic fantasy novel by the Ming-dynasty writer Wu Cheng'en, and one of the Four Great Classical Novels of Chinese literature. Built on the historical framework of the Tang monk Xuanzang's journey to the Western Heaven for Buddhist scriptures, its flesh and blood come from the mythic imagination of Sun Wukong, Zhu Bajie, and Sha Wujing accompanying their master westward. The result is a magnificent allegory rich in wondrous invention and life's wisdom. Eighty-one tribulations — each one an interrogation of human weakness, each one a step toward enlightenment.
 
-## 路线
-
+## Route
 ### Stop One: Setting Out from Chang'an · The Journey Begins at the Giant Wild Goose Pagoda
 In the thirteenth year of Zhenguan (639 AD), the Dharma Master Xuanzang departed from Chang'an to begin his westward journey for scriptures. But the true history is even more magnificent than the novel. In the third year of Zhenguan (629 AD), at the age of twenty-six, Xuanzang risked the death penalty for crossing the border illegally, traveling alone through eight hundred li of shifting sands. In seventeen years and fifty thousand li of travel, he brought back six hundred and fifty-seven volumes of Buddhist scriptures in Sanskrit.
 

@@ -1,0 +1,33 @@
+---
+import relationsData from '../../data/relations.json';
+interface Props { site: string; id: string; lang?: 'zh' | 'en'; }
+const { site, id, lang = 'zh' } = Astro.props;
+const zh = lang === 'zh';
+const list = (relationsData.relations as any)[`${site}:${id}`] || [];
+const siteLabel: Record<string, string> = zh
+  ? { relics: '文物', nature: '自然', craft: '技艺', trails: '路线' }
+  : { relics: 'Relic', nature: 'Nature', craft: 'Craft', trails: 'Route' };
+---
+{list.length > 0 && (
+  <section class="related-items" aria-label={zh ? '相关国宝' : 'Related treasures'}>
+    <h2>{zh ? '相关国宝' : 'Related treasures'}</h2>
+    <p class="related-items__lead">{zh ? '按同馆藏、同类别、同时代与同地域策展规则关联，可继续沿知识网络阅读。' : 'Curated links by museum, category, period and region.'}</p>
+    <ul>
+      {list.map((x: any) => (
+        <li>
+          <a href={zh ? x.pathZh : x.pathEn}>{zh ? x.nameZh : x.nameEn}</a>
+          <span class="related-items__meta">{siteLabel[x.site] || x.site} · {zh ? x.reasonZh : x.reasonEn}</span>
+        </li>
+      ))}
+    </ul>
+  </section>
+)}
+<style>
+  .related-items { margin: 2rem 0; padding: 1rem 1.1rem; border: 1px solid var(--border-color, #d8ddd6); border-radius: 12px; background: var(--bg-card, #fff); }
+  .related-items h2 { margin: 0 0 .3rem; font-size: 1.1rem; }
+  .related-items__lead { margin: 0 0 .7rem; font-size: .82rem; color: var(--text-secondary, #667); }
+  .related-items ul { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: .5rem; }
+  .related-items li { display: flex; flex-direction: column; padding: .55rem .65rem; border-radius: 8px; background: rgba(127,127,127,.06); }
+  .related-items a { font-weight: 600; text-decoration: none; color: var(--accent-color, #2b6a4f); }
+  .related-items__meta { font-size: .74rem; color: var(--text-secondary, #667); margin-top: .15rem; }
+</style>

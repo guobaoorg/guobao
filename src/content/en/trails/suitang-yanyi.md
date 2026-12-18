@@ -7,13 +7,13 @@ icon: "🐎"
 color: "#BF360C"
 description: "Romance of the Sui and Tang Dynasties is a full-length historical novel by the Qing-dynasty writer Chu Renhuo, comprising one hundred chapters. It narrates the rise and fall of dynasties over more tha"
 stopCount: 6
+sources: ["Chu Renhuo, Romance of the Sui and Tang Dynasties (Shanghai Classics Publishing House, 1981)","Liu Xu et al., Old Book of Tang (Zhonghua Book Company, 1975)"]
 ---
 
-## 简介
+## Introduction
 Romance of the Sui and Tang Dynasties is a full-length historical novel by the Qing-dynasty writer Chu Renhuo, comprising one hundred chapters. It narrates the rise and fall of dynasties over more than 170 years, from Emperor Wen of Sui's campaign against Chen to Emperor Xuanzong of Tang's An Lushan Rebellion. The story centers on the legendary exploits of the Wagang heroes — Qin Qiong, Cheng Yaojin, Yuchi Gong — interspersed with major historical events such as Emperor Yang of Sui's visit to Yangzhou and Emperor Taizong of Tang's Zhenguan Golden Age. It is hailed as an encyclopedia of Sui-Tang history.
 
-## 路线
-
+## Route
 ### Stop One: Taiyuan · The Land Where the Dragon Rose
 In the thirteenth year of Daye (617 AD), Li Yuan raised the standard of revolt against the Sui in Taiyuan, beginning the three-hundred-year foundation of the Tang dynasty. It was from here that his son Li Shimin set out on the path to conquer the realm — recruiting Qin Qiong, subduing Yuchi Gong, defeating Liu Wuzhou. Taiyuan was truly the land where the Tang dragon rose.
 

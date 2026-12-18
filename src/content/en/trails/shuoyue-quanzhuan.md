@@ -7,13 +7,13 @@ icon: "🦅"
 color: "#D84315"
 description: "The Complete Story of Yue Fei is a full-length heroic legend compiled by the Qing-dynasty writer Qian Cai and expanded by Jin Feng, comprising eighty chapters. Centered on Yue Fei's campaigns against "
 stopCount: 6
+sources: ["Qian Cai, The Complete Story of Yue Fei (People Literature Publishing House, 1981)","Tuotuo et al., History of Song (Zhonghua Book Company, 1977)"]
 ---
 
-## 简介
+## Introduction
 The Complete Story of Yue Fei is a full-length heroic legend compiled by the Qing-dynasty writer Qian Cai and expanded by Jin Feng, comprising eighty chapters. Centered on Yue Fei's campaigns against the Jin dynasty — from his birth to his martyrdom at the Stormy Pavilion, and then to Yue Lei's northern campaign — the maternal precept of "utmost loyalty in serving the state" runs throughout. The novel created such household figures as Yue Fei, Yue Yun, Niu Gao, and Jin Wushu, and remains one of the most beloved patriotic legends in Chinese folk culture.
 
-## 路线
-
+## Route
 ### Stop One: Tangyin · The Roc Takes Flight
 In the second year of Chongning, Northern Song (1103 AD), Yue Fei was born into a farming family in Tangyin, Xiangzhou. It is said that at his birth, a giant roc flew over the roof, hence his given name Fei (to soar) and his courtesy name Pengju (roc ascendant). Though poor, he was diligent in his studies as a youth. His mother, Lady Yao, tattooed four characters — "Jin Zhong Bao Guo" (serve the state with utmost loyalty) — into his back. These four words were carved into Yue Fei's very bones and blood, and into the soul of the Chinese people for over eight hundred years to come.
 

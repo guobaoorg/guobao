@@ -7,13 +7,13 @@ icon: "⚔️"
 color: "#795548"
 description: "Naraka: Bladepoint is a martial arts-style multiplayer action battle royale game developed by 24 Entertainment Studio under NetEase Games. Players take the form of various warriors, competing for survival in cold-we"
 stopCount: 6
+sources: ["24 Entertainment, Naraka: Bladepoint official website","National Cultural Heritage Administration, Atlas of Chinese Cultural Relics: Gansu Volume"]
 ---
 
-## 简介
+## Introduction
 Naraka: Bladepoint is a martial arts-style multiplayer action battle royale game developed by 24 Entertainment Studio under NetEase Games. Players take the form of various warriors, competing for survival in cold-weapon combat. But what is most stunning is not the fluid combos and parries — it is that every inch of the battlefield beneath your feet is a meticulous recreation of real heritage architecture. From the terracotta warrior arrays of the Mausoleum of the First Qin Emperor to the golden-tiled roofs of Wudang Mountains, from the city walls of Pingyao Ancient City to the circular courtyards of Fujian tulou — this article will take you across Naraka's battlefields in search of the thousand-year-old buildings hidden among the flash of blades.
 
-## 路线
-
+## Route
 ### Stop 1: Terracotta Warrior Array — The Legion of the Great Qin Rises Anew
 In Naraka: Bladepoint's 'Morokai' map, there is an underground space that almost every player remembers vividly — in the vast, deep trenches, thousands of clay warrior figures stand densely arrayed. Some hold long spears, others draw bows, others drive chariots — in disciplined formation, exuding murderous intent.
 

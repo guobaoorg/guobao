@@ -7,13 +7,13 @@ icon: "📚"
 color: "#263238"
 description: "\"Comprehensive Mirror for Aid in Government\" (Zizhi Tongjian), compiled under the direction of Sima Guang of the Northern Song dynasty over nineteen years, comprises 294 chapters and over three millio"
 stopCount: 6
+sources: ["Sima Guang, Comprehensive Mirror in Aid of Governance (Zhonghua Book Company, 1956)","Hu Sanxing, Annotated Comprehensive Mirror in Aid of Governance (Zhonghua Book Company)"]
 ---
 
-## 简介
+## Introduction
 "Comprehensive Mirror for Aid in Government" (Zizhi Tongjian), compiled under the direction of Sima Guang of the Northern Song dynasty over nineteen years, comprises 294 chapters and over three million characters. It spans from the twenty-third year of King Weilie of Zhou (403 BC) to the sixth year of the Xiande reign of Emperor Shizong of Later Zhou (959 AD), encompassing 1,362 years of history. Emperor Shenzong of Song bestowed the title "Comprehensive Mirror for Aid in Government"—meaning "reflecting on past events to aid the way of governance." It is the greatest chronological history in Chinese history, standing together with the "Records of the Grand Historian" as the "twin jades of historiography."
 
-## 路线
-
+## Route
 ### Stop One: The Ancient City of Zheng and Han in Xinzheng: The Partition of Jin, Where the Comprehensive Mirror Begins
 The opening of the "Comprehensive Mirror for Aid in Government" is carefully crafted. Most histories begin with high antiquity, but Sima Guang chose to start from the twenty-third year of King Weilie of Zhou (403 BC)—the year the Zhou Son of Heaven formally recognized Han, Zhao, and Wei as feudal lords. In the opening passage, Sima Guang wrote his famous "Your servant Guang says": "Your servant has heard that the duty of the Son of Heaven is nothing greater than upholding ritual. Ritual is nothing greater than maintaining the social hierarchy. Social hierarchy is nothing greater than preserving the proper names. What is ritual? It is the guiding principles. What is social hierarchy? It is ruler and subject. What are proper names? They are duke, marquis, high minister, and grand master." He pointed out that the partition of Jin was a watershed not because the State of Jin was carved up—but because the Zhou Son of Heaven actually acknowledged this usurpation! The collapse of rites and music began from this moment.
 

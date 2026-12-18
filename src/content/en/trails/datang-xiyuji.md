@@ -7,13 +7,13 @@ icon: "🐫"
 color: "#E65100"
 description: "Xuanzang (602–664), a Tang-dynasty monk, was the greatest translator in Chinese Buddhist history. In the first year of the Zhenguan reign (627), he journeyed westward alone, passing through the Hexi C"
 stopCount: 7
+sources: ["Xuanzang and Bianji, Great Tang Records on the Western Regions (Zhonghua Book Company, 1985)","Ji Xianlin et al., Annotated Great Tang Records on the Western Regions, Zhonghua Book Company, 1985"]
 ---
 
-## 简介
+## Introduction
 Xuanzang (602–664), a Tang-dynasty monk, was the greatest translator in Chinese Buddhist history. In the first year of the Zhenguan reign (627), he journeyed westward alone, passing through the Hexi Corridor, Gaochang, Kucha, and Central Asia, reaching India where he studied at Nalanda Monastery. His journey lasted seventeen years and covered five myriad miles. After his return, he dictated the twelve-volume Great Tang Records on the Western Regions, documenting the geography, products, architecture, and customs of 110 kingdoms. This route follows Xuanzang's westward footsteps, visiting the nationally protected heritage sites along the Silk Road.
 
-## 路线
-
+## Route
 ### Stop One: Chang'an—The Western Journey's Starting Point
 In autumn of the first year of the Zhenguan reign, Xuanzang set out from Chang'an. He had no court "transit permit"—equivalent to a modern passport—and could only leave the city under cover of darkness. The lights of Chang'an's 108 wards gradually dimmed behind him; ahead lay the unknown roads of the Western Regions.
 

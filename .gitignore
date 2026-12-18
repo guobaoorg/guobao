@@ -3,6 +3,7 @@ node_modules/
 
 # 构建产物
 dist/
+dist.*/
 .astro/
 .deploy/
 
@@ -10,6 +11,9 @@ dist/
 public/data/
 
 # 坐标密钥与加密数据（不进 git，构建期由本地/CI 生成）
+data/image-downloads/
+data/craft-records.json
+data/image-missing-search-results.json
 data/.geo-key
 data/coordinates.enc.json
 data/coordinates.sample.json

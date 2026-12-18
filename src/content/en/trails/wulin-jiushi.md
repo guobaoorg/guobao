@@ -7,13 +7,13 @@ icon: "🏯"
 color: "#283593"
 description: "Zhou Mi (1232–1298), courtesy name Gongjin, sobriquet Caochuang, traced his ancestral home to Jinan but grew up in Lin'an (present-day Hangzhou). After the fall of the Southern Song, he lived in seclu"
 stopCount: 6
+sources: ["Zhou Mi, Old Affairs of Wulin (standard modern edition)","Hangzhou Garden and Cultural Relics Bureau, Conservation Plan for the West Lake Cultural Landscape"]
 ---
 
-## 简介
+## Introduction
 Zhou Mi (1232–1298), courtesy name Gongjin, sobriquet Caochuang, traced his ancestral home to Jinan but grew up in Lin'an (present-day Hangzhou). After the fall of the Southern Song, he lived in seclusion, refusing to serve the new dynasty. As a former subject, he recalled the lost splendor of the old capital Lin'an and wrote the ten-volume Past Events of Wulin around the twenty-seventh year of the Yuan Zhiyuan reign (1290). The book meticulously records the palaces, gardens, lakes, mountains, festivals, folk customs, cuisine, and arts of Southern Song Lin'an—a masterpiece that uses words to salvage the memory of a fallen nation. This route steps into Zhou Mi's Lin'an, seeking the lingering Southern Song spirit in present-day Hangzhou.
 
-## 路线
-
+## Route
 ### Stop One: The Ten Views of West Lake—A Millennial Love Letter Between a Lake and a City
 Zhou Mi's description of West Lake in Past Events of Wulin is among the loveliest hymns to a lake in all Chinese prose. He wrote: "West Lake is the finest scenery under heaven—at dawn and dusk, in rain and shine, every season holds its charms." He loved everything about West Lake—the sparkling waves on sunny days, the misty haze in rain, the willows in spring, the moonlight in autumn.
 

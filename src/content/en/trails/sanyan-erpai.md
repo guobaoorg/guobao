@@ -7,13 +7,13 @@ icon: "📖"
 color: "#00695C"
 description: "\"Three Words, Two Strikes\" is the collective name for Feng Menglong's compiled Stories to Enlighten the World, Stories to Warn the World, and Stories to Awaken the World, together with Ling Mengchu's "
 stopCount: 6
+sources: ["Feng Menglong, Three Words (People Literature Publishing House, 1981)","Ling Mengchu, Two Strikes (Shanghai Classics Publishing House, 1998)"]
 ---
 
-## 简介
+## Introduction
 "Three Words, Two Strikes" is the collective name for Feng Menglong's compiled Stories to Enlighten the World, Stories to Warn the World, and Stories to Awaken the World, together with Ling Mengchu's Slapping the Table in Amazement (First Collection) and Slapping the Table in Amazement (Second Collection). Together they comprise nearly two hundred short vernacular stories, forming the great synthesis of classical Chinese vernacular short fiction. Drawn from market life, commercial legends, and romantic joys and sorrows, these stories vividly depict the full range of human experience and the flourishing urban landscapes of Ming-dynasty Jiangnan towns.
 
-## 路线
-
+## Route
 ### Stop One: Suzhou · The Jiangnan Dream Deep Within the Gardens
 Most stories in Three Words, Two Strikes take place in the towns of Jiangnan, and Suzhou is the most important setting of all — it was on the streets of Suzhou that the oil seller Qin Zhong was hawking his wares when he met the flower queen. Mid-to-late Ming Suzhou was the most prosperous commercial city in the nation, leading the world in silk weaving and printing. The saying "When Suzhou and Huzhou are well-harvested, the empire has enough to eat" was known across the land.
 

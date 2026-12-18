@@ -1,0 +1,41 @@
+---
+import PageLayout from '../layouts/PageLayout.astro';
+import { localePath } from '../utils/i18n';
+import data from '../data/curations.json';
+interface Props { lang: 'zh' | 'en'; }
+const { lang } = Astro.props;
+const zh = lang === 'zh';
+const list = [...data.curations].sort((a: any, b: any) => a.order - b.order);
+---
+<PageLayout lang={lang} currentPath="/curation" title={zh ? '策展专题 · 国宝地图' : 'Curated Features · Guobao Map'} description={zh ? '以主题策展的方式串联文物、古建、自然、技艺与路线，重新阅读中国国宝。' : 'Curated thematic journeys across relics, heritage sites, nature, crafts and routes.'}>
+  <div class="container curation-index">
+    <header class="curation-index__head">
+      <p class="kicker">{zh ? 'CURATED FEATURES' : '策展专题'}</p>
+      <h1>{zh ? '策展专题' : 'Curated Features'}</h1>
+      <p>{zh ? '跳出单一分类，以六个跨门类的主题重新组织国宝：从海外馆藏到宋代名窑，从江南园林到石窟走廊，从一片茶叶到整条丝绸之路。' : 'Six cross-collection themes — from overseas museums and Song kilns to Jiangnan gardens, grotto corridors, tea culture and the Silk Roads.'}</p>
+    </header>
+    <div class="curation-index__grid">
+      {list.map((c: any) => (
+        <a class="feature-card" href={localePath(`/curation/${c.slug}`, lang)}>
+          <span>{zh ? c.kickerZh : c.kickerEn}</span>
+          <h2>{zh ? c.titleZh : c.titleEn}</h2>
+          <p>{(zh ? c.leadZh : c.leadEn).slice(0, 96)}…</p>
+          <b>{zh ? '进入专题 →' : 'Open feature →'}</b>
+        </a>
+      ))}
+    </div>
+  </div>
+</PageLayout>
+<style>
+  .curation-index__head { margin: 1.4rem 0 1.6rem; max-width: 780px; }
+  .curation-index__head .kicker { font-size: .74rem; letter-spacing: .16em; color: var(--accent-color, #2b6a4f); font-weight: 700; margin: 0 0 .35rem; }
+  .curation-index__head h1 { margin: 0 0 .5rem; font-size: clamp(1.7rem, 3.4vw, 2.5rem); }
+  .curation-index__head p { margin: 0; color: var(--text-secondary, #445); line-height: 1.8; }
+  .curation-index__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; }
+  .feature-card { display: flex; flex-direction: column; padding: 1.1rem 1.15rem; border-radius: 14px; border: 1px solid var(--border-color, #d8ddd6); background: var(--bg-card, #fff); text-decoration: none; color: inherit; min-height: 210px; transition: transform .2s ease, box-shadow .2s ease; }
+  .feature-card:hover { transform: translateY(-3px); box-shadow: 0 10px 24px rgba(20, 40, 30, .1); }
+  .feature-card > span { font-size: .72rem; letter-spacing: .12em; color: var(--accent-color, #2b6a4f); font-weight: 700; }
+  .feature-card h2 { margin: .5rem 0 .45rem; font-size: 1.15rem; line-height: 1.4; }
+  .feature-card p { margin: 0 0 .8rem; font-size: .86rem; line-height: 1.65; color: var(--text-secondary, #667); flex: 1; }
+  .feature-card b { font-size: .82rem; color: var(--accent-color, #2b6a4f); }
+</style>

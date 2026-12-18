@@ -7,13 +7,13 @@ icon: "🏮"
 color: "#880E4F"
 description: "\"The Peach Blossom Fan\" is a Qing-dynasty chuanqi play by Kong Shangren. Along with \"The Story of the Western Wing,\" \"The Peony Pavilion,\" and \"The Palace of Eternal Youth,\" it is counted among the Fo"
 stopCount: 6
+sources: ["Kong Shangren, The Peach Blossom Fan (People Literature Publishing House, 1959)","National Cultural Heritage Administration, Atlas of Chinese Cultural Relics: Jiangsu Volume"]
 ---
 
-## 简介
+## Introduction
 "The Peach Blossom Fan" is a Qing-dynasty chuanqi play by Kong Shangren. Along with "The Story of the Western Wing," "The Peony Pavilion," and "The Palace of Eternal Youth," it is counted among the Four Great Classical Chinese Dramas. In forty scenes, it traces the love story of Hou Fangyu, a scholar of the Restoration Society, and Li Xiangjun, a famed Qinhuai courtesan, threading through the rise and fall of the Southern Ming Hongguang court—"borrowing the joys and sorrows of parting and reunion to chronicle the rise and fall of a dynasty." It stands as the pinnacle of Chinese historical drama.
 
-## 路线
-
+## Route
 ### Stop One: First Meeting Amid the Misty Waters of Qinhuai
 In the spring of the sixteenth year of the Chongzhen reign (1643), painted pleasure boats crowded the Qinhuai River in Nanjing, the sounds of strings and bamboo echoing in the distance. Hou Fangyu, a celebrated scholar of the Restoration Society, arrived at the Meixiang Tower of the famed Qinhuai courtesan Li Xiangjun—a small building built by the river, whose windows opened onto the oars and lamplights of the ten-li Qinhuai. Hou was twenty-five, in his prime; Li Xiangjun was sixteen, peerless in beauty and talent.
 

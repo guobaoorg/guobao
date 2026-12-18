@@ -7,13 +7,13 @@ icon: "🏰"
 color: "#5D4037"
 description: "Liu Tong (c. 1593–1636), courtesy name Tongren, sobriquet Ge'an, was a native of Macheng, Huguang, and a late Ming literary figure. Yu Yizheng (c. 1597–1636), first named Jilu, courtesy name Sizhi, wa"
 stopCount: 6
+sources: ["Liu Tong and Yu Yizheng, A Brief Account of Scenery of the Capital (Beijing Ancient Books Publishing House, 1980)","Beijing Municipal Cultural Heritage Bureau, Regulations on the Protection of the Beijing Central Axis Cultural Heritage"]
 ---
 
-## 简介
+## Introduction
 Liu Tong (c. 1593–1636), courtesy name Tongren, sobriquet Ge'an, was a native of Macheng, Huguang, and a late Ming literary figure. Yu Yizheng (c. 1597–1636), first named Jilu, courtesy name Sizhi, was a native of Wanping, Shuntian. In the eighth year of the Chongzhen era (1635), the two collaborated to complete the eight-volume A Brief Account of the Scenery of the Imperial Capital, which records in detail over 120 gardens, temples, shrines, and scenic spots in Ming dynasty Beijing, written in a fresh and refined style. This route follows in the footsteps of Liu Tong and Yu Yizheng's Ming dynasty Beijing, exploring those surviving heritage sites.
 
-## 路线
-
+## Route
 ### Stop 1: Temple of Heaven — Where the Son of Heaven Dialogued with Heaven
 <a href="/en/building/beijing/beijing-temple-of-heaven/">The Temple of Heaven</a> ranks first among the temples and altars in A Brief Account of the Scenery of the Imperial Capital. Liu Tong and Yu Yizheng described every detail of this sacrificial complex with poetic language: 'The Circular Mound Altar has three tiers of steps, surrounded by stone railings.' They particularly noted the Heavenly Heart Stone on the Circular Mound — standing on that round stone and speaking softly, the sound echoes back from all directions, like 'heavenly sound.' 'The altar's design takes its form from heaven.'
 

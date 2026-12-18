@@ -7,13 +7,13 @@ icon: "🏮"
 color: "#8B0000"
 description: "Dream of the Red Chamber is the pinnacle of classical Chinese fiction. With the brush of \"concealing true facts beneath rustic speech,\" Cao Xueqin wrote of all the splendor and disillusionment of the "
 stopCount: 11
+sources: ["Cao Xueqin and Gao E, Dream of the Red Chamber (People Literature Publishing House, 2008)","Zhou Ruchang, New Evidence on Dream of the Red Chamber, People Literature Publishing House, 1976"]
 ---
 
-## 简介
+## Introduction
 Dream of the Red Chamber is the pinnacle of classical Chinese fiction. With the brush of "concealing true facts beneath rustic speech," Cao Xueqin wrote of all the splendor and disillusionment of the mortal world within the fictitious Jia Mansion and Grand View Garden. Yet it was not conjured entirely from nothing — the pavilions and terraces of Grand View Garden, the ancestral hall and family temple of the Jia clan, the swirling incense smoke of Qingxu Temple — all are deeply rooted in the real architectural spaces of eighteenth-century China. This trail follows the footsteps of Baoyu and Daiyu, visiting every setting mentioned in the novel — from the Forbidden City's imperial majesty to Suzhou's private gardens, from Qufu's Confucian Temple and clan hall to Nanjing's ruined relics. Across nationally protected heritage sites spanning six provinces and municipalities, we fully restore the true prototypes of the Dream of the Red Chamber's dreamscape.
 
-## 路线
-
+## Route
 ### Chapter One: The Illusory Land of Great Void · The Dream Begins
 From its very first chapter, Dream of the Red Chamber is not a book of this world.
 

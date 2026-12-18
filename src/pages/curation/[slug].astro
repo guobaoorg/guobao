@@ -1,0 +1,9 @@
+---
+import CurationPage from '../../components/CurationPage.astro';
+import data from '../../data/curations.json';
+export async function getStaticPaths() {
+  return data.curations.map((curation: any) => ({ params: { slug: curation.slug }, props: { curation } }));
+}
+const { curation } = Astro.props;
+---
+<CurationPage curation={curation} lang="zh" />

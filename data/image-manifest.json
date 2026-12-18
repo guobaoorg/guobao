@@ -23068,6 +23068,3882 @@
         }
       ],
       "fetchedAt": "2026-12-17"
+    },
+    {
+      "id": "bronze-umbrella-socket-commons",
+      "itemSite": "relics",
+      "itemId": "bronze-umbrella-socket",
+      "type": "photo",
+      "name": "错金银镶松石狩猎纹铜伞铤",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:20250118_Gilt_Bronze_Umbrella_Stick_Hoop.jpg",
+      "url": "",
+      "localPath": "public/images/relics/bronze-umbrella-socket/bronze-umbrella-socket-commons.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "author": "Windmemories",
+      "attribution": "Windmemories / Wikimedia Commons (CC BY-SA 4.0)",
+      "description": "西汉错金银镶松石狩猎纹铜伞铤（河北博物院展陈）",
+      "width": 1800,
+      "height": 1200,
+      "sha256": "82f747f955df2a50",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/bronze-umbrella-socket/bronze-umbrella-socket-commons-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/bronze-umbrella-socket/bronze-umbrella-socket-commons-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/bronze-umbrella-socket/bronze-umbrella-socket-commons-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "celadon-tiger-commons",
+      "itemSite": "relics",
+      "itemId": "celadon-tiger-shaped-chamber-pot-chiwu-fourteenth-year-mark",
+      "type": "photo",
+      "name": "吴赤乌十四年款青釉虎子",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Celadon_urine_bottle_251_CE._Nanjing,_China.jpg",
+      "url": "",
+      "localPath": "public/images/relics/celadon-tiger-shaped-chamber-pot-chiwu-fourteenth-year-mark/celadon-tiger-commons.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "author": "John Hill",
+      "attribution": "John Hill / Wikimedia Commons (CC BY-SA 3.0)",
+      "description": "三国吴赤乌十四年（251年）青釉虎子",
+      "width": 1005,
+      "height": 768,
+      "sha256": "fc169609ecbc2b7b",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/celadon-tiger-shaped-chamber-pot-chiwu-fourteenth-year-mark/celadon-tiger-commons-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/celadon-tiger-shaped-chamber-pot-chiwu-fourteenth-year-mark/celadon-tiger-commons-w800.webp"
+        },
+        {
+          "width": 1005,
+          "path": "public/images/relics/celadon-tiger-shaped-chamber-pot-chiwu-fourteenth-year-mark/celadon-tiger-commons-w1005.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "yaozhou-makara-commons",
+      "itemSite": "relics",
+      "itemId": "yaozhou-kiln-makara-shaped-water-dropper",
+      "type": "photo",
+      "name": "五代耀州窑摩羯形水盂",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:%E9%9D%92%E7%93%B7%E9%A3%9E%E9%B1%BC%E5%BD%A2%E6%B0%B4%E7%9B%8206268.jpg",
+      "url": "",
+      "localPath": "public/images/relics/yaozhou-kiln-makara-shaped-water-dropper/yaozhou-makara-commons.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "author": "Augusthaiho",
+      "attribution": "Augusthaiho / Wikimedia Commons (CC BY-SA 4.0)",
+      "description": "五代耀州窑青釉摩羯形水盂（飞鱼形水盂）",
+      "width": 4359,
+      "height": 2906,
+      "sha256": "08b011c482d9ea3a",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/yaozhou-kiln-makara-shaped-water-dropper/yaozhou-makara-commons-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/yaozhou-kiln-makara-shaped-water-dropper/yaozhou-makara-commons-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/yaozhou-kiln-makara-shaped-water-dropper/yaozhou-makara-commons-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "tri-colour-camel-musicians-nmc-commons",
+      "itemSite": "relics",
+      "itemId": "tri-colour-glazed-camel-with-musicians",
+      "type": "photo",
+      "name": "唐代陶骆驼载乐舞三彩俑",
+      "source": "Wikimedia Commons",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:20251026_Sancai-glazed_Pottery_Musician_on_Camelback.jpg",
+      "url": "",
+      "localPath": "public/images/relics/tri-colour-glazed-camel-with-musicians/tri-colour-camel-musicians-nmc-commons.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "author": "Windmemories",
+      "attribution": "Windmemories / Wikimedia Commons (CC BY-SA 4.0)",
+      "description": "唐代陶骆驼载乐舞三彩俑（中国国家博物馆藏）另一视角",
+      "width": 1200,
+      "height": 1800,
+      "sha256": "50064ec710510abf",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/tri-colour-glazed-camel-with-musicians/tri-colour-camel-musicians-nmc-commons-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/tri-colour-glazed-camel-with-musicians/tri-colour-camel-musicians-nmc-commons-w800.webp"
+        },
+        {
+          "width": 1200,
+          "path": "public/images/relics/tri-colour-glazed-camel-with-musicians/tri-colour-camel-musicians-nmc-commons-w1200.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-144278-collection",
+      "itemSite": "relics",
+      "itemId": "cma-144278",
+      "type": "museum",
+      "name": "华山",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1969.116",
+      "url": "",
+      "localPath": "public/images/relics/cma-144278/cma-144278-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的华山（Mount Hua）",
+      "width": 1442,
+      "height": 3400,
+      "sha256": "074ec92ffb92e893",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-144278/cma-144278-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-144278/cma-144278-collection-w800.webp"
+        },
+        {
+          "width": 1442,
+          "path": "public/images/relics/cma-144278/cma-144278-collection-w1442.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-141200-collection",
+      "itemSite": "relics",
+      "itemId": "cma-141200",
+      "type": "museum",
+      "name": "芦叶达磨图",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1964.44",
+      "url": "",
+      "localPath": "public/images/relics/cma-141200/cma-141200-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的芦叶达磨图（Bodhidharma Crossing the Yangzi on a Reed）",
+      "width": 833,
+      "height": 3400,
+      "sha256": "c010b3159ac3f87c",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-141200/cma-141200-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-141200/cma-141200-collection-w800.webp"
+        },
+        {
+          "width": 833,
+          "path": "public/images/relics/cma-141200/cma-141200-collection-w833.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-136668-collection",
+      "itemSite": "relics",
+      "itemId": "cma-136668",
+      "type": "museum",
+      "name": "锺馗元夜出游图",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1961.206",
+      "url": "",
+      "localPath": "public/images/relics/cma-136668/cma-136668-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的锺馗元夜出游图（The Lantern Night Excursion of Zhong Kui）",
+      "width": 3400,
+      "height": 231,
+      "sha256": "3f05b4b8c9981b42",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-136668/cma-136668-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-136668/cma-136668-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-136668/cma-136668-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-160886-collection",
+      "itemSite": "relics",
+      "itemId": "cma-160886",
+      "type": "museum",
+      "name": "乐志论",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1999.174",
+      "url": "",
+      "localPath": "public/images/relics/cma-160886/cma-160886-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的乐志论（On Happiness, Calligraphy in Seal Script Style (zhuanshu)）",
+      "width": 873,
+      "height": 3400,
+      "sha256": "a47034eb0cdeff9c",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-160886/cma-160886-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-160886/cma-160886-collection-w800.webp"
+        },
+        {
+          "width": 873,
+          "path": "public/images/relics/cma-160886/cma-160886-collection-w873.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-159727-collection",
+      "itemSite": "relics",
+      "itemId": "cma-159727",
+      "type": "museum",
+      "name": "古木寒泉图",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1997.102",
+      "url": "",
+      "localPath": "public/images/relics/cma-159727/cma-159727-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的古木寒泉图（Old Trees by a Wintry Brook）",
+      "width": 1387,
+      "height": 3400,
+      "sha256": "df02b37a889beb23",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-159727/cma-159727-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-159727/cma-159727-collection-w800.webp"
+        },
+        {
+          "width": 1387,
+          "path": "public/images/relics/cma-159727/cma-159727-collection-w1387.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-95080-collection",
+      "itemSite": "relics",
+      "itemId": "cma-95080",
+      "type": "museum",
+      "name": "草虫图卷",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1915.617",
+      "url": "",
+      "localPath": "public/images/relics/cma-95080/cma-95080-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的草虫图卷（Insects and Flowers）",
+      "width": 3400,
+      "height": 112,
+      "sha256": "26d325c6d4c1d909",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-95080/cma-95080-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-95080/cma-95080-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-95080/cma-95080-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-132017-collection",
+      "itemSite": "relics",
+      "itemId": "cma-132017",
+      "type": "museum",
+      "name": "万壑松风图",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1954.584",
+      "url": "",
+      "localPath": "public/images/relics/cma-132017/cma-132017-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的万壑松风图（Pine Wind from Myriad Villages）",
+      "width": 916,
+      "height": 3400,
+      "sha256": "b7ee3c373452598b",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-132017/cma-132017-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-132017/cma-132017-collection-w800.webp"
+        },
+        {
+          "width": 916,
+          "path": "public/images/relics/cma-132017/cma-132017-collection-w916.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-149603-collection",
+      "itemSite": "relics",
+      "itemId": "cma-149603",
+      "type": "museum",
+      "name": "老莲橅古",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1979.27",
+      "url": "",
+      "localPath": "public/images/relics/cma-149603/cma-149603-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的老莲橅古（Paintings after Ancient Masters）",
+      "width": 2868,
+      "height": 3400,
+      "sha256": "e227476c3f86b58c",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-149603/cma-149603-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-149603/cma-149603-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-149603/cma-149603-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-357163-collection",
+      "itemSite": "relics",
+      "itemId": "cma-357163",
+      "type": "museum",
+      "name": "蜀栈行旅图",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/2019.167",
+      "url": "",
+      "localPath": "public/images/relics/cma-357163/cma-357163-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的蜀栈行旅图（Road to Shu）",
+      "width": 3400,
+      "height": 2505,
+      "sha256": "89361adec87de7c2",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-357163/cma-357163-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-357163/cma-357163-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-357163/cma-357163-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-145409-collection",
+      "itemSite": "relics",
+      "itemId": "cma-145409",
+      "type": "museum",
+      "name": "妙法莲华经序品",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1970.64",
+      "url": "",
+      "localPath": "public/images/relics/cma-145409/cma-145409-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的妙法莲华经序品（Lotus Sutra with a Frontispiece）",
+      "width": 3400,
+      "height": 90,
+      "sha256": "3ed563eca59e761c",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-145409/cma-145409-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-145409/cma-145409-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-145409/cma-145409-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-132308-collection",
+      "itemSite": "relics",
+      "itemId": "cma-132308",
+      "type": "museum",
+      "name": "有余闲",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1954.791",
+      "url": "",
+      "localPath": "public/images/relics/cma-132308/cma-132308-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的有余闲（Leisure Enough to Spare）",
+      "width": 3400,
+      "height": 110,
+      "sha256": "b32aa118f2bbac56",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-132308/cma-132308-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-132308/cma-132308-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-132308/cma-132308-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-145123-collection",
+      "itemSite": "relics",
+      "itemId": "cma-145123",
+      "type": "museum",
+      "name": "仿黄公望山水图",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1970.3",
+      "url": "",
+      "localPath": "public/images/relics/cma-145123/cma-145123-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的仿黄公望山水图（Landscape in the Style of Huang Gongwang）",
+      "width": 3400,
+      "height": 196,
+      "sha256": "08dda4deb28409dc",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-145123/cma-145123-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-145123/cma-145123-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-145123/cma-145123-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-95208-collection",
+      "itemSite": "relics",
+      "itemId": "cma-95208",
+      "type": "museum",
+      "name": "山水图",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1915.97.3",
+      "url": "",
+      "localPath": "public/images/relics/cma-95208/cma-95208-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的山水图（Landscape）",
+      "width": 954,
+      "height": 3400,
+      "sha256": "d2f8940b1117bf76",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-95208/cma-95208-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-95208/cma-95208-collection-w800.webp"
+        },
+        {
+          "width": 954,
+          "path": "public/images/relics/cma-95208/cma-95208-collection-w954.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-136572-collection",
+      "itemSite": "relics",
+      "itemId": "cma-136572",
+      "type": "museum",
+      "name": "阿弥陀三尊图",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1961.135",
+      "url": "",
+      "localPath": "public/images/relics/cma-136572/cma-136572-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的阿弥陀三尊图（Amitābha Triad）",
+      "width": 1939,
+      "height": 3400,
+      "sha256": "2db0a6fc4aaefab9",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-136572/cma-136572-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-136572/cma-136572-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-136572/cma-136572-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-143755-collection",
+      "itemSite": "relics",
+      "itemId": "cma-143755",
+      "type": "museum",
+      "name": "临王蒙太白山图",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1968.195",
+      "url": "",
+      "localPath": "public/images/relics/cma-143755/cma-143755-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的临王蒙太白山图（Mt. Taibo in the Style of Wang Meng）",
+      "width": 3400,
+      "height": 143,
+      "sha256": "fe95dacbd41ce7a5",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-143755/cma-143755-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-143755/cma-143755-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-143755/cma-143755-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-149684-collection",
+      "itemSite": "relics",
+      "itemId": "cma-149684",
+      "type": "museum",
+      "name": "九日行庵文䜩图",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1979.72",
+      "url": "",
+      "localPath": "public/images/relics/cma-149684/cma-149684-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的九日行庵文䜩图（The Ninth Day Literary Gathering at Xing’an [Temporary Retreat]）",
+      "width": 3400,
+      "height": 552,
+      "sha256": "260c072c279366ff",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-149684/cma-149684-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-149684/cma-149684-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-149684/cma-149684-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-144286-collection",
+      "itemSite": "relics",
+      "itemId": "cma-144286",
+      "type": "museum",
+      "name": "仿董巨山水图",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1969.123",
+      "url": "",
+      "localPath": "public/images/relics/cma-144286/cma-144286-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的仿董巨山水图（Landscape in the Style of Dong Yuan and Juran）",
+      "width": 939,
+      "height": 3400,
+      "sha256": "cd1f2cef6d2e9901",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-144286/cma-144286-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-144286/cma-144286-collection-w800.webp"
+        },
+        {
+          "width": 939,
+          "path": "public/images/relics/cma-144286/cma-144286-collection-w939.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-136951-collection",
+      "itemSite": "relics",
+      "itemId": "cma-136951",
+      "type": "museum",
+      "name": "王维诗",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1961.421.2",
+      "url": "",
+      "localPath": "public/images/relics/cma-136951/cma-136951-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的王维诗（Poem by Wang Wei in the Cursive Script Style）",
+      "width": 3400,
+      "height": 2807,
+      "sha256": "be6e1d2bb831584a",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-136951/cma-136951-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-136951/cma-136951-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-136951/cma-136951-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-146713-collection",
+      "itemSite": "relics",
+      "itemId": "cma-146713",
+      "type": "museum",
+      "name": "白衣观音",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1972.160",
+      "url": "",
+      "localPath": "public/images/relics/cma-146713/cma-146713-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的白衣观音（White-Robed Guanyin）",
+      "width": 1370,
+      "height": 3400,
+      "sha256": "cc220691df3a1b70",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-146713/cma-146713-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-146713/cma-146713-collection-w800.webp"
+        },
+        {
+          "width": 1370,
+          "path": "public/images/relics/cma-146713/cma-146713-collection-w1370.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-132835-collection",
+      "itemSite": "relics",
+      "itemId": "cma-132835",
+      "type": "museum",
+      "name": "山水图册",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1955.302.2",
+      "url": "",
+      "localPath": "public/images/relics/cma-132835/cma-132835-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的山水图册（Album of Seasonal Landscapes, Leaf D (previous leaf 2)）",
+      "width": 2571,
+      "height": 3400,
+      "sha256": "b2499a6e47a6186c",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-132835/cma-132835-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-132835/cma-132835-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-132835/cma-132835-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-145907-collection",
+      "itemSite": "relics",
+      "itemId": "cma-145907",
+      "type": "museum",
+      "name": "萱蝶图",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1971.132",
+      "url": "",
+      "localPath": "public/images/relics/cma-145907/cma-145907-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的萱蝶图（Lily and Butterflies）",
+      "width": 1313,
+      "height": 3400,
+      "sha256": "460cd3b4fa682648",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-145907/cma-145907-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-145907/cma-145907-collection-w800.webp"
+        },
+        {
+          "width": 1313,
+          "path": "public/images/relics/cma-145907/cma-145907-collection-w1313.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-149891-collection",
+      "itemSite": "relics",
+      "itemId": "cma-149891",
+      "type": "museum",
+      "name": "梅花牡丹图",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1980.13",
+      "url": "",
+      "localPath": "public/images/relics/cma-149891/cma-149891-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的梅花牡丹图（Plum Blossoms and Peonies）",
+      "width": 3400,
+      "height": 180,
+      "sha256": "8844a0500ea66953",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-149891/cma-149891-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-149891/cma-149891-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-149891/cma-149891-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-299308-collection",
+      "itemSite": "relics",
+      "itemId": "cma-299308",
+      "type": "museum",
+      "name": "杨贵妃出浴图",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/2017.65",
+      "url": "",
+      "localPath": "public/images/relics/cma-299308/cma-299308-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的杨贵妃出浴图（Yang Guifei Leaving the Bath）",
+      "width": 1584,
+      "height": 3400,
+      "sha256": "5e2e3481fe0580b7",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-299308/cma-299308-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-299308/cma-299308-collection-w800.webp"
+        },
+        {
+          "width": 1584,
+          "path": "public/images/relics/cma-299308/cma-299308-collection-w1584.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-167661-collection",
+      "itemSite": "relics",
+      "itemId": "cma-167661",
+      "type": "museum",
+      "name": "释迦三尊：释迦摩尼与文殊菩萨普贤菩萨",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/2009.342",
+      "url": "",
+      "localPath": "public/images/relics/cma-167661/cma-167661-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的释迦三尊：释迦摩尼与文殊菩萨普贤菩萨（Shakyamuni Triad: Buddha Attended by Manjushri and Samantabhadra）",
+      "width": 3400,
+      "height": 2867,
+      "sha256": "a36ba73ef0deeda4",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-167661/cma-167661-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-167661/cma-167661-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-167661/cma-167661-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-173756-collection",
+      "itemSite": "relics",
+      "itemId": "cma-173756",
+      "type": "museum",
+      "name": "双鹰图",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1915.710",
+      "url": "",
+      "localPath": "public/images/relics/cma-173756/cma-173756-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的双鹰图（Eagles）",
+      "width": 2015,
+      "height": 3400,
+      "sha256": "9efe8f87d32982b5",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-173756/cma-173756-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-173756/cma-173756-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-173756/cma-173756-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-149944-collection",
+      "itemSite": "relics",
+      "itemId": "cma-149944",
+      "type": "museum",
+      "name": "石湖村舍",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1980.178",
+      "url": "",
+      "localPath": "public/images/relics/cma-149944/cma-149944-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的石湖村舍（New Year's Day in a Village at Stone Lake）",
+      "width": 3400,
+      "height": 2094,
+      "sha256": "9409c059156ba18c",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-149944/cma-149944-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-149944/cma-149944-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-149944/cma-149944-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-135836-collection",
+      "itemSite": "relics",
+      "itemId": "cma-135836",
+      "type": "museum",
+      "name": "溪山兰若图",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1959.348",
+      "url": "",
+      "localPath": "public/images/relics/cma-135836/cma-135836-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的溪山兰若图（Buddhist Retreat by Stream and Mountains）",
+      "width": 978,
+      "height": 3400,
+      "sha256": "da04ddf6fd342b26",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-135836/cma-135836-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-135836/cma-135836-collection-w800.webp"
+        },
+        {
+          "width": 978,
+          "path": "public/images/relics/cma-135836/cma-135836-collection-w978.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-149956-collection",
+      "itemSite": "relics",
+      "itemId": "cma-149956",
+      "type": "museum",
+      "name": "豳风，七月",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1980.187",
+      "url": "",
+      "localPath": "public/images/relics/cma-149956/cma-149956-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的豳风，七月（\"Seventh Month\" from the Odes of Bin）",
+      "width": 2048,
+      "height": 363,
+      "sha256": "c2c403e8ef4c9065",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-149956/cma-149956-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-149956/cma-149956-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-149956/cma-149956-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-130497-collection",
+      "itemSite": "relics",
+      "itemId": "cma-130497",
+      "type": "museum",
+      "name": "鱼石图",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1953.247",
+      "url": "",
+      "localPath": "public/images/relics/cma-130497/cma-130497-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的鱼石图（Fish and Rocks）",
+      "width": 3400,
+      "height": 447,
+      "sha256": "4b5a7d99459bc891",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-130497/cma-130497-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-130497/cma-130497-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-130497/cma-130497-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-135430-collection",
+      "itemSite": "relics",
+      "itemId": "cma-135430",
+      "type": "museum",
+      "name": "龙虎图",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1958.427",
+      "url": "",
+      "localPath": "public/images/relics/cma-135430/cma-135430-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的龙虎图（Dragon; Tiger）",
+      "width": 2305,
+      "height": 3400,
+      "sha256": "7750516dc6297d37",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-135430/cma-135430-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-135430/cma-135430-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-135430/cma-135430-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-95171-collection",
+      "itemSite": "relics",
+      "itemId": "cma-95171",
+      "type": "museum",
+      "name": "骑马狩猎",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1915.680",
+      "url": "",
+      "localPath": "public/images/relics/cma-95171/cma-95171-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的骑马狩猎（Hunting on Horses）",
+      "width": 1859,
+      "height": 3400,
+      "sha256": "9f0b1c09659262c9",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-95171/cma-95171-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-95171/cma-95171-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-95171/cma-95171-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-149125-collection",
+      "itemSite": "relics",
+      "itemId": "cma-149125",
+      "type": "museum",
+      "name": "藻鱼图",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1977.55",
+      "url": "",
+      "localPath": "public/images/relics/cma-149125/cma-149125-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的藻鱼图（Leaping Carp）",
+      "width": 1935,
+      "height": 3400,
+      "sha256": "5e9892102c6cf19e",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-149125/cma-149125-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-149125/cma-149125-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-149125/cma-149125-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-150730-collection",
+      "itemSite": "relics",
+      "itemId": "cma-150730",
+      "type": "museum",
+      "name": "归去来辞图",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1982.152",
+      "url": "",
+      "localPath": "public/images/relics/cma-150730/cma-150730-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的归去来辞图（Tao Yuanming's Return Home）",
+      "width": 3400,
+      "height": 911,
+      "sha256": "b68030a783afdf9b",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-150730/cma-150730-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-150730/cma-150730-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-150730/cma-150730-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-161705-collection",
+      "itemSite": "relics",
+      "itemId": "cma-161705",
+      "type": "museum",
+      "name": "春泉洗药图",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/2000.69",
+      "url": "",
+      "localPath": "public/images/relics/cma-161705/cma-161705-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的春泉洗药图（Cleansing Medicinal Herbs in the Stream on a Spring Day）",
+      "width": 3400,
+      "height": 904,
+      "sha256": "402db2f667ef8b37",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-161705/cma-161705-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-161705/cma-161705-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-161705/cma-161705-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-134789-collection",
+      "itemSite": "relics",
+      "itemId": "cma-134789",
+      "type": "museum",
+      "name": "蛮王礼佛图",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1957.358",
+      "url": "",
+      "localPath": "public/images/relics/cma-134789/cma-134789-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的蛮王礼佛图（Barbarian Royalty Worshiping the Buddha）",
+      "width": 3400,
+      "height": 384,
+      "sha256": "a3b96b7b59baa9f6",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-134789/cma-134789-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-134789/cma-134789-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-134789/cma-134789-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-148384-collection",
+      "itemSite": "relics",
+      "itemId": "cma-148384",
+      "type": "museum",
+      "name": "观瀑图",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1975.95",
+      "url": "",
+      "localPath": "public/images/relics/cma-148384/cma-148384-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的观瀑图（Scholar Watching the Waterfall）",
+      "width": 1597,
+      "height": 3400,
+      "sha256": "cbd2fc587b18fda0",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-148384/cma-148384-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-148384/cma-148384-collection-w800.webp"
+        },
+        {
+          "width": 1597,
+          "path": "public/images/relics/cma-148384/cma-148384-collection-w1597.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-123569-collection",
+      "itemSite": "relics",
+      "itemId": "cma-123569",
+      "type": "museum",
+      "name": "粉彩万花锦纹瓶",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1944.151",
+      "url": "",
+      "localPath": "public/images/relics/cma-123569/cma-123569-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的粉彩万花锦纹瓶（Bottle-Shaped Vase）",
+      "width": 2618,
+      "height": 3400,
+      "sha256": "681d2dbf961d78d7",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-123569/cma-123569-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-123569/cma-123569-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-123569/cma-123569-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-134923-collection",
+      "itemSite": "relics",
+      "itemId": "cma-134923",
+      "type": "museum",
+      "name": "官窑圆洗",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1957.48",
+      "url": "",
+      "localPath": "public/images/relics/cma-134923/cma-134923-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的官窑圆洗（Basin）",
+      "width": 3383,
+      "height": 3400,
+      "sha256": "a73d6200b8d891fc",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-134923/cma-134923-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-134923/cma-134923-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-134923/cma-134923-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-380089-collection",
+      "itemSite": "relics",
+      "itemId": "cma-380089",
+      "type": "museum",
+      "name": "绞釉盘",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/2020.187",
+      "url": "",
+      "localPath": "public/images/relics/cma-380089/cma-380089-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的绞釉盘（Flat Dish Made of Marbled Clay）",
+      "width": 3400,
+      "height": 3087,
+      "sha256": "945e87ba71f9df3e",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-380089/cma-380089-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-380089/cma-380089-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-380089/cma-380089-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-149955-collection",
+      "itemSite": "relics",
+      "itemId": "cma-149955",
+      "type": "museum",
+      "name": "吉州窑水波纹梅瓶",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1980.186",
+      "url": "",
+      "localPath": "public/images/relics/cma-149955/cma-149955-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的吉州窑水波纹梅瓶（Vase (Meiping) with Waves）",
+      "width": 2535,
+      "height": 3400,
+      "sha256": "789846bed41a9b92",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-149955/cma-149955-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-149955/cma-149955-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-149955/cma-149955-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-140229-collection",
+      "itemSite": "relics",
+      "itemId": "cma-140229",
+      "type": "museum",
+      "name": "过墙枝瑞果鸟纹盘",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1964.213.1",
+      "url": "",
+      "localPath": "public/images/relics/cma-140229/cma-140229-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的过墙枝瑞果鸟纹盘（Dish with Bird on Fruit Tree Branch）",
+      "width": 3400,
+      "height": 3091,
+      "sha256": "4b5e1d967b6bd1d0",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-140229/cma-140229-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-140229/cma-140229-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-140229/cma-140229-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-370220-collection",
+      "itemSite": "relics",
+      "itemId": "cma-370220",
+      "type": "museum",
+      "name": "青花山水诗文瓷盘",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/2019.176",
+      "url": "",
+      "localPath": "public/images/relics/cma-370220/cma-370220-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的青花山水诗文瓷盘（Dish with Landscape and Inscription）",
+      "width": 3400,
+      "height": 3209,
+      "sha256": "c4d1619b34870c39",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-370220/cma-370220-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-370220/cma-370220-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-370220/cma-370220-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-150155-collection",
+      "itemSite": "relics",
+      "itemId": "cma-150155",
+      "type": "museum",
+      "name": "珐瑯彩碗",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1980.73",
+      "url": "",
+      "localPath": "public/images/relics/cma-150155/cma-150155-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的珐瑯彩碗（Bowl）",
+      "width": 3400,
+      "height": 1927,
+      "sha256": "6e14983a1a861352",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-150155/cma-150155-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-150155/cma-150155-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-150155/cma-150155-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-107418-collection",
+      "itemSite": "relics",
+      "itemId": "cma-107418",
+      "type": "museum",
+      "name": "陶炉上的龟蛇乌鸦浮雕",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1925.139",
+      "url": "",
+      "localPath": "public/images/relics/cma-107418/cma-107418-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的陶炉上的龟蛇乌鸦浮雕（Panel from Model Cooking Stove: Raven Flanked by Snake-Entwined Tortoises）",
+      "width": 3400,
+      "height": 2567,
+      "sha256": "87dbbd47d49e6e02",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-107418/cma-107418-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-107418/cma-107418-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-107418/cma-107418-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-122443-collection",
+      "itemSite": "relics",
+      "itemId": "cma-122443",
+      "type": "museum",
+      "name": "珐华莲花纹梅瓶",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1942.716",
+      "url": "",
+      "localPath": "public/images/relics/cma-122443/cma-122443-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的珐华莲花纹梅瓶（Prunus Vase (Meiping) with Blossoming Lotus）",
+      "width": 2211,
+      "height": 3400,
+      "sha256": "15c0c09efd92cc91",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-122443/cma-122443-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-122443/cma-122443-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-122443/cma-122443-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-83458-collection",
+      "itemSite": "relics",
+      "itemId": "cma-83458",
+      "type": "museum",
+      "name": "建窑兔毫斗笠碗",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/2020.176",
+      "url": "",
+      "localPath": "public/images/relics/cma-83458/cma-83458-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的建窑兔毫斗笠碗（Black Glazed Teabowl）",
+      "width": 3400,
+      "height": 1994,
+      "sha256": "701438ee17dd2f1e",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-83458/cma-83458-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-83458/cma-83458-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-83458/cma-83458-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-97532-collection",
+      "itemSite": "relics",
+      "itemId": "cma-97532",
+      "type": "museum",
+      "name": "青花瓷罐",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1917.13",
+      "url": "",
+      "localPath": "public/images/relics/cma-97532/cma-97532-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的青花瓷罐（Jar）",
+      "width": 2613,
+      "height": 3400,
+      "sha256": "ce17ba3aafa42eca",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-97532/cma-97532-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-97532/cma-97532-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-97532/cma-97532-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-127950-collection",
+      "itemSite": "relics",
+      "itemId": "cma-127950",
+      "type": "museum",
+      "name": "南海观音",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1950.579",
+      "url": "",
+      "localPath": "public/images/relics/cma-127950/cma-127950-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的南海观音（Bodhisattva Guanyin of the South Sea）",
+      "width": 2613,
+      "height": 3400,
+      "sha256": "6ae7ac9c463fab76",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-127950/cma-127950-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-127950/cma-127950-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-127950/cma-127950-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-162711-collection",
+      "itemSite": "relics",
+      "itemId": "cma-162711",
+      "type": "museum",
+      "name": "素三彩锦鸡花石纹瓷罐",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/2003.258",
+      "url": "",
+      "localPath": "public/images/relics/cma-162711/cma-162711-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的素三彩锦鸡花石纹瓷罐（Jar with Flowers, Rocks and Pheasants）",
+      "width": 2930,
+      "height": 3400,
+      "sha256": "89d6f2a82357e265",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-162711/cma-162711-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-162711/cma-162711-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-162711/cma-162711-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-131794-collection",
+      "itemSite": "relics",
+      "itemId": "cma-131794",
+      "type": "museum",
+      "name": "壶",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1954.370",
+      "url": "",
+      "localPath": "public/images/relics/cma-131794/cma-131794-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的壶（Jar (Hu)）",
+      "width": 2689,
+      "height": 3400,
+      "sha256": "1b454defe1389b26",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-131794/cma-131794-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-131794/cma-131794-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-131794/cma-131794-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-123608-collection",
+      "itemSite": "relics",
+      "itemId": "cma-123608",
+      "type": "museum",
+      "name": "粉彩桃纹瓷瓶",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1944.184",
+      "url": "",
+      "localPath": "public/images/relics/cma-123608/cma-123608-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的粉彩桃纹瓷瓶（Pair of Vases）",
+      "width": 3400,
+      "height": 2389,
+      "sha256": "217c7534816080b6",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-123608/cma-123608-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-123608/cma-123608-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-123608/cma-123608-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-150059-collection",
+      "itemSite": "relics",
+      "itemId": "cma-150059",
+      "type": "museum",
+      "name": "山水御制诗贴金宜兴壶",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1980.27",
+      "url": "",
+      "localPath": "public/images/relics/cma-150059/cma-150059-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的山水御制诗贴金宜兴壶（Teapot with Landscape and Imperial Poem）",
+      "width": 3400,
+      "height": 2306,
+      "sha256": "78109f3d9f12e43f",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-150059/cma-150059-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-150059/cma-150059-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-150059/cma-150059-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-140211-collection",
+      "itemSite": "relics",
+      "itemId": "cma-140211",
+      "type": "museum",
+      "name": "粉彩花卉纹碗",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1964.201",
+      "url": "",
+      "localPath": "public/images/relics/cma-140211/cma-140211-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的粉彩花卉纹碗（Bowl with Poppies, Tree Peony, and Flowering Mimosa）",
+      "width": 3400,
+      "height": 2343,
+      "sha256": "4abbf0b6ef1d20f8",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-140211/cma-140211-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-140211/cma-140211-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-140211/cma-140211-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-154706-collection",
+      "itemSite": "relics",
+      "itemId": "cma-154706",
+      "type": "museum",
+      "name": "金襕手茶碗",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1989.297",
+      "url": "",
+      "localPath": "public/images/relics/cma-154706/cma-154706-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的金襕手茶碗（Bowl with Lotus Scrolls）",
+      "width": 3252,
+      "height": 2192,
+      "sha256": "799ce5b4b3044a9f",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-154706/cma-154706-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-154706/cma-154706-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-154706/cma-154706-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-154717-collection",
+      "itemSite": "relics",
+      "itemId": "cma-154717",
+      "type": "museum",
+      "name": "刀马人物图瓶",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1989.303",
+      "url": "",
+      "localPath": "public/images/relics/cma-154717/cma-154717-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的刀马人物图瓶（Vase with Decoration of Horsemen）",
+      "width": 2598,
+      "height": 3400,
+      "sha256": "bea6c34189ade489",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-154717/cma-154717-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-154717/cma-154717-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-154717/cma-154717-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-140201-collection",
+      "itemSite": "relics",
+      "itemId": "cma-140201",
+      "type": "museum",
+      "name": "韩湘子",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1964.194",
+      "url": "",
+      "localPath": "public/images/relics/cma-140201/cma-140201-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的韩湘子（Daoist Immortal Han Xiangzi）",
+      "width": 2202,
+      "height": 3400,
+      "sha256": "734b2c1c9f9a5731",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-140201/cma-140201-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-140201/cma-140201-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-140201/cma-140201-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-170282-collection",
+      "itemSite": "relics",
+      "itemId": "cma-170282",
+      "type": "museum",
+      "name": "绞胎碗",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/2012.449",
+      "url": "",
+      "localPath": "public/images/relics/cma-170282/cma-170282-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的绞胎碗（Marbled Bowl）",
+      "width": 3400,
+      "height": 2449,
+      "sha256": "854d1cdf8aa627ba",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-170282/cma-170282-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-170282/cma-170282-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-170282/cma-170282-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-540825-collection",
+      "itemSite": "relics",
+      "itemId": "cma-540825",
+      "type": "museum",
+      "name": "汉彩绘陶乐舞俑",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/2023.98",
+      "url": "",
+      "localPath": "public/images/relics/cma-540825/cma-540825-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的汉彩绘陶乐舞俑（Female Figure of a Court Entertainer Dancing）",
+      "width": 2649,
+      "height": 3400,
+      "sha256": "48888632c69d8152",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-540825/cma-540825-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-540825/cma-540825-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-540825/cma-540825-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-140200-collection",
+      "itemSite": "relics",
+      "itemId": "cma-140200",
+      "type": "museum",
+      "name": "吕洞宾",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1964.193",
+      "url": "",
+      "localPath": "public/images/relics/cma-140200/cma-140200-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的吕洞宾（Daoist Immortal Lü Dongbin）",
+      "width": 2728,
+      "height": 3400,
+      "sha256": "1c58a0dc02f27887",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-140200/cma-140200-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-140200/cma-140200-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-140200/cma-140200-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-140198-collection",
+      "itemSite": "relics",
+      "itemId": "cma-140198",
+      "type": "museum",
+      "name": "罗汉持桃",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1964.191.1",
+      "url": "",
+      "localPath": "public/images/relics/cma-140198/cma-140198-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的罗汉持桃（Lohan (Arhat) Holding a Peach）",
+      "width": 2592,
+      "height": 3400,
+      "sha256": "d1ef648b94314d0a",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-140198/cma-140198-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-140198/cma-140198-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-140198/cma-140198-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-151531-collection",
+      "itemSite": "relics",
+      "itemId": "cma-151531",
+      "type": "museum",
+      "name": "越窑青釉辟邪烛台",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1983.77",
+      "url": "",
+      "localPath": "public/images/relics/cma-151531/cma-151531-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的越窑青釉辟邪烛台（Candlestand in the Shape of a Chimera Bixie）",
+      "width": 3400,
+      "height": 2417,
+      "sha256": "b2eb753b5678fe90",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-151531/cma-151531-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-151531/cma-151531-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-151531/cma-151531-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-107361-collection",
+      "itemSite": "relics",
+      "itemId": "cma-107361",
+      "type": "museum",
+      "name": "陶炉上的神人喂龙浮雕",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1925.134",
+      "url": "",
+      "localPath": "public/images/relics/cma-107361/cma-107361-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的陶炉上的神人喂龙浮雕（Panel from Model Cooking Stove: Fairy Feeding Lingzhi Fungus to a Dragon）",
+      "width": 3400,
+      "height": 2292,
+      "sha256": "b61c7251944cb9eb",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-107361/cma-107361-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-107361/cma-107361-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-107361/cma-107361-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-125978-collection",
+      "itemSite": "relics",
+      "itemId": "cma-125978",
+      "type": "museum",
+      "name": "建窑茶盏",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1948.206",
+      "url": "",
+      "localPath": "public/images/relics/cma-125978/cma-125978-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的建窑茶盏（Tea Bowl）",
+      "width": 3400,
+      "height": 2369,
+      "sha256": "be117716e91f36fe",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-125978/cma-125978-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-125978/cma-125978-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-125978/cma-125978-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-441664-collection",
+      "itemSite": "relics",
+      "itemId": "cma-441664",
+      "type": "museum",
+      "name": "渔乐图盘",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/2021.146",
+      "url": "",
+      "localPath": "public/images/relics/cma-441664/cma-441664-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的渔乐图盘（Fishermen Plate）",
+      "width": 3400,
+      "height": 3264,
+      "sha256": "40f084061d79f1e5",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-441664/cma-441664-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-441664/cma-441664-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-441664/cma-441664-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-107374-collection",
+      "itemSite": "relics",
+      "itemId": "cma-107374",
+      "type": "museum",
+      "name": "陶炉上的力士搏虎浮雕",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1925.135",
+      "url": "",
+      "localPath": "public/images/relics/cma-107374/cma-107374-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的陶炉上的力士搏虎浮雕（Panel from Model Cooking Stove: Lancer Jousting with a Tiger）",
+      "width": 3400,
+      "height": 2281,
+      "sha256": "56e49a268663bc7c",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-107374/cma-107374-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-107374/cma-107374-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-107374/cma-107374-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-149952-collection",
+      "itemSite": "relics",
+      "itemId": "cma-149952",
+      "type": "museum",
+      "name": "青白釉杯与杯托",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1980.185",
+      "url": "",
+      "localPath": "public/images/relics/cma-149952/cma-149952-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的青白釉杯与杯托（Cup and Stand）",
+      "width": 3400,
+      "height": 2494,
+      "sha256": "58a1564148520e62",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-149952/cma-149952-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-149952/cma-149952-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-149952/cma-149952-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-107407-collection",
+      "itemSite": "relics",
+      "itemId": "cma-107407",
+      "type": "museum",
+      "name": "陶炉上的龙纹",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1925.138",
+      "url": "",
+      "localPath": "public/images/relics/cma-107407/cma-107407-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的陶炉上的龙纹（Relief with Dragon from a Funerary Stove Model）",
+      "width": 3400,
+      "height": 2152,
+      "sha256": "a0583310514ecdd5",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-107407/cma-107407-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-107407/cma-107407-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-107407/cma-107407-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-119906-collection",
+      "itemSite": "relics",
+      "itemId": "cma-119906",
+      "type": "museum",
+      "name": "笔筒",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1940.709",
+      "url": "",
+      "localPath": "public/images/relics/cma-119906/cma-119906-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的笔筒（Brush Holder）",
+      "width": 2638,
+      "height": 3400,
+      "sha256": "007b5fbee3473a35",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-119906/cma-119906-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-119906/cma-119906-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-119906/cma-119906-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-122420-collection",
+      "itemSite": "relics",
+      "itemId": "cma-122420",
+      "type": "museum",
+      "name": "花鸟图观音瓶",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1942.696",
+      "url": "",
+      "localPath": "public/images/relics/cma-122420/cma-122420-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的花鸟图观音瓶（Baluster Vase）",
+      "width": 2527,
+      "height": 3400,
+      "sha256": "9a80806d039f0451",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-122420/cma-122420-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-122420/cma-122420-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-122420/cma-122420-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-107430-collection",
+      "itemSite": "relics",
+      "itemId": "cma-107430",
+      "type": "museum",
+      "name": "陶炉上的虎纹",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1925.140",
+      "url": "",
+      "localPath": "public/images/relics/cma-107430/cma-107430-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的陶炉上的虎纹（Relief with Tiger from a Funerary Stove Model）",
+      "width": 3400,
+      "height": 2282,
+      "sha256": "1fe19e36088eebbd",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-107430/cma-107430-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-107430/cma-107430-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-107430/cma-107430-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-103701-collection",
+      "itemSite": "relics",
+      "itemId": "cma-103701",
+      "type": "museum",
+      "name": "음각당초무늬접시阴刻唐草文皿",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1921.644",
+      "url": "",
+      "localPath": "public/images/relics/cma-103701/cma-103701-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的음각당초무늬접시阴刻唐草文皿（Dish with Incised Scroll Design）",
+      "width": 3400,
+      "height": 3110,
+      "sha256": "e58faa706874cbf0",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-103701/cma-103701-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-103701/cma-103701-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-103701/cma-103701-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-107396-collection",
+      "itemSite": "relics",
+      "itemId": "cma-107396",
+      "type": "museum",
+      "name": "陶炉上的虎猪纹",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1925.137",
+      "url": "",
+      "localPath": "public/images/relics/cma-107396/cma-107396-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的陶炉上的虎猪纹（Relief with Rampant Tiger and Boar from a Funerary Stove Model）",
+      "width": 3400,
+      "height": 2231,
+      "sha256": "f5748d03f66efef9",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-107396/cma-107396-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-107396/cma-107396-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-107396/cma-107396-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-134900-collection",
+      "itemSite": "relics",
+      "itemId": "cma-134900",
+      "type": "museum",
+      "name": "琮式瓶",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1957.46",
+      "url": "",
+      "localPath": "public/images/relics/cma-134900/cma-134900-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的琮式瓶（Pair of Vases in Shape of Cong: Southern Celadon Ware）",
+      "width": 3400,
+      "height": 2666,
+      "sha256": "a27216797f81463c",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-134900/cma-134900-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-134900/cma-134900-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-134900/cma-134900-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-155803-collection",
+      "itemSite": "relics",
+      "itemId": "cma-155803",
+      "type": "museum",
+      "name": "鼻烟壶",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1991.126",
+      "url": "",
+      "localPath": "public/images/relics/cma-155803/cma-155803-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的鼻烟壶（Snuff Bottle with European Figures）",
+      "width": 2988,
+      "height": 3400,
+      "sha256": "9a0139d307d8f758",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-155803/cma-155803-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-155803/cma-155803-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-155803/cma-155803-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-128304-collection",
+      "itemSite": "relics",
+      "itemId": "cma-128304",
+      "type": "museum",
+      "name": "鸟兽纹镜",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1951.292",
+      "url": "",
+      "localPath": "public/images/relics/cma-128304/cma-128304-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的鸟兽纹镜（Mirror with Animals and Birds）",
+      "width": 3400,
+      "height": 2953,
+      "sha256": "5721c6d96db9ea3c",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-128304/cma-128304-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-128304/cma-128304-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-128304/cma-128304-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-112308-collection",
+      "itemSite": "relics",
+      "itemId": "cma-112308",
+      "type": "museum",
+      "name": "铺首",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1930.731",
+      "url": "",
+      "localPath": "public/images/relics/cma-112308/cma-112308-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的铺首（Monster Face: Door Ring Holder (Pushou)）",
+      "width": 3400,
+      "height": 2843,
+      "sha256": "dc6c24da9ef33a4e",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-112308/cma-112308-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-112308/cma-112308-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-112308/cma-112308-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-159146-collection",
+      "itemSite": "relics",
+      "itemId": "cma-159146",
+      "type": "museum",
+      "name": "缠枝花十二生肖镜",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1995.336",
+      "url": "",
+      "localPath": "public/images/relics/cma-159146/cma-159146-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的缠枝花十二生肖镜（Mirror with Interlacing Floral Motifs and Twelve Zodiac Animals）",
+      "width": 3400,
+      "height": 3400,
+      "sha256": "e6832d70557cd291",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-159146/cma-159146-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-159146/cma-159146-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-159146/cma-159146-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-159190-collection",
+      "itemSite": "relics",
+      "itemId": "cma-159190",
+      "type": "museum",
+      "name": "佽非斩蛟龙葵花镜",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1995.376",
+      "url": "",
+      "localPath": "public/images/relics/cma-159190/cma-159190-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的佽非斩蛟龙葵花镜（Octafoil-shaped Mirror Featuring Ci Fei, the Dragon Slayer）",
+      "width": 3400,
+      "height": 2990,
+      "sha256": "b9b531d0109310d4",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-159190/cma-159190-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-159190/cma-159190-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-159190/cma-159190-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-136423-collection",
+      "itemSite": "relics",
+      "itemId": "cma-136423",
+      "type": "museum",
+      "name": "鼎",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1960.288",
+      "url": "",
+      "localPath": "public/images/relics/cma-136423/cma-136423-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的鼎（Tripod Cauldron (Ding)）",
+      "width": 3400,
+      "height": 3204,
+      "sha256": "df08707890afd8aa",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-136423/cma-136423-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-136423/cma-136423-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-136423/cma-136423-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-159141-collection",
+      "itemSite": "relics",
+      "itemId": "cma-159141",
+      "type": "museum",
+      "name": "画像镜",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1995.331",
+      "url": "",
+      "localPath": "public/images/relics/cma-159141/cma-159141-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的画像镜（Mirror with Deities and Kings）",
+      "width": 3400,
+      "height": 3237,
+      "sha256": "f45136df46bb5084",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-159141/cma-159141-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-159141/cma-159141-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-159141/cma-159141-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-124055-collection",
+      "itemSite": "relics",
+      "itemId": "cma-124055",
+      "type": "museum",
+      "name": "壶",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1944.61",
+      "url": "",
+      "localPath": "public/images/relics/cma-124055/cma-124055-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的壶（Wine Vessel (Hu)）",
+      "width": 2212,
+      "height": 3400,
+      "sha256": "cc769d2b2d22b45e",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-124055/cma-124055-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-124055/cma-124055-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-124055/cma-124055-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-159099-collection",
+      "itemSite": "relics",
+      "itemId": "cma-159099",
+      "type": "museum",
+      "name": "多乳博局式镜",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1995.295",
+      "url": "",
+      "localPath": "public/images/relics/cma-159099/cma-159099-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的多乳博局式镜（TLV Mirror with Multiple Nipples）",
+      "width": 3400,
+      "height": 3276,
+      "sha256": "845afda1a5e770a6",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-159099/cma-159099-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-159099/cma-159099-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-159099/cma-159099-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-159163-collection",
+      "itemSite": "relics",
+      "itemId": "cma-159163",
+      "type": "museum",
+      "name": "双凤上圆下方葵花镜",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1995.351",
+      "url": "",
+      "localPath": "public/images/relics/cma-159163/cma-159163-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的双凤上圆下方葵花镜（Lobed Mirror with Heaven and Earth between the Paired Phoenixes）",
+      "width": 3400,
+      "height": 3320,
+      "sha256": "f210bb37506849ab",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-159163/cma-159163-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-159163/cma-159163-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-159163/cma-159163-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-159204-collection",
+      "itemSite": "relics",
+      "itemId": "cma-159204",
+      "type": "museum",
+      "name": "双凤镜",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1995.389",
+      "url": "",
+      "localPath": "public/images/relics/cma-159204/cma-159204-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的双凤镜（Mirror with a Pair of Phoenixes）",
+      "width": 3400,
+      "height": 2490,
+      "sha256": "3fd3b64fcbb55168",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-159204/cma-159204-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-159204/cma-159204-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-159204/cma-159204-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-159192-collection",
+      "itemSite": "relics",
+      "itemId": "cma-159192",
+      "type": "museum",
+      "name": "渡海二仙菱花镜",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1995.378",
+      "url": "",
+      "localPath": "public/images/relics/cma-159192/cma-159192-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的渡海二仙菱花镜（Octafoil Mirror with Two Immortals Crossing the Ocean）",
+      "width": 3400,
+      "height": 3372,
+      "sha256": "8da2ede6cc0e465d",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-159192/cma-159192-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-159192/cma-159192-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-159192/cma-159192-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-120822-collection",
+      "itemSite": "relics",
+      "itemId": "cma-120822",
+      "type": "museum",
+      "name": "建鼓顶部",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1941.548",
+      "url": "",
+      "localPath": "public/images/relics/cma-120822/cma-120822-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的建鼓顶部（Handle of a Jiangu Drum）",
+      "width": 3400,
+      "height": 2479,
+      "sha256": "e6b72b64f6e989b3",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-120822/cma-120822-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-120822/cma-120822-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-120822/cma-120822-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-160953-collection",
+      "itemSite": "relics",
+      "itemId": "cma-160953",
+      "type": "museum",
+      "name": "透雕纹镜",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1999.220",
+      "url": "",
+      "localPath": "public/images/relics/cma-160953/cma-160953-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的透雕纹镜（Double-tier Mirror）",
+      "width": 3400,
+      "height": 3173,
+      "sha256": "d6e7b5ea920eb640",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-160953/cma-160953-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-160953/cma-160953-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-160953/cma-160953-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-159219-collection",
+      "itemSite": "relics",
+      "itemId": "cma-159219",
+      "type": "museum",
+      "name": "双喜五福带柄镜",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1995.401",
+      "url": "",
+      "localPath": "public/images/relics/cma-159219/cma-159219-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的双喜五福带柄镜（Mirror with Handle, Decorated with \"Double Happiness\" and Five Bats）",
+      "width": 2170,
+      "height": 3400,
+      "sha256": "5a4c2b5df914b9ee",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-159219/cma-159219-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-159219/cma-159219-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-159219/cma-159219-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-159143-collection",
+      "itemSite": "relics",
+      "itemId": "cma-159143",
+      "type": "museum",
+      "name": "半圆方枚环绕式神兽镜",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1995.333",
+      "url": "",
+      "localPath": "public/images/relics/cma-159143/cma-159143-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的半圆方枚环绕式神兽镜（Mirror with Deities and Animals Surrounded by Rings of Squares and Semicircles）",
+      "width": 1536,
+      "height": 1837,
+      "sha256": "799c3339750007c5",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-159143/cma-159143-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-159143/cma-159143-collection-w800.webp"
+        },
+        {
+          "width": 1536,
+          "path": "public/images/relics/cma-159143/cma-159143-collection-w1536.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-159110-collection",
+      "itemSite": "relics",
+      "itemId": "cma-159110",
+      "type": "museum",
+      "name": "四神博局式青铜镜",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1995.301",
+      "url": "",
+      "localPath": "public/images/relics/cma-159110/cma-159110-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的四神博局式青铜镜（TLV Mirror with Four Spirits and Companions）",
+      "width": 3400,
+      "height": 3291,
+      "sha256": "69a6ec06ebf0c2d8",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-159110/cma-159110-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-159110/cma-159110-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-159110/cma-159110-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-159189-collection",
+      "itemSite": "relics",
+      "itemId": "cma-159189",
+      "type": "museum",
+      "name": "月宫镜",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1995.375",
+      "url": "",
+      "localPath": "public/images/relics/cma-159189/cma-159189-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的月宫镜（Octafoil Mirror with Lunar Palace）",
+      "width": 3400,
+      "height": 3291,
+      "sha256": "0845681bf46044e2",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-159189/cma-159189-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-159189/cma-159189-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-159189/cma-159189-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-159102-collection",
+      "itemSite": "relics",
+      "itemId": "cma-159102",
+      "type": "museum",
+      "name": "多乳博局式镜",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1995.298",
+      "url": "",
+      "localPath": "public/images/relics/cma-159102/cma-159102-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的多乳博局式镜（TLV Mirror with Multiple Nipples）",
+      "width": 3400,
+      "height": 2904,
+      "sha256": "9a7b735f79d21962",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-159102/cma-159102-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-159102/cma-159102-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-159102/cma-159102-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-151373-collection",
+      "itemSite": "relics",
+      "itemId": "cma-151373",
+      "type": "museum",
+      "name": "西王母镜",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1983.213",
+      "url": "",
+      "localPath": "public/images/relics/cma-151373/cma-151373-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的西王母镜（Mirror with Xiwangmu）",
+      "width": 3400,
+      "height": 3012,
+      "sha256": "596baa65968bb2cf",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-151373/cma-151373-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-151373/cma-151373-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-151373/cma-151373-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-159142-collection",
+      "itemSite": "relics",
+      "itemId": "cma-159142",
+      "type": "museum",
+      "name": "书画镜",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1995.332",
+      "url": "",
+      "localPath": "public/images/relics/cma-159142/cma-159142-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的书画镜（Mirror with Deities, Chariot, and the White Tiger）",
+      "width": 3066,
+      "height": 3400,
+      "sha256": "a1a5055e9d4ac609",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-159142/cma-159142-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-159142/cma-159142-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-159142/cma-159142-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-160955-collection",
+      "itemSite": "relics",
+      "itemId": "cma-160955",
+      "type": "museum",
+      "name": "亚字形缠枝六花镜",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1999.222",
+      "url": "",
+      "localPath": "public/images/relics/cma-160955/cma-160955-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的亚字形缠枝六花镜（Cruciform Mirror with Six Blossoms）",
+      "width": 3400,
+      "height": 2964,
+      "sha256": "73112675fc32334f",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-160955/cma-160955-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-160955/cma-160955-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-160955/cma-160955-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-159203-collection",
+      "itemSite": "relics",
+      "itemId": "cma-159203",
+      "type": "museum",
+      "name": "双龙荷花镜",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1995.388",
+      "url": "",
+      "localPath": "public/images/relics/cma-159203/cma-159203-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的双龙荷花镜（Mirror with Twin Dragons and Lotus Blossoms）",
+      "width": 3400,
+      "height": 3076,
+      "sha256": "23c315ea012c103b",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-159203/cma-159203-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-159203/cma-159203-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-159203/cma-159203-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-159182-collection",
+      "itemSite": "relics",
+      "itemId": "cma-159182",
+      "type": "museum",
+      "name": "真子飞霜葵花镜",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1995.369",
+      "url": "",
+      "localPath": "public/images/relics/cma-159182/cma-159182-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的真子飞霜葵花镜（Lobed Mirror with a Tortoise Knob, Musician, and Phoenix）",
+      "width": 3400,
+      "height": 3121,
+      "sha256": "b8c0e791b765e185",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-159182/cma-159182-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-159182/cma-159182-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-159182/cma-159182-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-130084-collection",
+      "itemSite": "relics",
+      "itemId": "cma-130084",
+      "type": "museum",
+      "name": "马",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1952.480",
+      "url": "",
+      "localPath": "public/images/relics/cma-130084/cma-130084-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的马（Horse）",
+      "width": 3400,
+      "height": 2375,
+      "sha256": "d646e99526385a44",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-130084/cma-130084-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-130084/cma-130084-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-130084/cma-130084-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-168196-collection",
+      "itemSite": "relics",
+      "itemId": "cma-168196",
+      "type": "museum",
+      "name": "有孔玉刀",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/2009.83",
+      "url": "",
+      "localPath": "public/images/relics/cma-168196/cma-168196-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的有孔玉刀（Ceremonial Blade with Three Perforations (Dao)）",
+      "width": 3400,
+      "height": 1297,
+      "sha256": "d2fc57fa46a535be",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-168196/cma-168196-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-168196/cma-168196-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-168196/cma-168196-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-130130-collection",
+      "itemSite": "relics",
+      "itemId": "cma-130130",
+      "type": "museum",
+      "name": "双仙人耳杯",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1952.510",
+      "url": "",
+      "localPath": "public/images/relics/cma-130130/cma-130130-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的双仙人耳杯（Cup with Daoist Figures）",
+      "width": 3400,
+      "height": 1897,
+      "sha256": "02d59a81237771d1",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-130130/cma-130130-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-130130/cma-130130-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-130130/cma-130130-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-98298-collection",
+      "itemSite": "relics",
+      "itemId": "cma-98298",
+      "type": "museum",
+      "name": "玉璧",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1917.974",
+      "url": "",
+      "localPath": "public/images/relics/cma-98298/cma-98298-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的玉璧（Ceremonial Disc (Bi)）",
+      "width": 3400,
+      "height": 2949,
+      "sha256": "9e85a906d7c21b05",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-98298/cma-98298-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-98298/cma-98298-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-98298/cma-98298-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-95096-collection",
+      "itemSite": "relics",
+      "itemId": "cma-95096",
+      "type": "museum",
+      "name": "玉琮",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1915.630",
+      "url": "",
+      "localPath": "public/images/relics/cma-95096/cma-95096-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的玉琮（Ceremonial Tube (Cong)）",
+      "width": 2468,
+      "height": 3400,
+      "sha256": "98570142949dcb70",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-95096/cma-95096-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-95096/cma-95096-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-95096/cma-95096-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-130197-collection",
+      "itemSite": "relics",
+      "itemId": "cma-130197",
+      "type": "museum",
+      "name": "玉谷纹璧",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1952.567",
+      "url": "",
+      "localPath": "public/images/relics/cma-130197/cma-130197-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的玉谷纹璧（Ceremonial Disk with Grain Pattern (Bi)）",
+      "width": 3400,
+      "height": 3094,
+      "sha256": "54cb101b5a52b52f",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-130197/cma-130197-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-130197/cma-130197-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-130197/cma-130197-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-169510-collection",
+      "itemSite": "relics",
+      "itemId": "cma-169510",
+      "type": "museum",
+      "name": "雕漆双绶带鸟牡丹纹圆盒",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/2011.34",
+      "url": "",
+      "localPath": "public/images/relics/cma-169510/cma-169510-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的雕漆双绶带鸟牡丹纹圆盒（Round Box with Bird and Peonies Design）",
+      "width": 3400,
+      "height": 2532,
+      "sha256": "a5757da0fa8642b6",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-169510/cma-169510-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-169510/cma-169510-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-169510/cma-169510-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-143249-collection",
+      "itemSite": "relics",
+      "itemId": "cma-143249",
+      "type": "museum",
+      "name": "毛笔",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1967.194",
+      "url": "",
+      "localPath": "public/images/relics/cma-143249/cma-143249-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的毛笔（Brush with Carved Design）",
+      "width": 1862,
+      "height": 3400,
+      "sha256": "0790bec86c3f2a17",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-143249/cma-143249-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-143249/cma-143249-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-143249/cma-143249-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-148813-collection",
+      "itemSite": "relics",
+      "itemId": "cma-148813",
+      "type": "museum",
+      "name": "黄杨木雕何仙姑泛舟",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1976.60.a",
+      "url": "",
+      "localPath": "public/images/relics/cma-148813/cma-148813-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的黄杨木雕何仙姑泛舟（Figure of Daoist Immortal He Xiangu）",
+      "width": 3400,
+      "height": 2669,
+      "sha256": "32ec0ff576a93512",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-148813/cma-148813-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-148813/cma-148813-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-148813/cma-148813-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-132964-collection",
+      "itemSite": "relics",
+      "itemId": "cma-132964",
+      "type": "museum",
+      "name": "黄花梨圈椅",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1955.40",
+      "url": "",
+      "localPath": "public/images/relics/cma-132964/cma-132964-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的黄花梨圈椅（Pair of Roundback Armchairs: Lohan Type）",
+      "width": 3400,
+      "height": 2367,
+      "sha256": "20b3ca4e42fc2c76",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-132964/cma-132964-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-132964/cma-132964-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-132964/cma-132964-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-140246-collection",
+      "itemSite": "relics",
+      "itemId": "cma-140246",
+      "type": "museum",
+      "name": "黄花梨云龙纹炕桌",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1964.228",
+      "url": "",
+      "localPath": "public/images/relics/cma-140246/cma-140246-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的黄花梨云龙纹炕桌（Low Table (kang zhuo) with Dragons in Clouds）",
+      "width": 3400,
+      "height": 1511,
+      "sha256": "3e90c47ea2678737",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-140246/cma-140246-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-140246/cma-140246-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-140246/cma-140246-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-140247-collection",
+      "itemSite": "relics",
+      "itemId": "cma-140247",
+      "type": "museum",
+      "name": "黄花梨小长桌",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1964.229",
+      "url": "",
+      "localPath": "public/images/relics/cma-140247/cma-140247-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的黄花梨小长桌（Side Table）",
+      "width": 3400,
+      "height": 1772,
+      "sha256": "1cc7e504bdd222fb",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-140247/cma-140247-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-140247/cma-140247-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-140247/cma-140247-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
+    },
+    {
+      "id": "cma-150685-collection",
+      "itemSite": "relics",
+      "itemId": "cma-150685",
+      "type": "museum",
+      "name": "带暗屉木箱",
+      "source": "The Cleveland Museum of Art Open Access",
+      "sourcePage": "https://clevelandart.org/art/1982.117",
+      "url": "",
+      "localPath": "public/images/relics/cma-150685/cma-150685-collection.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "author": "The Cleveland Museum of Art",
+      "attribution": "The Cleveland Museum of Art / The Cleveland Museum of Art Open Access (CC0)",
+      "description": "馆藏于克利夫兰艺术博物馆的带暗屉木箱（Small Chest with Inner Drawers）",
+      "width": 3400,
+      "height": 2861,
+      "sha256": "b9518668650da169",
+      "variants": [
+        {
+          "width": 480,
+          "path": "public/images/relics/cma-150685/cma-150685-collection-w480.webp"
+        },
+        {
+          "width": 800,
+          "path": "public/images/relics/cma-150685/cma-150685-collection-w800.webp"
+        },
+        {
+          "width": 1600,
+          "path": "public/images/relics/cma-150685/cma-150685-collection-w1600.webp"
+        }
+      ],
+      "fetchedAt": "2026-12-18"
     }
   ]
 }

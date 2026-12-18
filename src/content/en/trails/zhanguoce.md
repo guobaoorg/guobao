@@ -7,13 +7,13 @@ icon: "🗡️"
 color: "#5D4037"
 description: "\"Strategies of the Warring States\" (Zhanguoce), compiled by Liu Xiang of the Western Han dynasty, collects the strategies and speeches of the persuaders of the Warring States period, in thirty-three c"
 stopCount: 6
+sources: ["Liu Xiang ed., Strategies of the Warring States (Shanghai Classics Publishing House, 1985)","Yang Kuan, History of the Warring States, Shanghai People's Publishing House, 2003"]
 ---
 
-## 简介
+## Introduction
 "Strategies of the Warring States" (Zhanguoce), compiled by Liu Xiang of the Western Han dynasty, collects the strategies and speeches of the persuaders of the Warring States period, in thirty-three chapters. It records the brilliant stories of the vertical-horizontal strategists such as Su Qin and Zhang Yi, who with their three-inch tongues swayed the great trends of the world—the strong bullying the weak, the vertical and horizontal alliances, one moment serving Qin and the next Chu. Its incisive rhetoric, superb debating skills, and vivid characters make it an encyclopedia of ancient Chinese diplomacy and strategy.
 
-## 路线
-
+## Route
 ### Stop One: The Lower Capital of Yan Ruins: The Starting Point of Jing Ke's Assassination Attempt
 The most famous story in the "Strategies of the Warring States—Strategies of Yan" is undoubtedly Jing Ke's assassination of the King of Qin. Crown Prince Dan of Yan had been humiliated while a hostage in the State of Qin. After returning to his own state, he was determined to take revenge. He found the swordsman Jing Ke and secured a map of the Dukang region and the head of Fan Yuqi as gifts. "The Crown Prince and all his retainers who knew of the plan, dressed in white robes and caps, saw him off. When they reached the Yi River, after the farewell ceremony, they set out. Gao Jianli played the zhu, and Jing Ke harmonized and sang, his voice in the bianzhi mode, and all the retainers wept, tears and stream mingling. Then he stepped forward and sang: 'The wind whistles, the waters of the Yi River grow cold; the brave man, once gone, will never return!' Then he sang in a stirring yu mode, and all the retainers glared with wide-open eyes, their hair standing up beneath their caps."
 

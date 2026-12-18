@@ -7,13 +7,13 @@ icon: "🏛️"
 color: "#B71C1C"
 description: "Song Minqiu (1019–1079), courtesy name Cidao, was a native of Zhaozhou Pingji (modern Zhaoxian, Hebei), a renowned historian and bibliophile of the Northern Song. He extensively collected Tang dynasty"
 stopCount: 6
+sources: ["Song Minqiu, Chang'an zhi (Qianlong Bi Yuan edition)","Xin Deyong, Studies in the Two Capitals of Sui and Tang, Sanqin Publishing House, 1991"]
 ---
 
-## 简介
+## Introduction
 Song Minqiu (1019–1079), courtesy name Cidao, was a native of Zhaozhou Pingji (modern Zhaoxian, Hebei), a renowned historian and bibliophile of the Northern Song. He extensively collected Tang dynasty documents and completed the twenty-volume Chang'an Gazetteer during the Xining era, comprehensively recording the palaces, wards, temples, residences, andmountains and rivers of Tang Chang'an. It is the earliest and most complete surviving local gazetteer of Chang'an and the most important primary source for studying the complete picture of Tang Chang'an. This route follows the Chang'an of Song Minqiu's writing, seeking the vestiges of the Great Tang in today's Xi'an.
 
-## 路线
-
+## Route
 ### Stop 1: Daming Palace — The Glorious Stage Where Ten Thousand Nations Paid Homage
 The Chang'an Gazetteer's record of Daming Palace is the most detailed of all palaces. Song Minqiu wrote: 'Daming Palace is southeast of the Forbidden Park, to the south adjoining the northern side of the capital city, to the west adjoining the northeastern corner of the palace city.' — he precisely gave the location and extent of Daming Palace. This palace was first built in the eighth year of the Zhenguan era (634), constructed by Li Shimin as a summer retreat for his father Li Yuan, and later became the most important political center of the Tang dynasty.
 

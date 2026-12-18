@@ -7,13 +7,13 @@ icon: "💫"
 color: "#D81B60"
 description: "\"The Palace of Eternal Youth\" is a chuanqi play by the Qing-dynasty playwright Hong Sheng, based on Bai Juyi's \"Song of Everlasting Regret,\" Chen Hong's \"The Tale of the Song of Everlasting Regret,\" a"
 stopCount: 6
+sources: ["Hong Sheng, The Palace of Eternal Youth (People Literature Publishing House, 1983)","Bai Juyi, Song of Everlasting Regret (Zhonghua Book Company edition)"]
 ---
 
-## 简介
+## Introduction
 "The Palace of Eternal Youth" is a chuanqi play by the Qing-dynasty playwright Hong Sheng, based on Bai Juyi's "Song of Everlasting Regret," Chen Hong's "The Tale of the Song of Everlasting Regret," and Bai Pu's "Rain on the Plane Tree." In fifty scenes, it traces the love story of Emperor Xuanzong of Tang and Yang Guifei, interwoven with the cataclysmic An Lushan Rebellion—both a poignant love epic and a grand historical drama reflecting on the rise and fall of dynasties.
 
-## 路线
-
+## Route
 ### Stop One: Imperial Bath at the Huaqing Palace on Lishan
 In the Kaiyuan and Tianbao reigns of the great Tang dynasty, the realm had known peace for a long time. Emperor Xuanzong, Li Longji, had been on the throne for thirty years, his civil and military achievements at their zenith. At a palace banquet, he saw the wife of Prince Shou, Yang Yuhuan—"One backward glance, a hundred smiles bloom; the painted ladies of the six palaces lose all their charm." He immediately had her ordained as a Daoist nun, given the style Taizhen, and then brought into the palace and installed as his Precious Consort. From then on, "the spring nights were too short, the sun rose too high; from then on, the sovereign held no early court."
 

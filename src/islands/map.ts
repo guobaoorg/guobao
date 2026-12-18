@@ -102,8 +102,8 @@ function renderMapShell(lang: 'zh' | 'en', compact: boolean): string {
   // 主题图层切换按钮
   const themeButtons = THEMES.map((th) => {
     const active = th.key === 'all' ? ' active' : '';
-    return `<button class="map__theme-btn${active}" data-theme="${th.key}" style="--theme-color:${th.color};">
-      <span class="map__theme-icon">${th.icon}</span>
+    return `<button type="button" class="map__theme-btn${active}" data-theme="${th.key}" aria-pressed="${th.key === 'all'}" style="--theme-color:${th.color};">
+      <span class="map__theme-icon" aria-hidden="true">${th.icon}</span>
       <span class="map__theme-label">${th.label[lang === 'zh' ? 0 : 1]}</span>
     </button>`;
   }).join('');
@@ -112,10 +112,10 @@ function renderMapShell(lang: 'zh' | 'en', compact: boolean): string {
   const legendItems = Object.entries(buildingCategories)
     .map(([key, cat]: [string, any]) => {
       const label = getCategoryLabel(cat, lang);
-      return `<div class="map__legend-item" data-cat="${key}">
-        <span class="map__legend-dot" style="background:${cat.markerColor};"></span>
+      return `<button type="button" class="map__legend-item" data-cat="${key}" aria-pressed="false">
+        <span class="map__legend-dot" aria-hidden="true" style="background:${cat.markerColor};"></span>
         <span class="map__legend-label">${cat.icon} ${label}</span>
-      </div>`;
+      </button>`;
     })
     .join('');
 
@@ -129,14 +129,14 @@ function renderMapShell(lang: 'zh' | 'en', compact: boolean): string {
         <div class="era-timeline-all active" data-era="all">${t('全部年代', 'All Eras')}</div>
         <div class="era-timeline-track" id="eraTimelineTrack"></div>
       </div>
-      <div class="map__legend" id="mapLegend">
-        <div class="map__legend-item active" data-cat="all">
-          <span class="map__legend-dot" style="background:#666;"></span>
+      <div class="map__legend" id="mapLegend" role="group" aria-label="${t('类别图例', 'Category legend')}">
+        <button type="button" class="map__legend-item active" data-cat="all" aria-pressed="true">
+          <span class="map__legend-dot" aria-hidden="true" style="background:#666;"></span>
           <span class="map__legend-label">${t('全部分类', 'All Categories')}</span>
-        </div>
+        </button>
         ${legendItems}
       </div>`}
-      <div class="map__stats-bar">
+      <div class="map__stats-bar" aria-live="polite">
         <div class="map__stats-inner">
           <div class="map__stat-item">
             <span class="map__stat-label" id="mapStatLabel">${t('全部主题', 'All Themes')}</span>
@@ -145,7 +145,7 @@ function renderMapShell(lang: 'zh' | 'en', compact: boolean): string {
         </div>
       </div>
       <div class="map__full-wrapper">
-        <div id="mapFull" class="map__full"></div>
+        <div id="mapFull" class="map__full" role="application" tabindex="0" aria-label="${t('国宝分布互动地图，使用方向键平移，加减键缩放', 'Interactive treasure map. Use arrow keys to pan and plus or minus keys to zoom.')}"></div>
         <div class="map__progress-bar" id="mapProgressBar"><div class="map__progress-fill" id="mapProgressFill"></div></div>
       </div>
     </div>`;
@@ -168,8 +168,9 @@ function bindEvents(container: HTMLElement) {
     const target = e.target as HTMLElement;
     const btn = target.closest('.map__theme-btn') as HTMLElement | null;
     if (!btn) return;
-    el.themes!.querySelectorAll('.map__theme-btn').forEach((n) => n.classList.remove('active'));
+    el.themes!.querySelectorAll('.map__theme-btn').forEach((n) => { n.classList.remove('active'); n.setAttribute('aria-pressed', 'false'); });
     btn.classList.add('active');
+    btn.setAttribute('aria-pressed', 'true');
     setActiveTheme(btn.dataset.theme || 'all');
   });
 
@@ -189,8 +190,9 @@ function bindEvents(container: HTMLElement) {
     const target = e.target as HTMLElement;
     const item = target.closest('.map__legend-item') as HTMLElement | null;
     if (!item) return;
-    el.legend!.querySelectorAll('.map__legend-item').forEach((n) => n.classList.remove('active'));
+    el.legend!.querySelectorAll('.map__legend-item').forEach((n) => { n.classList.remove('active'); n.setAttribute('aria-pressed', 'false'); });
     item.classList.add('active');
+    item.setAttribute('aria-pressed', 'true');
     setCategoryFilter(item.dataset.cat || 'all');
   });
 }

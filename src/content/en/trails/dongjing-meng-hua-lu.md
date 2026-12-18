@@ -7,13 +7,13 @@ icon: "🏙️"
 color: "#BF360C"
 description: "Meng Yuanlao, bearing the sobriquet Youlan Jushi, was a man of the late Northern Song and early Southern Song whose life details are largely unknown. After the Jingkang Incident, he fled south and too"
 stopCount: 6
+sources: ["Meng Yuanlao, Dongjing Meng Hua Lu (annotated by Deng Zhicheng, Zhonghua Book Company, 1982)","National Cultural Heritage Administration, Atlas of Chinese Cultural Relics: Henan Volume"]
 ---
 
-## 简介
+## Introduction
 Meng Yuanlao, bearing the sobriquet Youlan Jushi, was a man of the late Northern Song and early Southern Song whose life details are largely unknown. After the Jingkang Incident, he fled south and took up residence in Jiangnan. In the seventeenth year of the Shaoxing reign (1147), recalling the past splendor of the former capital Bianliang, he wrote the ten-volume Dreams of Splendor of the Eastern Capital, meticulously recording the palaces, markets, taverns, temples, gardens, festivals, and folk customs of the Northern Song's Eastern Capital (present-day Kaifeng). This is a work written to resist oblivion through memory—when the old capital lay in ruins, only words could bring it back to life. This route steps into Meng Yuanlao's Bianliang, seeking out that dreamed-of Eastern Capital in present-day Kaifeng.
 
-## 路线
-
+## Route
 ### Stop One: The Imperial Palace—The Past Life of the Forbidden City
 The first volume of Dreams of Splendor of the Eastern Capital describes the Imperial Palace—the Song emperor's palace complex. Meng Yuanlao wrote: "The main gate of the Imperial Palace, the Xuande Tower, has five portals, each with golden nails and vermilion lacquer, the walls built with brick and stone, carved with dragons, phoenixes, and drifting clouds"—golden nails, vermilion gates, dragon and phoenix carvings—luxury at its most extreme. The Imperial Avenue before Xuande Tower was two hundred paces wide, flanked by "imperial ditches" planted with lotus, and banks lined with peach, plum, apricot, and pear trees—when spring brought the blossoms, the entire street was drenched in fragrance.
 

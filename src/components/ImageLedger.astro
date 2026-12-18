@@ -1,0 +1,157 @@
+---
+import ledger from '../../data/image-ledger.json';
+const { lang = 'zh' } = Astro.props;
+const isZh = lang === 'zh';
+const items = ledger.images;
+const missing = ledger.missingImages;
+const t = (zh: string, en: string) => (isZh ? zh : en);
+---
+<section class="ledger-page">
+  <div class="ledger-hero">
+    <h1>{t('图片版权与溯源台账', 'Image Credits & Licensing Ledger')}</h1>
+    <p class="ledger-lead">{t(
+      '本页逐张登记网站全部图片的条目归属、作者、来源页、许可类型、商用与署名要求、风险提示及文件指纹，方便公众检索与版权核验。',
+      'Every image on this site is recorded here with its item, author, source page, licence, commercial-use and attribution requirements, risk notes and file fingerprint.'
+    )}</p>
+    <div class="ledger-stats">
+      <span><strong>{ledger.stats.totalImages}</strong> {t('张图片', 'images')}</span>
+      <span><strong>{ledger.stats.coveredItems}</strong> {t('个已覆盖条目', 'covered items')}</span>
+      <span><strong>{ledger.stats.missingItems}</strong> {t('项待补图（不凑数）', 'pending images')}</span>
+      <span>{t('许可：CC0 / Public Domain / CC BY / CC BY-SA', 'Licences: CC0 / Public Domain / CC BY / CC BY-SA')}</span>
+    </div>
+    <p class="ledger-policy">{t(
+      '准入规则：仅收录可免费商用且与条目直接相关的真实图片，拒绝 NC/ND 与来源不明图片；未找到合规图的条目列入待补清单，绝不用无关图或生成图替代。CC BY / CC BY-SA 须保留作者、来源、许可名称与链接；CC BY-SA 的衍生作品须以相同许可共享。',
+      'Policy: only freely reusable, directly relevant real images are accepted; NC/ND and unverified files are rejected. Items without a compliant image remain on the pending list rather than being filled with unrelated or synthetic pictures. CC BY and CC BY-SA require author, source, licence name and link; adaptations of CC BY-SA files must use the same licence.'
+    )}</p>
+    <div class="ledger-actions">
+      <a href="/data/image-ledger.json" download>{t('下载完整 JSON 台账', 'Download full JSON ledger')}</a>
+      <a href="/data/image-ledger.csv" download>{t('下载 CSV 表格（可用 Excel 检索）', 'Download CSV for spreadsheet search')}</a>
+    </div>
+  </div>
+
+  <div class="ledger-controls" role="search">
+    <label>
+      <span>{t('关键词', 'Keyword')}</span>
+      <input id="ledger-q" type="search" placeholder={t('搜索条目、作者、来源、许可、编号…', 'Search item, author, source, licence, ID…')} />
+    </label>
+    <label>
+      <span>{t('分区', 'Section')}</span>
+      <select id="ledger-site">
+        <option value="all">{t('全部', 'All')}</option>
+        <option value="relics">{t('文物', 'Relics')}</option>
+        <option value="nature">{t('自然', 'Nature')}</option>
+        <option value="craft">{t('技艺', 'Craft')}</option>
+      </select>
+    </label>
+    <label>
+      <span>{t('许可', 'Licence')}</span>
+      <select id="ledger-license">
+        <option value="all">{t('全部', 'All')}</option>
+        <option value="CC0">CC0</option>
+        <option value="Public Domain">Public Domain</option>
+        <option value="CC BY ">CC BY</option>
+        <option value="CC BY-SA">CC BY-SA</option>
+      </select>
+    </label>
+    <label>
+      <span>{t('风险提示', 'Risk note')}</span>
+      <select id="ledger-risk">
+        <option value="all">{t('全部', 'All')}</option>
+        <option value="low">{t('低', 'Low')}</option>
+        <option value="low-medium">{t('中（需署名/同许可）', 'Medium (attribution/share-alike)')}</option>
+        <option value="medium">{t('中（来源需复核）', 'Medium (source review)')}</option>
+      </select>
+    </label>
+  </div>
+  <p id="ledger-count" class="ledger-count" aria-live="polite"></p>
+
+  <div class="ledger-grid" id="ledger-grid">
+    {items.map((x) => (
+      <article class="ledger-card" data-site={x.itemSite} data-license={x.licenseCategory} data-risk={x.riskLevel} data-search={x.searchText}>
+        <div class="ledger-thumb">
+          <img src={x.publicUrl} alt={x.descriptionZh || x.itemNameZh} loading="lazy" decoding="async" />
+        </div>
+        <div class="ledger-body">
+          <p class="ledger-id">{x.ledgerId} · <code>{x.manifestId}</code></p>
+          <h2><a href={isZh ? x.itemDetailUrl : x.itemDetailUrlEn}>{isZh ? x.itemNameZh : x.itemNameEn}</a></h2>
+          <p class="ledger-desc">{isZh ? x.descriptionZh : (x.descriptionEn || x.descriptionZh)}</p>
+          <dl>
+            <dt>{t('许可', 'Licence')}</dt><dd><a href={x.licenseUrl} rel="noopener license" target="_blank">{x.licenseCategory}</a></dd>
+            <dt>{t('作者', 'Author')}</dt><dd>{x.author}</dd>
+            <dt>{t('来源', 'Source')}</dt><dd>{x.sourcePage ? <a href={x.sourcePage} target="_blank" rel="noopener">{x.source}</a> : x.source}</dd>
+            <dt>{t('商用/署名', 'Use / credit')}</dt><dd>{x.commercialUseAllowed ? t('允许商用', 'Commercial use allowed') : t('须复核许可', 'Licence review required')}；{x.attributionRequired ? t('须署名', 'attribution required') : t('保留来源即可', 'credit recommended')}{x.shareAlikeRequired ? t('；衍生作品须同许可共享', '; derivatives share-alike') : ''}</dd>
+            <dt>{t('风险', 'Risk')}</dt><dd><span class={`risk risk-${x.riskLevel}`}>{x.riskLevel}</span> {x.riskNotes.join(' ')}</dd>
+            <dt>{t('文件', 'File')}</dt><dd><code>{x.localPath}</code> · {x.width}×{x.height} · SHA-256 {x.sha256}</dd>
+          </dl>
+        </div>
+      </article>
+    ))}
+  </div>
+
+  <section class="ledger-missing">
+    <h2>{t('待补图清单（未找到合规来源，宁缺毋滥）', 'Pending images (no compliant source found)')}</h2>
+    <p>{t('以下条目暂未找到可核验的免费商用且直接对应的图片，因此没有用无关图或 AI 图填充。后续如获得合规授权，将按流程补入台账。', 'No verifiable, freely reusable and directly relevant image has yet been confirmed for these entries; they have not been filled with unrelated or AI-generated images.')}</p>
+    <ul>
+      {missing.map((m) => (
+        <li><a href={isZh ? m.itemDetailUrl : '/en' + m.itemDetailUrl}>{m.itemNameZh}</a> <span>{m.itemSite}/{m.itemId}</span> — {t('待补图', 'pending')}：{m.reason}</li>
+      ))}
+    </ul>
+  </section>
+</section>
+
+<style>
+  .ledger-page { max-width: 1240px; margin: 0 auto; padding: 1.5rem 1rem 4rem; }
+  .ledger-hero { padding: 1.25rem; border: 1px solid var(--border, #d8ddd6); border-radius: 14px; background: var(--surface, #fff); }
+  .ledger-hero h1 { margin: 0 0 .5rem; }
+  .ledger-lead, .ledger-policy { color: var(--text-muted, #55605a); line-height: 1.65; }
+  .ledger-stats { display: flex; flex-wrap: wrap; gap: .6rem 1.2rem; margin: .8rem 0; font-size: .92rem; }
+  .ledger-actions { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: .8rem; }
+  .ledger-actions a { padding: .5rem .8rem; border: 1px solid var(--border, #d8ddd6); border-radius: 999px; text-decoration: none; }
+  .ledger-controls { display: grid; grid-template-columns: 2fr repeat(3, 1fr); gap: .6rem; margin: 1rem 0 .5rem; }
+  .ledger-controls label { display: flex; flex-direction: column; gap: .25rem; font-size: .82rem; color: var(--text-muted, #55605a); }
+  .ledger-controls input, .ledger-controls select { padding: .55rem .65rem; border: 1px solid var(--border, #d8ddd6); border-radius: 8px; background: var(--surface, #fff); color: inherit; font: inherit; }
+  .ledger-count { font-size: .88rem; color: var(--text-muted, #55605a); margin: .25rem 0 .8rem; }
+  .ledger-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 1rem; }
+  .ledger-card { border: 1px solid var(--border, #d8ddd6); border-radius: 12px; overflow: hidden; background: var(--surface, #fff); display: flex; flex-direction: column; }
+  .ledger-thumb { aspect-ratio: 16 / 9; background: #f2f4f0; overflow: hidden; }
+  .ledger-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .ledger-body { padding: .75rem .85rem; font-size: .86rem; line-height: 1.5; }
+  .ledger-body h2 { font-size: 1rem; margin: .25rem 0; }
+  .ledger-id { font-size: .74rem; color: var(--text-muted, #55605a); margin: 0; }
+  .ledger-desc { margin: .25rem 0 .5rem; color: var(--text-muted, #55605a); }
+  .ledger-body dl { display: grid; grid-template-columns: 4.6rem 1fr; gap: .2rem .45rem; margin: 0; }
+  .ledger-body dt { color: var(--text-muted, #55605a); }
+  .ledger-body dd { margin: 0; overflow-wrap: anywhere; }
+  .risk { display: inline-block; padding: .05rem .35rem; border-radius: 4px; font-size: .75rem; background: #edf2ec; }
+  .risk-medium { background: #fdecea; }
+  .ledger-missing { margin-top: 2rem; border-top: 1px solid var(--border, #d8ddd6); padding-top: 1rem; }
+  .ledger-missing ul { columns: 2; font-size: .85rem; line-height: 1.7; }
+  .ledger-missing li { break-inside: avoid; margin-bottom: .35rem; }
+  @media (max-width: 760px) { .ledger-controls { grid-template-columns: 1fr 1fr; } .ledger-controls label:first-child { grid-column: 1 / -1; } .ledger-missing ul { columns: 1; } }
+</style>
+
+<script>
+  const q = document.getElementById('ledger-q') as HTMLInputElement | null;
+  const site = document.getElementById('ledger-site') as HTMLSelectElement | null;
+  const lic = document.getElementById('ledger-license') as HTMLSelectElement | null;
+  const risk = document.getElementById('ledger-risk') as HTMLSelectElement | null;
+  const count = document.getElementById('ledger-count');
+  const cards = Array.from(document.querySelectorAll('.ledger-card')) as HTMLElement[];
+  function apply() {
+    const term = (q?.value || '').trim().toLowerCase();
+    const sv = site?.value || 'all', lv = lic?.value || 'all', rv = risk?.value || 'all';
+    let shown = 0;
+    for (const c of cards) {
+      const okTerm = !term || (c.dataset.search || '').includes(term);
+      const okSite = sv === 'all' || c.dataset.site === sv;
+      const okLic = lv === 'all' || (c.dataset.license || '').startsWith(lv);
+      const okRisk = rv === 'all' || c.dataset.risk === rv;
+      const ok = okTerm && okSite && okLic && okRisk;
+      c.style.display = ok ? '' : 'none';
+      if (ok) shown++;
+    }
+    if (count) count.textContent = `显示 ${shown} / ${cards.length} 张图片`;
+  }
+  [q, site, lic, risk].forEach((el) => el?.addEventListener('input', apply));
+  apply();
+</script>

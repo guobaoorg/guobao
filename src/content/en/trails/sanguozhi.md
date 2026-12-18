@@ -7,13 +7,13 @@ icon: "📘"
 color: "#37474F"
 description: "\"Records of the Three Kingdoms\" (Sanguozhi), written by Chen Shou of the Western Jin dynasty, comprises 65 chapters covering the history of the three kingdoms of Wei, Shu, and Wu. It is one of the \"Fi"
 stopCount: 6
+sources: ["Chen Shou, Records of the Three Kingdoms (Zhonghua Book Company, 1959)","Lu Bi, Collected Annotations on the Records of the Three Kingdoms, Zhonghua Book Company, 1982"]
 ---
 
-## 简介
+## Introduction
 "Records of the Three Kingdoms" (Sanguozhi), written by Chen Shou of the Western Jin dynasty, comprises 65 chapters covering the history of the three kingdoms of Wei, Shu, and Wu. It is one of the "First Four Histories" of the "Twenty-Four Histories" and is widely regarded as the most rigorously judged historical work. Unlike later "Romance of the Three Kingdoms" with its fictionalized elements, "Records of the Three Kingdoms" restores the true faces of historical figures such as Cao Cao, Liu Bei, and Sun Quan through the historian's brush. This route, based on "Records of the Three Kingdoms," uses nationally protected cultural relics to restore historical truth.
 
-## 路线
-
+## Route
 ### Stop One: Wuhou Shrine in Chengdu: The True Face of Zhuge Liang
 Zhuge Liang in the romance: feathered fan and silk kerchief, divine strategies, borrowing the eastern wind, seven captures of Meng Huo, six campaigns from Qishan, the empty city strategy, trapping Sima Yi in the Shangfang Valley—a demigod.
 

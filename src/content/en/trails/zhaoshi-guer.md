@@ -7,13 +7,13 @@ icon: "🏔️"
 color: "#6A1B9A"
 description: "\"The Orphan of Zhao,\" full title \"Revenge of the Orphan of Zhao,\" is a Yuan-dynasty play by Ji Junxiang, based on the \"Biography of the Zhao Clan\" in the \"Records of the Grand Historian.\" It tells the"
 stopCount: 6
+sources: ["Ji Junxiang, The Orphan of Zhao (Zhonghua Book Company, Yuan Drama Selection edition)","Sima Qian, Records of the Grand Historian: House of Zhao (Zhonghua Book Company, 1959)"]
 ---
 
-## 简介
+## Introduction
 "The Orphan of Zhao," full title "Revenge of the Orphan of Zhao," is a Yuan-dynasty play by Ji Junxiang, based on the "Biography of the Zhao Clan" in the "Records of the Grand Historian." It tells the story of the Spring and Autumn period, when Tu'an Gu of the State of Jin massacred the entire Zhao clan, and Cheng Ying and Gongsun Chujiu sacrificed their own sons and lives to save the orphan Zhao Wu, who took his revenge fifteen years later. This was the first Chinese drama translated into Europe; Voltaire's adaptation, "The Orphan of China," caused a sensation in eighteenth-century Paris.
 
-## 路线
-
+## Route
 ### Stop One: Tu'an Gu Massacres the Zhao Clan
 In the late Spring and Autumn period, one of the most powerful ministerial clans in the State of Jin—the Zhao clan—held sway over the court and government. Tu'an Gu, the favored minister of Duke Ling of Jin, deeply resented Zhao's power and meticulously laid a deadly trap. He first had a ferocious dog trained to attack anyone wearing the clothes of Zhao Dun. Then he falsely accused Zhao Dun of treason, claiming the dog was proof of his treachery—"the divine hound discerns the villain." The dim-witted Duke Ling accepted this accusation, and Tu'an Gu led troops to massacre the entire Zhao clan, over three hundred people.
 

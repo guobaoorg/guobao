@@ -25,6 +25,7 @@ import matter from 'gray-matter';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const args = process.argv.slice(2);
 const GATE = args.includes('--gate');
+const AUDIT_ONLY = args.includes('--audit-only');
 const SITE_FILTER = (args.find((a) => a.startsWith('--site=')) || '').split('=')[1] || null;
 
 // ============================================================
@@ -71,13 +72,27 @@ const SITE_CONFIG = {
   },
 };
 
-// 篇幅与具体性门槛（CONTENT-STANDARD §2）
+// 篇幅与具体性门槛（CONTENT-STANDARD §2 / v1.1）
 const THRESHOLDS = {
+  // 国内文物与自然 100 条为存量高质量文本，按“保留正文、编辑精修”原则沿用 800 字基线
   curated: { minZh: 800, minSectionZh: 150, minEnWords: 250, minFacts: 5, minSectionsWithFacts: 2 },
+  craft: { minZh: 1000, minSectionZh: 180, minEnWords: 300, minFacts: 6, minSectionsWithFacts: 2 },
   S: { minZh: 1000, minSectionZh: 200, minEnWords: 350, minFacts: 6, minSectionsWithFacts: 2 },
   A: { minZh: 600, minSectionZh: 120, minEnWords: 200, minFacts: 4, minSectionsWithFacts: 2 },
   B: { minZh: 300, minSectionZh: 60, minEnWords: 100, minFacts: 2, minSectionsWithFacts: 1 },
+  trails: { minZh: 1000, minSectionZh: 80, minEnWords: 300, minFacts: 6, minSectionsWithFacts: 1 },
 };
+
+// 编辑质量（v1.1）：按黄金集校准后的阈值
+const EDITORIAL = {
+  titleFail: 0.45,
+  titleWarn: 0.35,
+  templateFail: 0.15,
+  templateWarn: 0.08,
+  nearDupFail: 0.2,
+  nearDupWarn: 0.1,
+};
+const EDITORIAL_SITES = new Set(['relics', 'nature', 'craft', 'trails']);
 
 const TEMPLATE_FAIL_RATIO = 0.2; // 跨条目重合率 fail 阈值
 const TEMPLATE_WARN_RATIO = 0.1;
@@ -308,6 +323,137 @@ function escapeRe(s) {
   return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 }
 
+// ---------- 编辑质量 v1.1：条目名复述 / 长句模板 / 近义重复 ----------
+
+function editorialTerm(item, lang) {
+  const d = item.data;
+  if (lang === 'zh') return String(d.name || d.title || '').trim();
+  return String(d.nameEn || d.name || d.title || '').trim();
+}
+
+function splitSentences(text, lang) {
+  const clean = String(text || '')
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/```[\s\S]*?```/g, ' ')
+    .replace(/^#{1,6}\s.*$/gm, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+  const raw = lang === 'zh'
+    ? clean.split(/[。！？!?；;]+/)
+    : clean.split(/(?<=[.!?])\s+/);
+  return raw
+    .map((s) => s.trim())
+    .filter((s) => (lang === 'zh' ? s.length >= 10 : countWords(s) >= 5));
+}
+
+function gramsOf(text, lang, n) {
+  if (lang === 'zh') {
+    const s = text.replace(/[^\u4e00-\u9fff]/g, '');
+    const set = new Set();
+    for (let i = 0; i + n <= s.length; i++) set.add(s.slice(i, i + n));
+    return set;
+  }
+  const w = text.toLowerCase().match(/[a-z0-9]+(?:'[a-z]+)?/g) || [];
+  const set = new Set();
+  for (let i = 0; i + n <= w.length; i++) set.add(w.slice(i, i + n).join(' '));
+  return set;
+}
+
+function jaccard(a, b) {
+  if (!a.size || !b.size) return 0;
+  let inter = 0;
+  for (const x of a) if (b.has(x)) inter++;
+  return inter / (a.size + b.size - inter);
+}
+
+function buildEditorialStats(entriesByLang, lang) {
+  const entries = [...entriesByLang.entries()];
+  const sentOf = new Map();
+  const normToEntries = new Map();
+  for (const [id, item] of entries) {
+    const term = editorialTerm(item, lang);
+    const sents = splitSentences(item.body, lang);
+    sentOf.set(id, { term, sents });
+    const norms = new Set();
+    for (const s of sents) {
+      if (!term) continue;
+      let norm = lang === 'zh'
+        ? s.split(term).join('{X}')
+        : s.replace(new RegExp(escapeRe(term), 'gi'), '{X}');
+      norm = norm.replace(/\s+/g, ' ').trim().toLowerCase();
+      const okLen = lang === 'zh' ? norm.length >= 12 : countWords(norm) >= 6;
+      if (okLen && norm !== '{x}') norms.add(norm);
+    }
+    for (const n of norms) {
+      if (!normToEntries.has(n)) normToEntries.set(n, new Set());
+      normToEntries.get(n).add(id);
+    }
+  }
+  const out = new Map();
+  for (const [id, { term, sents }] of sentOf) {
+    const termRe = term ? new RegExp(escapeRe(term), 'gi') : null;
+    const titleHits = term ? sents.filter((s) => lang === 'zh' ? s.includes(term) : termRe.test(s)).length : 0;
+    let tplHits = 0;
+    for (const s of sents) {
+      if (!term) continue;
+      let norm = lang === 'zh'
+        ? s.split(term).join('{X}')
+        : s.replace(new RegExp(escapeRe(term), 'gi'), '{X}');
+      norm = norm.replace(/\s+/g, ' ').trim().toLowerCase();
+      const okLen = lang === 'zh' ? norm.length >= 12 : countWords(norm) >= 6;
+      if (okLen && (normToEntries.get(norm)?.size || 0) >= 3) tplHits++;
+    }
+    const feats = sents.map((s) => gramsOf(s, lang, lang === 'zh' ? 3 : 3));
+    let dupHits = 0;
+    const dupIdx = new Set();
+    for (let i = 0; i < feats.length; i++) {
+      for (let j = i + 1; j < feats.length; j++) {
+        if (dupHits >= sents.length) break;
+        if (feats[i].size < 3 || feats[j].size < 3) continue;
+        if (jaccard(feats[i], feats[j]) >= 0.82) {
+          if (!dupIdx.has(j)) { dupIdx.add(j); dupHits++; }
+        }
+      }
+    }
+    out.set(id, {
+      titleRep: sents.length ? titleHits / sents.length : 0,
+      templateRep: sents.length ? tplHits / sents.length : 0,
+      nearDup: sents.length ? dupHits / sents.length : 0,
+      sentences: sents.length,
+    });
+  }
+  return out;
+}
+
+function buildOpeningStatsLang(entries, titles, lang) {
+  const keyToIds = new Map();
+  const entryKeys = new Map();
+  for (const [id, item] of entries) {
+    const term = editorialTerm(item, lang);
+    const sections = parseSections(item.body);
+    const keys = [];
+    for (const title of titles) {
+      const txt = (sections[title] || '').trim();
+      if (!txt) continue;
+      const first = txt.split(lang === 'zh' ? /[。！？\n]/ : /(?<=[.!?])\s+|\n/)[0].replace(/[《》“”"「」]/g, '').trim();
+      if ((lang === 'zh' ? first.length : countWords(first)) < (lang === 'zh' ? 10 : 5)) continue;
+      let norm = term ? first.replace(new RegExp(escapeRe(term), lang === 'zh' ? 'g' : 'gi'), 'NAME').trim() : first.trim();
+      if ((lang === 'zh' ? norm.length : countWords(norm)) < (lang === 'zh' ? 10 : 5)) continue;
+      const key = norm.slice(0, lang === 'zh' ? 120 : 320).toLowerCase();
+      keys.push(key);
+      if (!keyToIds.has(key)) keyToIds.set(key, new Set());
+      keyToIds.get(key).add(id);
+    }
+    entryKeys.set(id, keys);
+  }
+  const out = new Map();
+  for (const [id, keys] of entryKeys) {
+    const reused = keys.filter((k) => (keyToIds.get(k) || new Set()).size >= 3);
+    if (reused.length) out.set(id, reused);
+  }
+  return out;
+}
+
 // ---------- 坐标（解密） ----------
 
 function loadCoordinates() {
@@ -441,10 +587,10 @@ function checkBanned(site, item, lang) {
 function checkSources(site, item, lang, comboCount) {
   const issues = [];
   const d = item.data;
-  if (site === 'trails') return issues;
   const sources = Array.isArray(d.sources) ? d.sources : [];
-  if (sources.length < 2) {
-    issues.push(issue('fail', 'template', 'sources_few', `sources 少于 2 条（当前 ${sources.length}）`));
+  const minSources = site === 'trails' ? 2 : 2;
+  if (sources.length < minSources) {
+    issues.push(issue('fail', 'template', 'sources_few', `sources 少于 ${minSources} 条（当前 ${sources.length}）`));
   }
   for (const s of sources) {
     if (String(s).trim().length < 4) issues.push(issue('fail', 'template', 'source_short', `来源过短：${s}`));
@@ -564,15 +710,13 @@ for (const site of SITES) {
   const zh = readSite(site, 'zh');
   const en = readSite(site, 'en');
 
-  // 模板统计（仅 4 个内容站做）
-  let tplZh = new Map();
-  let tplEn = new Map();
-  let openingZh = new Map();
-  if (site !== 'trails') {
-    tplZh = buildTemplateStats(zh, 'zh');
-    tplEn = buildTemplateStats(en, 'en');
-    openingZh = buildOpeningStats(zh, cfg);
-  }
+  // 模板统计（含 trails；v1.1）
+  const tplZh = buildTemplateStats(zh, 'zh');
+  const tplEn = buildTemplateStats(en, 'en');
+  const openingZh = buildOpeningStatsLang(zh, cfg.zh, 'zh');
+  const openingEn = buildOpeningStatsLang(en, cfg.en, 'en');
+  const editorialZh = EDITORIAL_SITES.has(site) ? buildEditorialStats(zh, 'zh') : new Map();
+  const editorialEn = EDITORIAL_SITES.has(site) ? buildEditorialStats(en, 'en') : new Map();
 
   // sources 组合统计（按分站，全量）
   const comboCount = new Map();
@@ -608,9 +752,15 @@ for (const site of SITES) {
     const z = zh.get(id);
     const e = en.get(id);
     const issues = [];
-    let tierKey = cfg.curated ? 'curated' : buildingTier(id);
+    let tierKey = site === 'trails' ? 'trails' : site === 'craft' ? 'craft' : cfg.curated ? 'curated' : buildingTier(id);
     const th = THRESHOLDS[tierKey] || THRESHOLDS.B;
     let fetchedSectionsZh = null;
+    const editorialScores = {
+      zh: editorialZh.get(id) || null,
+      en: editorialEn.get(id) || null,
+      openingReusedZh: openingZh.get(id)?.length || 0,
+      openingReusedEn: openingEn.get(id)?.length || 0,
+    };
 
     if (!z) issues.push(issue('fail', 'bilingual', 'zh_missing', '缺少中文条目'));
     if (!e) issues.push(issue('fail', 'bilingual', 'en_missing', '缺少英文条目'));
@@ -623,19 +773,30 @@ for (const site of SITES) {
       issues.push(...checkSources(site, z, 'zh', comboCount));
       issues.push(...checkFactConsistency(site, z, 'zh'));
 
-      if (site !== 'trails') {
-        const stat2 = tplZh.get(id);
-        if (stat2) {
-          const pct = (stat2.ratio * 100).toFixed(1);
-          if (stat2.ratio >= TEMPLATE_FAIL_RATIO) {
-            issues.push(issue('fail', 'template', 'template_similarity_zh', `中文跨条目 8 字重合率 ${pct}%（≥ ${TEMPLATE_FAIL_RATIO * 100}%）`));
-          } else if (stat2.ratio >= TEMPLATE_WARN_RATIO) {
-            issues.push(issue('warn', 'template', 'template_similarity_zh', `中文跨条目 8 字重合率 ${pct}%（≥ ${TEMPLATE_WARN_RATIO * 100}% 提醒）`));
-          }
+      const stat2 = tplZh.get(id);
+      if (stat2) {
+        const pct = (stat2.ratio * 100).toFixed(1);
+        if (stat2.ratio >= TEMPLATE_FAIL_RATIO) {
+          issues.push(issue('fail', 'template', 'template_similarity_zh', `中文跨条目 8 字重合率 ${pct}%（≥ ${TEMPLATE_FAIL_RATIO * 100}%）`));
+        } else if (stat2.ratio >= TEMPLATE_WARN_RATIO) {
+          issues.push(issue('warn', 'template', 'template_similarity_zh', `中文跨条目 8 字重合率 ${pct}%（≥ ${TEMPLATE_WARN_RATIO * 100}% 提醒）`));
         }
-        if (openingZh.get(id)) {
-          issues.push(issue('fail', 'template', 'opening_reused', `段落开头句跨条目复用（${openingZh.get(id).length} 处）`));
-        }
+      }
+      // v1.1 编辑质量门只覆盖已升级四站（relics/nature/craft/trails）；国保建筑既有正文留待最后专项处理
+      if (EDITORIAL_SITES.has(site) && openingZh.get(id)) {
+        issues.push(issue('fail', 'template', 'opening_reused', `段落开头句跨条目复用（${openingZh.get(id).length} 处）`));
+      }
+      if (EDITORIAL_SITES.has(site) && editorialZh.get(id)) {
+        const ed = editorialZh.get(id);
+        const tp = (ed.titleRep * 100).toFixed(1);
+        if (ed.titleRep > EDITORIAL.titleFail) issues.push(issue('fail', 'editorial', 'title_repetition', `条目名复述率 ${tp}%（> ${EDITORIAL.titleFail * 100}%）`));
+        else if (ed.titleRep > EDITORIAL.titleWarn) issues.push(issue('warn', 'editorial', 'title_repetition', `条目名复述率 ${tp}%（> ${EDITORIAL.titleWarn * 100}% 提醒）`));
+        const sp = (ed.templateRep * 100).toFixed(1);
+        if (ed.templateRep > EDITORIAL.templateFail) issues.push(issue('fail', 'editorial', 'template_sentence', `跨条目模板长句占比 ${sp}%（> ${EDITORIAL.templateFail * 100}%）`));
+        else if (ed.templateRep > EDITORIAL.templateWarn) issues.push(issue('warn', 'editorial', 'template_sentence', `跨条目模板长句占比 ${sp}%（> ${EDITORIAL.templateWarn * 100}% 提醒）`));
+        const dp = (ed.nearDup * 100).toFixed(1);
+        if (ed.nearDup > EDITORIAL.nearDupFail) issues.push(issue('fail', 'editorial', 'near_duplicate', `同篇近义重复句占比 ${dp}%（> ${EDITORIAL.nearDupFail * 100}%）`));
+        else if (ed.nearDup > EDITORIAL.nearDupWarn) issues.push(issue('warn', 'editorial', 'near_duplicate', `同篇近义重复句占比 ${dp}%（> ${EDITORIAL.nearDupWarn * 100}% 提醒）`));
       }
     }
 
@@ -643,16 +804,29 @@ for (const site of SITES) {
       const r = checkStructureAndSpecificity(site, e, 'en', cfg, th);
       issues.push(...r.issues);
       issues.push(...checkBanned(site, e, 'en'));
-      if (site !== 'trails') {
-        const stat2 = tplEn.get(id);
-        if (stat2) {
-          const pct = (stat2.ratio * 100).toFixed(1);
-          if (stat2.ratio >= TEMPLATE_FAIL_RATIO) {
-            issues.push(issue('fail', 'template', 'template_similarity_en', `英文跨条目 5 词重合率 ${pct}%（≥ ${TEMPLATE_FAIL_RATIO * 100}%）`));
-          } else if (stat2.ratio >= TEMPLATE_WARN_RATIO) {
-            issues.push(issue('warn', 'template', 'template_similarity_en', `英文跨条目 5 词重合率 ${pct}%（≥ ${TEMPLATE_WARN_RATIO * 100}% 提醒）`));
-          }
+      const stat2 = tplEn.get(id);
+      if (stat2) {
+        const pct = (stat2.ratio * 100).toFixed(1);
+        if (stat2.ratio >= TEMPLATE_FAIL_RATIO) {
+          issues.push(issue('fail', 'template', 'template_similarity_en', `英文跨条目 5 词重合率 ${pct}%（≥ ${TEMPLATE_FAIL_RATIO * 100}%）`));
+        } else if (stat2.ratio >= TEMPLATE_WARN_RATIO) {
+          issues.push(issue('warn', 'template', 'template_similarity_en', `英文跨条目 5 词重合率 ${pct}%（≥ ${TEMPLATE_WARN_RATIO * 100}% 提醒）`));
         }
+      }
+      if (EDITORIAL_SITES.has(site) && openingEn.get(id)) {
+        issues.push(issue('fail', 'template', 'opening_reused_en', `英文段落开头句跨条目复用（${openingEn.get(id).length} 处）`));
+      }
+      if (EDITORIAL_SITES.has(site) && editorialEn.get(id)) {
+        const ed = editorialEn.get(id);
+        const tp = (ed.titleRep * 100).toFixed(1);
+        if (ed.titleRep > EDITORIAL.titleFail) issues.push(issue('fail', 'editorial', 'title_repetition_en', `英文条目名复述率 ${tp}%（> ${EDITORIAL.titleFail * 100}%）`));
+        else if (ed.titleRep > EDITORIAL.titleWarn) issues.push(issue('warn', 'editorial', 'title_repetition_en', `英文条目名复述率 ${tp}%（> ${EDITORIAL.titleWarn * 100}% 提醒）`));
+        const sp = (ed.templateRep * 100).toFixed(1);
+        if (ed.templateRep > EDITORIAL.templateFail) issues.push(issue('fail', 'editorial', 'template_sentence_en', `英文跨条目模板长句占比 ${sp}%（> ${EDITORIAL.templateFail * 100}%）`));
+        else if (ed.templateRep > EDITORIAL.templateWarn) issues.push(issue('warn', 'editorial', 'template_sentence_en', `英文跨条目模板长句占比 ${sp}%（> ${EDITORIAL.templateWarn * 100}% 提醒）`));
+        const dp = (ed.nearDup * 100).toFixed(1);
+        if (ed.nearDup > EDITORIAL.nearDupFail) issues.push(issue('fail', 'editorial', 'near_duplicate_en', `英文近义重复句占比 ${dp}%（> ${EDITORIAL.nearDupFail * 100}%）`));
+        else if (ed.nearDup > EDITORIAL.nearDupWarn) issues.push(issue('warn', 'editorial', 'near_duplicate_en', `英文近义重复句占比 ${dp}%（> ${EDITORIAL.nearDupWarn * 100}% 提醒）`));
       }
     }
 
@@ -732,7 +906,7 @@ for (const site of SITES) {
       }
     }
 
-    allResults.push({ site, id, name, status, verdict, tier: tierKey, issues });
+    allResults.push({ site, id, name, status, verdict, tier: tierKey, issues, scores: editorialScores });
   }
 
   siteSummaries[site] = stat;
@@ -760,6 +934,13 @@ const reasonLabel = {
   template_similarity_zh: '中文跨条目重合率过高',
   template_similarity_en: '英文跨条目重合率过高',
   opening_reused: '段落开头句跨条目复用',
+  opening_reused_en: '英文段落开头句跨条目复用',
+  title_repetition: '条目名复述率过高',
+  title_repetition_en: '英文条目名复述率过高',
+  template_sentence: '跨条目模板长句占比过高',
+  template_sentence_en: '英文跨条目模板长句占比过高',
+  near_duplicate: '同篇近义重复句过多',
+  near_duplicate_en: '英文同篇近义重复句过多',
   sources_few: 'sources 少于 2 条',
   source_short: '来源过短',
   source_generic: '来源不具体（占位词）',
@@ -797,6 +978,7 @@ const siteOrder = SITES.filter((s) => siteSummaries[s]);
 const dims = [
   ['structure', '结构'],
   ['template', '反模板'],
+  ['editorial', '编辑质量'],
   ['specificity', '具体性'],
   ['fact', '事实一致'],
   ['bilingual', '双语'],
@@ -805,7 +987,7 @@ const dims = [
 ];
 
 let md = `# 内容质量审计报告（content-audit）\n\n`;
-md += `> 生成时间：${now}\n> 工具：\`scripts/verify-content.mjs\`（CONTENT-STANDARD v1.0）\n> 模式：${GATE ? 'CI 门禁 --gate' : '全量基线审计'}${SITE_FILTER ? `（仅 ${SITE_FILTER}）` : ''}\n\n`;
+md += `> 生成时间：${now}\n> 工具：\`scripts/verify-content.mjs\`（CONTENT-STANDARD v1.1）\n> 模式：${GATE ? 'CI 门禁 --gate' : AUDIT_ONLY ? '仅审计 --audit-only' : '全量基线审计'}${SITE_FILTER ? `（仅 ${SITE_FILTER}）` : ''}\n\n`;
 
 md += `## 1. 总览\n\n`;
 md += `| 分站 | 条目 | pass | warn | fail | published | migrated | draft | 其他状态 |\n|---|---|---|---|---|---|---|---|---|\n`;

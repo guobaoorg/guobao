@@ -7,13 +7,13 @@ icon: "🏛️"
 color: "#4E342E"
 description: "\"Zuo's Commentary\" (Zuozhuan), also known as \"Zuo's Spring and Autumn,\" is traditionally attributed to Zuo Qiuming, a historian of the State of Lu at the end of the Spring and Autumn period. With near"
 stopCount: 6
+sources: ["Yang Bojun, Annotations on the Zuo Commentary, Zhonghua Book Company, 1990","Tan Qixiang ed., The Historical Atlas of China, China Cartographic Publishing House, 1982"]
 ---
 
-## 简介
+## Introduction
 "Zuo's Commentary" (Zuozhuan), also known as "Zuo's Spring and Autumn," is traditionally attributed to Zuo Qiuming, a historian of the State of Lu at the end of the Spring and Autumn period. With nearly 200,000 characters, it is the earliest extant chronological history, detailing the conflicts, wars, alliances, and figures of the various states over 255 years, from the first year of Duke Yin of Lu (722 BC) to the twenty-seventh year of Duke Ai of Lu (468 BC). Its exquisite narrative, vivid characters, and elegant rhetoric make it the pinnacle of pre-Qin prose.
 
-## 路线
-
+## Route
 ### Stop One: The Ancient City of Lu in Qufu: The Rise and Fall of the Land of Rites and Music
 The State of Lu was the fief of the Duke of Zhou, Ji Dan, and the "host state" of "Zuo's Commentary"—Zuo Qiuming used the reigns of Lu's rulers for his chronology because he was himself a man of Lu. The Duke of Zhou established rites and created music, and Lu inherited this legacy, earning the name "Land of Rites and Music." "Zuo's Commentary" records much of Lu's diplomatic activities with other states and the gradual hollowing out of ducal power by the "Three Huan"—the Jisun, Mengsun, and Shusun families.
 

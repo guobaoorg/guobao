@@ -1,9 +1,10 @@
 # HANDOFF.md · 国保地图（guobao.org）重构项目 · AI 交接文档
 
 > 写给**接手这个项目的下一个 AI**。先读本文，再按需读 `PROJECT-SUMMARY.md`、`REFACTOR-PLAN.md`。
-> 最后更新：2026-12-17（阶段 0–4 全部完成；全站 UI 审计修复完成；本地全量构建与验收全绿，生产切换待确认）
-> 唯一执行计划：`MASTER-PLAN-v4.md`（v4.0，2026-12-16，已追加 2026-12-17 UI 审计结论）。`MASTER-PLAN.md` v3.0 仅作历史文档。
-> 剩余事项：阶段 5 的**生产切换 / DNS / 301 / 回滚预案**，须获得用户明确确认后再执行；本地内容、图片、UI 修复与全量验收均已完成（已提交 `bd68442a` 并推送 `main`/`test`）。
+> 最后更新：2026-12-18（《CONTENT-UPGRADE-PLAN》阶段 0–6 完成并全量验收：6284 条内容 pass、780 图 0 fail、14347 页构建成功、路由/SEO 0 错 0 警告；国保建筑 5,469 条本轮未动）
+> 当前执行计划：`CONTENT-UPGRADE-PLAN.md`（阶段 0–6 已完成，最后国保建筑专项暂缓）。`CONTENT-STANDARD.md` 已升 v1.1；旧 `MASTER-PLAN-v4.md` 仅作历史。
+> 部署基线：仍按 `test` 分支 → `test.guobao.org` 验收；生产 `guobao.org` DNS/301 切换未做，勿动。
+> 待办/遗留：① 36 条国内文物/技艺缺图 `pending-review`（宁缺毋滥，未找到同时满足直接对应 + 免费商用可核验来源）；② 国保建筑专项（S/A/B 分级重写与配图，独立计划）；③ 国保建筑仍有 1,193 条英文段落开头句复用（v1.1 `opening_reused` 编辑门当前只覆盖 relics/nature/craft/trails 四站）；④ `/map/` 性能优化已完成（懒初始化 + 地图 JSON 拆包 + ARIA），Lighthouse 未重跑；⑤ 海外新增 110 条中文正文数据驱动比例偏高、部分 nature/craft 英文存在机械句式，后续内容专项可继续打磨；⑥ 6 条新路线约 1500–2200 汉字未完全达 2500 字目标。
 
 ---
 
@@ -11,21 +12,27 @@
 
 ```powershell
 cd C:\Users\yuyan\Desktop\guobao
-npm run build              # prebuild-geo → astro build → dist/（约 13400+ 页）
+npm run build              # prebuild-geo → astro build → dist/（14,347 页）
 npm run preview            # 本地预览 dist（http://localhost:4321）
 npm run verify:all         # 迁移 + 质量门 + trails + images + routes + SEO 全套校验
 ```
 
-**项目一句话**：把旧站“国保地图 guobao.org”（5469 条全国重点文物保护单位）重构成 Astro 5 全静态站；主站 + relics/nature/craft 三个分站在同一仓库（路径分区），中文根路径、英文 `/en/` 对称路由。
+**项目一句话**：把旧站“国保地图 guobao.org”（5469 条全国重点文物保护单位）重构成 Astro 5 全静态站；主站 + relics/nature/craft 三个分站在同一仓库（路径分区），中文根路径、英文 `/en/` 对称路由；首页为全屏可缩放卫星地球，地图坐标加密分离。网站品牌名：**国宝地图**。
 
-**当前进度（2026-12-17）**：
-- 阶段 0 ✅ 发布阻断修复：英文路由/导航收口、`/building` 列表、404、主题跟随系统与无障碍、移动菜单焦点管理、CI 质量门、sitemap/robots/manifest。
-- 阶段 1 ✅ 内容与体验基线：trails 43 对中英/6 条跨省校验 0 错；SEO 检查器（标题/描述/OG/Twitter/JSON-LD，13,879 页 0 错误 0 警告）；无障碍、搜索、sitemap、路由检查均全绿。
-- 阶段 2 ✅ 图片体系：manifest **556 张**（relics 157/195≈80.5%、nature 100/100、craft 299/300≈99.7%，整体 556/595≈93.4%），`verify-images` 556 images / 0 fail / 0 warn；全部许可白名单合规、署名/来源完整；relics 157 张全部为条目直接对应图，nature/craft 中 194 张同类门类参考图已在描述中显式标注“非该条目专属实拍”。
-- 阶段 3 ✅ 内容扩容与质量门：relics 195、nature 100、craft 300、buildings 5469 全部 published pass；`verify-content --gate` 6064 条全 pass、0 warn / 0 fail；`scripts/verify-migration.mjs` 已修复 Excel 空期望值误报。
-- 阶段 4 ✅ 国保建筑 5469/5469 published pass（去模板化重写通过质量门）。
-- 阶段 5 🔄 本地全量回归通过：全新 `npm run build` 生成 **13,879 页**；`npm run verify:all` exit 0（迁移 4 项、质量门 6064、trails 43、图片 556、路由/内链 292,028、SEO 13,879、标题/描述重复组 0）。**生产 `guobao.org` 仍由旧仓库 `guobaoorg/www` 提供，DNS/生产切换、301 与回滚预案尚未执行，勿动，须用户明确确认。**
-- 里程碑提交：`65c22350`（内容+556 图）→ `bd68442a`（全站 UI 审计与英文本地化）→ `cfd220d6`（交接文档）；均已推送 `main` 与 `test`。
+**当前进度（2026-12-18 里程碑）**：
+- 阶段 0 ✅ 质量门 v1.1 + trails 口径统一 + 新基线。
+- 阶段 1 ✅ 非遗技艺 300 条重写；阶段 2A ✅ 自然 100 条精修；阶段 3 ✅ 海外馆藏 110 → **220 件**（新增 110 件克利夫兰艺术博物馆 Open Access CC0，书画 36 / 瓷器 38 / 青铜 21 / 金银 2 / 玉 6 / 漆 1 / 竹木 6；馆藏号根号 + 图片 URL 双重去重；中英文、图片 480/800/1600 WebP、坐标、来源全配）。
+- 阶段 2B ◐ 国内文物/技艺补图：从 39 条缺图降至 **36 条 pending-review**（补 3 张缺失：错金银镶松石狩猎纹铜伞铤、吴“赤乌十四年”款青釉虎子、五代耀州窑摩羯形水盂；另给国博藏三彩骆驼载乐俑加 1 张第二视角图）；补图图片全部来自 Wikimedia Commons，逐张核验许可与作者并写入图片台账。
+- 阶段 4A/4B ✅ 路线 43 条来源补齐 + 扩写，新增 6 条主题路线（`five-kilns`、`jiangnan-gardens`、`grotto-art-corridor`、`silk-road`、`huizhou-villages`、`beijing-axis`），合计 **49 条 trail**（zh/en 各 49，12 条跨省中英对应，0 fail 0 warn）。
+- 阶段 5 ✅ 详情页事实卡（FactCard）+ 相关条目（RelatedItems，基于 `data/relations.json`）+ 6 个策展专题中英文页（`overseas-museums:12, five-kilns:11, jiangnan-gardens:10, grottoes:7, tea-culture:10, silk-road:7`）。
+- 阶段 6 ✅ `/map/` 首次进入空闲时再加载 + 建筑/文物/自然/技艺数据拆为 `/data/map-zh.json`（1.31MB）与 `/data/map-en.json`（1.64MB），页面 HTML 从约 2.1MB 降至约 9KB；主题与图例改为 button + `aria-pressed`，统计栏 `aria-live`；英文路线详情页 `## Route` 正常渲染路线停靠点。Lighthouse 未重跑。
+- 全站体量：published 条目 **6,284**（relics 415 = 国内 195 + 海外 220 / nature 100 / craft 300 / buildings 5,469，另 trails 49）；**780 张图片**（missing 36；风险 low 448 / low-medium 331 / medium 1；CC0 313、CC BY-SA 4.0 241、Public Domain 71、CC BY-SA 3.0 69 等；`verify-images` 0 fail 0 warn）；图片台账输出 `data/image-ledger.json`、`public/data/image-ledger.json`、`public/data/image-ledger.csv`、`reports/IMAGE-LEDGER.md`，并上线 `/image-ledger/` 与 `/en/image-ledger/`。
+- 最终验收（2026-12-18 本地）：`npm run build` → 14,347 页；`npm run verify:all` exit 0 → 迁移校验通过；质量门 6284 条全 pass 0 warn 0 fail；trails 49 zh/49 en 0 fail；images 780 0 fail；路由/内链 314,540 全过；SEO 标题/描述重复组 0，OG/Twitter/JSON-LD 结构通过。
+- 关键约定：`verify-content.mjs` 的 `opening_reused` / `opening_reused_en` 检查当前只对 `relics/nature/craft/trails` 四站生效，国保建筑保留既有内容等待建筑专项；不要误认为建筑已过 v1.1 编辑门。
+- 构建提示：Astro content layer 的自定义 loader 会受 `node_modules/.astro/data-store.json` 缓存影响；若改了 frontmatter（如名称）且新构建页面仍显示旧值，先删除 `node_modules/.astro` 与 `.astro` 再 `npm run build`。另勿留长期 HTTP 预览服务占用 `dist`，会拖慢/阻止目录替换。
+- 图片与台账注意：不要随意重跑 `.deploy/overseas/expand-v3.mjs`，它会覆盖 22 条手工补写段与 4 个改名（`cma-95208` 任预山水图 / `cma-159099` 多乳博局式镜（1995.295） / `cma-159102` 多乳博局式镜（1995.298） / `cma-131794` 汉青釉壶）；如确需重跑先清理 ledger 中 `note === 'Cleveland Museum of Art Open Access (CC0)'` 的新条目与 manifest 对应 itemId/图片目录。改 content 名称后按顺序重跑 `build-image-ledger.mjs` → `build-curations.cjs` → `build-relations.mjs` → `npm run build`。
+- 历史版本（2026-12-17 及之前）：阶段 0–4 全量完成、全站 UI 审计修复、里程碑提交 `65c22350` → `bd68442a` → `cfd220d6`（旧 556 图 / relics 195 / trails 43 基线，已推送 main 与 test）。
+
 ---
 
 ## 1. 这个项目的「用户已确认的硬规则」（不要推翻）

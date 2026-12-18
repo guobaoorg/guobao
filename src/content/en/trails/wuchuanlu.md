@@ -7,13 +7,13 @@ icon: "🚢"
 color: "#00695C"
 description: "Fan Chengda (1126–1193), courtesy name Zhineng, sobriquet Shihu Jushi, was born in Wu County, Pingjiang Prefecture (present-day Suzhou, Jiangsu), one of the Four Great Poets of the Southern Song's restoration. "
 stopCount: 6
+sources: ["Fan Chengda, Record of a Journey by Wu Boat (Zhonghua Book Company edition)","National Cultural Heritage Administration, Atlas of Chinese Cultural Relics: Sichuan Volume"]
 ---
 
-## 简介
+## Introduction
 Fan Chengda (1126–1193), courtesy name Zhineng, sobriquet Shihu Jushi, was born in Wu County, Pingjiang Prefecture (present-day Suzhou, Jiangsu), one of the Four Great Poets of the Southern Song's restoration. In the fourth year of the Chunxi reign (1177), the fifty-two-year-old Fan Chengda departed from his post in Chengdu and traveled eastward home along the Min and Yangtze Rivers, arriving in Lin'an after several months. He recorded his journey in the two-volume Record of a Boat Trip to Wu, capturing the landscapes, ancient sites, and local customs along the way. This route follows Fan Chengda's homeward boat journey, visiting the nationally protected heritage sites that witnessed the poet's downstream verse.
 
-## 路线
-
+## Route
 ### Stop One: Chengdu—Where Is the Prime Minister's Shrine?
 Before departing his post, Fan Chengda made a point of visiting the two most sacred sites in Chengdu. He first went to the <a href="/en/building/sichuan/sichuan-wuhou-temple/">Chengdu Wuhou Shrine</a>, the combined temple commemorating Zhuge Liang and Liu Bei. As a high-ranking military and civil official, Fan Chengda held deep respect for Zhuge Liang's "dedication to the utmost, unto death." He wandered leisurely in the shrine, gazing at the gray-green cypress trees on Huiling, perhaps recalling Du Fu's lines: "Where is the Prime Minister's shrine to be found? Outside Jinguan City, among cypress trees deep and profound."
 

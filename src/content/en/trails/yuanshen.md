@@ -7,13 +7,13 @@ icon: "🌙"
 color: "#FF9800"
 description: "Genshin Impact is an open-world role-playing game developed by miHoYo, set in the vast fantasy world of 'Teyvat.' The China-inspired region of 'Liyue' fuses the towering peaks of Zhangjiajie, the land"
 stopCount: 6
+sources: ["miHoYo, Genshin Impact official website","National Cultural Heritage Administration, Atlas of Chinese Cultural Relics: Sichuan Volume"]
 ---
 
-## 简介
+## Introduction
 Genshin Impact is an open-world role-playing game developed by miHoYo, set in the vast fantasy world of 'Teyvat.' The China-inspired region of 'Liyue' fuses the towering peaks of Zhangjiajie, the landscapes of Guilin, the gardens of Suzhou, the tulou of Fujian, and the hanging temple of Shanxi into a feast of Eastern fantasy. This article travels through the game screen, seeking among real heritage sites the architectural codes that designers meticulously encoded into the virtual world.
 
-## 路线
-
+## Route
 ### Stop 1: Liyue Harbor — The Poetic Foundation of Suzhou Gardens
 If Mondstadt is the city of wind and freedom, then Liyue Harbor is a poem of mountains and stone, water and courtyard.
 

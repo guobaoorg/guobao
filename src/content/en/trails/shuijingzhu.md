@@ -7,13 +7,13 @@ icon: "🌊"
 color: "#1B5E20"
 description: "Li Daoyuan (466–527), courtesy name Shanchang, was a native of Zhuozhou, Fanyang, and a geographer of the Northern Wei. Annotating the Eastern Han Water Classic by Sang Qin, he produced a work of fort"
 stopCount: 6
+sources: ["Li Daoyuan, Commentary on the Water Classic (annotated by Chen Qiaoyi, Zhonghua Book Company, 2007)","Tan Qixiang ed., The Historical Atlas of China, China Cartographic Publishing House, 1982"]
 ---
 
-## 简介
+## Introduction
 Li Daoyuan (466–527), courtesy name Shanchang, was a native of Zhuozhou, Fanyang, and a geographer of the Northern Wei. Annotating the Eastern Han Water Classic by Sang Qin, he produced a work of forty volumes, documenting mountains, cities, ancient sites, and legends along 1,252 rivers across the country, citing over four hundred sources. It is the greatest geographical work of ancient China. This route follows the waterways of the Commentary on the Water Classic, visiting the nationally protected heritage sites that Li Daoyuan preserved in words.
 
-## 路线
-
+## Route
 ### Stop One: The Yellow River's Waters Descend from Heaven
 Li Daoyuan's Yellow River was a great river brimming with life and destructive power. In the Commentary on the Water Classic, he devoted five entire volumes to the Yellow River, from its source in the Kunlun Mountains to its eastward entry into the sea, recording countless ferries, ancient capitals, and battlefields along its banks. The most magnificent section of the Yellow River is at Longmen (Dragon Gate)—on both banks, cliff faces rise like sheer knife-cuts, and the river roars through a narrow stone gateway. This is the legendary place where Yu the Great "chiseled the Dragon Gate" to control the floods.
 

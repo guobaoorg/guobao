@@ -57,16 +57,21 @@ for (const lang of ['zh', 'en']) {
     if (!d.description || d.description.length < (lang === 'zh' ? 35 : 60)) fails.push(`${label}: description 过短`);
     if (!d.subtitle) warns.push(`${label}: 缺少 subtitle`);
 
-    if (!/^##\s+简介/m.test(body)) fails.push(`${label}: 缺少「简介」段`);
-    if (!/^##\s+路线/m.test(body)) fails.push(`${label}: 缺少「路线」段`);
-    const routePart = body.includes('## 路线') ? body.slice(body.indexOf('## 路线')) : body;
+    const introRe = lang === 'zh' ? /^##\s+简介/m : /^##\s+Introduction/m;
+    const routeRe = lang === 'zh' ? /^##\s+路线/m : /^##\s+Route/m;
+    if (!introRe.test(body)) fails.push(`${label}: 缺少「${lang === 'zh' ? '简介' : 'Introduction'}」段`);
+    if (!routeRe.test(body)) fails.push(`${label}: 缺少「${lang === 'zh' ? '路线' : 'Route'}」段`);
+    const routeAt = body.search(routeRe);
+    const routePart = routeAt >= 0 ? body.slice(routeAt) : body;
+    const stripHead = (s) => s.replace(routeRe, '');
     const stopMatches = [...routePart.matchAll(/^###\s+(.+)$/gm)];
     const stops = stopMatches.length;
     if (stops < 3) fails.push(`${label}: 站点数 ${stops} < 3`);
     if (Number(d.stopCount) !== stops) fails.push(`${label}: stopCount=${d.stopCount} 与正文 ### 站点数 ${stops} 不一致`);
 
     // 拆分每站内容并检查长度
-    const stopChunks = routePart.split(/^###\s+/m).slice(1);
+    const routeTextBody = stripHead(routePart);
+    const stopChunks = routeTextBody.split(/^###\s+/m).slice(1);
     for (const chunk of stopChunks) {
       const [firstLine, ...rest] = chunk.split('\n');
       const text = rest.join('\n').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
@@ -76,8 +81,8 @@ for (const lang of ['zh', 'en']) {
     }
 
     // 全站简介正文字数
-    const introPart = body.includes('## 路线') ? body.slice(0, body.indexOf('## 路线')) : body;
-    const introText = introPart.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+    const introPart = routeAt >= 0 ? body.slice(0, routeAt) : body;
+    const introText = stripHead(introPart).replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
     if (introText.length < (lang === 'zh' ? 90 : 300)) fails.push(`${label}: 简介正文过短 (${introText.length})`);
 
     // 链接检查

@@ -7,13 +7,13 @@ icon: "⛵"
 color: "#0D47A1"
 description: "Lu You (1125–1210), courtesy name Wuguan, sobriquet Fangweng, was born in Shanyin, Yuezhou (present-day Shaoxing, Zhejiang), the greatest poet of the Southern Song. In the sixth year of the Qiandao re"
 stopCount: 6
+sources: ["Lu You, Record of a Journey to Shu (Zhonghua Book Company edition)","National Cultural Heritage Administration, Atlas of Chinese Cultural Relics: Sichuan Volume"]
 ---
 
-## 简介
+## Introduction
 Lu You (1125–1210), courtesy name Wuguan, sobriquet Fangweng, was born in Shanyin, Yuezhou (present-day Shaoxing, Zhejiang), the greatest poet of the Southern Song. In the sixth year of the Qiandao reign (1170), at the age of forty-six, Lu You was appointed Assistant Magistrate of Kuizhou. Departing from his hometown of Shanyin, he traveled up the Yangtze River against the current, reaching Kuizhou after one hundred and fifty-seven days. He recorded his journey in the six-volume Record of Entering Shu, capturing every scenic sight and historical relic along the way. This route follows Lu You's river journey along the Yangtze, visiting the nationally protected heritage sites that witnessed the poet's upstream voyage.
 
-## 路线
-
+## Route
 ### Stop One: Zhenjiang—Jiaoshan Stele Forest, a Floating Jade in the River
 On the twentieth day of the intercalary fifth month, Lu You entered the Yangtze and made his first stop at Zhenjiang. He could not wait to climb Jiaoshan, the islet in the river known as "a Floating Jade in the River," which had been a pilgrimage site for scholars and poets since the Eastern Han.
 

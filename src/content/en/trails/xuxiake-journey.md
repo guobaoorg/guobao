@@ -7,13 +7,13 @@ icon: "🥾"
 color: "#8B4513"
 description: "Xu Hongzu (Xu Xiake), Ming-dynasty geographer, traveler, and writer. Starting at age twenty-two, he spent thirty-four years trekking on foot through what are now 21 provinces and regions, leaving behi"
 stopCount: 29
+sources: ["Xu Hongzu, The Travel Diaries of Xu Xiake (Shanghai Classics Publishing House, 2007)","Zhu Huirong, Annotated Travel Diaries of Xu Xiake, Yunnan People's Publishing House, 1985"]
 ---
 
-## 简介
+## Introduction
 Xu Hongzu (Xu Xiake), Ming-dynasty geographer, traveler, and writer. Starting at age twenty-two, he spent thirty-four years trekking on foot through what are now 21 provinces and regions, leaving behind over 600,000 words in his Travel Diaries. Known as the "Eternal Wanderer." This route follows the Sage of Travel's footsteps, linking over eighty nationally protected heritage sites he visited.
 
-## 路线
-
+## Route
 ### Stop One: Jiangyin—The Sage of Travel's Hometown
 Xu Xiake, born Hongzu, styled Xiake, was born in the fifteenth year of the Wanli reign (1587) into a scholarly family in Jiangyin. As a child, he had little interest in the Four Books and Five Classics, but he devoured the Classic of Mountains and Seas and the Commentary on the Water Classic. After his father passed away, he said to his mother: "A true man should ride the morning tide on the azure sea and rest by evening beneath the verdant wutong trees"—he had to go out and see with his own eyes the mountains and rivers described in books. In the spring of his twenty-second year, he shouldered his pack and set out—a journey that would last thirty-four years.
 

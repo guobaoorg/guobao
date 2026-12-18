@@ -1,0 +1,57 @@
+---
+interface Props { site: 'relics' | 'nature' | 'craft' | 'trails'; data: any; lang?: 'zh' | 'en'; }
+const { site, data, lang = 'zh' } = Astro.props;
+const zh = lang === 'zh';
+const facts: Array<{ label: string; value: string }> = [];
+const add = (labelZh: string, labelEn: string, value: any) => {
+  if (value === undefined || value === null || value === '' || (Array.isArray(value) && !value.length)) return;
+  facts.push({ label: zh ? labelZh : labelEn, value: String(value) });
+};
+if (site === 'relics') {
+  add('年代', 'Period', data.era);
+  add('类别', 'Category', data.category);
+  add('藏地', 'Collection', data.museum || data.provinceName || (data.collectionType === 'overseas' ? '海外馆藏' : '中国'));
+  add('批次', 'Listing', data.batch > 0 ? (zh ? `禁止出境展览文物 · 第 ${data.batch} 批` : `Forbidden from overseas exhibition · batch ${data.batch}`) : '');
+  add('保护级别', 'Protection', data.protection);
+  add('馆藏状态', 'Status', data.collectionType === 'overseas' ? (zh ? '海外博物馆公开馆藏' : 'Overseas museum collection') : (zh ? '国内博物馆/机构收藏' : 'Domestic museum collection'));
+  add('出土地', 'Findspot', data.excavation);
+  add('材质尺寸', 'Medium / dimensions', data.material || data.dimensions);
+} else if (site === 'nature') {
+  add('类别', 'Category', data.category);
+  add('学名', 'Scientific name', data.scientificName);
+  add('分布', 'Distribution', data.distribution || data.provinceName);
+  add('保护级别', 'Protection', data.protection);
+  add('IUCN 等级', 'IUCN status', data.iucn);
+  add('所在地', 'Province', data.provinceName);
+} else if (site === 'craft') {
+  add('类别', 'Category', data.category);
+  add('子类', 'Sub-category', data.subCategory);
+  add('级别', 'Listing level', data.level);
+  add('批次', 'Batch', data.batch);
+  add('申报地区', 'Origin', data.origin || data.provinceName);
+  add('代表性传承人', 'Representative inheritor', data.inheritor);
+  add('保护状态', 'Status', data.contentStatus === 'published' ? (zh ? '已发布 · 已核验' : 'Published · verified') : data.contentStatus);
+} else if (site === 'trails') {
+  add('路线类型', 'Route type', data.type);
+  add('副标题', 'Subtitle', data.subtitle);
+  add('站点数', 'Stops', data.stopCount);
+}
+---
+{facts.length > 0 && (
+  <aside class="fact-card" aria-label={zh ? '事实卡' : 'Fact card'}>
+    <h2 class="fact-card__title">{zh ? '事实卡' : 'Fact card'}</h2>
+    <dl class="fact-card__grid">
+      {facts.map((f) => (
+        <div class="fact-card__item"><dt>{f.label}</dt><dd>{f.value}</dd></div>
+      ))}
+    </dl>
+  </aside>
+)}
+<style>
+  .fact-card { margin: 0 0 1.5rem; padding: 1rem 1.1rem; border: 1px solid var(--border-color, #d8ddd6); border-radius: 12px; background: var(--bg-card, #fff); }
+  .fact-card__title { font-size: .95rem; margin: 0 0 .65rem; letter-spacing: .04em; }
+  .fact-card__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: .6rem .9rem; margin: 0; }
+  .fact-card__item { padding: .45rem .55rem; border-radius: 8px; background: rgba(127,127,127,.06); }
+  .fact-card__item dt { font-size: .72rem; color: var(--text-secondary, #667); margin-bottom: .15rem; }
+  .fact-card__item dd { margin: 0; font-size: .86rem; line-height: 1.45; overflow-wrap: anywhere; }
+</style>

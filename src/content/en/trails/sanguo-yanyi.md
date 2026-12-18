@@ -7,13 +7,13 @@ icon: "⚔️"
 color: "#B71C1C"
 description: "Romance of the Three Kingdoms is China's first full-length historical novel in chapter form, written by Luo Guanzhong in the late Yuan and early Ming dynasties. It portrays nearly a century of histori"
 stopCount: 7
+sources: ["Luo Guanzhong, Romance of the Three Kingdoms (People Literature Publishing House, 1998)","Chen Shou, Records of the Three Kingdoms (Zhonghua Book Company, 1959)"]
 ---
 
-## 简介
+## Introduction
 Romance of the Three Kingdoms is China's first full-length historical novel in chapter form, written by Luo Guanzhong in the late Yuan and early Ming dynasties. It portrays nearly a century of historical upheaval from the end of the Eastern Han to the beginning of the Western Jin. The book opens with the Peach Garden Oath of Liu Bei, Guan Yu, and Zhang Fei, and ends with the reunification of the empire under the Jin Dynasty, creating immortal characters such as Zhuge Liang, Cao Cao, Guan Yu, and Zhang Fei. It is hailed as one of the Four Great Classical Novels of Chinese literature.
 
-## 路线
-
+## Route
 ### Stop One: Zhuo Commandery's Peach Garden · A Bond of Life and Death
 In the closing years of the Eastern Han dynasty, the imperial house was in decline and chaos reigned across the land. In the city of Zhuo Commandery, three men met: a straw-sandal weaver and mat-seller, a wine-merchant and pig-butcher of rough-hewn temper, and a red-faced giant who had wandered the land as a fugitive. Behind Zhang Fei's cottage in a peach orchard, they burned incense and swore an oath: "We ask not to be born the same day, the same month, the same year — but we ask to die the same day, the same month, the same year." This single bow created the most stirring bond of brotherhood in all Chinese literature.
 

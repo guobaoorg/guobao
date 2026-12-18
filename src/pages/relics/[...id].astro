@@ -3,6 +3,8 @@
 import { getCollection } from 'astro:content';
 import PageLayout from '../../layouts/PageLayout.astro';
 import ItemGallery from '../../components/ItemGallery.astro';
+import FactCard from '../../components/FactCard.astro';
+import RelatedItems from '../../components/RelatedItems.astro';
 import { getLangFromUrl, useTranslations, localePath, type Lang } from '../../utils/i18n';
 import { getMuseumById } from '../../utils/museums';
 
@@ -66,6 +68,7 @@ const sectionLabels = lang === 'zh'
         )}
       </header>
       <ItemGallery site="relics" itemId={data.id} title={data.name} lang={lang} />
+      <FactCard site="relics" data={data} lang={lang} />
 
 
       <div class="relic-detail__content">
@@ -91,6 +94,7 @@ const sectionLabels = lang === 'zh'
           </ul>
         </footer>
       )}
+          <RelatedItems site="relics" id={data.id} lang={lang} />
     </article>
   </div>
 </PageLayout>

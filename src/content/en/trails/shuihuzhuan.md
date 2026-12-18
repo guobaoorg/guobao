@@ -7,13 +7,13 @@ icon: "🏔️"
 color: "#1B5E20"
 description: "Water Margin is China's first full-length novel written in vernacular Chinese, created by the late Yuan and early Ming novelist Shi Nai'an, and is one of the Four Great Classical Novels of Chinese lit"
 stopCount: 6
+sources: ["Shi Nai'an, Water Margin (People Literature Publishing House, 1997)","National Cultural Heritage Administration, Atlas of Chinese Cultural Relics: Shandong Volume"]
 ---
 
-## 简介
+## Introduction
 Water Margin is China's first full-length novel written in vernacular Chinese, created by the late Yuan and early Ming novelist Shi Nai'an, and is one of the Four Great Classical Novels of Chinese literature. Set in the closing years of the Northern Song dynasty, it tells the tragic tale of one hundred and eight heroes led by Song Jiang, who are forced to flee to Mount Liangshan, gather as sworn brothers, rebel against corrupt authority, and ultimately accept imperial amnesty to campaign against Fang La. Its theme of "officials driving the people to rebellion" and its vivid cast of characters make it an immortal masterpiece of the common people's spirit in Chinese literary history.
 
-## 路线
-
+## Route
 ### Stop One: The Liangshan Marsh · Brotherhood Before the Loyalty Hall
 The eight-hundred-li marsh of Liangshan stretched vast and majestic, reeds and rushes hiding a forest of masts. The Liangshan heroes raised the golden banner of "Enforcing the Way of Heaven" and assembled in the Loyalty Hall. Lin Chong killing Wang Lun by fire, Chao Gai's clever seizure of the Birthday Convoy, Song Jiang's rebellious poem on the wall of Xunyang Pavilion — one brilliant story after another unfolded here. The thirty-six Heavenly Spirits and seventy-two Earthly Fiends swore blood oaths before the Loyalty Hall, entrusting one another with life and death.
 

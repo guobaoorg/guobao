@@ -7,13 +7,13 @@ icon: "🦁"
 color: "#C62828"
 description: "Marco Polo (1254–1324), a Venetian merchant and traveler from Italy. In 1271, at the age of seventeen, he followed his father Niccolò and uncle Maffeo eastward along the Silk Road. After four years, t"
 stopCount: 6
+sources: ["Marco Polo, The Travels of Marco Polo (translated by Feng Chengjun, Shanghai Bookstore Publishing House, 2001)","Tan Qixiang ed., The Historical Atlas of China, China Cartographic Publishing House, 1982"]
 ---
 
-## 简介
+## Introduction
 Marco Polo (1254–1324), a Venetian merchant and traveler from Italy. In 1271, at the age of seventeen, he followed his father Niccolò and uncle Maffeo eastward along the Silk Road. After four years, they arrived at Shangdu of the Yuan Dynasty, where he was received by Kublai Khan. He lived in China for seventeen years, traveling across the land. In 1298, he was captured in a naval battle between Venice and Genoa. In prison, he dictated his experiences in China to the writer Rustichello, who recorded them into a book. This route follows the Chinese imprints left by Marco Polo's pen, visiting those Chinese national heritage buildings that were first documented by Europeans.
 
-## 路线
-
+## Route
 ### Stop 1: Khanbaliq: Kublai Khan's Great Capital
 The city Marco Polo described most vividly was Yuan Dadu — he called it "Khanbaliq," meaning "City of the Khan." "The city is square, twenty-four miles in circumference. The walls are made of rammed earth, ten paces wide at the base and three paces wide at the top, narrowing as they rise" — though Marco Polo's numbers are somewhat exaggerated, the sheer scale of Yuan Dadu was indeed unbelievable to Europeans.
 

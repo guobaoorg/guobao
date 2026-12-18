@@ -7,13 +7,13 @@ icon: "🏯"
 color: "#8D6E63"
 description: "Where Winds Meet is an open-world martial arts game developed by NetEase Games. Set in the turbulent era of the Five Dynasties and Ten Kingdoms and the early Northern Song, players travel across the S"
 stopCount: 6
+sources: ["NetEase, Where Winds Meet official website","National Cultural Heritage Administration, Atlas of Chinese Cultural Relics: Hebei Volume"]
 ---
 
-## 简介
+## Introduction
 Where Winds Meet is an open-world martial arts game developed by NetEase Games. Set in the turbulent era of the Five Dynasties and Ten Kingdoms and the early Northern Song, players travel across the Sixteen Prefectures of Yan and Cloud, writing their own legend of brotherhood and home between flashing blades. The game team deeply investigated a large number of Tang and Song ancient buildings, striving to recreate in the digital world that era of supreme craftsmanship. This article follows the footsteps of the wanderer, passing through Song-style pavilions and Great Wall beacon towers, seeking those thousand-year heritage sites brought into the game.
 
-## 路线
-
+## Route
 ### Stop 1: Kaifeng Fan Tower — The Ultimate Timber Craft of a Thousand Brackets
 Entering the Kaifeng city in the game, the first thing that strikes you is the towering, layered tavern in the city center, its bracket sets like clouds — that is 'Fan Tower.'
 

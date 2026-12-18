@@ -7,18 +7,17 @@ icon: "🚂"
 color: "#455A64"
 description: "The Middle East Railway complex includes the Russian-built railway and its ancillary buildings from the late 19th to early 20th centuries in Northeast China."
 stopCount: 3
+sources: ["National Cultural Heritage Administration, National Key Cultural Relics Protection Units: Chinese Eastern Railway Architectural Complex","National Cultural Heritage Administration, Atlas of Chinese Cultural Relics: Heilongjiang Volume"]
 ---
 
-## 简介
-
+## Introduction
 <div class="xuxiake-quote">One railway, a century of rise and fall.</div>
 
 The <a href="/en/building/heilongjiang/heilongjiang-middle-east-railway-architecture-complex/">Middle East Railway Architecture Complex</a>, also known as the Chinese Eastern Railway or East Qing Railway, was a railway artery built by Tsarist Russia in Northeast China in the late 19th century. With Harbin as its center, the railway extended west to Manzhouli, east to Suifenhe, and south to Lüshunkou, spanning nearly 2,500 kilometers.
 
 This railway is not only a transportation line but also an architectural corridor—along its route remain numerous Russian-style stations, churches, residences, locomotive depots, and other buildings, making it the area with the richest concentration of modern Chinese railway architectural heritage.
 
-## 路线
-
+## Route
 ### Stop 1: Western Terminus — Manzhouli
 The western end of the Middle East Railway starts at Manzhouli in Inner Mongolia, connecting with Russia's Trans-Baikal Railway. The Manzhouli Railway Station, built in 1901, was the first station of the Middle East Railway entering China. The station building is in typical Russian architectural style.
 
@@ -35,3 +34,13 @@ The Middle East Railway Administration Building is a masterpiece of Harbin Art N
 The eastern end of the Middle East Railway terminates at Suifenhe, connecting with Russia's Ussuri Railway. The Suifenhe Port, built in 1901, is still in operation today and serves as an important land port connecting Northeast China with the Russian Far East.
 
 The southern branch of the Middle East Railway passes through Changchun and Shenyang, reaching Lüshunkou. The construction and operation of this railway profoundly influenced the modern history of Northeast China. Today, the buildings along the line, as Major Historical and Cultural Sites Protected at the National Level, serve as precious windows for understanding that period of history.
+
+#### Building the Chinese Eastern Railway
+
+The Chinese Eastern Railway was constructed by Russia in the late Qing period as a shortcut for the Trans-Siberian route to Vladivostok. Work began in 1897 and the main line and southern branch opened in 1903. From Manzhouli in the west, the line crossed Hailar, Qiqihar, Harbin and Mudanjiang to Suifenhe; the southern branch ran from Harbin through Changchun and Shenyang to Dalian and Lüshun, creating a T-shaped network with Harbin at its hub.
+
+The railway transformed urban growth, industry and migration in northeast China. It also left an extraordinary architectural heritage: stations, locomotive roundhouses, water towers, bridges, warehouses, schools, hospitals, churches, clubs and staff housing built in a mixture of Russian, German, Renaissance, Baroque and Art Nouveau styles adapted to a severe winter climate. Hengdaohezi in Heilongjiang preserves a particularly coherent railway town, including its fan-shaped roundhouse and church; Harbin, Ang'angxi, Zhalantun, Boketu, Suifenhe and Manzhouli retain related complexes.
+
+Today these sites form a linear cultural landscape protected at national and local levels. Adaptive reuse for museums, study tours and community services can keep historic buildings alive, provided that repairs respect original materials and settings. Travellers can follow the old line by rail and road, visiting railway museums and preserved station quarters while avoiding restricted operational areas and unsafe abandoned structures.
+
+Railway heritage is best interpreted at the scale of a district or line rather than as isolated monuments. Stations, roundhouses, water towers and staff quarters in places such as Harbin, Hengdaohezi and Ang'angxi can be repaired and given public uses while keeping their original brickwork, timber details and street patterns. Safety comes first: travellers must respect operating railways, stay away from tracks and maintenance yards, and avoid climbing towers or bridges. Combined with forests, wetlands, grasslands and winter landscapes, these heritage routes offer a distinctive way to understand northeast China's modern history.

@@ -7,13 +7,13 @@ icon: "🔱"
 color: "#4A148C"
 description: "The Investiture of the Gods is a full-length fantasy novel of gods and demons by the Ming-dynasty writer Xu Zhonglin (or, by some accounts, Lu Xixing), comprising one hundred chapters. Built on the hi"
 stopCount: 6
+sources: ["Xu Zhonglin, Investiture of the Gods (People Literature Publishing House, 1997)","Sima Qian, Records of the Grand Historian: Annals of Zhou (Zhonghua Book Company, 1959)"]
 ---
 
-## 简介
+## Introduction
 The Investiture of the Gods is a full-length fantasy novel of gods and demons by the Ming-dynasty writer Xu Zhonglin (or, by some accounts, Lu Xixing), comprising one hundred chapters. Built on the historical framework of King Wu's campaign against King Zhou and the transition from Shang to Zhou, with the flesh and blood of the Taoist immortal battles between the Chan and Jie teachings, it creates such household mythic figures as Jiang Ziya, Nezha, Yang Jian, and Daji. The titles of the three hundred and sixty-five principal deities on the Investiture Rolls have long been woven into the bloodstream of Chinese folk belief.
 
-## 路线
-
+## Route
 ### Stop One: Zhaoge · Three Thousand Years of the Stag Terrace at Yinxu
 King Zhou of Shang built the Stag Terrace at Zhaoge, "a thousand feet high, reaching to the clouds and rain," where he feasted and reveled with Daji day and night. Bi Gan's heart being ripped out, the burning pillar of the Paoluo punishment, the pools of wine and forests of meat — the luxury and cruelty of Zhaoge laid the inevitable groundwork for King Wu's campaign. And mythic tales like Nezha stirring up the sea and Leizhenzi's birth began to spread from this doomed capital.
 

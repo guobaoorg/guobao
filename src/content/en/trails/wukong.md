@@ -7,13 +7,13 @@ icon: "🐵"
 color: "#1A1A2E"
 description: "Black Myth: Wukong is an action role-playing game by Game Science, based on Journey to the West. Over several years, the game team traversed hundreds of ancient temples and monasteries across China, m"
 stopCount: 7
+sources: ["Game Science, Black Myth: Wukong official website","National Cultural Heritage Administration, Atlas of Chinese Cultural Relics: Shanxi Volume"]
 ---
 
-## 简介
+## Introduction
 Black Myth: Wukong is an action role-playing game by Game Science, based on Journey to the West. Over several years, the game team traversed hundreds of ancient temples and monasteries across China, meticulously scanning countless nationally protected cultural heritage sites, infusing every frame with the millennia-old beauty of Chinese craftsmanship. This article follows in the footsteps of the Destined One, retracing the journey westward, seeking true 'destiny' among ancient shrines and stone carvings.
 
-## 路线
-
+## Route
 ### Prologue: Mountain of Flowers and Fruit — The Great Sage Returns
 The story begins on a mountain.
 

@@ -1,53 +1,83 @@
 ---
 // ============================================================
 // 地图页（多主题图层：sites/relics/nature/craft）
-// 默认显示全部国宝点位，可切换主题图层
+// 地图数据拆为静态 JSON（/data/map-zh.json），首屏空闲时拉取并初始化，
+// 大幅缩减 HTML 体积和主线程阻塞；补充无障碍语义与 noscript 回退。
 // ============================================================
-import { getCollection } from 'astro:content';
 import PageLayout from '../layouts/PageLayout.astro';
 import { getLangFromUrl, type Lang } from '../utils/i18n';
 
 const lang = getLangFromUrl(Astro.url) as Lang;
-
-// 加载四主题数据
-const buildings = (await getCollection((lang === 'zh' ? 'buildings-zh' : 'buildings-en') as any))
-  .map((e: any) => ({ id: e.data.id, name: e.data.name, nameEn: e.data.nameEn || e.data.name, t: e.data.category, g: e.data.tags || [], era: e.data.era, category: e.data.category, province: e.data.province, desc: e.data.sections?.desc || '' }));
-
-const relics = (await getCollection((lang === 'zh' ? 'relics-zh' : 'relics-en') as any))
-  .map((e: any) => ({
-    id: e.data.id, name: e.data.name, nameEn: e.data.nameEn || e.data.name,
-    era: e.data.era, category: e.data.category,
-    collectionType: e.data.collectionType || 'domestic',
-    museumId: e.data.museumId || '', museum: e.data.museum || '',
-  }));
-
-const nature = (await getCollection((lang === 'zh' ? 'nature-zh' : 'nature-en') as any))
-  .map((e: any) => ({ id: e.data.id, name: e.data.name, nameEn: e.data.nameEn || e.data.name, category: e.data.category }));
-
-const craft = (await getCollection((lang === 'zh' ? 'craft-zh' : 'craft-en') as any))
-  .map((e: any) => ({ id: e.data.id, name: e.data.name, nameEn: e.data.name, category: e.data.category }));
-
-const mapData = { buildings, relics, nature, craft };
+const title = lang === 'zh' ? '国宝地图 · 互动地图' : 'Guobao Map · Interactive Map';
+const lead = lang === 'zh'
+  ? '按建筑、文物、自然、技艺与年代筛选，浏览全国及海外馆藏国宝的地理分布。地图支持键盘聚焦与读屏软件。'
+  : 'Filter by heritage sites, relics, nature, craft and period to explore treasures across China and overseas museums. The map supports keyboard focus and screen readers.';
 ---
 
-<PageLayout lang={lang} currentPath="/map" title={lang === 'zh' ? '地图' : 'Map'}>
-  <div id="mapIsland" class="map-island-container" data-lang={lang} data-map={JSON.stringify(mapData)}></div>
+<PageLayout lang={lang} currentPath="/map" title={title} description={lead}>
+  <div class="map-page-head container">
+    <h1>{title}</h1>
+    <p>{lead}</p>
+  </div>
+  <div id="mapIsland" class="map-island-container" data-lang={lang} data-map-url={`/data/map-${lang}.json`} role="region" aria-label={lang === 'zh' ? '国宝分布互动地图' : 'Interactive treasure distribution map'}>
+    <p class="map-loading" role="status">{lang === 'zh' ? '正在加载地图…' : 'Loading map…'}</p>
+    <noscript>
+      <p>{lang === 'zh' ? '地图需要启用 JavaScript。您仍可通过以下入口浏览内容：' : 'JavaScript is required for the map. You can still browse via:'}
+        <a href={lang === 'zh' ? '/building/' : '/en/building/'}>{lang === 'zh' ? '古建' : 'Heritage sites'}</a> ·
+        <a href={lang === 'zh' ? '/relics/' : '/en/relics/'}>{lang === 'zh' ? '文物' : 'Relics'}</a> ·
+        <a href={lang === 'zh' ? '/nature/' : '/en/nature/'}>{lang === 'zh' ? '自然' : 'Nature'}</a> ·
+        <a href={lang === 'zh' ? '/craft/' : '/en/craft/'}>{lang === 'zh' ? '技艺' : 'Craft'}</a>
+      </p>
+    </noscript>
+  </div>
 </PageLayout>
+
+<style is:global>
+  .map-page-head { padding: 1rem 1rem .25rem; }
+  .map-page-head h1 { font-size: clamp(1.35rem, 2.8vw, 1.9rem); margin: 0 0 .35rem; }
+  .map-page-head p { margin: 0 0 .5rem; color: var(--text-secondary, #556); font-size: .9rem; line-height: 1.6; max-width: 760px; }
+  .map-loading { padding: 2rem 1rem; text-align: center; color: var(--text-secondary, #667); }
+</style>
 
 <script>
   import { initMapIsland } from '../islands/map';
 
   const container = document.getElementById('mapIsland') as HTMLElement | null;
   if (container) {
-    const lang = (container.dataset.lang === 'en' ? 'en' : 'zh') as 'zh' | 'en';
-    const data = JSON.parse(container.dataset.map || '{}');
-    initMapIsland(container, {
-      buildings: data.buildings || [],
-      relics: data.relics || [],
-      nature: data.nature || [],
-      craft: data.craft || [],
-      lang,
-    });
+    let started = false;
+    const start = async () => {
+      if (started) return;
+      started = true;
+      const lang = (container.dataset.lang === 'en' ? 'en' : 'zh') as 'zh' | 'en';
+      try {
+        const url = container.dataset.mapUrl || `/data/map-${lang}.json`;
+        const res = await fetch(url);
+        if (!res.ok) throw new Error(`map data HTTP ${res.status}`);
+        const data = await res.json();
+        initMapIsland(container, {
+          buildings: data.buildings || [],
+          relics: data.relics || [],
+          nature: data.nature || [],
+          craft: data.craft || [],
+          lang,
+        });
+      } catch (err) {
+        console.error('map init failed', err);
+        const msg = container.querySelector('.map-loading');
+        if (msg) msg.textContent = lang === 'zh' ? '地图数据加载失败，请刷新重试。' : 'Failed to load map data. Please refresh.';
+      }
+    };
+    const idle = (window as any).requestIdleCallback || ((cb: any) => window.setTimeout(cb, 350));
+    if ('IntersectionObserver' in window) {
+      const io = new IntersectionObserver((entries) => {
+        if (entries.some((e) => e.isIntersecting)) {
+          io.disconnect();
+          idle(start, { timeout: 1500 });
+        }
+      }, { rootMargin: '300px 0px' });
+      io.observe(container);
+    } else {
+      idle(start, { timeout: 1500 });
+    }
   }
 </script>
-
