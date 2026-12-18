@@ -4,6 +4,7 @@
 > 最后更新：2026-12-18（《CONTENT-UPGRADE-PLAN》阶段 0–6 完成并全量验收：6284 条内容 pass、780 图 0 fail、14347 页构建成功、路由/SEO 0 错 0 警告；国保建筑 5,469 条本轮未动）
 > 当前执行计划：`CONTENT-UPGRADE-PLAN.md`（阶段 0–6 已完成，最后国保建筑专项暂缓）。`CONTENT-STANDARD.md` 已升 v1.1；旧 `MASTER-PLAN-v4.md` 仅作历史。
 > 部署基线：仍按 `test` 分支 → `test.guobao.org` 验收；生产 `guobao.org` DNS/301 切换未做，勿动。
+> 2026-12-18 收口：里程碑提交 `dd8eafb7` + CI 修复 `a501ecac` 已推送 main/test，GitHub Actions main/test 均成功，`test.guobao.org` 已部署并抽查 200（地图 HTML 9.4KB、图片台账 780 图、新条目改名与 silk-road 路线链接正确）；7 个分站（relics/nature/craft 内容分站 + relicsimg/natureimg/craftimg/sitesimg 影像分站）已重建并部署，`relicsimg.guobao.org/data/images.json` 为 381 图；`sites.guobao.org` 因本轮国保建筑未改动保持原状。CI 修复：`prebuild-geo.mjs` 现自动运行 `build-image-ledger.mjs`，使 `/data/image-ledger.json` 与 `.csv` 在干净 CI 环境也能生成。
 > 待办/遗留：① 36 条国内文物/技艺缺图 `pending-review`（宁缺毋滥，未找到同时满足直接对应 + 免费商用可核验来源）；② 国保建筑专项（S/A/B 分级重写与配图，独立计划）；③ 国保建筑仍有 1,193 条英文段落开头句复用（v1.1 `opening_reused` 编辑门当前只覆盖 relics/nature/craft/trails 四站）；④ `/map/` 性能优化已完成（懒初始化 + 地图 JSON 拆包 + ARIA），Lighthouse 未重跑；⑤ 海外新增 110 条中文正文数据驱动比例偏高、部分 nature/craft 英文存在机械句式，后续内容专项可继续打磨；⑥ 6 条新路线约 1500–2200 汉字未完全达 2500 字目标。
 
 ---
