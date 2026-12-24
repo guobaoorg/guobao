@@ -1,8 +1,11 @@
 ---
 // ============================================================
-// 移动端底部导航栏
+// 手机底部标签栏（仅 ≤639px 显示）：5 个主入口
+// 首页 / 地图 / 探索 / 搜索 / 更多（底部抽屉）
+// 平板与桌面不显示本组件，使用顶栏完整导航
 // ============================================================
 import { t, localePath, type Lang } from '../utils/i18n';
+import Icon from './Icon.astro';
 
 interface Props {
   lang?: Lang;
@@ -11,52 +14,87 @@ interface Props {
 
 const { lang = 'zh', currentPath = '/' } = Astro.props;
 
-const tabItems = [
-  { key: 'home', path: '/', icon: '🏠' },
-  { key: 'map', path: '/map', icon: '🗺️' },
-  { key: 'sites', path: '/building', icon: '🏛️' },
-  { key: 'relics', path: '/relics', icon: '🏺' },
-  { key: 'nature', path: '/nature', icon: '🌿' },
-  { key: 'craft', path: '/craft', icon: '🎭' },
-  { key: 'search', path: '/search', icon: '🔍' },
+const tabs = [
+  { key: 'home', path: '/', icon: 'home', label: t('nav.home', lang) },
+  { key: 'map', path: '/map', icon: 'map', label: t('nav.map', lang) },
+  { key: 'explore', path: '/explore', icon: 'explore', label: lang === 'zh' ? '探索' : 'Explore' },
+  { key: 'search', path: '/search', icon: 'search', label: t('nav.search', lang) },
 ];
 
 const isActive = (path: string) => {
   if (path === '/') return currentPath === '/' || currentPath === '';
   return currentPath.startsWith(path);
 };
+
+const moreLinks = [
+  { path: '/building', icon: 'building', label: t('nav.sites', lang) },
+  { path: '/relics', icon: 'relic', label: t('nav.relics', lang) },
+  { path: '/nature', icon: 'nature', label: t('nav.nature', lang) },
+  { path: '/craft', icon: 'craft', label: t('nav.craft', lang) },
+  { path: '/trail', icon: 'compass', label: lang === 'zh' ? '主题路线' : 'Trails' },
+  { path: '/curation', icon: 'bookmark', label: lang === 'zh' ? '策展专题' : 'Curations' },
+  { path: '/gallery', icon: 'grid', label: lang === 'zh' ? '图片画廊' : 'Gallery' },
+  { path: '/image-ledger', icon: 'list', label: lang === 'zh' ? '图片台账' : 'Image ledger' },
+];
 ---
 
-<nav class="mobile-tab-bar" aria-label={lang === 'en' ? 'Bottom navigation' : '底部导航'}>
-  <div class="mobile-tab-bar__inner">
-    {tabItems.map((item) => (
-      <a href={localePath(item.path, lang)} class="mobile-tab-bar__item" class:list={{ active: isActive(item.path) }}>
-        <span class="mobile-tab-bar__icon">{item.icon}</span>
-        <span class="mobile-tab-bar__label">{t(`nav.${item.key}`, lang)}</span>
+<nav class="mobile-tab-bar" aria-label={lang === 'en' ? 'Primary mobile navigation' : '手机主导航'}>
+  {tabs.map((tab) => (
+    <a
+      href={localePath(tab.path, lang)}
+      class:list={['mobile-tab-bar__item', { active: isActive(tab.path) }]}
+      aria-current={isActive(tab.path) ? 'page' : undefined}
+    >
+      <Icon name={tab.icon} />
+      <span>{tab.label}</span>
+    </a>
+  ))}
+  <button class="mobile-tab-bar__item" id="moreTabBtn" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="moreSheet">
+    <Icon name="more" />
+    <span>{lang === 'zh' ? '更多' : 'More'}</span>
+  </button>
+</nav>
+
+<div class="sheet-backdrop" id="moreSheetBackdrop" hidden></div>
+<div class="sheet" id="moreSheet" role="dialog" aria-modal="true" aria-labelledby="moreSheetTitle" hidden>
+  <div class="sheet__handle" aria-hidden="true"></div>
+  <div class="sheet__head">
+    <h2 class="sheet__title" id="moreSheetTitle">{lang === 'zh' ? '全部栏目' : 'All Sections'}</h2>
+    <button class="sheet__close" id="moreSheetClose" type="button" aria-label={lang === 'zh' ? '关闭' : 'Close'}>
+      <Icon name="close" />
+    </button>
+  </div>
+  <div class="more-sheet__grid">
+    {moreLinks.map((item) => (
+      <a href={localePath(item.path, lang)} class="more-sheet__item">
+        <Icon name={item.icon} />
+        <span>{item.label}</span>
       </a>
     ))}
   </div>
-</nav>
+</div>
 
 <style>
   .mobile-tab-bar {
     display: none;
-    position: fixed;
-    bottom: 0;
-    left: 0;
-    right: 0;
-    z-index: 1000;
-    background: var(--bg-card);
-    border-top: 1px solid var(--border-light);
-    padding-bottom: env(safe-area-inset-bottom, 0);
-    box-shadow: 0 -2px 8px rgba(0, 0, 0, .06);
   }
 
-  .mobile-tab-bar__inner {
-    display: flex;
-    justify-content: space-around;
-    align-items: center;
-    height: 56px;
+  @media (max-width: 639px) {
+    .mobile-tab-bar {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: var(--z-tabbar);
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      height: calc(var(--tabbar-height) + env(safe-area-inset-bottom, 0px));
+      padding-bottom: env(safe-area-inset-bottom, 0px);
+      background: var(--header-bg);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-top: 1px solid var(--border-light);
+    }
   }
 
   .mobile-tab-bar__item {
@@ -64,36 +102,94 @@ const isActive = (path: string) => {
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    gap: 1px;
-    flex: 1;
-    min-width: 0;
-    padding: 4px 1px;
+    gap: 3px;
+    min-height: var(--touch-target);
+    padding: 4px 2px;
+    border: 0;
+    background: transparent;
+    color: var(--text-secondary);
+    font-size: 0.6875rem;
+    line-height: 1.2;
+    font-family: inherit;
     text-decoration: none;
-    color: var(--text-muted);
-    font-size: 0.625rem;
-    font-weight: 500;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  .mobile-tab-bar__item :global(.icon) {
+    width: 22px;
+    height: 22px;
   }
 
   .mobile-tab-bar__item.active {
     color: var(--accent-color);
+    font-weight: 700;
   }
 
-  .mobile-tab-bar__icon {
-    font-size: 1.25rem;
-    line-height: 1;
+  .more-sheet__grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.5rem;
   }
 
-  .mobile-tab-bar__label {
-    line-height: 1.2;
-    text-align: center;
-    max-width: 100%;
-    overflow: hidden;
-    text-overflow: ellipsis;
-    white-space: nowrap;
+  .more-sheet__item {
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+    min-height: 52px;
+    padding: 0 0.9rem;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border-light);
+    background: var(--bg-primary);
+    color: var(--text-primary);
+    font-size: 0.95rem;
+    text-decoration: none;
   }
 
-  @media (max-width: 768px) {
-    .mobile-tab-bar { display: block; }
-    body { padding-bottom: 56px; }
+  .more-sheet__item:hover {
+    border-color: var(--accent-color);
+    color: var(--accent-color);
   }
 </style>
+
+<script>
+  const moreBtn = document.getElementById('moreTabBtn');
+  const moreSheet = document.getElementById('moreSheet');
+  const moreBackdrop = document.getElementById('moreSheetBackdrop');
+  const moreClose = document.getElementById('moreSheetClose');
+
+  const setMoreOpen = (open: boolean) => {
+    if (!moreSheet || !moreBackdrop) return;
+    moreSheet.hidden = !open;
+    moreBackdrop.hidden = !open;
+    // 等待一帧再加 is-open，保证 transition 生效
+    if (open) {
+      requestAnimationFrame(() => {
+        moreSheet.classList.add('is-open');
+        moreBackdrop.style.opacity = '1';
+      });
+      moreBtn?.setAttribute('aria-expanded', 'true');
+      moreClose?.focus();
+      document.body.style.overflow = 'hidden';
+    } else {
+      moreSheet.classList.remove('is-open');
+      moreBackdrop.style.opacity = '0';
+      const hide = () => {
+        moreSheet.hidden = true;
+        moreBackdrop.hidden = true;
+      };
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) hide();
+      else setTimeout(hide, 220);
+      moreBtn?.setAttribute('aria-expanded', 'false');
+      document.body.style.overflow = '';
+      moreBtn?.focus();
+    }
+  };
+
+  moreBtn?.addEventListener('click', () => setMoreOpen(moreSheet?.hidden ?? true));
+  moreClose?.addEventListener('click', () => setMoreOpen(false));
+  moreBackdrop?.addEventListener('click', () => setMoreOpen(false));
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && moreSheet && !moreSheet.hidden) setMoreOpen(false);
+  });
+</script>

@@ -1,0 +1,198 @@
+/* ============================================================
+   国宝地图 · 设计令牌（design tokens）
+   颜色 / 排版 / 间距 / 圆角 / 阴影 / 层级 / 动效 / 断点
+   兼容旧变量名（--bg-primary 等），旧页面无需一次性改写
+   ============================================================ */
+
+:root {
+  color-scheme: light;
+
+  /* ---------- 背景 ---------- */
+  --bg-primary: #FAF8F3;
+  --bg-secondary: #F5F0E8;
+  --bg-card: #FDFCFA;
+  --bg-hover: #EDE8E0;
+  --bg-input: #F3EFE7;
+  --surface: #FDFCFA;
+  --border: #D4CFC4;
+
+  /* ---------- 文字 ---------- */
+  --text-primary: #2C2416;
+  --text-secondary: #5A4D3A;
+  --text-muted: #675C4B;
+  --text-white: #FAF8F3;
+
+  /* ---------- 边框 ---------- */
+  --border-color: #D4CFC4;
+  --border-light: #E8E4DC;
+
+  /* ---------- 主题色（朱红） ---------- */
+  --accent-color: #B22222;
+  --accent-hover: #8B1A1A;
+  --accent-contrast: #FFFFFF;
+  --accent-soft: rgba(178, 34, 34, 0.10);
+  --accent-light: #FDE8E8;
+
+  /* ---------- 语义色 ---------- */
+  --color-success: #2D6A2D;
+  --color-warning: #8B5A00;
+  --color-danger: #B22222;
+  --color-info: #24517E;
+
+  /* ---------- 标签色（亮色） ---------- */
+  --tag-era-bg: #E8F4E8;
+  --tag-era-border: #C5E0C5;
+  --tag-era-fg: #2D6A2D;
+  --tag-cat-bg: #FEF3E2;
+  --tag-cat-border: #F0D9B5;
+  --tag-cat-fg: #7A4E00;
+  --tag-badge-bg: #FDE8E8;
+  --tag-badge-border: #F5C5C5;
+  --tag-badge-fg: #A11C1C;
+  --tag-overseas-bg: #E8F0FB;
+  --tag-overseas-border: #C6D8F2;
+  --tag-overseas-fg: #24517E;
+  --tag-neutral-bg: #F1EDE5;
+  --tag-neutral-border: #DDD6C9;
+  --tag-neutral-fg: #4E4433;
+
+  /* ---------- 阴影 ---------- */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, .04);
+  --shadow: 0 1px 3px rgba(0, 0, 0, .08);
+  --shadow-md: 0 4px 6px rgba(0, 0, 0, .06);
+  --shadow-lg: 0 10px 15px rgba(0, 0, 0, .08);
+
+  /* ---------- 圆角 ---------- */
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius: 8px;
+  --radius-md: 10px;
+  --radius-lg: 12px;
+  --radius-xl: 18px;
+  --radius-full: 9999px;
+
+  /* ---------- 间距刻度（4px 基准） ---------- */
+  --space-0: 0;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+
+  /* ---------- 字号 ---------- */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.375rem;
+  --text-2xl: 1.75rem;
+  --text-3xl: 2.25rem;
+
+  /* ---------- 布局 ---------- */
+  --header-height: 56px;
+  --tabbar-height: 60px;
+  --header-bg: rgba(253, 252, 250, .92);
+  --max-width: 1400px;
+  --container-pad: 16px;
+  --content-width: 820px;
+
+  /* ---------- 触控与层级 ---------- */
+  --touch-target: 44px;
+  --z-header: 100;
+  --z-drawer: 900;
+  --z-tabbar: 800;
+  --z-modal: 1000;
+  --z-toast: 1100;
+
+  /* ---------- 动效 ---------- */
+  --ease-standard: cubic-bezier(.2, .7, .2, 1);
+  --dur-fast: 150ms;
+  --dur-base: 220ms;
+  --transition-fast: all .15s ease;
+  --transition: all .2s ease;
+
+  /* ---------- 文章阅读 ---------- */
+  --article-font-size: 1.125rem;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --header-bg: rgba(13, 17, 23, .92);
+  --bg-primary: #0d1117;
+  --bg-secondary: #161b22;
+  --bg-card: #1c2128;
+  --bg-hover: #252b35;
+  --bg-input: #161b22;
+  --surface: #1c2128;
+  --border: #30363d;
+
+  --text-primary: #e6edf3;
+  --text-secondary: #b1bac4;
+  --text-muted: #9aa4af;
+  --text-white: #FAF8F3;
+
+  --border-color: #30363d;
+  --border-light: #21262d;
+
+  --accent-color: #f77866;
+  --accent-hover: #ff9585;
+  --accent-contrast: #16120c;
+  --accent-soft: rgba(247, 120, 102, 0.15);
+  --accent-light: rgba(247, 120, 102, 0.18);
+
+  --color-success: #7ee08f;
+  --color-warning: #f2c66d;
+  --color-danger: #ff9c8e;
+  --color-info: #9fcbff;
+
+  --tag-era-bg: rgba(94, 226, 143, 0.14);
+  --tag-era-border: rgba(94, 226, 143, 0.35);
+  --tag-era-fg: #a6ecb5;
+  --tag-cat-bg: rgba(242, 198, 109, 0.14);
+  --tag-cat-border: rgba(242, 198, 109, 0.36);
+  --tag-cat-fg: #f3d48f;
+  --tag-badge-bg: rgba(247, 120, 102, 0.16);
+  --tag-badge-border: rgba(247, 120, 102, 0.42);
+  --tag-badge-fg: #ffb4a9;
+  --tag-overseas-bg: rgba(88, 166, 255, 0.16);
+  --tag-overseas-border: rgba(88, 166, 255, 0.4);
+  --tag-overseas-fg: #a8d1ff;
+  --tag-neutral-bg: rgba(255, 255, 255, 0.06);
+  --tag-neutral-border: rgba(255, 255, 255, 0.14);
+  --tag-neutral-fg: #cfd6de;
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, .35);
+  --shadow: 0 1px 3px rgba(0, 0, 0, .45);
+  --shadow-md: 0 4px 6px rgba(0, 0, 0, .5);
+  --shadow-lg: 0 10px 15px rgba(0, 0, 0, .6);
+}
+
+/* ---------- 断点（对齐文档 §3.1） ----------
+   xs ≤ 639px 手机 / md 640–1023px 平板 / lg 1024–1439px 桌面 / xl ≥ 1440px 宽屏 */
+
+@media (min-width: 640px) {
+  :root {
+    --header-height: 60px;
+    --container-pad: 24px;
+  }
+}
+
+@media (min-width: 1024px) {
+  :root {
+    --container-pad: 32px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --transition-fast: none;
+    --transition: none;
+    --dur-fast: 0ms;
+    --dur-base: 0ms;
+  }
+}

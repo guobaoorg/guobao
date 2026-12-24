@@ -43,3 +43,4 @@ verify*.log
 lighthouse-*.log
 preview.log
 reports/lighthouse-*.json
+public/search-index/

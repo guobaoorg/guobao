@@ -1,0 +1,14 @@
+---
+// 统一 SVG 图标（引用 public/icons/sprite.svg 的 symbol），替代 emoji 图标
+interface Props {
+  name: string;
+  class?: string;
+  label?: string;
+  size?: 'sm' | 'md' | 'lg';
+}
+const { name, class: className = '', label, size = 'md' } = Astro.props;
+const cls = ['icon', size === 'sm' ? 'icon--sm' : size === 'lg' ? 'icon--lg' : '', className].filter(Boolean).join(' ');
+---
+<svg class={cls} aria-hidden={label ? undefined : 'true'} role={label ? 'img' : undefined} aria-label={label}>
+  <use href={`/icons/sprite.svg#i-${name}`}></use>
+</svg>

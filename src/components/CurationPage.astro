@@ -14,6 +14,21 @@ const siteNames: Record<string, [string, string]> = {
   trails: ['主题路线', 'Route'],
   buildings: ['古建遗产', 'Heritage site'],
 };
+// 英文策展页：部分条目的 noteEn 仍是中文省名，显示前映射为英文
+const provinceEn: Record<string, string> = {
+  北京: 'Beijing', 天津: 'Tianjin', 河北: 'Hebei', 山西: 'Shanxi', 内蒙古: 'Inner Mongolia',
+  辽宁: 'Liaoning', 吉林: 'Jilin', 黑龙江: 'Heilongjiang', 上海: 'Shanghai', 江苏: 'Jiangsu',
+  浙江: 'Zhejiang', 安徽: 'Anhui', 福建: 'Fujian', 江西: 'Jiangxi', 山东: 'Shandong',
+  河南: 'Henan', 湖北: 'Hubei', 湖南: 'Hunan', 广东: 'Guangdong', 广西: 'Guangxi',
+  海南: 'Hainan', 重庆: 'Chongqing', 四川: 'Sichuan', 贵州: 'Guizhou', 云南: 'Yunnan',
+  西藏: 'Tibet', 陕西: 'Shaanxi', 甘肃: 'Gansu', 青海: 'Qinghai', 宁夏: 'Ningxia', 新疆: 'Xinjiang',
+  香港: 'Hong Kong', 澳门: 'Macau', 台湾: 'Taiwan',
+};
+const regionEn = (s: string) => {
+  if (!s || !/[\u4e00-\u9fff]/.test(s)) return s;
+  const key = s.replace(/(壮族自治区|回族自治区|维吾尔自治区|自治区|特别行政区|省|市)$/, '');
+  return provinceEn[key] || provinceEn[s] || s;
+};
 ---
 <PageLayout lang={lang} currentPath="/curation" title={title} description={lead.slice(0, 120)}>
   <div class="container curation-page">
@@ -31,7 +46,9 @@ const siteNames: Record<string, [string, string]> = {
     </header>
 
     <section class="curation-grid" aria-label={zh ? '精选条目' : 'Selected entries'}>
-      {curation.items.map((it: any) => (
+      {curation.items.map((it: any) => {
+        const note = zh ? it.noteZh : regionEn(it.noteEn);
+        return (
         <article class="curation-card">
           <a class="curation-card__media" href={zh ? it.pathZh : it.pathEn}>
             {it.image ? (
@@ -43,11 +60,12 @@ const siteNames: Record<string, [string, string]> = {
           <div class="curation-card__body">
             <span class="curation-card__tag">{zh ? siteNames[it.site]?.[0] : siteNames[it.site]?.[1]}</span>
             <h2><a href={zh ? it.pathZh : it.pathEn}>{zh ? it.nameZh : it.nameEn}</a></h2>
-            {(zh ? it.noteZh : it.noteEn) && <p>{zh ? it.noteZh : it.noteEn}</p>}
+            {note && <p>{note}</p>}
             {it.overseas && <span class="curation-card__badge">{zh ? '海外馆藏' : 'Overseas'}</span>}
           </div>
         </article>
-      ))}
+        );
+      })}
     </section>
 
     {curation.trailIds?.length > 0 && (

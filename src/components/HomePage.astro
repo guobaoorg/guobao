@@ -7,7 +7,7 @@ import { getCollection } from 'astro:content';
 import { eras, eraColors, getEarliestDynasty } from '../utils/config';
 import PageLayout from '../layouts/PageLayout.astro';
 import { t, localePath, type Lang } from '../utils/i18n';
-import { getMuseumById } from '../utils/museums';
+import Icon from './Icon.astro';
 
 interface Props {
   lang: Lang;
@@ -15,16 +15,17 @@ interface Props {
 
 const { lang } = Astro.props;
 
-const buildingEntries = await getCollection((lang === 'zh' ? 'buildings-zh' : 'buildings-en') as any);
-const relicsEntries = await getCollection((lang === 'zh' ? 'relics-zh' : 'relics-en') as any);
-const natureEntries = await getCollection((lang === 'zh' ? 'nature-zh' : 'nature-en') as any);
-const craftEntries = await getCollection((lang === 'zh' ? 'craft-zh' : 'craft-en') as any);
+const buildingEntries = (await getCollection((lang === 'zh' ? 'buildings-zh' : 'buildings-en') as any)) as any[];
+const relicsEntries = (await getCollection((lang === 'zh' ? 'relics-zh' : 'relics-en') as any)) as any[];
+const natureEntries = (await getCollection((lang === 'zh' ? 'nature-zh' : 'nature-en') as any)) as any[];
+const craftEntries = (await getCollection((lang === 'zh' ? 'craft-zh' : 'craft-en') as any)) as any[];
 
+const themePages: Record<string, string> = { sites: '/building', relics: '/relics', nature: '/nature', craft: '/craft' };
 const themes = [
-  { key: 'sites', icon: '🏛️', label: lang === 'zh' ? '建筑' : 'Sites', color: '#ff7a59', count: buildingEntries.length },
-  { key: 'relics', icon: '🏺', label: lang === 'zh' ? '文物' : 'Relics', color: '#f2c66d', count: relicsEntries.length },
-  { key: 'nature', icon: '🌿', label: lang === 'zh' ? '自然' : 'Nature', color: '#5ee28f', count: natureEntries.length },
-  { key: 'craft', icon: '🎭', label: lang === 'zh' ? '技艺' : 'Craft', color: '#b69cff', count: craftEntries.length },
+  { key: 'sites', icon: 'building', label: lang === 'zh' ? '建筑' : 'Sites', color: '#ff7a59', count: buildingEntries.length },
+  { key: 'relics', icon: 'relic', label: lang === 'zh' ? '文物' : 'Relics', color: '#f2c66d', count: relicsEntries.length },
+  { key: 'nature', icon: 'nature', label: lang === 'zh' ? '自然' : 'Nature', color: '#5ee28f', count: natureEntries.length },
+  { key: 'craft', icon: 'craft', label: lang === 'zh' ? '技艺' : 'Craft', color: '#b69cff', count: craftEntries.length },
 ];
 
 const visibleEras = eras.filter((e: any) => e.timeline !== false);
@@ -34,57 +35,7 @@ for (const e of buildingEntries as any[]) {
   if (eraId) siteEraCounts.set(eraId, (siteEraCounts.get(eraId) || 0) + 1);
 }
 
-const prefix = lang === 'en' ? '/en' : '';
-const homeMapData = {
-  sites: (buildingEntries as any[]).map((e) => ({
-    id: e.data.id,
-    name: e.data.name,
-    nameEn: e.data.nameEn || '',
-    era: e.data.era || '',
-    category: e.data.category || '',
-    province: e.data.province || '',
-    provinceName: e.data.provinceName || e.data.province || '',
-    href: `${prefix}/building/${e.data.province}/${e.data.id}/`,
-  })),
-  relics: (relicsEntries as any[]).map((e) => {
-    const mus = getMuseumById(e.data.museumId);
-    return {
-      id: e.data.id,
-      name: e.data.name,
-      nameEn: e.data.nameEn || '',
-      era: e.data.era || '',
-      category: e.data.category || '',
-      provinceName: e.data.provinceName || '',
-      museum: e.data.museum || '',
-      museumId: e.data.museumId || '',
-      collectionType: e.data.collectionType || 'domestic',
-      city: mus?.cityZh || '',
-      cityEn: mus?.cityEn || '',
-      country: mus?.countryZh || '',
-      countryEn: mus?.countryEn || '',
-      href: `${prefix}/relics/${e.data.id}/`,
-    };
-  }),
-  nature: (natureEntries as any[]).map((e) => ({
-    id: e.data.id,
-    name: e.data.name,
-    nameEn: e.data.nameEn || '',
-    category: e.data.category || '',
-    provinceName: e.data.provinceName || '',
-    distribution: e.data.distribution || '',
-    href: `${prefix}/nature/${e.data.id}/`,
-  })),
-  craft: (craftEntries as any[]).map((e) => ({
-    id: e.data.id,
-    name: e.data.name,
-    nameEn: e.data.nameEn || '',
-    category: e.data.category || '',
-    provinceName: e.data.provinceName || '',
-    origin: e.data.origin || '',
-    href: `${prefix}/craft/${e.data.id}/`,
-  })),
-};
-const homeMapJson = JSON.stringify(homeMapData).replace(/</g, '\\u003c');
+const browseHrefs = Object.fromEntries(Object.entries(themePages).map(([k, p]) => [k, localePath(p, lang)]));
 ---
 
 <PageLayout lang={lang} currentPath="/" immersive>
@@ -92,6 +43,8 @@ const homeMapJson = JSON.stringify(homeMapData).replace(/</g, '\\u003c');
     id="globeApp"
     class="globe-app"
     data-lang={lang}
+    data-data-url={`/data/home-${lang}.json`}
+    data-browse={JSON.stringify(browseHrefs)}
     aria-label={lang === 'zh' ? '国宝地图交互式卫星地球' : 'Guobao Map interactive satellite globe'}
   >
     <h1 class="sr-only">{t('site.name', lang)} — {t('site.slogan', lang)}</h1>
@@ -115,7 +68,7 @@ const homeMapJson = JSON.stringify(homeMapData).replace(/</g, '\\u003c');
           aria-selected={th.key === 'sites' ? 'true' : 'false'}
           style={`--c:${th.color}`}
         >
-          <span class="globe-theme__icon" aria-hidden="true">{th.icon}</span>
+          <Icon name={th.icon} class="globe-theme__icon" />
           <span class="globe-theme__name">{th.label}</span>
           <span class="globe-theme__count">{th.count}</span>
         </button>
@@ -123,12 +76,10 @@ const homeMapJson = JSON.stringify(homeMapData).replace(/</g, '\\u003c');
     </nav>
 
     <div class="globe-controls glass" role="group" aria-label={lang === 'zh' ? '地球视角控制' : 'Globe controls'}>
-      <button id="globeZoomIn" type="button" aria-label={lang === 'zh' ? '放大' : 'Zoom in'}>＋</button>
-      <button id="globeZoomOut" type="button" aria-label={lang === 'zh' ? '缩小' : 'Zoom out'}>－</button>
-      <button id="globeReset" type="button" aria-label={lang === 'zh' ? '回到中国视角' : 'Reset view'}>
-        <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg>
-      </button>
-      <button id="globeRotate" type="button" aria-label={lang === 'zh' ? '暂停自动旋转' : 'Pause auto-rotation'} aria-pressed="true">❚❚</button>
+      <button id="globeZoomIn" type="button" aria-label={lang === 'zh' ? '放大' : 'Zoom in'}><Icon name="zoom-in" /></button>
+      <button id="globeZoomOut" type="button" aria-label={lang === 'zh' ? '缩小' : 'Zoom out'}><Icon name="zoom-out" /></button>
+      <button id="globeReset" type="button" aria-label={lang === 'zh' ? '回到中国视角' : 'Reset view'}><Icon name="reset" /></button>
+      <button id="globeRotate" type="button" aria-label={lang === 'zh' ? '暂停自动旋转' : 'Pause auto-rotation'} aria-pressed="true"><Icon name="clock" /></button>
     </div>
 
     <section class="globe-era glass" id="globeEraPanel" aria-label={lang === 'zh' ? '年代筛选' : 'Era filter'}>
@@ -144,6 +95,7 @@ const homeMapJson = JSON.stringify(homeMapData).replace(/</g, '\\u003c');
           {lang === 'zh' ? '拖动旋转 · 滚轮连续缩放至街区 · 点击光点查看详情' : 'Drag to rotate · Scroll to zoom into streets · Click a point'}
         </span>
         <div class="globe-era__tools">
+          <a id="globeBrowse" class="globe-era__browse" href={localePath('/building', lang)}>{lang === 'zh' ? '浏览列表 →' : 'Browse list →'}</a>
           <button id="globeEraReset" class="globe-era__reset" type="button">{lang === 'zh' ? '全部年代' : 'All eras'}</button>
           <button id="globeEraPrev" class="globe-era__nav" type="button" aria-label={lang === 'zh' ? '向左滚动年代' : 'Scroll eras left'}>‹</button>
           <button id="globeEraNext" class="globe-era__nav" type="button" aria-label={lang === 'zh' ? '向右滚动年代' : 'Scroll eras right'}>›</button>
@@ -174,7 +126,7 @@ const homeMapJson = JSON.stringify(homeMapData).replace(/</g, '\\u003c');
     <div id="globeTooltip" class="globe-tooltip" role="status" aria-live="polite"></div>
 
     <aside id="globePopover" class="globe-popover glass" aria-hidden="true" aria-label={lang === 'zh' ? '点位详情' : 'Point details'}>
-      <button id="globePopoverClose" class="globe-popover__close" type="button" aria-label={lang === 'zh' ? '关闭' : 'Close'}>×</button>
+      <button id="globePopoverClose" class="globe-popover__close" type="button" aria-label={lang === 'zh' ? '关闭' : 'Close'}><Icon name="close" /></button>
       <span id="globePopoverBadge" class="globe-popover__badge"></span>
       <h2 id="globePopoverTitle" class="globe-popover__title"></h2>
       <p id="globePopoverSubtitle" class="globe-popover__subtitle"></p>
@@ -188,15 +140,16 @@ const homeMapJson = JSON.stringify(homeMapData).replace(/</g, '\\u003c');
       <div class="globe-loading__ring"></div>
       <p>{lang === 'zh' ? '正在展开卫星地球…' : 'Loading the satellite globe…'}</p>
     </div>
-    <script is:inline type="application/json" id="globeData" set:html={homeMapJson}></script>
 
     <div id="globeFallback" class="globe-fallback" hidden>
       <div class="globe-fallback__panel glass">
         <h2>{lang === 'zh' ? '国宝地图' : 'Guobao Map'}</h2>
-        <p>{lang === 'zh' ? '当前浏览器无法启用 3D 地球，可前往卫星地图继续探索。' : '3D globe is unavailable in this browser. Continue on the satellite map.'}</p>
+        <p id="globeFallbackText">{lang === 'zh' ? '已为你切换到轻量浏览模式。可前往卫星地图或直接浏览内容。' : 'Lite mode is on. Continue on the satellite map or browse the collections.'}</p>
         <div class="globe-fallback__actions">
-          <a href={localePath('/map', lang)}>{lang === 'zh' ? '打开卫星地图 →' : 'Open satellite map →'}</a>
+          <a href={localePath('/explore', lang)}>{lang === 'zh' ? '开始探索 →' : 'Start exploring →'}</a>
+          <a href={localePath('/map', lang)}>{lang === 'zh' ? '打开卫星地图' : 'Open satellite map'}</a>
           <a href={localePath('/building', lang)}>{lang === 'zh' ? '浏览国保建筑' : 'Browse heritage sites'}</a>
+          <button id="globeForce" type="button">{lang === 'zh' ? '仍要加载 3D 地球' : 'Load 3D globe anyway'}</button>
         </div>
       </div>
     </div>
@@ -204,22 +157,98 @@ const homeMapJson = JSON.stringify(homeMapData).replace(/</g, '\\u003c');
 </PageLayout>
 
 <script>
+  // 首页地球加载策略：
+  // 1) 首屏先出静态海报（不阻塞 LCP）；
+  // 2) 首屏绘制后延迟 400ms 再按空闲加载数据与 MapLibre（数据外置为 /data/home-{lang}.json）；
+  // 3) 省流量 / 弱网 / 低内存设备 / WebGL2 不可用：直接进入轻量模式，不下载 1MB 的 globe chunk。
   const root = document.getElementById('globeApp') as HTMLElement | null;
-  const dataEl = document.getElementById('globeData') as HTMLElement | null;
   if (root) {
-    (async () => {
+    const loadingEl = document.getElementById('globeLoading');
+    const fallbackEl = document.getElementById('globeFallback');
+    const dataUrl = root.dataset.dataUrl || '/data/home-zh.json';
+    let started = false;
+
+    const showFallback = (lighter = false, noForce = false) => {
+      loadingEl?.classList.add('is-hidden');
+      root.classList.add('globe-app--fallback');
+      if (fallbackEl) fallbackEl.hidden = false;
+      if (lighter) {
+        const text = document.getElementById('globeFallbackText');
+        if (text) {
+          text.textContent = root.dataset.lang === 'en'
+            ? 'Your device or network prefers a lighter experience. Browse the collections or open the satellite map.'
+            : '已为你切换到轻量浏览模式。可前往卫星地图或直接浏览内容。';
+        }
+      }
+      if (noForce) {
+        const force = document.getElementById('globeForce');
+        if (force) force.hidden = true;
+      }
+    };
+
+    // 仅做特性检测，不在此处创建 WebGL 上下文（创建上下文会触发 GPU/SwiftShader 初始化，阻塞主线程数百毫秒）；
+    // 若 MapLibre 初始化时仍失败，start() 的 catch 分支会回退到轻量模式。
+    const hasWebGL = () => {
       try {
-        const mod = await import('../islands/globe');
-        const data = JSON.parse(dataEl?.textContent || root.dataset.map || '{}');
+        return !!(window.WebGLRenderingContext && window.WebGL2RenderingContext);
+      } catch (e) {
+        return false;
+      }
+    };
+
+    const start = async () => {
+      if (started) return;
+      started = true;
+      try {
+        const [mod, res] = await Promise.all([import('../islands/globe'), fetch(dataUrl)]);
+        if (!res.ok) throw new Error(`home data ${res.status}`);
+        const data = await res.json();
         await mod.initGlobe(root, data);
       } catch (error) {
         console.error('Globe init failed', error);
         try {
           const mod = await import('../islands/globe');
           mod.initGlobeFallback(root);
-        } catch {}
+        } catch (e) {
+          showFallback(true);
+        }
       }
-    })();
+    };
+
+    const nav = navigator as any;
+    const conn = nav.connection || nav.mozConnection || nav.webkitConnection;
+    const saveData = conn?.saveData === true;
+    const lowMem = (typeof nav.deviceMemory === 'number' && nav.deviceMemory <= 2);
+    const lowCpu = (typeof nav.hardwareConcurrency === 'number' && nav.hardwareConcurrency <= 2);
+    // 弱网判定（Network Information API）：慢 3G / 2G 或高延迟网络直接进入轻量模式，保证 5 秒内可交互（§2.3）。
+    const weakNet = !!conn && (
+      (typeof conn.downlink === 'number' && conn.downlink < 2.5) ||
+      (typeof conn.rtt === 'number' && conn.rtt > 120) ||
+      (typeof conn.effectiveType === 'string' && conn.effectiveType !== '4g')
+    );
+
+    if (!hasWebGL()) {
+      showFallback(true, true);
+    } else if (saveData || lowMem || lowCpu || weakNet) {
+      showFallback(true, false);
+      document.getElementById('globeForce')?.addEventListener('click', () => {
+        root.classList.remove('globe-app--fallback');
+        if (fallbackEl) fallbackEl.hidden = true;
+        loadingEl?.classList.remove('is-hidden');
+        started = false;
+        start();
+      });
+    } else {
+      const kickoff = () => start();
+      // 先让首屏海报/文案完成绘制，再让出主线程启动地球，避免与首屏渲染争抢主线程。
+      window.setTimeout(() => {
+        if ('requestIdleCallback' in window) {
+          (window as any).requestIdleCallback(kickoff, { timeout: 1200 });
+        } else {
+          setTimeout(kickoff, 120);
+        }
+      }, 400);
+    }
   }
 </script>
 
@@ -271,6 +300,7 @@ const homeMapJson = JSON.stringify(homeMapData).replace(/</g, '\\u003c');
     color: #fff;
     background: rgba(255, 122, 89, 0.20);
   }
+  body.page-immersive .site-header .header-search,
   body.page-immersive .site-header .lang-toggle,
   body.page-immersive .site-header .theme-toggle,
   body.page-immersive .site-header .nav-toggle {
@@ -280,11 +310,17 @@ const homeMapJson = JSON.stringify(homeMapData).replace(/</g, '\\u003c');
     backdrop-filter: blur(10px);
     -webkit-backdrop-filter: blur(10px);
   }
+  body.page-immersive .site-header .header-search:hover,
   body.page-immersive .site-header .lang-toggle:hover,
   body.page-immersive .site-header .theme-toggle:hover,
   body.page-immersive .site-header .nav-toggle:hover {
     background: rgba(255, 255, 255, 0.16);
     color: #fff;
+  }
+  body.page-immersive .site-header .header-search__kbd {
+    border-color: rgba(255, 255, 255, 0.22);
+    color: rgba(255, 255, 255, 0.7);
+    background: rgba(255, 255, 255, 0.06);
   }
   body.page-immersive .site-header .nav-menu {
     background: rgba(8, 13, 23, 0.94);
@@ -363,7 +399,7 @@ const homeMapJson = JSON.stringify(homeMapData).replace(/</g, '\\u003c');
 
   .globe-tagline {
     position: absolute;
-    top: 58px;
+    top: 68px;
     left: max(24px, calc((100vw - var(--max-width)) / 2 + 12px));
     z-index: 15;
     margin: 0;
@@ -379,7 +415,7 @@ const homeMapJson = JSON.stringify(homeMapData).replace(/</g, '\\u003c');
   /* 主题切换 */
   .globe-themes {
     position: absolute;
-    top: 54px;
+    top: 70px;
     left: 50%;
     transform: translateX(-50%);
     z-index: 20;
@@ -393,7 +429,8 @@ const homeMapJson = JSON.stringify(homeMapData).replace(/</g, '\\u003c');
     display: inline-flex;
     align-items: center;
     gap: 7px;
-    padding: 8px 15px;
+    min-height: 42px;
+    padding: 0 15px;
     border-radius: 999px;
     border: 1px solid transparent;
     background: transparent;
@@ -406,7 +443,7 @@ const homeMapJson = JSON.stringify(homeMapData).replace(/</g, '\\u003c');
     transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
   }
   .globe-theme:hover { color: #fff; background: rgba(255, 255, 255, 0.09); }
-  .globe-theme__icon { font-size: 15px; line-height: 1; filter: saturate(0.9); }
+  .globe-theme :global(.icon) { font-size: 15px; filter: saturate(0.9); }
   .globe-theme__count {
     font-size: 10.5px;
     font-variant-numeric: tabular-nums;
@@ -440,9 +477,9 @@ const homeMapJson = JSON.stringify(homeMapData).replace(/</g, '\\u003c');
     border-radius: 16px;
   }
   .globe-controls button {
-    width: 36px;
-    height: 36px;
-    border-radius: 11px;
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
     border: 0;
     background: transparent;
     color: rgba(255, 255, 255, 0.8);
@@ -454,6 +491,7 @@ const homeMapJson = JSON.stringify(homeMapData).replace(/</g, '\\u003c');
     cursor: pointer;
     transition: background 0.18s ease, color 0.18s ease;
   }
+  .globe-controls button :global(.icon) { width: 19px; height: 19px; }
   .globe-controls button:hover { background: rgba(255, 255, 255, 0.12); color: #fff; }
   .globe-controls button.is-off { color: #f2c66d; }
   .globe-controls #globeRotate { font-size: 10px; letter-spacing: 0.04em; }
@@ -508,9 +546,24 @@ const homeMapJson = JSON.stringify(homeMapData).replace(/</g, '\\u003c');
     overflow: hidden;
     text-overflow: ellipsis;
   }
-  .globe-era__tools { display: flex; align-items: center; gap: 4px; flex-shrink: 0; }
+  .globe-era__tools { display: flex; align-items: center; gap: 5px; flex-shrink: 0; }
+  .globe-era__browse {
+    display: inline-flex;
+    align-items: center;
+    height: 30px;
+    padding: 0 10px;
+    border-radius: 999px;
+    background: rgba(255, 122, 89, 0.16);
+    border: 1px solid rgba(255, 122, 89, 0.35);
+    color: #ffd7cc;
+    font-size: 11.5px;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .globe-era__browse:hover { background: rgba(255, 122, 89, 0.28); color: #fff; }
   .globe-era__reset {
-    height: 26px;
+    height: 30px;
     padding: 0 10px;
     border-radius: 999px;
     border: 1px solid rgba(255, 255, 255, 0.14);
@@ -523,8 +576,8 @@ const homeMapJson = JSON.stringify(homeMapData).replace(/</g, '\\u003c');
   .globe-era__reset:hover:not(:disabled) { background: rgba(255, 255, 255, 0.13); color: #fff; }
   .globe-era__reset:disabled { cursor: default; }
   .globe-era__nav {
-    width: 26px;
-    height: 26px;
+    width: 30px;
+    height: 30px;
     border-radius: 50%;
     border: 1px solid rgba(255, 255, 255, 0.12);
     background: rgba(255, 255, 255, 0.05);
@@ -650,12 +703,15 @@ const homeMapJson = JSON.stringify(homeMapData).replace(/</g, '\\u003c');
   }
   .globe-popover__close {
     position: absolute;
-    top: 8px; right: 10px;
-    width: 28px; height: 28px;
+    top: 6px; right: 6px;
+    width: 44px; height: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
     border-radius: 50%;
     border: 0;
     background: transparent;
-    color: rgba(255, 255, 255, 0.55);
+    color: rgba(255, 255, 255, 0.62);
     font-size: 20px;
     line-height: 1;
     cursor: pointer;
@@ -711,7 +767,7 @@ const homeMapJson = JSON.stringify(homeMapData).replace(/</g, '\\u003c');
     display: flex;
     align-items: center;
     justify-content: center;
-    height: 38px;
+    min-height: 44px;
     border-radius: 11px;
     background: linear-gradient(135deg, #ff7a59, #e65c3c);
     color: #fff;
@@ -770,7 +826,7 @@ const homeMapJson = JSON.stringify(homeMapData).replace(/</g, '\\u003c');
     align-items: center;
     justify-content: center;
     padding: 16px;
-    background: linear-gradient(180deg, rgba(3, 6, 13, 0.45), rgba(3, 6, 13, 0.82)), url('/textures/esri-world-imagery-4096.webp') center / cover no-repeat;
+    background: linear-gradient(180deg, rgba(3, 6, 13, 0.45), rgba(3, 6, 13, 0.82)), url('/textures/esri-world-imagery-1280.webp') center / cover no-repeat;
   }
   .globe-fallback[hidden] { display: none !important; }
   .globe-fallback__panel {
@@ -782,17 +838,24 @@ const homeMapJson = JSON.stringify(homeMapData).replace(/</g, '\\u003c');
   .globe-fallback__panel h2 { margin: 0 0 8px; font-size: 22px; }
   .globe-fallback__panel p { margin: 0 0 16px; font-size: 13px; line-height: 1.7; color: rgba(255, 255, 255, 0.72); }
   .globe-fallback__actions { display: flex; flex-direction: column; gap: 8px; }
-  .globe-fallback__actions a {
-    display: block;
-    padding: 10px 14px;
+  .globe-fallback__actions a,
+  .globe-fallback__actions button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 0 14px;
     border-radius: 11px;
     background: rgba(255, 255, 255, 0.1);
     border: 1px solid rgba(255, 255, 255, 0.16);
     color: #fff;
     font-size: 13px;
+    font-family: inherit;
     text-decoration: none;
+    cursor: pointer;
   }
-  .globe-fallback__actions a:first-child { background: linear-gradient(135deg, #ff7a59, #e65c3c); border-color: transparent; }
+  .globe-fallback__actions a:first-child { background: linear-gradient(135deg, #ff7a59, #e65c3c); border-color: transparent; font-weight: 600; }
+  .globe-fallback__actions button[hidden] { display: none; }
 
   @media (max-width: 900px) {
     .globe-tagline { display: none; }
@@ -801,27 +864,37 @@ const homeMapJson = JSON.stringify(homeMapData).replace(/</g, '\\u003c');
 
   @media (max-width: 768px) {
     .globe-themes {
-      top: 47px;
-      max-width: calc(100vw - 16px);
+      top: 64px;
+      left: 8px;
+      right: 8px;
+      transform: none;
+      max-width: none;
       padding: 4px;
       gap: 2px;
+      border-radius: 16px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      justify-content: flex-start;
     }
+    .globe-themes::-webkit-scrollbar { display: none; }
     .globe-theme {
-      padding: 7px 10px;
+      flex-shrink: 0;
+      min-height: 44px;
+      padding: 0 11px;
       gap: 4px;
       font-size: 12.5px;
     }
-    .globe-theme__icon { font-size: 13px; }
+    .globe-theme :global(.icon) { font-size: 14px; }
     .globe-theme__count { display: none; }
     .globe-controls {
       right: 10px;
-      top: 92px;
+      top: 120px;
       transform: none;
       flex-direction: row;
       padding: 4px;
-      border-radius: 14px;
+      border-radius: 16px;
     }
-    .globe-controls button { width: 33px; height: 33px; font-size: 15px; }
+    .globe-controls button { width: 44px; height: 44px; font-size: 15px; }
     .globe-era {
       bottom: calc(10px + env(safe-area-inset-bottom, 0px));
       width: calc(100vw - 16px);
@@ -833,26 +906,50 @@ const homeMapJson = JSON.stringify(homeMapData).replace(/</g, '\\u003c');
     .globe-era__title { font-size: 11px; gap: 4px; }
     .globe-era__icon { font-size: 13px; }
     .globe-era__selected { font-size: 11px; padding: 2px 8px; }
-    .globe-era__reset { height: 24px; padding: 0 8px; font-size: 10.5px; }
-    .globe-era__nav { width: 24px; height: 24px; font-size: 14px; }
-    .globe-era__chip { height: 28px; padding: 0 9px; font-size: 11.5px; gap: 5px; }
+    .globe-era__browse { height: 34px; padding: 0 9px; font-size: 11px; }
+    .globe-era__reset { height: 34px; padding: 0 8px; font-size: 10.5px; }
+    .globe-era__nav { display: none; }
+    .globe-era__chip { min-height: 40px; padding: 0 10px; font-size: 12px; gap: 5px; }
     .globe-era__count { font-size: 9.5px; }
+    /* 手机端点位详情 → 底部抽屉 */
     .globe-popover {
-      right: 8px;
-      left: 8px;
-      bottom: calc(116px + env(safe-area-inset-bottom, 0px));
+      left: 0;
+      right: 0;
+      bottom: 0;
       width: auto;
       max-width: none;
-      padding: 14px 14px 12px;
+      max-height: 78dvh;
+      overflow-y: auto;
+      padding: 22px 16px calc(16px + env(safe-area-inset-bottom, 0px));
+      border-radius: 20px 20px 0 0;
+      border-left: 0;
+      border-right: 0;
+      border-bottom: 0;
+      transform: translateY(105%);
       transform-origin: bottom center;
+      background: rgba(10, 15, 26, 0.94);
+      transition: transform 0.26s cubic-bezier(0.2, 0.7, 0.2, 1), opacity 0.2s ease, visibility 0.26s;
     }
-    .globe-popover__title { font-size: 17px; }
+    .globe-popover::before {
+      content: "";
+      position: absolute;
+      top: 8px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 40px;
+      height: 4px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.28);
+    }
+    .globe-popover.is-open { transform: translateY(0); }
+    .globe-popover__title { font-size: 18px; }
+    .globe-popover__close { top: 10px; right: 8px; }
     .globe-credit { display: none; }
   }
 
   @media (max-width: 420px) {
     .globe-era__reset { display: none; }
-    .globe-theme { padding: 7px 8px; font-size: 12px; }
+    .globe-theme { padding: 0 9px; font-size: 12px; }
   }
 </style>
 

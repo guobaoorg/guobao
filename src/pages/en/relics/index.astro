@@ -5,12 +5,13 @@ import PageLayout from '../../../layouts/PageLayout.astro';
 import { getLangFromUrl, useTranslations, localePath, type Lang } from '../../../utils/i18n';
 import { getMuseumById } from '../../../utils/museums';
 import manifest from '../../../../data/image-manifest.json';
+import { relicCategoryEn } from '../../../utils/relic-category';
 
 const lang = getLangFromUrl(Astro.url) as Lang;
 const tr = useTranslations(lang);
 
 const collectionName = lang === 'zh' ? 'relics-zh' : 'relics-en';
-const entries = await getCollection(collectionName as any);
+const entries = (await getCollection(collectionName as any)) as any[];
 const published = entries.filter((e: any) => e.data.contentStatus === 'published' || e.data.contentStatus === 'verified');
 
 const domesticCount = published.filter((e: any) => (e.data.collectionType || 'domestic') !== 'overseas').length;
@@ -18,7 +19,8 @@ const overseasCount = published.filter((e: any) => e.data.collectionType === 'ov
 
 const catMap = new Map<string, number>();
 for (const e of published) {
-  catMap.set(e.data.category, (catMap.get(e.data.category) || 0) + 1);
+  const cat = relicCategoryEn(e.data.category);
+  catMap.set(cat, (catMap.get(cat) || 0) + 1);
 }
 const categories = [...catMap.entries()].sort((a, b) => b[1] - a[1]);
 
@@ -41,7 +43,7 @@ const museumInfo = (relic: any) => {
 
 <PageLayout lang={lang} currentPath="/relics" title="Relics">
   <div class="container">
-    <header class="site-header">
+    <header class="page-head">
       <h1>Relics</h1>
       <p class="site-subtitle">
         From relics forbidden from export to Chinese masterpieces held in museums worldwide — movable treasures catalogued by collection and era.
@@ -95,7 +97,7 @@ const museumInfo = (relic: any) => {
               <div class="relic-card__era">{relic.data.era}</div>
               <h3 class="relic-card__name">{relic.data.name}</h3>
               <div class="relic-card__meta">
-                <span class="relic-card__cat">{relic.data.category}</span>
+                <span class="relic-card__cat">{relicCategoryEn(relic.data.category)}</span>
                 {info && <span class="relic-card__museum">📍 {info}</span>}
               </div>
               {relic.data.batch > 0 && <div class="relic-card__badge">Restricted from export · Batch {relic.data.batch}</div>}
@@ -131,8 +133,8 @@ const museumInfo = (relic: any) => {
 </PageLayout>
 
 <style is:global>
-  .site-header { text-align: center; padding: 2rem 0 1rem; }
-  .site-header h1 { font-size: 1.75rem; color: var(--text-primary); margin-bottom: 0.5rem; }
+  .page-head { text-align: center; padding: 2rem 0 1rem; }
+  .page-head h1 { font-size: 1.75rem; color: var(--text-primary); margin-bottom: 0.5rem; }
   .site-subtitle { font-size: 0.875rem; color: var(--text-secondary); max-width: 660px; margin: 0 auto; line-height: 1.7; }
   .relic-stats { display: flex; justify-content: center; gap: 0.5rem; flex-wrap: wrap; margin-top: 0.75rem; font-size: 0.8125rem; color: var(--text-secondary); }
   .relic-stats strong { color: var(--accent-color); }

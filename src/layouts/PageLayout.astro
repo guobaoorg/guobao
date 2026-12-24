@@ -59,6 +59,7 @@ const breadcrumbs = isDetail
 ---
 
 <BaseLayout title={title} description={description} lang={lang} noindex={noindex} zhPath={zhPath} enPath={enPath} noAlternates={noAlternates} article={isDetail} breadcrumbs={breadcrumbs} ogImage={ogImage} bodyClass={immersive ? 'page-immersive' : undefined}>
+  <slot name="head" slot="head" />
   <a class="skip-link" href="#mainContent">{lang === 'en' ? 'Skip to main content' : '跳到主要内容'}</a>
   <SiteHeader lang={lang} currentPath={currentPath} zhPath={resolvedZh} enPath={resolvedEn} hideLangSwitch={noAlternates} />
   <main id="mainContent">
@@ -68,30 +69,16 @@ const breadcrumbs = isDetail
   <MobileTabBar lang={lang} currentPath={currentPath} />
 </BaseLayout>
 
-<style is_global>
-  .skip-link {
-    position: absolute;
-    left: 0.75rem;
-    top: -60px;
-    z-index: 1000;
-    padding: 0.6rem 0.9rem;
-    background: var(--accent-color, #B22222);
-    color: var(--accent-contrast, #fff);
-    border-radius: 0 0 8px 8px;
-    font-size: 0.85rem;
-    text-decoration: none;
-    transition: top 0.15s ease;
-  }
-  .skip-link:focus { top: 0; }
-  :focus-visible { outline: 2px solid var(--accent-color, #B22222); outline-offset: 2px; border-radius: 4px; }
+<style is:global>
   main {
     min-height: calc(100vh - var(--header-height) - 40px);
     padding: 0.75rem 0 1.5rem;
   }
 
-  @media (max-width: 768px) {
+  /* 手机端为底部标签栏留出安全区（平板/桌面不显示底栏，无需留白） */
+  @media (max-width: 639px) {
     main {
-      min-height: calc(100vh - var(--header-height) - 96px);
+      padding-bottom: calc(var(--tabbar-height) + env(safe-area-inset-bottom, 0px) + 1.25rem);
     }
   }
 </style>

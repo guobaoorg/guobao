@@ -1,0 +1,45 @@
+---
+// 离线兜底页：由 Service Worker 在断网导航时返回；中英双语、不参与索引
+import PageLayout from '../layouts/PageLayout.astro';
+---
+
+<PageLayout lang="zh" title="当前离线" currentPath="/offline" noindex>
+  <div class="container offline-page">
+    <div class="offline-card">
+      <div class="offline-icon" aria-hidden="true">
+        <svg viewBox="0 0 64 64" width="64" height="64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round">
+          <circle cx="32" cy="32" r="26" />
+          <path d="M14 22c10-5 26-5 36 0M19 32c8-4 18-4 26 0M26 42c4-2 8-2 12 0" />
+          <circle cx="32" cy="50" r="2.5" fill="currentColor" stroke="none" />
+          <path d="M10 12l44 44" />
+        </svg>
+      </div>
+      <h1>当前离线 · You're offline</h1>
+      <p class="offline-lead">
+        网络暂时不可用。已访问过的页面可能仍可打开；重新联网后即可继续探索国宝地图。
+      </p>
+      <p class="offline-lead offline-lead--en">
+        The network is unavailable right now. Pages you have visited may still open; reconnect to continue exploring Guobao Map.
+      </p>
+      <div class="offline-actions">
+        <a class="btn" href="/">返回首页</a>
+        <a class="btn btn--ghost" href="/map/">打开地图</a>
+        <a class="btn btn--ghost" href="/search/">站内搜索</a>
+        <a class="btn btn--ghost" href="/en/">English Home</a>
+      </div>
+    </div>
+  </div>
+</PageLayout>
+
+<style>
+  .offline-page { display: flex; justify-content: center; padding: 3rem 0 4rem; }
+  .offline-card {
+    max-width: 560px; width: 100%; text-align: center; padding: 2rem 1.5rem;
+    border: 1px solid var(--border-color); border-radius: var(--radius-xl); background: var(--bg-card);
+  }
+  .offline-icon { display: inline-flex; color: var(--accent-color); margin-bottom: 0.75rem; }
+  .offline-card h1 { font-size: clamp(1.35rem, 3vw, 1.75rem); margin: 0 0 0.75rem; }
+  .offline-lead { font-size: 0.9375rem; color: var(--text-secondary); line-height: 1.75; margin: 0 0 0.5rem; }
+  .offline-lead--en { font-size: 0.875rem; color: var(--text-muted); margin-bottom: 1.25rem; }
+  .offline-actions { display: flex; flex-wrap: wrap; gap: 0.6rem; justify-content: center; }
+</style>

@@ -117,24 +117,28 @@ export const collections = {
   'buildings-zh': defineCollection({
     loader: heritageLoader(),
     schema: buildingSchema,
+    // @ts-expect-error legacy content loader 运行时支持 srcDir
     srcDir: './src/content/zh/buildings',
   }),
   // 英文版建筑
   'buildings-en': defineCollection({
     loader: heritageLoader(),
     schema: buildingSchema,
+    // @ts-expect-error legacy content loader 运行时支持 srcDir
     srcDir: './src/content/en/buildings',
   }),
   // 中文版路线
   'trails-zh': defineCollection({
     loader: heritageLoader(),
     schema: trailSchema,
+    // @ts-expect-error legacy content loader 运行时支持 srcDir
     srcDir: './src/content/zh/trails',
   }),
   // 英文版路线
   'trails-en': defineCollection({
     loader: heritageLoader(),
     schema: trailSchema,
+    // @ts-expect-error legacy content loader 运行时支持 srcDir
     srcDir: './src/content/en/trails',
   }),
 
@@ -143,33 +147,39 @@ export const collections = {
   'relics-zh': defineCollection({
     loader: heritageLoader(),
     schema: relicSchema,
+    // @ts-expect-error legacy content loader 运行时支持 srcDir
     srcDir: './src/content/zh/relics',
   }),
   'relics-en': defineCollection({
     loader: heritageLoader(),
     schema: relicSchema,
+    // @ts-expect-error legacy content loader 运行时支持 srcDir
     srcDir: './src/content/en/relics',
   }),
   // nature 自然（中英）
   'nature-zh': defineCollection({
     loader: heritageLoader(),
     schema: natureSchema,
+    // @ts-expect-error legacy content loader 运行时支持 srcDir
     srcDir: './src/content/zh/nature',
   }),
   'nature-en': defineCollection({
     loader: heritageLoader(),
     schema: natureSchema,
+    // @ts-expect-error legacy content loader 运行时支持 srcDir
     srcDir: './src/content/en/nature',
   }),
   // craft 非遗（中英）
   'craft-zh': defineCollection({
     loader: heritageLoader(),
     schema: craftSchema,
+    // @ts-expect-error legacy content loader 运行时支持 srcDir
     srcDir: './src/content/zh/craft',
   }),
   'craft-en': defineCollection({
     loader: heritageLoader(),
     schema: craftSchema,
+    // @ts-expect-error legacy content loader 运行时支持 srcDir
     srcDir: './src/content/en/craft',
   }),
 };

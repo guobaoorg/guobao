@@ -6,7 +6,7 @@ import { getLangFromUrl, localePath, type Lang } from '../../../utils/i18n';
 import { buildingCategories } from '../../../utils/config';
 
 const lang = getLangFromUrl(Astro.url) as Lang;
-const entries = await getCollection((lang === 'zh' ? 'buildings-zh' : 'buildings-en') as any);
+const entries = (await getCollection((lang === 'zh' ? 'buildings-zh' : 'buildings-en') as any)) as any[];
 const catCounts = new Map<string, number>();
 for (const e of entries as any[]) {
   catCounts.set(e.data.category, (catCounts.get(e.data.category) || 0) + 1);
@@ -37,7 +37,7 @@ const topBatches = [...batches.entries()].sort((a, b) => b[1] - a[1]).slice(0, 8
 
 <PageLayout lang={lang} currentPath="/building" title={lang === 'zh' ? '国保建筑' : 'Heritage Sites'}>
   <div class="container">
-    <header class="site-header">
+    <header class="page-head">
       <h1>{lang === 'zh' ? '国保建筑' : 'Heritage Sites'}</h1>
       <p class="site-subtitle">
         {lang === 'zh'
@@ -93,8 +93,8 @@ const topBatches = [...batches.entries()].sort((a, b) => b[1] - a[1]).slice(0, 8
 </PageLayout>
 
 <style is:global>
-  .site-header { text-align: center; padding: 2rem 0 1rem; }
-  .site-header h1 { font-size: 1.75rem; color: var(--text-primary); margin-bottom: 0.5rem; }
+  .page-head { text-align: center; padding: 2rem 0 1rem; }
+  .page-head h1 { font-size: 1.75rem; color: var(--text-primary); margin-bottom: 0.5rem; }
   .site-subtitle { font-size: 0.875rem; color: var(--text-secondary); max-width: 640px; margin: 0 auto; line-height: 1.7; }
   .quick-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem; margin: 1.25rem 0 2rem; }
   .quick-links a { padding: 0.4rem 0.85rem; border-radius: 999px; border: 1px solid var(--border-color); background: var(--bg-card); color: var(--text-primary); text-decoration: none; font-size: 0.8125rem; }

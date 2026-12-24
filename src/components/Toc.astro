@@ -1,0 +1,71 @@
+---
+// 文章目录：根据章节生成锚点列表，滚动时高亮当前章节（IntersectionObserver）
+interface Props {
+  items: Array<{ id: string; label: string }>;
+  lang?: 'zh' | 'en';
+  id?: string;
+  title?: string;
+}
+const { items, lang = 'zh', id = 'article-toc', title } = Astro.props;
+const zh = lang === 'zh';
+---
+
+{items.length > 0 && (
+  <nav class="toc-nav" id={id} aria-label={zh ? '本页目录' : 'On this page'} data-toc>
+    <h2 class="toc-nav__title">{title || (zh ? '本页目录' : 'On this page')}</h2>
+    <ol>
+      {items.map((it) => (
+        <li><a href={`#${it.id}`} data-toc-link={it.id}>{it.label}</a></li>
+      ))}
+    </ol>
+  </nav>
+)}
+
+<script>
+  const links = Array.from(document.querySelectorAll<HTMLAnchorElement>('[data-toc-link]'));
+  if (links.length) {
+    const map = new Map<string, HTMLAnchorElement>();
+    links.forEach((a) => map.set(a.dataset.tocLink || '', a));
+    const targets = Array.from(map.keys())
+      .map((tid) => document.getElementById(tid))
+      .filter((el): el is HTMLElement => !!el);
+
+    let currentId = '';
+    const setCurrent = (tid: string) => {
+      if (!tid || tid === currentId) return;
+      currentId = tid;
+      map.forEach((a, key) => {
+        const on = key === tid;
+        a.classList.toggle('is-current', on);
+        if (on) a.setAttribute('aria-current', 'location');
+        else a.removeAttribute('aria-current');
+      });
+    };
+
+    if ('IntersectionObserver' in window && targets.length) {
+      const visible = new Map<string, number>();
+      const io = new IntersectionObserver(
+        (entries) => {
+          for (const e of entries) {
+            const tid = e.target.id;
+            if (e.isIntersecting) visible.set(tid, e.boundingClientRect.top);
+            else visible.delete(tid);
+          }
+          if (visible.size) {
+            const first = [...visible.entries()].sort((a, b) => a[1] - b[1])[0];
+            setCurrent(first[0]);
+          }
+        },
+        { rootMargin: '-15% 0px -65% 0px', threshold: [0, 0.25, 0.75] }
+      );
+      targets.forEach((t) => io.observe(t));
+    }
+
+    links.forEach((a) => {
+      a.addEventListener('click', () => {
+        const tid = a.dataset.tocLink || '';
+        if (tid) setCurrent(tid);
+      });
+    });
+  }
+</script>

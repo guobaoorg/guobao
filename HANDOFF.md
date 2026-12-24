@@ -1,11 +1,11 @@
-# HANDOFF.md · 国保地图（guobao.org）重构项目 · AI 交接文档
+# HANDOFF.md · 国宝地图（guobao.org）项目 · AI 交接文档
 
-> 写给**接手这个项目的下一个 AI**。先读本文，再按需读 `PROJECT-SUMMARY.md`、`REFACTOR-PLAN.md`。
-> 最后更新：2026-12-18（《CONTENT-UPGRADE-PLAN》阶段 0–6 完成并全量验收：6284 条内容 pass、780 图 0 fail、14347 页构建成功、路由/SEO 0 错 0 警告；国保建筑 5,469 条本轮未动）
-> 当前执行计划：`CONTENT-UPGRADE-PLAN.md`（阶段 0–6 已完成，最后国保建筑专项暂缓）。`CONTENT-STANDARD.md` 已升 v1.1；旧 `MASTER-PLAN-v4.md` 仅作历史。
-> 部署基线：仍按 `test` 分支 → `test.guobao.org` 验收；生产 `guobao.org` DNS/301 切换未做，勿动。
-> 2026-12-18 收口：里程碑提交 `dd8eafb7` + CI 修复 `a501ecac` 已推送 main/test，GitHub Actions main/test 均成功，`test.guobao.org` 已部署并抽查 200（地图 HTML 9.4KB、图片台账 780 图、新条目改名与 silk-road 路线链接正确）；7 个分站（relics/nature/craft 内容分站 + relicsimg/natureimg/craftimg/sitesimg 影像分站）已重建并部署，`relicsimg.guobao.org/data/images.json` 为 381 图；`sites.guobao.org` 因本轮国保建筑未改动保持原状。CI 修复：`prebuild-geo.mjs` 现自动运行 `build-image-ledger.mjs`，使 `/data/image-ledger.json` 与 `.csv` 在干净 CI 环境也能生成。
-> 待办/遗留：① 36 条国内文物/技艺缺图 `pending-review`（宁缺毋滥，未找到同时满足直接对应 + 免费商用可核验来源）；② 国保建筑专项（S/A/B 分级重写与配图，独立计划）；③ 国保建筑仍有 1,193 条英文段落开头句复用（v1.1 `opening_reused` 编辑门当前只覆盖 relics/nature/craft/trails 四站）；④ `/map/` 性能优化已完成（懒初始化 + 地图 JSON 拆包 + ARIA），Lighthouse 未重跑；⑤ 海外新增 110 条中文正文数据驱动比例偏高、部分 nature/craft 英文存在机械句式，后续内容专项可继续打磨；⑥ 6 条新路线约 1500–2200 汉字未完全达 2500 字目标。
+> 最后更新：2026-12-24  
+> 当前代码基线：`907f5226`（`main` 与远端 `test` 均已推送；GitHub Actions `main` 构建校验与 `test` 构建部署均成功）  
+> 测试主站：`https://test.guobao.org/`（14,347 页，已上线）；8 个三级域名分站均 200。  
+> 生产 `guobao.org`：仍由旧仓库 `guobaoorg/www` 提供，**未切换，勿在未获用户明确确认前改动**。  
+> 最新完整报告：`PROJECT-SUMMARY.md`（2026-12-24，v3.0）；内容标准：`CONTENT-STANDARD.md` v1.1；部署细节：`DEPLOYMENT.md`（部分计数以本文和 `PROJECT-SUMMARY.md` 为准）。
+> 全站体验提升（`SITE-OPTIMIZATION-PLAN.md` v1.0，M0–M4）：WP-01..WP-11 全部完成并收口。M0 基线已冻结（`reports/ui-baseline-2026-12-24.md`、`.deploy/ui-baseline/` 25 张截图、`reports/lighthouse-baseline-2026-12-24-*.json`，均基于 `907f5226`）。最终验收：`npm run build` **14,351 页** EXIT=0；`npm run verify:all` 全绿（590,169 条站内链接、SEO 14,351 HTML、`verify:a11y`、`verify:ui-budget`）；`npx astro check` 0 error / 0 warning / 22 hints；axe 52 次扫描 0 serious/critical（`reports/ui-audit-m4.md`、`reports/a11y-audit.md`）。Lighthouse 复测（`reports/lighthouse-2026-12-24.md`）：移动端 8 页 Performance 全部 **100**、Accessibility 全部 100、SEO 全部 100、Best Practices 除 `/map/` 96（唯一失败项为第三方 Esri 瓦片 `image-size-responsive`，桌面端同页 100）外全部 100；LCP 最大 1.9s（`/map/` 1.7s）、CLS 最大 0.017；桌面端 8 页 Performance 98–100。改动已提交并推送 `ssh-origin main:test`，GitHub Actions 构建校验与 `test` 部署成功，`test.guobao.org` 与 8 分站线上抽查均 200。
 
 ---
 
@@ -13,223 +13,320 @@
 
 ```powershell
 cd C:\Users\yuyan\Desktop\guobao
-npm run build              # prebuild-geo → astro build → dist/（14,347 页）
-npm run preview            # 本地预览 dist（http://localhost:4321）
-npm run verify:all         # 迁移 + 质量门 + trails + images + routes + SEO 全套校验
+
+npm run build          # prebuild（坐标/密钥/搜索索引/图片台账/MapLibre worker/CNAME）→ astro build → dist/（14,347 页；约 5–10 分钟）
+npm run preview        # 本地预览 dist（默认 http://localhost:4321，用完关掉，别长时间占用 dist）
+npm run verify:all     # 迁移 + 内容质量门 + trails + images + routes + SEO 全套校验
 ```
 
-**项目一句话**：把旧站“国保地图 guobao.org”（5469 条全国重点文物保护单位）重构成 Astro 5 全静态站；主站 + relics/nature/craft 三个分站在同一仓库（路径分区），中文根路径、英文 `/en/` 对称路由；首页为全屏可缩放卫星地球，地图坐标加密分离。网站品牌名：**国宝地图**。
+**项目一句话**：把旧站“国保地图 guobao.org”（5,469 条全国重点文物保护单位）重构成 Astro 5 全静态双语站，品牌名 **国宝地图**；主站 + relics / nature / craft 三个内容分站在同仓库路径分区；首页为全屏 MapLibre 卫星地球，可连续放大到 20 级街区影像；另有 8 个独立三级域名内容/图片分站。
 
-**当前进度（2026-12-18 里程碑）**：
-- 阶段 0 ✅ 质量门 v1.1 + trails 口径统一 + 新基线。
-- 阶段 1 ✅ 非遗技艺 300 条重写；阶段 2A ✅ 自然 100 条精修；阶段 3 ✅ 海外馆藏 110 → **220 件**（新增 110 件克利夫兰艺术博物馆 Open Access CC0，书画 36 / 瓷器 38 / 青铜 21 / 金银 2 / 玉 6 / 漆 1 / 竹木 6；馆藏号根号 + 图片 URL 双重去重；中英文、图片 480/800/1600 WebP、坐标、来源全配）。
-- 阶段 2B ◐ 国内文物/技艺补图：从 39 条缺图降至 **36 条 pending-review**（补 3 张缺失：错金银镶松石狩猎纹铜伞铤、吴“赤乌十四年”款青釉虎子、五代耀州窑摩羯形水盂；另给国博藏三彩骆驼载乐俑加 1 张第二视角图）；补图图片全部来自 Wikimedia Commons，逐张核验许可与作者并写入图片台账。
-- 阶段 4A/4B ✅ 路线 43 条来源补齐 + 扩写，新增 6 条主题路线（`five-kilns`、`jiangnan-gardens`、`grotto-art-corridor`、`silk-road`、`huizhou-villages`、`beijing-axis`），合计 **49 条 trail**（zh/en 各 49，12 条跨省中英对应，0 fail 0 warn）。
-- 阶段 5 ✅ 详情页事实卡（FactCard）+ 相关条目（RelatedItems，基于 `data/relations.json`）+ 6 个策展专题中英文页（`overseas-museums:12, five-kilns:11, jiangnan-gardens:10, grottoes:7, tea-culture:10, silk-road:7`）。
-- 阶段 6 ✅ `/map/` 首次进入空闲时再加载 + 建筑/文物/自然/技艺数据拆为 `/data/map-zh.json`（1.31MB）与 `/data/map-en.json`（1.64MB），页面 HTML 从约 2.1MB 降至约 9KB；主题与图例改为 button + `aria-pressed`，统计栏 `aria-live`；英文路线详情页 `## Route` 正常渲染路线停靠点。Lighthouse 未重跑。
-- 全站体量：published 条目 **6,284**（relics 415 = 国内 195 + 海外 220 / nature 100 / craft 300 / buildings 5,469，另 trails 49）；**780 张图片**（missing 36；风险 low 448 / low-medium 331 / medium 1；CC0 313、CC BY-SA 4.0 241、Public Domain 71、CC BY-SA 3.0 69 等；`verify-images` 0 fail 0 warn）；图片台账输出 `data/image-ledger.json`、`public/data/image-ledger.json`、`public/data/image-ledger.csv`、`reports/IMAGE-LEDGER.md`，并上线 `/image-ledger/` 与 `/en/image-ledger/`。
-- 最终验收（2026-12-18 本地）：`npm run build` → 14,347 页；`npm run verify:all` exit 0 → 迁移校验通过；质量门 6284 条全 pass 0 warn 0 fail；trails 49 zh/49 en 0 fail；images 780 0 fail；路由/内链 314,540 全过；SEO 标题/描述重复组 0，OG/Twitter/JSON-LD 结构通过。
-- 关键约定：`verify-content.mjs` 的 `opening_reused` / `opening_reused_en` 检查当前只对 `relics/nature/craft/trails` 四站生效，国保建筑保留既有内容等待建筑专项；不要误认为建筑已过 v1.1 编辑门。
-- 构建提示：Astro content layer 的自定义 loader 会受 `node_modules/.astro/data-store.json` 缓存影响；若改了 frontmatter（如名称）且新构建页面仍显示旧值，先删除 `node_modules/.astro` 与 `.astro` 再 `npm run build`。另勿留长期 HTTP 预览服务占用 `dist`，会拖慢/阻止目录替换。
-- 图片与台账注意：不要随意重跑 `.deploy/overseas/expand-v3.mjs`，它会覆盖 22 条手工补写段与 4 个改名（`cma-95208` 任预山水图 / `cma-159099` 多乳博局式镜（1995.295） / `cma-159102` 多乳博局式镜（1995.298） / `cma-131794` 汉青釉壶）；如确需重跑先清理 ledger 中 `note === 'Cleveland Museum of Art Open Access (CC0)'` 的新条目与 manifest 对应 itemId/图片目录。改 content 名称后按顺序重跑 `build-image-ledger.mjs` → `build-curations.cjs` → `build-relations.mjs` → `npm run build`。
-- 历史版本（2026-12-17 及之前）：阶段 0–4 全量完成、全站 UI 审计修复、里程碑提交 `65c22350` → `bd68442a` → `cfd220d6`（旧 556 图 / relics 195 / trails 43 基线，已推送 main 与 test）。
+**最新完成态（2026-12-18 基线，2026-12-24 复查）**
+
+- 内容升级 `CONTENT-UPGRADE-PLAN.md` 阶段 0–6 已完成并全量验收。
+- 首页连续缩放修复已上线：由 Three.js 单纹理 + Leaflet z18 覆盖层改为 **MapLibre GL JS 6.22.0 Globe projection + Esri World Imagery 单画布连续缩放（全球 → z20）**。
+- 当前数字：published **6,284**（relics 415 = 国内 195 + 海外 220 / nature 100 / craft 300 / buildings 5,469）；trails **49**（zh/en 各 49）；双语 Markdown **12,666** 个；图片 **780**（三站覆盖 779/815 ≈ 95.6%，缺图 36 条 `pending-review`）；6 个策展专题；14,347 页；站内链接 314,540 全部通过；标题/描述重复组 0。
+- 最新构建与 `verify:all` 全部通过；CI 最新 `main` run `50225640419`、`test` run `50225650497` 均 success。
+- 测试主站与 8 个分站（sites / relics / nature / craft / sitesimg / relicsimg / natureimg / craftimg）2026-12-24 全部 200；relicsimg 381 图、natureimg 100 图、craftimg 299 图、sitesimg 0 图。
 
 ---
 
-## 1. 这个项目的「用户已确认的硬规则」（不要推翻）
+## 1. 用户已确认的硬规则（不要推翻）
 
 | # | 规则 | 备注 |
-|---|------|------|
-| 1 | **Astro 5 全静态**（SSG），不用 Vue/React | 旧 Vue 代码在 `legacy-vue/`（归档不要动）；`old/` 是旧站（参考不要动） |
-| 2 | **内容 = Markdown，中英分仓**：`src/content/zh/**` 与 `src/content/en/**`，同 id 互链 | 英文是**重写**不是直译 |
-| 3 | **坐标不进 Markdown**；单独加密文件 `data/coordinates.enc.json` + `data/site-coordinates.enc.json`，前端运行时解密 | 用户明确强调的合规红线，见 §4 |
-| 4 | **根路径中文、`/en/` 英文** | `prefixDefaultLocale: false`；`localePath(path, lang)` 处理 |
-| 5 | **没有人工核验**，全部由 AI 完成，质量靠 `verify-content.mjs` 的 7 维自验证 | 用户 2026-12-12 明确说"没有人工核验，全由 AI，多想点办法多维度验证" |
-| 6 | **干净目录式 URL**：`build.format: 'directory'` | `/relics/`、`/relics/{id}/`、`/map/`、`/en/relics/`（**不要改回 `file`**） |
-| 7 | **不改主站线上**：新东西全在 `test` 分支测试（`test.guobao.org`），`main` 才是生产（guobao.org） | 用户 2026-12-13 要求 |
-| 8 | **首页要有地图 + 图层选择**：默认全部国宝点位，按钮切换 建筑/文物/自然/技艺 | 用户 2026-12-13 要求，已实现 |
-| 9 | 删除/不做：猜保小游戏、省保、不做非免费商用图 | 见 REFACTOR-PLAN §5.3 |
-| 10 | 图片只认免费商用：**台北故宫 CC BY 4.0** + Wikimedia Commons（BY/BY-SA/CC0/PD，**拒绝 NC/ND**）；北京故宫非遗可用 | 用户 2026-12-12 要求"真实、高质量、可免费商用" |
-
----
-
-## 2. 目录速查（改什么看哪里）
-
-| 要改的东西 | 文件 |
-|---|---|
-| 内容 schema（8 个 collection） | `src/content/config.ts` |
-| 内容 loader（frontmatter + `##` 分段 → `data.sections`） | `src/content/loader.ts` |
-| 页面（18 个 .astro） | `src/pages/`（见 §3 路由表） |
-| 地图岛屿（Leaflet+聚类+时间轴+主题图层） | `src/islands/map.ts` |
-| 搜索岛屿（Fuse.js） | `src/islands/search.ts` |
-| 坐标解密 | `src/utils/geo-decrypt.ts`（Web Crypto） + `src/utils/geo-key.ts`（密钥拼装） |
-| 密钥片段（构建期生成） | `src/utils/geo-parts/{palette-nums,era-order,zoom-cfg,cat-icons}.ts` |
-| 旧站配置移植（朝代/类别/省份样式） | `src/utils/config.ts` |
-| 双语字符串 / localePath | `src/utils/i18n.ts` |
-| 图片分站 URL | `src/utils/images.ts` + `src/components/ImageWithAttribution.astro` |
-| 构建前管线（prebuild） | `scripts/prebuild-geo.mjs` |
-| 迁移旧数据 | `scripts/migrate-to-new-format.mjs`、`migrate-trails-full.mjs`、`lib/slug.mjs` |
-| 三分站内容生成 | `scripts/gen-relics.mjs`、`gen-nature.mjs`、`gen-craft.mjs` |
-| 坐标提取/加密 | `scripts/extract-coordinates.mjs`（建筑）、`extract-site-coordinates.mjs`（三站） |
-| 密钥注入 | `scripts/inject-geo-key.mjs` |
-| 搜索索引 | `scripts/build-search-index.mjs` |
-| 校验 | `scripts/verify-migration.mjs`、`verify-new-sites.mjs` |
-| 权威事实参照表（改内容数据源） | `data/fact-reference.json` |
-| 博物馆坐标 | `data/museum-coordinates.json` |
-| 部署 | `.github/workflows/deploy.yml`、`DEPLOYMENT.md` |
-| 计划/交接/总结 | `REFACTOR-PLAN.md`、`NEW-SITES-CONTENT-PLAN.md`、`PROJECT-SUMMARY.md`、`HANDOFF.md` |
-
----
-
-## 3. 路由表（中英各一套，英文加 `/en` 前缀）
-
-| URL（中文） | 文件 | 说明 |
 |---|---|---|
-| `/` | `src/pages/index.astro` | 首页：Hero + 统计 + **首页地图（compact 多主题图层）** + 足迹 + 浏览维度 |
-| `/map/` | `src/pages/map.astro` | 完整地图页（时间轴 + 图例 + 主题图层） |
-| `/search/` | `src/pages/search.astro` | Fuse.js 搜索 |
-| `/building/{省}/{slug}/` | `src/pages/building/[...id].astro` | 建筑详情（5469×2） |
-| `/trail/` `/trail/{id}/` | `src/pages/trail/index.astro` + `[...id].astro` | 路线 37×2 |
-| `/province/{id}/` | `src/pages/province/[...id].astro` | 省份页 |
-| `/city/{省}/{市}/` | `src/pages/city/[...path].astro` | 城市页 |
-| `/tag/{tag}/` | `src/pages/tag/[...name].astro` | 标签页 |
-| `/eras/` `/categories/` | `eras.astro` / `categories.astro` | 索引页 |
-| `/gallery/` | `gallery.astro` | 瀑布流画廊（占位图） |
-| `/relics/` `/relics/{id}/` | `relics/index.astro` + `[...id].astro` | 文物站 144×2 |
-| `/nature/` `/nature/{id}/` | `nature/index.astro` + `[...id].astro` | 自然站 35×2 |
-| `/craft/` `/craft/{id}/` | `craft/index.astro` + `[...id].astro` | 非遗站 64×2 |
-
-**路由注意**（踩过的坑，务必遵守）：
-- 带 `/en/` 前缀的页面用 **catch-all 参数** `[...id].astro`（单段 `[id]` 不能含斜杠）
-- 收集"城市/标签/省份"列表时**只用中文 collection**（否则中英两套值会生成重复页）
-- 每个 `[...id].astro` 的 `getStaticPaths` 返回英文路径要显式拼 `en/` 前缀
+| 1 | **Astro 5 全静态 SSG**，不用 Vue/React | 旧 Vue 在 `legacy-vue/`，旧站在 `old/`；都只读归档，不要动 |
+| 2 | **内容 = Markdown，中英分仓**：`src/content/zh/**` 与 `src/content/en/**`，同 id 互链 | 英文是重写不是直译（但目前部分 nature/craft 英文仍可继续打磨） |
+| 3 | **坐标不进 Markdown** | 单独加密 `data/coordinates.enc.json`（建筑 5,469）与 `data/site-coordinates.enc.json`（三站 815），前端运行时 Web Crypto 解密；仓库里不能出现明文经纬度 |
+| 4 | **根路径中文、`/en/` 英文** | `prefixDefaultLocale: false`；`localePath(path, lang)`；`build.format: 'directory'` 不要改回 `file` |
+| 5 | **没有人工核验** | 用户明确要求全部由 AI 完成、用多维度自验证脚本保证质量；不要让用户逐条复核 |
+| 6 | **测试前缀优先** | 所有开发验证走 `test` 分支 → `test.guobao.org`；`guobao.org` 生产旧站未切换，改动生产配置必须用户确认 |
+| 7 | **首页是全屏卫星地球** | Esri World Imagery；须从全球**连续**放大到街区级（z20，能看到房屋/车辆），不能出现视图跳变/覆盖层切换；四主题（建筑/文物/自然/技艺）+ 年代两层筛选浮在图上 |
+| 8 | **图片只认免费商用真实图片** | Wikimedia Commons（CC0/PD/CC BY/CC BY-SA）+ 博物馆 Open Access 等；拒绝 NC/ND；每张图必须有作者、来源、许可、署名与详细可检索台账（规避法律风险）；宁缺毋滥，不用无关图/AI 图冒充 |
+| 9 | **出版级质量** | 内容、UI、多语言、暗色模式、移动端适配都要尽量做到最好 |
+| 10 | **本地优先与极简交付** | 网站/内容任务只改本地内容与图片，不生成 ZIP、不写飞书、不做多余过程报告；按轮次推进时不要每轮全量审计/打包，只在里程碑或明确要求时执行构建/部署；长期记忆偏好见 `mem://preference/p1_AQAXJxwcsaA`、`mem://preference/p1_AQF6TeUvh6Q` |
+| 11 | **不做的事** | 不做猜保小游戏、省保；北京故宫图片不能当免费图源（收费且限制 AI/数字展示）；不要未经确认大改设计系统/站点矩阵/命名 |
 
 ---
 
-## 4. 坐标合规方案（红线，别碰坏）
+## 2. 当前状态数字速查
 
-```
-data/.geo-key（64位hex，不进git）
-   │ inject-geo-key.mjs：拆4段 → base64偏移混淆 → src/utils/geo-parts/*.ts（4个"不起眼"文件）
-   │ extract-coordinates.mjs：旧Excel → data/coordinates.enc.json（AES-256-GCM）；5469条
-   │ extract-site-coordinates.mjs：三站 → data/site-coordinates.enc.json（240条）
-   ▼ prebuild-geo.mjs 构建前复制 → public/data/ → dist/data/
-浏览器：fetch 加密文件 → geo-key.ts 拼装密钥（逆变换）→ geo-decrypt.ts Web Crypto 解密 → 地图标点
-```
-
-**关键约束**：
-- `extract-coordinates.mjs` 与 `migrate-to-new-format.mjs` **必须共用 `scripts/lib/slug.mjs`**（`slugify` + `dedupeSlug`）→ 内容 id 与坐标 id 严格对齐（已校验 5469↔5469）
-- **任何 Markdown 不能出现 lng/lat**；`dist/` 里不能出现明文经纬度（构建后 `grep` 验证过）
-- `.gitignore` 已忽略 `data/.geo-key`、`data/coordinates.enc.json`、`data/coordinates.sample.json`、`data/site-coordinates.enc.json`、`public/data/`、`public/search-index.json`、`public/CNAME`、`dist/`、`.astro/`（2026-12-16 已补齐）
-- 威胁模型是"防顺手抓取/搜索引擎/明文仓库"，**不是**防专业逆向（用户已接受，别再卷）
+| 项目 | 数值 / 事实 |
+|---|---|
+| 当前分支 / HEAD | `main` @ `907f5226`；远端 `test` 也已指向 `907f5226` |
+| 本地 `test` 分支 | 旧引用（behind 111），**别直接推本地 test**；用 `git push ssh-origin main:test` |
+| 页面总数 | 14,347 HTML |
+| 内容条目 | buildings 5,469 / trails 49 / relics 415 / nature 100 / craft 300（均 zh+en） |
+| published 质量门 | 6,284 条全部 pass；trails 49 zh / 49 en（12 zh + 12 en cross）0 fail 0 warn |
+| 图片 | manifest 780 张；`bySite`：relics 381、craft 299、nature 100；coveredItems 779 / missingItems 36 |
+| 图片许可 | CC0 313、Public Domain 71、CC BY-SA 4.0 241、CC BY-SA 3.0 69、CC BY 4.0 25、CC BY 2.0 18、CC BY-SA 2.0 17、CC BY 3.0 14、CC BY 2.5 8、CC BY-SA 2.5 4 |
+| 图片风险 | low 448 / low-medium 331 / medium 1 |
+| 海外馆藏 | 220 件：Cleveland 160 + AIC 50 + Met 10；新增 110 件类型：书画 36 / 瓷 38 / 青铜 21 / 金 2 / 玉 6 / 漆 1 / 竹木 6 |
+| 策展专题 | 6：overseas-museums 12 / five-kilns 11 / jiangnan-gardens 10 / grottoes 7 / tea-culture 10 / silk-road 7 |
+| 路线 | 49 条；新增 6 条：five-kilns、jiangnan-gardens、grotto-art-corridor、silk-road、huizhou-villages、beijing-axis |
+| 坐标加密 | 建筑 5,469 + 三站 815；AES-256-GCM |
+| 搜索索引 | 12,666 条（`public/search-index.json`，gitignore，prebuild 生成） |
+| 地图 JSON | `public/data/map-zh.json` ~1.31MB / `map-en.json` ~1.64MB（构建生成，gitignore） |
+| 线上站点 | test 主站 + 8 分站全部 200 |
 
 ---
 
-## 5. 踩坑记录（省你时间）
+## 3. 最近里程碑与提交
+
+| 提交 | 说明 |
+|---|---|
+| `907f5226` | **最新**：首页改 MapLibre 连续卫星地球（全球至 z20 无跳变）；移除 three 依赖；新增 `public/vendor/maplibre-gl-worker.js`；清理 `HomePage.astro` 旧 `#globeSatellite` 覆盖层 |
+| `5b42740b` | 记录 2026-12-18 内容升级验收与 test 部署 |
+| `a501ecac` | CI 修复：`prebuild-geo.mjs` 自动跑 `build-image-ledger.mjs`，保证干净 CI 有 `/data/image-ledger.*` |
+| `dd8eafb7` | 内容升级阶段 0–6：relics 415、780 图、6 策展专题、地图性能优化、fact card/related items、trails 49 |
+| `e451f58c` | 107 条海外文物条目重写（zh/en） |
+| `3a434378` | 新增 110 件海外馆藏、博物馆坐标地图融合、街区卫星缩放 |
+| `8ef451fc` | 首页改全屏旋转 Esri 卫星地球 + 四主题/年代选项 |
+| `b162c8e4` | 网站更名“国宝地图”，首页以全屏地图为主 |
+| `5db49378` | 8 个三级域名分站上线 |
+| `bd68442a` / `cfd220d6` / `65c22350` | 2026-12-17 之前：全站 UI 审计、内容出版级完成、556 图基线 |
+
+**2026-12-18 首页地球改造要点（必读）**
+
+- 文件：`src/islands/globe.ts`（重写）、`src/components/HomePage.astro`（清理旧 satellite overlay + 增加 `.globe-stage .globe-map` 全屏样式）、`scripts/prebuild-geo.mjs`（复制 worker 步骤）、`package.json`（`maplibre-gl` 替换 `three`）。
+- MapLibre 6.22.0：`projection: { type: 'globe' }`；Esri 瓦片 `https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}`；`maxZoom: 20`（源 maxzoom 19）。
+- 关键修复：MapLibre 6.x 的默认 worker 路径按 `import.meta.url` 推断，Vite 分包后找不到 worker → 地图加载超时。必须在 `new maplibregl.Map` 前 `maplibregl.setWorkerUrl('/vendor/maplibre-gl-worker.js')`；worker 文件由 `prebuild-geo.mjs` 每次从 `node_modules/maplibre-gl/dist/maplibre-gl-worker.mjs` 复制到 `public/vendor/maplibre-gl-worker.js`（已提交）。
+- 初始适配：`globeRadiusZoom1 ≈ 145.42`（1440×900 实测）；`desiredR = 0.44 * Math.min(w,h)`；`fitZoom = 1 + log2(desiredR / globeRadiusZoom1)`；`desiredR` 等逻辑在 `globe.ts` 顶部 `calcFitZoom`。
+- 滚轮速率：MapLibre 默认 1/450 太慢，已 `map.scrollZoom.setWheelZoomRate(1 / 160)`；实测 40 次滚轮 2.45 → 20.00，逐级连续无跳变。
+- 交互：四主题 GeoJSON 源 + circle 点/光晕；年代 `setFilter(['==',['get','eraIdx'],idx])`；`queryRenderedFeatures` 8px 命中；同址约 5km 合并 popover；tooltip、按钮缩放/重置、自动旋转（仅接近全球视角、空闲 2800ms）、resize 保持相对缩放、移动端/英文均支持；WebGL 失败回退 `showFallback()`。
+- 旧覆盖层 DOM `#globeSatellite`、`#globeSatelliteMap`、`#globeSatelliteBack` 与 `.globe-satellite` CSS 已删除，**不要恢复**。
+- DEV-only 调试钩子：`if (import.meta.env.DEV) (window as any).__globeMap = map;`；生产构建会剔除（线上 `hasDebug: false`）。
+
+---
+
+## 4. 目录 / 文件地图（改什么看哪里）
+
+| 目标 | 文件 / 目录 |
+|---|---|
+| 首页（地球 + UI 浮层 + 脚本入口） | `src/components/HomePage.astro`、`src/islands/globe.ts` |
+| 首页旧纹理 fallback 背景 | `public/textures/esri-world-imagery-4096.webp`（`HomePage.astro` fallback CSS 还在引用，保留） |
+| 地图页 `/map/`（Leaflet） | `src/islands/map.ts`、`src/pages/map.astro`、`src/pages/en/map.astro`、`src/utils/map-data.ts` |
+| 地图 JSON 拆包 | `src/pages/data/map-zh.json.ts`、`src/pages/data/map-en.json.ts` → 输出 `/data/map-{zh,en}.json` |
+| 搜索 | `src/islands/search.ts`、`scripts/build-search-index.mjs` |
+| 内容 schema（8 collection） | `src/content/config.ts` |
+| 内容 loader（frontmatter + `##` → `sections`） | `src/content/loader.ts` |
+| 内容文件 | `src/content/{zh,en}/{buildings,trails,relics,nature,craft}/` |
+| 策展专题配置 | `src/data/curations.json`；组件 `CurationPage.astro` / `CurationIndex.astro`；页面 `src/pages/curation/**` 与 `en/curation/**` |
+| 详情页事实卡 / 相关条目 | `src/components/FactCard.astro`、`RelatedItems.astro`；`scripts/build-relations.mjs`；`data/relations.json` |
+| 图片组件 / 台账 | `ImageWithAttribution.astro`、`ImageLedger.astro`、`image-ledger.astro`、`en/image-ledger.astro` |
+| 图片数据 | `data/image-manifest.json`、`data/image-ledger.json`、`public/images/**`、`scripts/build-image-ledger.mjs`、`scripts/ingest-image.mjs` |
+| 坐标加密 | `scripts/extract-coordinates.mjs`、`extract-site-coordinates.mjs`、`inject-geo-key.mjs`；`src/utils/geo-key.ts`、`geo-decrypt.ts`、`geo-parts/*` |
+| prebuild 入口 | `scripts/prebuild-geo.mjs`（坐标 → 密钥 → 搜索索引 → 图片台账 → MapLibre worker → CNAME → 三站坐标 → 自检） |
+| 全套验证 | `scripts/verify-migration.mjs`、`verify-content.mjs`、`verify-trails.mjs`、`verify-images.mjs`、`verify-routes.mjs`、`verify-seo.mjs` |
+| 分站构建/部署 | `scripts/build-subsites.mjs`、`scripts/deploy-subsites.mjs`、`.deploy/subsites/`（gitignore） |
+| CI | `.github/workflows/deploy.yml` |
+| 身份/密钥文件（不进 git） | `data/.geo-key`、`data/coordinates.enc.json`、`data/site-coordinates.enc.json`、`public/data/`、`public/search-index.json`、`public/CNAME` |
+| 文档 | `PROJECT-SUMMARY.md`（总报告）、`HANDOFF.md`（本文）、`CONTENT-STANDARD.md`、`DEPLOYMENT.md`、`CONTENT-UPGRADE-PLAN.md`、`OVERSEAS-COLLECTION-PLAN.md`、`reports/content-audit.md`、`reports/IMAGE-LEDGER.md` |
+
+---
+
+## 5. 路由与数据端点
+
+中文根路径，英文加 `/en`；`build.format: 'directory'` 必须保留。
+
+| 中文路径 | 英文路径 | 说明 |
+|---|---|---|
+| `/` | `/en/` | 首页：MapLibre 连续卫星地球 + 主题/年代筛选 |
+| `/map/` | `/en/map/` | 完整地图页（Leaflet + markercluster，懒初始化，JSON 拆包） |
+| `/search/` | `/en/search/` | Fuse.js 搜索 |
+| `/building/{省}/{slug}/` | `/en/building/{省}/{slug}/` | 5,469 × 2 |
+| `/trail/` `/trail/{id}/` | `/en/trail/...` | 49 × 2 |
+| `/relics/` `/relics/{id}/` | `/en/relics/...` | 415 × 2（含海外馆藏） |
+| `/nature/` `/nature/{id}/` | `/en/nature/...` | 100 × 2 |
+| `/craft/` `/craft/{id}/` | `/en/craft/...` | 300 × 2 |
+| `/province/{id}/`、`/city/{省}/{市}/`、`/tag/{tag}/` | `/en/...` | 聚合页（列表只用中文 collection 生成，避免重复页） |
+| `/eras/`、`/categories/`、`/gallery/` | `/en/...` | 索引/画廊（画廊 36 项渐进加载） |
+| `/curation/`、`/curation/{slug}/` | `/en/curation/...` | 6 个策展专题 |
+| `/image-ledger/` | `/en/image-ledger/` | 图片版权台账页面 |
+| `/data/map-zh.json`、`/data/map-en.json` | — | 地图页数据（拆包后） |
+| `/data/image-ledger.json`、`/data/image-ledger.csv` | — | 图片台账线上数据 |
+| `/vendor/maplibre-gl-worker.js` | — | 首页地球 worker（prebuild 同步） |
+| `/404/` | `/en/404/` | 英文 404 由根 404 脚本自动 redirect |
+
+**路由陷阱**：
+- 英文 catch-all 用 `[...id].astro`；单段 `[id]` 不能含斜杠。
+- 每个 catch-all 的 `getStaticPaths` 返回英文路径要显式加 `en/` 前缀。
+- 省份/城市/标签列表集合只用中文 collection 生成。
+
+---
+
+## 6. 内容生产、校验与图片台账
+
+### 6.1 内容集合模型
+
+| collection | 条目（中英各） | 主要字段 / sections | 备注 |
+|---|---:|---|---|
+| buildings | 5,469 | `id name province provinceName city district category era batch tags contentStatus` + sections(desc/hist/arch/feat) | 阶段 4 已全量 published；**国保建筑专项未做**（英文 1,193 条开头复用；无配图）；v1.1 `opening_reused` 门不覆盖建筑 |
+| trails | 49 | `id title subtitle type icon color description stopCount` + sections(desc/route) | 43 旧 + 6 新；6 条新路线 1500–2200 字未达 2500 字目标 |
+| relics | 415 | `id name era category museum province provinceName batch protection excavation tags confidence contentStatus sources` + sections(简介/历史/本体/价值) | 国内 195 + 海外 220 |
+| nature | 100 | `id name nameEn scientificName category protection iucn distribution province provinceName tags confidence contentStatus sources` + sections | — |
+| craft | 300 | `id name category subCategory level batch origin province provinceName inheritor tags confidence contentStatus sources` + sections(简介/历史渊源/技艺流程/文化价值) | 部分英文正文仍可精修 |
+
+- `CONTENT-STANDARD.md` v1.1：结构 / 反模板 / 具体性 / 事实一致 / 双语 / 坐标 / 图片合规 7 维；`verify-content --gate` 要求所有 published 全 pass（目前 6,284）。
+- 修改 frontmatter `name` 等后如页面仍显示旧值：删除 `.astro` 与 `node_modules/.astro` 缓存再 build。
+- 改内容名称/分类后的推荐重建顺序：`node scripts/build-image-ledger.mjs` → `node scripts/build-curations.cjs` → `node scripts/build-relations.mjs` → `npm run build`。
+- **禁止重跑** `.deploy/overseas/expand-v3.mjs`：会覆盖 22 条手工补写段与 4 个改名（`cma-95208` 任预山水图 / `cma-159099` 多乳博局式镜 1995.295 / `cma-159102` 多乳博局式镜 1995.298 / `cma-131794` 汉青釉壶；另有 `cma-103701` 阴刻唐草文皿）。
+- 数据源：`data/fact-reference.json`、`data/museum-coordinates.json`、`data/relations.json`、`src/data/curations.json`。
+
+### 6.2 图片与版权台账
+
+- 780 张图，全部免费商用许可；统计：CC0 313 / Public Domain 71 / CC BY-SA 4.0 241 / CC BY-SA 3.0 69 / CC BY 4.0 25 / CC BY 2.0 18 / CC BY-SA 2.0 17 / CC BY 3.0 14 / CC BY 2.5 8 / CC BY-SA 2.5 4。
+- 风险：low 448 / low-medium 331 / medium 1；缺图 36 条（`missingImages`，pending-review），覆盖 relics/nature/craft 815 条中的 779 条（95.6%）；buildings 图片 0（sitesimg 0 图为诚实说明页）。
+- 图片生成：每图 480/800/1600 WebP；`data/image-manifest.json` 是主清单；`data/image-ledger.json` 是台账；`public/data/image-ledger.{json,csv}` 与 `reports/IMAGE-LEDGER.md` 由 `scripts/build-image-ledger.mjs` 生成，**已接入 `prebuild-geo.mjs`**（CI 干净环境必需）。
+- 台账规则：拒绝 NC/ND/带水印图库图；每张需来源页、作者、许可、署名；争议按 `manifestId` 下线；找不到合规图就留 missing，不用无关图/AI 图。
+- 发布/更新图片：`scripts/ingest-image.mjs`/图片管线见 `scripts/`；`verify-images` 需 0 fail 0 warn。
+
+---
+
+## 7. 坐标加密方案（红线）
+
+```text
+data/.geo-key（64 位 hex，不进 git）
+  → inject-geo-key.mjs：拆 4 段 + 变换 → src/utils/geo-parts/{palette-nums,era-order,zoom-cfg,cat-icons}.ts
+  → extract-coordinates.mjs：建筑 5,469 条 → data/coordinates.enc.json（AES-256-GCM）
+  → extract-site-coordinates.mjs：三站 815 条 → data/site-coordinates.enc.json（AES-256-GCM）
+  → prebuild-geo.mjs 复制到 public/data/ → dist/data/
+浏览器：fetch 加密 JSON → geo-key.ts 拼装密钥 → geo-decrypt.ts Web Crypto 解密 → 地图/地球标点
+```
+
+- `extract-coordinates.mjs` 与 `migrate-to-new-format.mjs` 必须共用 `scripts/lib/slug.mjs`（`slugify` + `dedupeSlug`），保证内容 id 与坐标 id 严格对齐（已校验 5,469↔5,469；三站 815↔815）。
+- 严禁把 lng/lat 写进 Markdown/HTML/提交文件；`dist/` 里不能出现明文经纬度；`.gitignore` 已覆盖 `data/.geo-key`、`*.enc.json`、`public/data/`、`public/search-index.json`、`public/CNAME`、`dist/`、`.astro/`。
+- 威胁模型是防顺手抓取/搜索引擎/明文仓库，不是防专业逆向；用户已接受，不要过度设计。
+
+---
+
+## 8. 首页地球与地图页操作/排障
+
+### 8.1 首页地球（`src/islands/globe.ts`）
+
+- **不要改回** Three.js 单纹理球体 + Leaflet 覆盖层方案。
+- 入口 DOM 在 `HomePage.astro`：`#globeApp`、`#globeStage`、`#globeLoading`、`#globeFallback`、主题按钮 `.globe-theme`、控制 `#globeZoomIn/#globeZoomOut/#globeReset/#globeRotate`、年代面板 `#globeEraPanel/#globeEraSelected/#globeEraHint/#globeEraReset/#globeEraPrev/#globeEraNext/#globeEraRail`、`#globeTooltip`、`#globePopover`。
+- 坐标数据：`/data/coordinates.enc.json`（建筑）+ `/data/site-coordinates.enc.json`（三站），运行时解密；四主题分别构建 GeoJSON source：`globe-sites-{halo,dot}`、`globe-relics-{halo,dot}`、`globe-nature-{halo,dot}`、`globe-craft-{halo,dot}`。
+- 主题/年代：`setTheme` 更新 layer visibility；`applyEraFilter` 对当前主题两层 `setFilter`；nature/craft 禁年代（显示分布地说明）。
+- 缩放：MapLibre 原生 wheel + 手势；`scrollZoom.setWheelZoomRate(1/160)`；`maxZoom: 20`；`minZoom` 为 `fitZoom - 0.9`（下限 0）；重置 `flyTo` 回 `[104,35]` + `fitZoom`。
+- Worker：`maplibregl.setWorkerUrl('/vendor/maplibre-gl-worker.js')`；`public/vendor/maplibre-gl-worker.js` 必须存在且构建前由 prebuild 复制最新版本（若升级 maplibre-gl 版本，记得同步 worker）。
+- 验证脚本（`.deploy/pptr/` 有 puppeteer-core 脚手架，不入 git）：
+  - dev 链接 `http://127.0.0.1:4322` 或 `astro preview` 4323；生产包测试可用 `https://test.guobao.org/`。
+  - Chrome 在 `C:\Program Files (x86)\Google\Chrome\Application\chrome.exe`。
+  - **实测注意**：Chrome 走系统代理 `127.0.0.1:7890` 访问 `server.arcgisonline.com` 会被 403（黑球/CORS 报错）；给 puppeteer 加 `--no-proxy-server` 或让浏览器绕过该域名即可（直连实测 34 tiles 200 / 0 errs）。不要误判为代码 bug。
+- 旧 `#globeSatellite` 覆盖层与 `three` 依赖已移除；`public/textures/esri-world-imagery-4096.webp` 仅用于 fallback 背景，不要删。
+
+### 8.2 `/map/` 地图页
+
+- 仍用 Leaflet + markercluster（`src/islands/map.ts`）；数据通过 `/data/map-{zh,en}.json` 懒加载；首页不再导入 Leaflet 覆盖层。
+- Leaflet 样式已按 WP-09 从 `BaseLayout.astro` 拆出，仅在 `/map/` 与 `/en/map/` 页面引入（首页不再加载；预算脚本有回归检查）。若新增地图页面，必须在该页 import `leaflet/dist/leaflet.css` 与 `leaflet.markercluster/dist/MarkerCluster.css`。
+- 地图外壳由纯函数 `src/utils/map-shell.ts`（`renderMapShell`）生成：`map.astro` / `en/map.astro` 首屏 SSR 直出（含 `.map__poster` 海报），`src/islands/map.ts` 检测到已有 `.map-page` 时直接接管、不重建 DOM。勿把外壳改回仅客户端渲染，否则移动端 LCP 会从 1.7s 退化到 3.6s+。
+- `/map/` ARIA/键盘/图例/统计本地化已完成；Lighthouse 复测结果见 `reports/lighthouse-2026-12-24.md`（移动端 P/A/BP/SEO = 100/100/96/100，桌面 100/100/100/100）。
+
+---
+
+## 9. 部署与凭据（不要泄露 token）
+
+### 9.1 远端与推送
+
+- 本地 root：`C:\Users\yuyan\Desktop\guobao`；`origin` 为 HTTPS（push 403 权限问题）；日常用 `ssh-origin`：`ssh://git@ssh.github.com:443/guobaoorg/guobao.git`。
+- 凭据文件：`C:\Users\yuyan\Desktop\gh_api_env\guobao.org.env`，含 `GH_DOMAIN`、`GH_ACCOUNT`、`GH_TOKEN`（不要 `cat`/打印 token；脚本读取即可）。
+- SSH key：`C:\Users\yuyan\Desktop\gh_api_env\guobao_deploy_ed25519`；known_hosts：`C:\Users\yuyan\Desktop\gh_api_env\guobao_known_hosts`；ssh.exe 在 Git MinGit 目录（见 `PROJECT-SUMMARY.md` §7.1）。
+- 推送命令：
+
+```powershell
+$env:GIT_SSH_COMMAND = '"C:\Users\yuyan\AppData\Local\Microsoft\WinGet\Packages\Git.MinGit_Microsoft.Winget.Source_8wekyb3d8bbwe\usr\bin\ssh.exe" -i "C:\Users\yuyan\Desktop\gh_api_env\guobao_deploy_ed25519" -o UserKnownHostsFile="C:\Users\yuyan\Desktop\gh_api_env\guobao_known_hosts" -o StrictHostKeyChecking=no'
+git push ssh-origin main:main
+git push ssh-origin main:test
+```
+
+- **重要**：本地 `test` 分支落后远端 111 个提交，别直接推它；用 `main:test` 同步远端 test。
+- 最新推送 `907f5226` 后，main run `50225640419` success；test run `50225650497`（build + deploy-test）success。
+- CI workflow：`push main/test` → build（verify-migration + verify-content --gate + npm run build）→ 仅 test 执行 deploy-test；Secrets `GEO_KEY`（main）与 `GEO_KEY_TEST`（test）已配置；`prebuild-geo.mjs` 自动生成图片台账与 worker，不要破坏。
+
+### 9.2 三级域名分站
+
+```powershell
+npm run build
+npm run subsites:build
+npm run subsites:deploy    # 幂等；首次需专用 deploy key；key 在 C:\Users\yuyan\Desktop\gh_api_env\subsites_deploy\<repo>_ed25519(.pub)
+```
+
+- 8 个分站：`sites`、`relics`、`nature`、`craft`、`sitesimg`、`relicsimg`、`natureimg`、`craftimg`；由 `.deploy/subsites/<repo>/` 推送至各自仓库 `main`（已是 GitHub Pages legacy 静态产物）。
+- 最近只重建了 7 个（relics/nature/craft + relicsimg/natureimg/craftimg/sitesimg）；`sites` 保持旧部署（5,469 建筑未改）。图片站 JSON 条数：381 / 100 / 299 / 0。
+- 主站跨站链接当前默认 `https://test.guobao.org`；切生产时用 `SUBSITE_MAIN_ORIGIN=https://guobao.org` 重建并推送。
+- 图片分站不要频繁 force push（大文件多）；Cloudflare 缓存旧 404 可加 `?v=` 刷新。
+
+### 9.3 生产切换清单（未获确认不要做）
+
+- [ ] 用户明确确认后：新仓库 Pages 自定义域名改 `guobao.org` + HTTPS enforce；workflow 增加 main 部署 job
+- [ ] Cloudflare DNS `guobao.org` 指向新 Pages；分站 cross-link 改生产域名并重建
+- [ ] 停用/归档 `guobaoorg/www` 旧站
+- [ ] 提交 sitemap 到 Google/Bing/百度，监控 404/索引
+- [ ] 现有旧站 `guobao.org` 与 `guobaoorg/www` 仍未改动
+
+---
+
+## 10. 提交前检查清单
+
+```powershell
+git status --short                  # 确保不包含 .geo-key / *.enc.json / public/data / dist / .deploy
+npm run verify:all                  # 期望：6284 pass; trails 49/49 0 fail; images 780 0 fail; routes 314540; SEO dup 0
+npm run build                       # 期望：14,347 pages（约 5–10 分钟）
+# 如改动首页/地球：用 dev 或 preview + puppeteer 验证，再 push main:test 等 CI
+```
+
+- 改动首页后重点验证：MapLibre 连续缩放 2.45→20、无 console error、worker 加载、四主题/年代、点位点击 popover、移动端 390×844、`/en/`。
+- 验证线上（test 部署完成后）：`https://test.guobao.org/`、`/vendor/maplibre-gl-worker.js` 200、抽查分站 200。
+- 构建后不要留 preview 进程占用 `dist`；`npm run preview` 默认 4321。
+
+---
+
+## 11. 待办优先级（接手后从这里继续）
+
+1. **生产切换（需用户确认）**：`guobao.org` DNS/Pages/HTTPS/CI main 部署/分站链接改生产/归档旧站。未确认前不要动。
+2. **国保建筑专项（待用户让做时启动）**：5,469 条建筑内容专项升级（含英文 1,193 条 `opening_reused`）、配图与 `sitesimg` 图片站、关系/专题联动；目前建筑无图片，`sitesimg.guobao.org` 是 0 图说明页。
+3. **36 条缺图 `pending-review`**：见 `data/image-ledger.json` 的 `missingImages`；继续找可核验免费商用且直接相关的真实图片并走 `ingest-image`/manifest；宁缺毋滥。
+4. **Lighthouse / 性能复测**：已随全站体验提升完成并入库：`reports/ui-baseline-2026-12-24.md`（M0 基线）、`reports/lighthouse-2026-12-24.md`（M4 复测）；后续大改后按 `DEPLOYMENT.md` §4 重跑 `.deploy/ui/run-lighthouse.mjs` 做回归。
+5. **内容精修**：6 条新路线补到 2,500 字以上；海外新增 110 条中文降低数据驱动感；nature/craft 部分英文去模板化。
+6. **分站同步**：任何主站内容/路由/图片变化后，按需重建对应内容分站与图片分站（至少 7 个；sites 在建筑未动时不动）。
+7. **文档口径**：`DEPLOYMENT.md`、`MASTER-PLAN*.md` 中仍有历史数字（relics 195、trails 43、556 图等），以 `PROJECT-SUMMARY.md` 与本文为准；后续顺手同步。
+
+---
+
+## 12. 踩坑记录（省时间）
 
 | 坑 | 表现 | 解法 |
 |---|---|---|
-| Astro 5 loader API | 旧写法 `{srcDir, selector}` 报错 | 用 `LoaderContext`（`store`, `parseData`, `generateDigest`, `config.root`）+ `store.set({id,data,filePath,body,digest})` |
-| schema strip 扩展字段 | `sections`/`body` 丢失 | schema **显式声明** `sections: z.record(z.string(),z.string())`, `body: z.string()`（passthrough 在 parseData 不生效） |
-| `sections` 位置 | 页面 `building.sections` undefined | 在 **`entry.data.sections`** |
-| YAML `#` 是注释符 | `color: #E65100` → null | 一律加引号 `color: "#E65100"`；生成脚本用 `yamlStr()` |
-| 旧 Excel 列错位 | PCN/PEN 列实际是"年代"不是类别 | 以数据为准：`r[2]/r[3]`=年代、`r[4]/r[5]`=类别、`r[6]/r[7]`=批次、`r[8]/r[9]`=省、`r[10]/r[11]`=市、`r[12]/r[13]`=区县、`r[14]/r[15]`=lng/lat、`r[16..23]`=四段长文、`r[24]/r[25]`=标签 |
-| 路线 type 缺失 | 单个路线 JSON 无 type | type 在 `old/{lang}/trail/registry.json`（按 id 查） |
-| cross.json 结构不同 | 它是 `{bs:[],ds:[]}` 跨省聚合 | 不是单条路线，迁移时跳过，内容重做阶段处理 |
-| 验证脚本要求 era | nature/craft 没有年代字段 → 全 low | `checkStructure` 的 required 按分站区分：只有 relics 必填 era |
-| 沙箱 dev server | `npx astro dev` 卡死（Vite deps 清理被 safe-delete 拦） | 预览用 `cd dist && python -m http.server 4321`；`build.format: directory` 才是目录式 URL |
-| 后台进程被回收 | 上一轮 `(python ... &)` 起的服务器下轮就没了 | 用 `run_in_background: true` 的持久后台任务（bash 工具） |
-| 首页 portals 指外链 | 首页四大主题卡片指向 `https://relics.guobao.org` | 三站目前在主仓库内，改站内 `localePath`（relics/nature/craft）；sites 仍是外部子域名 |
-| 生成内容混英文 | 中文段落里出现 `biodiversity`/`heritage` | 生成脚本模板字符串要写中文，逐条检查 |
-| **Leaflet CSS 从未引入** | 地图页/首页地图 pane、tile、marker、控件按文档流竖排，`scrollWidth=2427`、页高约 5000px | `BaseLayout.astro` 顶部在 `global.css` 之前 import `leaflet/dist/leaflet.css` 与 `leaflet.markercluster/dist/MarkerCluster.css`；地图样式统一进 `src/styles/global.css` |
-| **英文内容页元数据仍为中文** | 英文站 UI 混入中文年代、类别、馆名、批次、分布、来源、作者 | 英文 frontmatter 做可见字段本地化；`src/content/en` 可见文本 CJK 扫描为 0（仅隐藏 `craft.sources`/`nature.sources` 部分中文，及图片作者署名保留原名） |
-| **Astro 数据缓存双份** | 源文件与 dev 已更新，但 `dist` 仍产出旧内容 | dev 用 `.astro/data-store.json`，build 用 `node_modules/.astro/data-store.json`；内容大改后若 `dist` 与源不一致，先删这两处缓存再 `npm run build` |
+| **MapLibre worker 404 / 地球黑屏** | 浏览器报 `Worker failed to load`，随后 15 秒“卫星地球加载超时” | 必须在创建 Map 前 `maplibregl.setWorkerUrl('/vendor/maplibre-gl-worker.js')`；prebuild 已自动复制 worker；升级 maplibre 版本后确认 worker 同步 |
+| **Esri 瓦片 403（本地代理）** | Chrome 无头/有头均报 CORS/黑球，tile 请求 `ERR_FAILED`；直连正常 | 系统代理 `127.0.0.1:7890` 出口被 Esri 403；测试加 `--no-proxy-server` 或让浏览器绕过 `server.arcgisonline.com`；不是站点代码问题 |
+| **MapLibre 默认滚轮太慢** | 每档只放大 0.18 级，到 z20 要 90 次 | `setWheelZoomRate(1/160)`；当前 40 次可从 2.45 到 20 |
+| **MapLibre 6.x 无 UMD** | 旧写法 `maplibre-gl.js` 不存在 | 用 ESM `import * as maplibregl from 'maplibre-gl'`，CSS 单独 import |
+| **Astro content loader 缓存** | 改了 frontmatter 但 dist 仍旧值 | 删 `.astro` 与 `node_modules/.astro` 后重新 build（dev 用 `.astro`，build 用 `node_modules/.astro`） |
+| **Astro 5 loader API** | 旧 `{srcDir, selector}` 报错 | 用 `LoaderContext` + `store.set(...)`；schema 显式声明 `sections` 和 `body` |
+| **YAML `#` 注释** | `color: #E65100` 变 null | 颜色值加引号 |
+| **旧 Excel 列错位** | PCN/PEN 列实为年代 | 以迁移脚本中已验证列为准（年代 r[2]/[3]、类别 r[4]/[5]…） |
+| **Leaflet CSS 缺失** | 地图页元素竖排，页高 5000px | BaseLayout 在 global.css 前 import leaflet CSS + MarkerCluster CSS；别删 |
+| **英文页混中文** | 英文 frontmatter/UI 模板出现中文年代/类别/馆名 | 英文 frontmatter 做本地化；图片作者署名保留原名；改 UI 时检查 `/en/` |
+| **构建锁 dist** | 本地 preview 进程占住 dist，删除/替换很慢 | 预览完停止进程；Windows 清理大目录可先 robocopy 空目录 /MIR 再 rmdir |
+| **`opening_reused` 范围** | 误以为建筑英文已过 v1.1 | `verify-content.mjs` 的 `opening_reused/opening_reused_en` 只对 relics/nature/craft/trails 生效；建筑 1,193 条待专项 |
+| **误跑海外脚本** | 重跑 `.deploy/overseas/expand-v3.mjs` 覆盖手工补写/改名 | 禁止随意重跑；如必须，先清理该脚本新增的 ledger 条目与 manifest/图片目录 |
+| **分站跨站链接** | 分站指向 test 而非生产 | 生产切换时用 `SUBSITE_MAIN_ORIGIN` 重建；当前 test 验收阶段保持不变 |
 
 ---
 
-## 6. 内容数据模型速查
+## 13. 文档权威顺序与何时问用户
 
-**buildings**（5469×2，全部 published）：`id name province provinceName city district category era batch tags contentStatus` + sections(desc/hist/arch/feat)
-**trails**（43×2，中英对称 + 6 cross）：`id title subtitle type icon color description stopCount` + sections(desc/route)
-**relics**（195×2，全部 published）：`id name era category museum province provinceName batch protection excavation tags confidence contentStatus sources` + sections(简介/历史/本体/价值)
-**nature**（100×2，全部 published）：`id name nameEn scientificName category protection iucn distribution province provinceName tags confidence contentStatus sources` + sections
-**craft**（300×2，全部 published）：`id name category subCategory level batch origin province provinceName inheritor tags confidence contentStatus sources` + sections(简介/历史渊源/技艺流程/文化价值)
+**读文档顺序**：`HANDOFF.md`（本文）→ `PROJECT-SUMMARY.md`（当前全貌与数字）→ `CONTENT-STANDARD.md`（内容标准）→ `DEPLOYMENT.md`（部署/凭据/分站）→ `CONTENT-UPGRADE-PLAN.md`（内容阶段状态）→ 需要历史设计依据再看 `REFACTOR-PLAN.md` / `MASTER-PLAN-v4.md` / `OVERSEAS-COLLECTION-PLAN.md`。
 
-**参照表** `data/fact-reference.json`：
-- `forbiddenExportRelics.batch1_2002`（64 条）/ `batch2_2012_painting`（37 条）/ `batch3_2013`（43 条，**应为 94 条，待补**）
-- `nationalParks`（5）/ `worldNaturalHeritage`（15）/ `flagshipSpecies`（15）
+**需要先问用户的场景**：
+- 是否切换生产 `guobao.org` / 改 DNS / 改 Pages / 动 `guobaoorg/www`；
+- 大改站点矩阵、设计系统、品牌命名、导航结构；
+- 任何可能影响 `old/`、`legacy-vue/`、`.workbuddy/` 或用户其他项目的操作；
+- 图片许可存在争议、需要引入新的非 Wikimedia/Open Access 图源政策。
 
-**AI 多维自验证（`scripts/verify-content.mjs` → `reports/content-audit.md/.json`）**：7 维度 = 结构 / 反模板 / 具体性 / 事实一致 / 双语 / 坐标 / 图片合规；判定 pass / warn / fail，`--gate` 要求 published 全部 pass。标准见 `CONTENT-STANDARD.md`。`verify-new-sites.mjs` 已退役（仅作历史记录）。
+**不需要问、按既定规则直接做的**：
+- 按计划继续内容/图片/UI/地球优化、写文档/台账、运行 verify/build/测试、在 `test` 验收范围内修复 bug；
+- 增补合规免费商用图片（走完整台账与许可校验）。
 
----
-
-## 7. 待办与完成状态（2026-12-17 更新）
-
-### 内容与图片（阶段 0–4，已完成）
-- [x] 阶段 0–1：发布阻断修复、路由/导航/主题/无障碍、`CONTENT-STANDARD.md`、`verify-content.mjs` 与全套 verify 脚本
-- [x] 阶段 2：图片体系 556 张（relics 157/195、nature 100/100、craft 299/300），全部免费商业许可、署名完整；194 张 fallback 显式标注“非该条目专属实拍”
-- [x] 阶段 3：relics 195 / nature 100 / craft 300 全部 published pass（`verify-content --gate` 6064 条全过）
-- [x] 阶段 4：buildings 5469 全量 published pass；trails 43 对中英 + 6 cross 校验 0 fail
-- [x] 本地构建 13,879 页，`verify:all` 全绿；已推送里程碑 `65c22350` 到 `main` 与 `test`
-
-### 全站 UI 审计（2026-12-17，已完成并提交推送）
-| 问题 | 修复 | 验证 |
-|---|---|---|
-| Leaflet CSS 从未引入，地图页/首页地图布局损坏（`scrollWidth=2427`、页高 ~5000px） | `BaseLayout.astro` import Leaflet + MarkerCluster CSS；全部地图样式移入 `global.css`，flex/绝对定位/视口高度重写 | 桌面 `/map/` `sw=1440, sh=1234`，地图区 1374×914；移动 `sw=390, sh=930` |
-| 地图标签/英文地图出现 `undefined`；图例、统计、弹窗未本地化 | `getCategoryLabel` 改用 `label/labelEn`；`map.ts` 增加 `mapLang`；地图数据补 `t/g/nameEn` | 中英地图图例、统计、弹窗、年代轴正常 |
-| 暗/亮主题对比度不足；accent 按钮浅色下不可读 | 新增 `--accent-contrast`；调整 `--text-muted`/`--text-secondary`；cluster 44px | 主题切换持久化（`localStorage.guobao_theme`）通过；地图 cluster 44px |
-| 194 张 fallback 描述 `undefined所属…` | 重写中英文描述；全部 556 条 `descriptionEn` 补齐 | `verify-images` 556/0/0 |
-| 英文页面混中文（UI 模板、文物/自然/非遗/建筑/路线元数据） | 模板本地化；英文可见 frontmatter/正文全量英译；仅图片作者署名保留原名、`/en/404/` 中文首页语言链接 | dist 6938 个英文 HTML 扫描：仅 90 个文件含 CJK = 1 个语言链接 + 89 个图片作者署名 |
-| 英文 404 仍为中文体验 | 根 `404.astro` 对 `/en/*` 路径 `location.replace('/en/404/')` | `/en/this-page-does-not-exist/` → `/en/404/`，title/h1 英文 |
-| 画廊页初始高度 29,442px，图片全部一次性加载 | 中英画廊 `PAGE_SIZE=36` 渐进加载 + “加载更多图片 / Load more images”；筛选重置 36 | 初始 36 项 sh=4329，点击后 72 项 |
-| 建筑详情位置标签重复（市=区县或区=区县，436 页） | zh/en building 详情模板对 `provinceName/city/district` 去重 | 英文 City Hall：`Hong Kong Special Administrative Region Zhongxi District` 不再重复 |
-
-### 三级域名分站（2026-12-17，已全部上线）
-- [x] 用 `scripts/build-subsites.mjs` 从 `dist/` 派生 8 个静态分站，`scripts/deploy-subsites.mjs` 创建仓库/专用 deploy key/Pages 并推送
-- [x] 内容分站：`sites.guobao.org`、`relics.guobao.org`、`nature.guobao.org`、`craft.guobao.org`（分站根路径、canonical/OG/JSON-LD 改写、图片指向 `https://{theme}img.guobao.org`）
-- [x] 图片分站：`relicsimg.guobao.org`（157 张）、`natureimg.guobao.org`（100 张）、`craftimg.guobao.org`（299 张）、`sitesimg.guobao.org`（0 张说明页）；卡片标题取条目 frontmatter `name`，`/data/images.json` 正常
-- [x] 8 个分站域名全部实测 200；本地静态链接 0 broken；390px 移动端无横向溢出
-- [x] 详见 `DEPLOYMENT.md` §1/§7（含增量更新方式与专用密钥路径）
-
-### 仍待处理 / 已知限制
-1. **生产切换 / DNS / 301 / 回滚**：`guobao.org` 仍由旧仓库 `guobaoorg/www` 提供，须用户明确确认后再动；正式切换时还需将分站生成的主站跨站链接从 `https://test.guobao.org` 改为 `https://guobao.org` 并重建推送
-2. **`sitesimg.guobao.org` 无图**：manifest 暂无建筑图片，为诚实说明页；后续补图后重新生成该图片分站即可
-3. **性能复测**：本轮未重跑 Lighthouse；`/map/` 一次加载全部 6064 点位、TBT 偏高（旧基线 57/92/96/100），是下一步重点优化项
-4. **小触控控件**：首页/详情页 28–32px 控件通过 WCAG 24px 最低线但低于 44px 推荐值
-5. **长列表**：en/zh craft 300 卡在 390px 下页高约 36k px，尚未分页；gallery 已有渐进加载
-6. **英文 craft 部分正文模板化**：不属 UI 范畴，但以“出版级”标准可继续精修
-7. **主仓库脚本改动**：本轮新增 `scripts/build-subsites.mjs`、`scripts/deploy-subsites.mjs`、`package.json` 的 `subsites:build/deploy`、`.gitignore` 的 `.deploy/` 已提交并推送 `main`/`test`
-
-详见 `PROJECT-SUMMARY.md` §7/§8/§9 与 `MASTER-PLAN-v4.md` 顶部执行快照。
-
----
-
-## 8. 不要做的事
-
-- ❌ 不要把坐标写进 Markdown 或任何提交进仓库的明文文件
-- ❌ 不要把 `build.format` 改回 `'file'`（URL 会变成 `.html` 结尾，所有站内链接失效）
-- ❌ 不要动 `old/`、`legacy-vue/`（历史归档）
-- ❌ 不要删 `.workbuddy/`（项目记忆）
-- ❌ 不要把北京故宫图片当免费图源（收费+拒绝 AI/数字展示用途）
-- ❌ 不要做人工核验流程 / 不要让用户来复核（用户明确说 AI 自己做）
-- ❌ 不要把 `guobao.org` 主站直接影响（新东西走 `test` 分支）
-- ❌ 不要未经用户确认大改设计系统/站点矩阵/命名（都已收口）
-
----
-
-## 9. 关键文件在哪（一张表定位）
-
-| 想知道… | 读这个 |
-|---|---|
-| 为什么有这个项目 / 站点矩阵 / 四步走 | `REFACTOR-PLAN.md` §0-§1（路线部分以 `MASTER-PLAN.md` 为准） |
-| 内容分级 / 坐标方案 / 图片方案 | `REFACTOR-PLAN.md` §3 §6 §7 |
-| 现行总计划与阶段 | `MASTER-PLAN.md`（唯一执行依据） |
-| 内容写作与验收标准 | `CONTENT-STANDARD.md` |
-| 怎么部署 / test 分支 / 新仓库 | `DEPLOYMENT.md`（v2） |
-| 现状汇总（给负责人看） | `PROJECT-SUMMARY.md` |
-| 上次干了啥 | `.workbuddy/memory/2026-12-16.md` |
-| 内容质量审计 | `reports/content-audit.md`（自动生成） |
-
----
-
-*交接完。遇到不确定的：先读 `REFACTOR-PLAN.md` 找设计依据；改坏了 `git checkout`（如果已 init）；拿不准是否该动用户线上，先问用户。*
+*交接完。先确认当前状态，再动手；保持“test 验收、生产不动、坐标加密、图片合规、出版级质量”五条底线。*

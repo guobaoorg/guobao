@@ -7,7 +7,7 @@ import { getLangFromUrl, localePath, type Lang } from '../../utils/i18n';
 const lang = getLangFromUrl(Astro.url) as Lang;
 
 const collectionName = lang === 'zh' ? 'nature-zh' : 'nature-en';
-const entries = await getCollection(collectionName as any);
+const entries = (await getCollection(collectionName as any)) as any[];
 
 // 按类别分组
 const catMap = new Map<string, any[]>();
@@ -22,7 +22,7 @@ const published = entries.filter((e: any) => e.data.contentStatus === 'published
 
 <PageLayout lang={lang} currentPath="/nature" title={lang === 'zh' ? '国宝自然' : 'Nature'}>
   <div class="container">
-    <header class="site-header">
+    <header class="page-head">
       <h1>{lang === 'zh' ? '国宝自然' : 'Nature'}</h1>
       <p class="site-subtitle">
         {lang === 'zh'
@@ -52,8 +52,8 @@ const published = entries.filter((e: any) => e.data.contentStatus === 'published
 </PageLayout>
 
 <style is:global>
-  .site-header { text-align: center; padding: 2rem 0 1rem; }
-  .site-header h1 { font-size: 1.75rem; color: var(--text-primary); margin-bottom: 0.5rem; }
+  .page-head { text-align: center; padding: 2rem 0 1rem; }
+  .page-head h1 { font-size: 1.75rem; color: var(--text-primary); margin-bottom: 0.5rem; }
   .site-subtitle { font-size: 0.875rem; color: var(--text-secondary); max-width: 600px; margin: 0 auto; line-height: 1.7; }
   .nature-section { margin-bottom: 2rem; }
   .nature-section h2 { font-size: 1.25rem; color: var(--text-primary); margin-bottom: 0.75rem; padding-bottom: 0.5rem; border-bottom: 2px solid #2E7D32; display: inline-block; }

@@ -1,16 +1,20 @@
 ---
-// 建筑详情页（样本验证用）
-// 路由：/building/{province}/{id} 和 /en/building/{province}/{id}
+// 建筑详情页（英文）：双栏阅读布局 + 阅读工具条 + 灯箱 + 上下篇
+// 路由：/en/building/{province}/{id}
 import { getCollection } from 'astro:content';
-import { getLangFromUrl, useTranslations, localePath } from '../../../utils/i18n';
+import { useTranslations, localePath } from '../../../utils/i18n';
 import PageLayout from '../../../layouts/PageLayout.astro';
 import ItemGallery from '../../../components/ItemGallery.astro';
+import ReadingTools from '../../../components/ReadingTools.astro';
+import Toc from '../../../components/Toc.astro';
+import PrevNext from '../../../components/PrevNext.astro';
 
 export async function getStaticPaths() {
   const allBuildings = await getCollection('buildings-en');
+  const ordered = [...allBuildings].sort((a: any, b: any) => String(a.data.name).localeCompare(String(b.data.name), 'en'));
   const nameCounts = new Map<string, number>();
   const descCounts = new Map<string, number>();
-  for (const e of allBuildings) {
+  for (const e of ordered) {
     nameCounts.set(e.data.name, (nameCounts.get(e.data.name) || 0) + 1);
     const raw = (e.data.sections?.desc || '').trim();
     if (raw) descCounts.set(raw, (descCounts.get(raw) || 0) + 1);
@@ -22,139 +26,126 @@ export async function getStaticPaths() {
     const chars = [...t];
     if ([...full].length <= 70) return full;
     if (chars.length <= 70) return t;
-    const sliced = chars.slice(0, 69).join("");
-    const cut = sliced.lastIndexOf(" ");
-    return (cut > 70 * 0.6 ? sliced.slice(0, cut) : sliced).replace(/[\s,;:.\-]+$/, "") + "…";
+    const sliced = chars.slice(0, 69).join('');
+    const cut = sliced.lastIndexOf(' ');
+    return (cut > 70 * 0.6 ? sliced.slice(0, cut) : sliced).replace(/[\s,;:.\-]+$/, '') + '…';
   };
-  const paths: Array<{ params: { id: string }; props: { building: any; lang: 'zh' | 'en'; seoTitle: string; seoDescription: string } }> = [];
-  for (const entry of allBuildings) {
+  const paths: Array<{ params: { id: string }; props: any }> = [];
+  for (let i = 0; i < ordered.length; i++) {
+    const entry: any = ordered[i];
     const d = entry.data;
     let seoTitle = d.name;
     if ((nameCounts.get(d.name) || 0) > 1) {
-      const loc = [d.provinceName, d.city && d.city !== d.provinceName ? d.city : ""].filter(Boolean).join(", ");
+      const loc = [d.provinceName, d.city && d.city !== d.provinceName ? d.city : ''].filter(Boolean).join(', ');
       seoTitle = loc ? `${loc} · ${d.name}` : d.name;
     }
     if (taken.has(seoTitle)) seoTitle = `${seoTitle} · ${d.district || d.batch || entry.id.split('/').pop()}`;
     taken.add(seoTitle);
     let titleKeyCurrent = titleKey(seoTitle);
     if (usedTitleKeys.has(titleKeyCurrent)) {
-      const shortLoc = d.provinceName || d.city || d.district || "";
+      const shortLoc = d.provinceName || d.city || d.district || '';
       if (shortLoc) {
         seoTitle = `${shortLoc} · ${seoTitle}`;
         titleKeyCurrent = titleKey(seoTitle);
       }
     }
     if (usedTitleKeys.has(titleKeyCurrent)) {
-      seoTitle = `${d.city || d.district || "Site"} · ${seoTitle}`;
+      seoTitle = `${d.city || d.district || 'Site'} · ${seoTitle}`;
       titleKeyCurrent = titleKey(seoTitle);
     }
     usedTitleKeys.add(titleKeyCurrent);
     const rawDesc = (d.sections?.desc || '').trim();
     const locParts = [...new Set([d.provinceName, d.city, d.district].filter(Boolean))];
-    const opener = `${d.name} is a ${d.category || "cultural heritage site"} in ${locParts.join(", ") || "China"}${d.era ? `, dating to ${d.era}` : ""}.`;
-    const context = `Located in ${locParts.join(", ")}, it dates to ${d.era || "an unspecified period"}, belongs to ${d.category || "heritage architecture"}, and is listed in ${d.batch || "the national protection list"}.`;
+    const opener = `${d.name} is a ${d.category || 'cultural heritage site'} in ${locParts.join(', ') || 'China'}${d.era ? `, dating to ${d.era}` : ''}.`;
+    const context = `Located in ${locParts.join(', ')}, it dates to ${d.era || 'an unspecified period'}, belongs to ${d.category || 'heritage architecture'}, and is listed in ${d.batch || 'the national protection list'}.`;
     const needsContext = !rawDesc || [...rawDesc].length < 60 || (descCounts.get(rawDesc) || 0) > 1;
     const isGeneric = /^This (?:site|area|place|building|complex|structure|village|temple|pagoda) is an? (?:important|significant)\b/i.test(rawDesc);
     const isDup = (descCounts.get(rawDesc) || 0) > 1;
     const seoDescription = needsContext
-      ? (isGeneric || isDup || !rawDesc || [...rawDesc].length < 60 ? `${opener} It is listed in ${d.batch || "the national protection list"}.` : `${rawDesc} ${context}`)
+      ? (isGeneric || isDup || !rawDesc || [...rawDesc].length < 60 ? `${opener} It is listed in ${d.batch || 'the national protection list'}.` : `${rawDesc} ${context}`)
       : rawDesc;
-    paths.push({ params: { id: entry.id }, props: { building: entry, lang: 'en' as const, seoTitle, seoDescription } });
+    const p: any = ordered[i - 1];
+    const n: any = ordered[i + 1];
+    paths.push({
+      params: { id: entry.id },
+      props: {
+        building: entry,
+        lang: 'en',
+        seoTitle,
+        seoDescription,
+        prev: p ? { href: `/en/building/${p.data.province}/${p.data.id}/`, title: p.data.name } : null,
+        next: n ? { href: `/en/building/${n.data.province}/${n.data.id}/`, title: n.data.name } : null,
+      },
+    });
   }
   return paths;
 }
 
-const { building, lang, seoTitle, seoDescription } = Astro.props;
+const { building, lang, seoTitle, seoDescription, prev, next } = Astro.props;
 const tr = useTranslations(lang);
-// Astro collection entry 结构：{ id, data, body }，sections 在 data 内
-const { data, body } = building;
+const { data } = building;
 const sections = data.sections || {};
 const locPrimary = [...new Set([data.provinceName, data.city].filter(Boolean))].join(' ');
 const locDistrict = data.district && data.district !== data.city && data.district !== data.provinceName ? ` · ${data.district}` : '';
 const locationLabel = `${locPrimary}${locDistrict}`;
+
+const sectionDefs = [
+  { key: 'desc', id: 'sec-desc', label: 'Introduction' },
+  { key: 'hist', id: 'sec-hist', label: 'History' },
+  { key: 'arch', id: 'sec-arch', label: 'Architecture' },
+  { key: 'feat', id: 'sec-feat', label: 'Features' },
+].filter((s) => sections[s.key]);
+const tocItems = sectionDefs.map((s) => ({ id: s.id, label: s.label }));
+const mapHref = `${localePath('/map', lang)}?theme=sites&id=${encodeURIComponent(data.id)}`;
 ---
 
-<PageLayout lang={lang} title={seoTitle || data.name} description={seoDescription || sections.desc}>
-  <article class="building-detail">
-    <nav class="breadcrumb">
+<PageLayout lang={lang} currentPath="/building" title={seoTitle || data.name} description={seoDescription || sections.desc}>
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
       <a href={localePath('/', lang)}>{tr('breadcrumb.home')}</a>
-      <span>›</span>
+      <span aria-hidden="true">›</span>
       <a href={localePath('/building', lang)}>{tr('nav.sites')}</a>
-      <span>›</span>
-      <span>{data.name}</span>
+      <span aria-hidden="true">›</span>
+      <span aria-current="page">{data.name}</span>
     </nav>
 
-    <header class="building-header">
-      <h1>{data.name}</h1>
-      <div class="building-meta">
-        <span class="meta-tag category">{data.category}</span>
-        <span class="meta-tag era">{data.era}</span>
-        <span class="meta-tag batch">{data.batch}</span>
-        <span class="meta-tag location">{locationLabel}</span>
-      </div>
-      {data.tags.length > 0 && (
-        <div class="building-tags">
-          {data.tags.map((tag: string) => (
-            <span class="tag-badge">{tag}</span>
+    <article class="article-layout reading-root" data-reading-root>
+      <header class="article-layout__header detail-header">
+        <h1>{data.name}</h1>
+        <div class="detail-meta">
+          <span class="meta-tag category">{data.category}</span>
+          <span class="meta-tag era">{data.era}</span>
+          <span class="meta-tag batch">{data.batch}</span>
+          <span class="meta-tag location">{locationLabel}</span>
+        </div>
+        {data.tags.length > 0 && (
+          <div class="detail-tags">
+            {data.tags.map((tag: string) => (
+              <a href={localePath(`/tag/${encodeURIComponent(tag)}`, lang)}>#{tag}</a>
+            ))}
+          </div>
+        )}
+      </header>
+
+      <aside class="article-layout__side">
+        <Toc items={tocItems} lang={lang} id="article-toc" />
+      </aside>
+
+      <div class="article-layout__main">
+        <ItemGallery site="buildings" itemId={building.id} title={data.name} lang={lang} />
+        <ReadingTools lang={lang} tocId="article-toc" hasToc={tocItems.length > 0} mapHref={mapHref} />
+
+        <div class="detail-content">
+          {sectionDefs.map((s) => (
+            <section class="article-section" id={s.id}>
+              <h2>{s.label}</h2>
+              <p>{sections[s.key]}</p>
+            </section>
           ))}
         </div>
-      )}
-    </header>
-      <ItemGallery site="buildings" itemId={building.id} title={data.name} lang={lang} />
 
-
-    <div class="building-content">
-      {sections.desc && (
-        <section class="content-section">
-          <h2>{lang === 'zh' ? '简介' : 'Introduction'}</h2>
-          <p>{sections.desc}</p>
-        </section>
-      )}
-      {sections.hist && (
-        <section class="content-section">
-          <h2>{lang === 'zh' ? '历史' : 'History'}</h2>
-          <p>{sections.hist}</p>
-        </section>
-      )}
-      {sections.arch && (
-        <section class="content-section">
-          <h2>{lang === 'zh' ? '建筑' : 'Architecture'}</h2>
-          <p>{sections.arch}</p>
-        </section>
-      )}
-      {sections.feat && (
-        <section class="content-section">
-          <h2>{lang === 'zh' ? '特色' : 'Features'}</h2>
-          <p>{sections.feat}</p>
-        </section>
-      )}
-    </div>
-  </article>
+        <PrevNext prev={prev} next={next} lang={lang} prevLabel="Previous site" nextLabel="Next site" />
+      </div>
+    </article>
+  </div>
 </PageLayout>
-
-<style>
-  .building-detail { max-width: 800px; margin: 0 auto; padding: 2rem 1rem; }
-  .breadcrumb { font-size: 0.875rem; color: var(--text-secondary, #666); margin-bottom: 1.5rem; }
-  .breadcrumb a { color: var(--accent-color, #B22222); text-decoration: none; }
-  .building-header h1 { font-size: 2rem; margin-bottom: 1rem; color: var(--text-primary, #2C2416); }
-  .building-meta { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem; }
-  .meta-tag {
-    display: inline-block; padding: 0.25rem 0.75rem; border-radius: 999px;
-    font-size: 0.8125rem; background: var(--bg-card, #FDFCFA);
-    border: 1px solid var(--border-color, #e5e0d5); color: var(--text-secondary, #666);
-  }
-  .meta-tag.category { background: #FEF3E2; border-color: #F0D9B5; color: #8B5A00; }
-  .meta-tag.era { background: #E8F4E8; border-color: #C5E0C5; color: #2D6A2D; }
-  .building-tags { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.5rem; }
-  .tag-badge {
-    padding: 0.2rem 0.6rem; border-radius: 4px; font-size: 0.75rem;
-    background: var(--accent-light, #FDE8E8); color: var(--accent-color, #B22222);
-  }
-  .content-section { margin-bottom: 2rem; }
-  .content-section h2 {
-    font-size: 1.25rem; margin-bottom: 0.75rem; color: var(--text-primary, #2C2416);
-    padding-bottom: 0.5rem; border-bottom: 2px solid var(--accent-color, #B22222);
-    display: inline-block;
-  }
-  .content-section p { line-height: 1.8; color: var(--text-primary, #2C2416); }
-</style>

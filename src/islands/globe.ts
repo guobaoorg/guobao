@@ -368,12 +368,18 @@ export async function initGlobe(root: HTMLElement, data: GlobeData) {
   // ---------- 主题 / 年代 UI ----------
   const getActiveState = () => states[activeTheme];
 
+  const browseEl = root.querySelector<HTMLAnchorElement>('#globeBrowse');
+  const browseMap: Record<string, string> = (() => {
+    try { return JSON.parse(root.dataset.browse || '{}'); } catch { return {}; }
+  })();
+
   const updateThemeButtons = () => {
     themeButtons.forEach((btn) => {
       const isActive = btn.dataset.theme === activeTheme;
       btn.classList.toggle('is-active', isActive);
       btn.setAttribute('aria-selected', String(isActive));
     });
+    if (browseEl && browseMap[activeTheme]) browseEl.href = browseMap[activeTheme];
   };
 
   const updateEraUI = () => {

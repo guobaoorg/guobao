@@ -5,17 +5,27 @@
 // ============================================================
 import PageLayout from '../../layouts/PageLayout.astro';
 import { getLangFromUrl, type Lang } from '../../utils/i18n';
+import 'leaflet/dist/leaflet.css';
+import 'leaflet.markercluster/dist/MarkerCluster.css';
+import '../../styles/map.css';
+import { renderMapShell } from '../../utils/map-shell';
 
 const lang = getLangFromUrl(Astro.url) as Lang;
+const paramTheme = Astro.url.searchParams.get('theme') || '';
+const initialTheme = ['sites', 'relics', 'nature', 'craft'].includes(paramTheme) ? paramTheme : 'sites';
+const mapShellHtml = renderMapShell(lang, false, initialTheme);
 ---
 
 <PageLayout lang={lang} currentPath="/map" title="Guobao Map · Interactive Map" description="Filter by heritage sites, relics, nature, craft and period to explore treasures across China and overseas museums.">
+  <link slot="head" rel="preconnect" href="https://server.arcgisonline.com" />
+  <link slot="head" rel="preload" as="image" href="/textures/map-poster-1280.webp" fetchpriority="high" />
   <div class="map-page-head container">
     <h1>Guobao Map · Interactive Map</h1>
     <p>Filter by heritage sites, relics, nature, craft and period to explore treasures across China and overseas museums. The map supports keyboard focus and screen readers.</p>
   </div>
   <div id="mapIsland" class="map-island-container" data-lang={lang} data-map-url={`/data/map-${lang}.json`} role="region" aria-label="Interactive treasure distribution map">
-    <p class="map-loading" role="status">Loading map…</p>
+    <Fragment set:html={mapShellHtml} />
+    <p class="map-loading" role="status" hidden>Loading map…</p>
     <noscript>
       <p>JavaScript is required for the map. You can still browse via:
         <a href="/en/building/">Heritage sites</a> ·
@@ -26,13 +36,6 @@ const lang = getLangFromUrl(Astro.url) as Lang;
     </noscript>
   </div>
 </PageLayout>
-
-<style is:global>
-  .map-page-head { padding: 1rem 1rem .25rem; }
-  .map-page-head h1 { font-size: clamp(1.35rem, 2.8vw, 1.9rem); margin: 0 0 .35rem; }
-  .map-page-head p { margin: 0 0 .5rem; color: var(--text-secondary, #556); font-size: .9rem; line-height: 1.6; max-width: 760px; }
-  .map-loading { padding: 2rem 1rem; text-align: center; color: var(--text-secondary, #667); }
-</style>
 
 <script>
   import { initMapIsland } from '../../islands/map';
@@ -59,7 +62,10 @@ const lang = getLangFromUrl(Astro.url) as Lang;
       } catch (err) {
         console.error('map init failed', err);
         const msg = container.querySelector('.map-loading');
-        if (msg) msg.textContent = lang === 'zh' ? '地图数据加载失败，请刷新重试。' : 'Failed to load map data. Please refresh.';
+        if (msg) {
+          msg.removeAttribute('hidden');
+          msg.textContent = lang === 'zh' ? '地图数据加载失败，请刷新重试。' : 'Failed to load map data. Please refresh.';
+        }
       }
     };
     const idle = (window as any).requestIdleCallback || ((cb: any) => window.setTimeout(cb, 350));

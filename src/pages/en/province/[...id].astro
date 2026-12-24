@@ -1,9 +1,10 @@
 ---
-// 省份页：该省所有国保单位 + 城市分布 + 朝代摘要
+// 省份页（英文）：该省所有国保单位 + 城市分布 + 类别摘要（列表支持搜索/筛选/分页加载）
 import { getCollection } from 'astro:content';
 import PageLayout from '../../../layouts/PageLayout.astro';
-import { getLangFromUrl, useTranslations, localePath, type Lang } from '../../../utils/i18n';
-import { getProvinceStyle, provinceStyles } from '../../../utils/config';
+import ListBrowser from '../../../components/ListBrowser.astro';
+import { useTranslations, localePath, type Lang } from '../../../utils/i18n';
+import { getProvinceStyle } from '../../../utils/config';
 
 export async function getStaticPaths() {
   const enBuildings = await getCollection('buildings-en');
@@ -14,18 +15,15 @@ export async function getStaticPaths() {
   return paths;
 }
 
-const { provinceId, lang } = Astro.props;
+const { provinceId, lang } = Astro.props as { provinceId: string; lang: 'en' };
 const tr = useTranslations(lang);
 
-const collectionName = lang === 'zh' ? 'buildings-zh' : 'buildings-en';
-const allEntries = await getCollection(collectionName as any);
+const allEntries = (await getCollection('buildings-en' as any)) as any[];
 const buildings = allEntries.filter((e: any) => e.data.province === provinceId);
 
-// 省份信息
 const style = getProvinceStyle(provinceId, 'light');
 const provinceName = buildings[0]?.data.provinceName || provinceId;
 
-// 城市分布
 const cityMap = new Map<string, number>();
 for (const b of buildings) {
   const city = b.data.city || 'Unknown';
@@ -33,33 +31,37 @@ for (const b of buildings) {
 }
 const cities = [...cityMap.entries()].sort((a, b) => b[1] - a[1]);
 
-// 类别分布
 const catMap = new Map<string, number>();
-for (const b of buildings) {
-  catMap.set(b.data.category, (catMap.get(b.data.category) || 0) + 1);
-}
+for (const b of buildings) catMap.set(b.data.category, (catMap.get(b.data.category) || 0) + 1);
 const categories = [...catMap.entries()].sort((a, b) => b[1] - a[1]).slice(0, 8);
+
+const listItems = buildings.map((b: any) => ({
+  name: b.data.name,
+  era: b.data.era,
+  category: b.data.category,
+  href: localePath(`/building/${b.data.province}/${b.data.id}`, lang),
+}));
 ---
 
 <PageLayout lang={lang} currentPath="/province" title={provinceName}>
   <div class="container">
-    <nav class="breadcrumb">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
       <a href={localePath('/', lang)}>{tr('breadcrumb.home')}</a>
-      <span>›</span>
-      <span>{provinceName}</span>
+      <span aria-hidden="true">›</span>
+      <span aria-current="page">{provinceName}</span>
     </nav>
 
     <header class="province-header" style="--prov-color:{style.color};">
-      <div class="province-header__icon">{style.icon}</div>
+      <div class="province-header__icon" aria-hidden="true">{style.icon}</div>
       <h1>{provinceName}</h1>
       <p class="province-header__count">
-        {lang === 'zh' ? '共' : 'Total'} <strong>{buildings.length}</strong> {lang === 'zh' ? '处全国重点文物保护单位' : 'national heritage sites'}
+        Total <strong>{buildings.length}</strong> national heritage sites
       </p>
     </header>
 
     {categories.length > 0 && (
       <section class="province-section">
-        <h2>{lang === 'zh' ? '类别分布' : 'Categories'}</h2>
+        <h2>Categories</h2>
         <div class="cat-list">
           {categories.map(([cat, count]) => (
             <span class="cat-chip">{cat} <strong>{count}</strong></span>
@@ -70,7 +72,7 @@ const categories = [...catMap.entries()].sort((a, b) => b[1] - a[1]).slice(0, 8)
 
     {cities.length > 0 && (
       <section class="province-section">
-        <h2>{lang === 'zh' ? '城市分布' : 'Cities'}</h2>
+        <h2>Cities</h2>
         <div class="city-grid">
           {cities.map(([city, count]) => (
             <a href={localePath(`/city/${provinceId}/${encodeURIComponent(city)}`, lang)} class="city-card">
@@ -83,40 +85,8 @@ const categories = [...catMap.entries()].sort((a, b) => b[1] - a[1]).slice(0, 8)
     )}
 
     <section class="province-section">
-      <h2>{lang === 'zh' ? '全部单位' : 'All Sites'}</h2>
-      <div class="building-list">
-        {buildings.map((b: any) => (
-          <a href={localePath(`/building/${b.data.province}/${b.data.id}`, lang)} class="building-row">
-            <span class="building-row__name">{b.data.name}</span>
-            <span class="building-row__meta">{b.data.era} · {b.data.category}</span>
-          </a>
-        ))}
-      </div>
+      <h2>All Sites</h2>
+      <ListBrowser items={listItems} lang="en" meta="province" showEraFilter showCatFilter />
     </section>
   </div>
 </PageLayout>
-
-<style is:global>
-  .breadcrumb { font-size: 0.8125rem; color: var(--text-secondary); margin: 1rem 0; }
-  .breadcrumb a { color: var(--accent-color); text-decoration: none; }
-  .province-header { text-align: center; padding: 2rem 0; }
-  .province-header__icon { font-size: 3rem; margin-bottom: 0.5rem; }
-  .province-header h1 { font-size: 1.75rem; color: var(--text-primary); margin-bottom: 0.5rem; }
-  .province-header__count { font-size: 0.875rem; color: var(--text-secondary); }
-  .province-header__count strong { color: var(--prov-color, #B22222); font-size: 1.25rem; }
-  .province-section { margin-bottom: 2rem; }
-  .province-section h2 { font-size: 1.125rem; color: var(--text-primary); margin-bottom: 0.75rem; padding-bottom: 0.5rem; border-bottom: 2px solid var(--accent-color); display: inline-block; }
-  .cat-list { display: flex; flex-wrap: wrap; gap: 0.5rem; }
-  .cat-chip { font-size: 0.8125rem; padding: 0.3rem 0.75rem; border-radius: 999px; background: var(--bg-card); border: 1px solid var(--border-color); }
-  .cat-chip strong { color: var(--accent-color); }
-  .city-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 0.5rem; }
-  .city-card { display: flex; justify-content: space-between; padding: 0.6rem 0.875rem; border-radius: 8px; background: var(--bg-card); border: 1px solid var(--border-color); text-decoration: none; color: inherit; }
-  .city-card:hover { border-color: var(--accent-color); }
-  .city-card__name { font-size: 0.875rem; }
-  .city-card__count { font-size: 0.8125rem; color: var(--accent-color); font-weight: 700; }
-  .building-list { display: flex; flex-direction: column; gap: 0.5rem; }
-  .building-row { display: flex; justify-content: space-between; align-items: center; padding: 0.75rem 1rem; border-radius: 8px; background: var(--bg-card); border: 1px solid var(--border-color); text-decoration: none; color: inherit; }
-  .building-row:hover { border-color: var(--accent-color); }
-  .building-row__name { font-size: 0.9375rem; }
-  .building-row__meta { font-size: 0.75rem; color: var(--text-secondary); }
-</style>

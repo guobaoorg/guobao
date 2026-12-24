@@ -1,5 +1,6 @@
 ---
 // 图片组件：响应式 WebP srcset + 原图回退 + 署名 / 许可 / 来源 + AI 标识
+// lightbox=true 时图片可点击放大（由 ItemGallery 的灯箱接管）
 export interface ImageVariant {
   width: number;
   path: string;
@@ -20,6 +21,7 @@ interface Props {
   loading?: 'lazy' | 'eager';
   lang?: 'zh' | 'en';
   class?: string;
+  lightbox?: boolean;
 }
 
 const {
@@ -38,30 +40,63 @@ const {
   loading = 'lazy',
   lang = 'zh',
   class: className = '',
+  lightbox = false,
 } = Astro.props;
 
 const sorted = [...variants].sort((a, b) => a.width - b.width);
 const srcset = sorted.length ? sorted.map((v) => `${v.path.replace(/^public/, '')} ${v.width}w`).join(', ') : '';
 const fallbackSrc = src.replace(/^public/, '');
 const largest = sorted.length ? sorted[sorted.length - 1].path.replace(/^public/, '') : fallbackSrc;
-const sizesAttr = '(max-width: 640px) 100vw, (max-width: 1000px) 720px, 820px';
+const sizesAttr = lightbox
+  ? '(max-width: 640px) 100vw, (max-width: 1023px) calc(100vw - 300px), 820px'
+  : '(max-width: 640px) 100vw, (max-width: 1000px) 720px, 820px';
+const captionText = [description, attribution || author, license].filter(Boolean).join(' · ');
 ---
 
-<figure class={`img-attrib ${className}`}>
-  <picture>
-    {srcset && <source type="image/webp" srcset={srcset} sizes={sizesAttr} />}
-    <img
-      src={largest}
-      srcset={srcset || undefined}
-      sizes={srcset ? sizesAttr : undefined}
-      alt={alt}
-      width={width}
-      height={height}
-      loading={loading}
-      decoding="async"
-      class="img-attrib__img"
-    />
-  </picture>
+<figure
+  class={`img-attrib ${className}`.trim()}
+  data-lightbox={lightbox ? '1' : undefined}
+  data-lightbox-src={lightbox ? largest : undefined}
+  data-lightbox-alt={lightbox ? alt : undefined}
+  data-lightbox-caption={lightbox ? captionText : undefined}
+  data-lightbox-source={lightbox ? sourcePage : undefined}
+  data-lightbox-license={lightbox ? licenseUrl : undefined}
+  data-lightbox-license-name={lightbox ? license : undefined}
+>
+  {lightbox ? (
+    <button type="button" class="img-attrib__zoom" data-lightbox-open aria-label={lang === 'en' ? `Enlarge image: ${alt}` : `放大查看图片：${alt}`}>
+      <picture>
+        {srcset && <source type="image/webp" srcset={srcset} sizes={sizesAttr} />}
+        <img
+          src={largest}
+          srcset={srcset || undefined}
+          sizes={srcset ? sizesAttr : undefined}
+          alt={alt}
+          width={width}
+          height={height}
+          loading={loading}
+          decoding="async"
+          class="img-attrib__img"
+        />
+      </picture>
+      <span class="img-attrib__zoom-hint" aria-hidden="true">⤢</span>
+    </button>
+  ) : (
+    <picture>
+      {srcset && <source type="image/webp" srcset={srcset} sizes={sizesAttr} />}
+      <img
+        src={largest}
+        srcset={srcset || undefined}
+        sizes={srcset ? sizesAttr : undefined}
+        alt={alt}
+        width={width}
+        height={height}
+        loading={loading}
+        decoding="async"
+        class="img-attrib__img"
+      />
+    </picture>
+  )}
   {aiLabel && <div class="img-attrib__ai-badge">{lang === 'en' ? 'AI-generated illustration · not a photograph' : 'AI 生成示意图 · 非实景'}</div>}
   {(attribution || description || sourcePage) && (
     <figcaption class="img-attrib__caption">
@@ -75,23 +110,3 @@ const sizesAttr = '(max-width: 640px) 100vw, (max-width: 1000px) 720px, 820px';
     </figcaption>
   )}
 </figure>
-
-<style is:global>
-  .img-attrib { margin: 0; position: relative; }
-  .img-attrib picture { display: block; }
-  .img-attrib__img { width: 100%; height: auto; border-radius: 8px; display: block; background: var(--bg-card, #f5f5f5); }
-  .img-attrib__ai-badge {
-    position: absolute; top: 8px; right: 8px;
-    padding: 0.2rem 0.6rem; border-radius: 4px;
-    background: rgba(0, 0, 0, 0.72); color: #fff;
-    font-size: 0.6875rem; font-weight: 600;
-  }
-  .img-attrib__caption {
-    margin-top: 0.5rem; font-size: 0.75rem; color: var(--text-muted, #777);
-    line-height: 1.55; display: flex; flex-direction: column; gap: 0.15rem;
-  }
-  .img-attrib__desc { color: var(--text-secondary, #555); }
-  .img-attrib__links { display: flex; gap: 0.65rem; flex-wrap: wrap; }
-  .img-attrib__links a { color: var(--text-secondary, #555); text-decoration: underline; text-underline-offset: 2px; }
-  .img-attrib__links a:hover { color: var(--text-primary, #111); }
-</style>

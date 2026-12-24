@@ -1,0 +1,26 @@
+---
+// 上一篇 / 下一篇导航
+interface Item { href: string; title: string }
+interface Props {
+  prev?: Item | null;
+  next?: Item | null;
+  lang?: 'zh' | 'en';
+  prevLabel?: string;
+  nextLabel?: string;
+}
+const { prev, next, lang = 'zh', prevLabel, nextLabel } = Astro.props;
+const zh = lang === 'zh';
+const pl = prevLabel || (zh ? '上一条' : 'Previous');
+const nl = nextLabel || (zh ? '下一条' : 'Next');
+---
+
+<nav class="prev-next" aria-label={zh ? '相邻条目' : 'Adjacent entries'}>
+  <a class="prev-next--prev" href={prev?.href || '#'} hidden={!prev} rel="prev">
+    <span class="prev-next__label">{pl}</span>
+    <span class="prev-next__title">{prev ? `← ${prev.title}` : ''}</span>
+  </a>
+  <a class="prev-next--next" href={next?.href || '#'} hidden={!next} rel="next">
+    <span class="prev-next__label">{nl}</span>
+    <span class="prev-next__title">{next ? `${next.title} →` : ''}</span>
+  </a>
+</nav>

@@ -58,7 +58,7 @@ export const strings = {
     meta: {
       pageTitle: '国宝地图：全国重点文物保护单位查询与文化遗产地图 guobao.org',
       description:
-        '国宝地图（guobao.org）收录全国34个省级行政区5000+处全国重点文物保护单位，涵盖国宝建筑、国宝文物、国宝自然、国宝技艺四大主题，探索中国文化遗产的数字化平台。',
+        '国宝地图（guobao.org）收录全国34个省级行政区5,469处全国重点文物保护单位，涵盖国宝建筑、国宝文物、国宝自然、国宝技艺四大主题，探索中国文化遗产的数字化平台。',
     },
   },
   en: {
@@ -110,7 +110,7 @@ export const strings = {
     meta: {
       pageTitle: 'Guobao Map - National Cultural Heritage Sites of China',
       description:
-        'Guobao Map features 5000+ National Key Cultural Heritage Sites across China, covering heritage sites, artifacts, nature and traditional crafts. Explore China\'s cultural heritage digitally.',
+        'Guobao Map features 5,469 National Key Cultural Heritage Sites across China, covering heritage sites, artifacts, nature and traditional crafts. Explore China\'s cultural heritage digitally.',
     },
   },
 } as const;

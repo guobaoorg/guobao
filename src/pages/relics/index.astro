@@ -10,7 +10,7 @@ const lang = getLangFromUrl(Astro.url) as Lang;
 const tr = useTranslations(lang);
 
 const collectionName = lang === 'zh' ? 'relics-zh' : 'relics-en';
-const entries = await getCollection(collectionName as any);
+const entries = (await getCollection(collectionName as any)) as any[];
 const published = entries.filter((e: any) => e.data.contentStatus === 'published' || e.data.contentStatus === 'verified');
 
 const domesticCount = published.filter((e: any) => (e.data.collectionType || 'domestic') !== 'overseas').length;
@@ -44,7 +44,7 @@ const museumInfo = (relic: any) => {
 
 <PageLayout lang={lang} currentPath="/relics" title={lang === 'zh' ? '国宝文物' : 'Relics'}>
   <div class="container">
-    <header class="site-header">
+    <header class="page-head">
       <h1>{lang === 'zh' ? '国宝文物' : 'Relics'}</h1>
       <p class="site-subtitle">
         {lang === 'zh'
@@ -136,8 +136,8 @@ const museumInfo = (relic: any) => {
 </PageLayout>
 
 <style is:global>
-  .site-header { text-align: center; padding: 2rem 0 1rem; }
-  .site-header h1 { font-size: 1.75rem; color: var(--text-primary); margin-bottom: 0.5rem; }
+  .page-head { text-align: center; padding: 2rem 0 1rem; }
+  .page-head h1 { font-size: 1.75rem; color: var(--text-primary); margin-bottom: 0.5rem; }
   .site-subtitle { font-size: 0.875rem; color: var(--text-secondary); max-width: 660px; margin: 0 auto; line-height: 1.7; }
   .relic-stats { display: flex; justify-content: center; gap: 0.5rem; flex-wrap: wrap; margin-top: 0.75rem; font-size: 0.8125rem; color: var(--text-secondary); }
   .relic-stats strong { color: var(--accent-color); }

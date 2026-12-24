@@ -1,0 +1,153 @@
+---
+// 探索汇总页：把四大主题、足迹路线、策展专题与年代/类别/省份快捷入口收在一页，
+// 作为导航「探索」与手机底栏「探索」的落地页。
+import { getCollection } from 'astro:content';
+import PageLayout from '../layouts/PageLayout.astro';
+import Icon from './Icon.astro';
+import { localePath } from '../utils/i18n';
+import curationsData from '../data/curations.json';
+
+interface Props { lang: 'zh' | 'en' }
+const { lang } = Astro.props;
+const zh = lang === 'zh';
+const suffix = zh ? '-zh' : '-en';
+const lp = (p: string) => localePath(p, lang);
+
+const [buildings, relics, nature, craft, trails] = await Promise.all([
+  getCollection(('buildings' + suffix) as any),
+  getCollection(('relics' + suffix) as any),
+  getCollection(('nature' + suffix) as any),
+  getCollection(('craft' + suffix) as any),
+  getCollection(('trails' + suffix) as any),
+]);
+
+const themes = [
+  {
+    key: 'sites', icon: 'building', href: lp('/building'),
+    title: zh ? '国保建筑' : 'Heritage Sites',
+    desc: zh ? '全国重点文物保护单位，按省份、城市、年代与类别浏览。' : 'Major historical and cultural sites protected at the national level, browsable by province, city, era and category.',
+    count: buildings.length, unit: zh ? '处' : 'sites',
+  },
+  {
+    key: 'relics', icon: 'relic', href: lp('/relics'),
+    title: zh ? '馆藏文物' : 'Treasures & Relics',
+    desc: zh ? '禁止出境展览文物与海内外馆藏珍品，按年代与类别检索。' : 'Top national treasures and museum collections in China and abroad, by era and category.',
+    count: relics.length, unit: zh ? '件' : 'relics',
+  },
+  {
+    key: 'nature', icon: 'nature', href: lp('/nature'),
+    title: zh ? '自然遗产' : 'Natural Heritage',
+    desc: zh ? '珍稀物种、国家公园、世界遗产与古树名木。' : 'Rare species, national parks, World Heritage sites and ancient trees.',
+    count: nature.length, unit: zh ? '项' : 'entries',
+  },
+  {
+    key: 'craft', icon: 'craft', href: lp('/craft'),
+    title: zh ? '非物质文化遗产' : 'Intangible Heritage',
+    desc: zh ? '传统技艺、传统美术、表演艺术与传统医药。' : 'Traditional craftsmanship, fine arts, performing arts and medicine.',
+    count: craft.length, unit: zh ? '项' : 'entries',
+  },
+];
+
+const topTrails = trails
+  .map((e: any) => ({ id: e.data.id, title: e.data.title, description: e.data.description || '', stopCount: e.data.stopCount || 0, icon: e.data.icon || '🗺️', type: e.data.type }))
+  .sort((a: any, b: any) => b.stopCount - a.stopCount)
+  .slice(0, 6);
+
+const curations = (curationsData as any).curations
+  .slice()
+  .sort((a: any, b: any) => (a.order || 0) - (b.order || 0))
+  .slice(0, 4)
+  .map((c: any) => ({
+    slug: c.slug,
+    kicker: zh ? c.kickerZh : c.kickerEn,
+    title: zh ? c.titleZh : c.titleEn,
+    lead: zh ? c.leadZh : c.leadEn,
+    count: (c.items || []).length,
+  }));
+
+const shortcuts = [
+  { icon: 'map', href: lp('/map'), title: zh ? '地图探索' : 'Map Explorer', desc: zh ? '在交互地图上查看点位与路线' : 'Explore sites and routes on the map' },
+  { icon: 'clock', href: lp('/eras'), title: zh ? '按年代' : 'By Era', desc: zh ? '从史前到明清逐朝代浏览' : 'From prehistory to Ming and Qing' },
+  { icon: 'grid', href: lp('/categories'), title: zh ? '按类别' : 'By Category', desc: zh ? '古建筑、石窟寺、近现代史迹…' : 'Architecture, grottoes, modern heritage…' },
+  { icon: 'search', href: lp('/search'), title: zh ? '全站搜索' : 'Search', desc: zh ? '一次检索四类内容' : 'Search all four themes at once' },
+  { icon: 'list', href: lp('/gallery'), title: zh ? '图片画廊' : 'Image Gallery', desc: zh ? '免费商用的遗产图片' : 'Freely reusable heritage images' },
+  { icon: 'bookmark', href: lp('/curation'), title: zh ? '策展专题' : 'Curated Features', desc: zh ? '编辑精选的主题故事' : 'Editor-picked thematic stories' },
+];
+---
+
+<PageLayout lang={lang} currentPath="/explore" title={zh ? '开始探索' : 'Start Exploring'}>
+  <div class="container explore">
+    <header class="page-head">
+      <h1>{zh ? '开始探索' : 'Start Exploring'}</h1>
+      <p>{zh ? '四条主线、数十条足迹路线与策展专题——从一个入口，走进中国文化遗产。' : 'Four themes, dozens of heritage trails and curated features — one place to begin exploring Chinese cultural heritage.'}</p>
+    </header>
+
+    <section class="explore-section" aria-labelledby="explore-themes">
+      <h2 id="explore-themes" class="section-title">{zh ? '四大主题' : 'Four Themes'}</h2>
+      <div class="explore-theme-grid">
+        {themes.map((t) => (
+          <a class="explore-theme" href={t.href} data-theme={t.key}>
+            <span class="explore-theme__icon"><Icon name={t.icon} /></span>
+            <span class="explore-theme__body">
+              <span class="explore-theme__title">{t.title}</span>
+              <span class="explore-theme__desc">{t.desc}</span>
+              <span class="explore-theme__count">{t.count} {t.unit} →</span>
+            </span>
+          </a>
+        ))}
+      </div>
+    </section>
+
+    <section class="explore-section" aria-labelledby="explore-trails">
+      <div class="explore-section__head">
+        <h2 id="explore-trails" class="section-title">{zh ? '热门足迹路线' : 'Popular Trails'}</h2>
+        <a class="explore-more" href={lp('/trail')}>{zh ? '全部路线 →' : 'All trails →'}</a>
+      </div>
+      <div class="explore-trail-grid">
+        {topTrails.map((t) => (
+          <a class="explore-trail" href={lp(`/trail/${t.id}`)}>
+            <span class="explore-trail__icon" aria-hidden="true">{t.icon}</span>
+            <span class="explore-trail__body">
+              <span class="explore-trail__title">{t.title}</span>
+              <span class="explore-trail__meta">{t.stopCount} {zh ? '站' : 'stops'}</span>
+            </span>
+          </a>
+        ))}
+      </div>
+    </section>
+
+    {curations.length > 0 && (
+      <section class="explore-section" aria-labelledby="explore-curation">
+        <div class="explore-section__head">
+          <h2 id="explore-curation" class="section-title">{zh ? '策展专题' : 'Curated Features'}</h2>
+          <a class="explore-more" href={lp('/curation')}>{zh ? '全部专题 →' : 'All features →'}</a>
+        </div>
+        <div class="explore-curation-grid">
+          {curations.map((c: any) => (
+            <a class="explore-curation" href={lp(`/curation/${c.slug}`)}>
+              <span class="explore-curation__kicker">{c.kicker}</span>
+              <span class="explore-curation__title">{c.title}</span>
+              <span class="explore-curation__lead">{c.lead.slice(0, 90)}{c.lead.length > 90 ? '…' : ''}</span>
+              <span class="explore-curation__meta">{c.count} {zh ? '件展品' : 'items'} →</span>
+            </a>
+          ))}
+        </div>
+      </section>
+    )}
+
+    <section class="explore-section" aria-labelledby="explore-shortcuts">
+      <h2 id="explore-shortcuts" class="section-title">{zh ? '快捷入口' : 'Quick Links'}</h2>
+      <div class="explore-shortcut-grid">
+        {shortcuts.map((s) => (
+          <a class="explore-shortcut" href={s.href}>
+            <span class="explore-shortcut__icon"><Icon name={s.icon} /></span>
+            <span class="explore-shortcut__body">
+              <span class="explore-shortcut__title">{s.title}</span>
+              <span class="explore-shortcut__desc">{s.desc}</span>
+            </span>
+          </a>
+        ))}
+      </div>
+    </section>
+  </div>
+</PageLayout>

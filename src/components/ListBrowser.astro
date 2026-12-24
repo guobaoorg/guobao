@@ -1,0 +1,213 @@
+---
+// 通用列表浏览器：首屏 SSR 输出前 initial 条（利于 SEO 与无 JS 场景），
+// 其余条目的精简数据以 JSON 内嵌，客户端接管搜索 / 年代筛选 / 类别筛选 / 加载更多。
+export interface ListItem {
+  name: string;
+  era?: string;
+  category?: string;
+  provinceName?: string;
+  batch?: string;
+  href: string;
+}
+
+interface Props {
+  items: ListItem[];
+  lang?: 'zh' | 'en';
+  meta?: 'province' | 'city' | 'tag';
+  showEraFilter?: boolean;
+  showCatFilter?: boolean;
+  initial?: number;
+}
+
+const { items, lang = 'zh', meta = 'province', showEraFilter = false, showCatFilter = false, initial = 40 } = Astro.props;
+const isZh = lang === 'zh';
+const uniq = (vals: (string | undefined)[]) => [...new Set(vals.filter(Boolean) as string[])];
+const eras = uniq(items.map((i) => i.era)).sort((a, b) => a.localeCompare(b, isZh ? 'zh-Hans-CN' : 'en'));
+const cats = uniq(items.map((i) => i.category)).sort((a, b) => a.localeCompare(b, isZh ? 'zh-Hans-CN' : 'en'));
+
+const metaText = (it: ListItem) => {
+  if (meta === 'city') return [it.era, it.category, it.batch].filter(Boolean).join(' · ');
+  if (meta === 'tag') return [it.provinceName, it.era, it.category].filter(Boolean).join(' · ');
+  return [it.era, it.category].filter(Boolean).join(' · ');
+};
+
+const first = items.slice(0, initial);
+const rest = items.slice(initial).map((it) => ({
+  n: it.name,
+  e: it.era || '',
+  c: it.category || '',
+  p: it.provinceName || '',
+  b: it.batch || '',
+  h: it.href,
+}));
+const restJson = JSON.stringify(rest).replace(/</g, '\\u003c');
+---
+
+<div class="list-browser" data-list-scope data-lang={lang} data-initial={initial} data-meta={meta}>
+  <div class="list-tools" role="search">
+    <label class="list-tools__search">
+      <span class="sr-only">{isZh ? '在列表中搜索' : 'Search this list'}</span>
+      <input type="search" data-list-q placeholder={isZh ? '搜索名称、年代、类别…' : 'Search name, era, category…'} autocomplete="off" />
+    </label>
+    {showEraFilter && (
+      <select data-list-era aria-label={isZh ? '按年代筛选' : 'Filter by era'}>
+        <option value="all">{isZh ? '全部年代' : 'All eras'}</option>
+        {eras.map((e) => <option value={e}>{e}</option>)}
+      </select>
+    )}
+    {showCatFilter && (
+      <select data-list-cat aria-label={isZh ? '按类别筛选' : 'Filter by category'}>
+        <option value="all">{isZh ? '全部类别' : 'All categories'}</option>
+        {cats.map((c) => <option value={c}>{c}</option>)}
+      </select>
+    )}
+    <span class="list-tools__count" data-list-count aria-live="polite">
+      {isZh ? `共 ${items.length} 处` : `${items.length} sites`}
+    </span>
+  </div>
+
+  <div class="building-list" data-list>
+    {first.map((it) => (
+      <a
+        class="building-row"
+        data-list-item
+        data-name={it.name}
+        data-era={it.era || ''}
+        data-cat={it.category || ''}
+        data-prov={it.provinceName || ''}
+        data-batch={it.batch || ''}
+        href={it.href}
+      >
+        <span class="building-row__main">
+          <span class="building-row__name">{it.name}</span>
+          <span class="building-row__meta">{metaText(it)}</span>
+        </span>
+        <span class="building-row__arrow" aria-hidden="true">→</span>
+      </a>
+    ))}
+  </div>
+
+  <p class="empty-state" data-list-empty hidden>{isZh ? '没有找到匹配的条目，试试其他关键词或筛选条件。' : 'No matching entries. Try another keyword or filter.'}</p>
+  <button type="button" class="list-more" data-list-more hidden>{isZh ? '加载更多' : 'Load more'}</button>
+  <script type="application/json" data-list-json set:html={restJson} />
+</div>
+
+<script>
+  interface LItem { name: string; era: string; category: string; provinceName: string; batch: string; href: string }
+
+  function setup(scope: HTMLElement) {
+    if (scope.dataset.ready === '1') return;
+    scope.dataset.ready = '1';
+    const isZh = scope.dataset.lang !== 'en';
+    const meta = scope.dataset.meta || 'province';
+    const pageSize = Math.max(10, Number(scope.dataset.initial) || 40);
+    const q = scope.querySelector<HTMLInputElement>('[data-list-q]');
+    const eraSel = scope.querySelector<HTMLSelectElement>('[data-list-era]');
+    const catSel = scope.querySelector<HTMLSelectElement>('[data-list-cat]');
+    const list = scope.querySelector<HTMLElement>('[data-list]');
+    const countEl = scope.querySelector<HTMLElement>('[data-list-count]');
+    const moreBtn = scope.querySelector<HTMLButtonElement>('[data-list-more]');
+    const emptyEl = scope.querySelector<HTMLElement>('[data-list-empty]');
+    if (!list) return;
+
+    const domRows = Array.from(list.querySelectorAll<HTMLAnchorElement>('[data-list-item]'));
+    const all: LItem[] = domRows.map((a) => ({
+      name: a.dataset.name || '',
+      era: a.dataset.era || '',
+      category: a.dataset.cat || '',
+      provinceName: a.dataset.prov || '',
+      batch: a.dataset.batch || '',
+      href: a.getAttribute('href') || '#',
+    }));
+    try {
+      const raw = scope.querySelector('script[data-list-json]')?.textContent || '[]';
+      const rest = JSON.parse(raw);
+      if (Array.isArray(rest)) {
+        for (const r of rest) {
+          all.push({ name: r.n || '', era: r.e || '', category: r.c || '', provinceName: r.p || '', batch: r.b || '', href: r.h || '#' });
+        }
+      }
+    } catch (err) {
+      console.warn('list data parse failed', err);
+    }
+
+    let filtered: LItem[] = all;
+    let shown = 0;
+
+    function metaText(it: LItem): string {
+      if (meta === 'city') return [it.era, it.category, it.batch].filter(Boolean).join(' · ');
+      if (meta === 'tag') return [it.provinceName, it.era, it.category].filter(Boolean).join(' · ');
+      return [it.era, it.category].filter(Boolean).join(' · ');
+    }
+
+    function rowEl(it: LItem): HTMLAnchorElement {
+      const a = document.createElement('a');
+      a.className = 'building-row';
+      a.href = it.href;
+      const main = document.createElement('span');
+      main.className = 'building-row__main';
+      const name = document.createElement('span');
+      name.className = 'building-row__name';
+      name.textContent = it.name;
+      const m = document.createElement('span');
+      m.className = 'building-row__meta';
+      m.textContent = metaText(it);
+      main.append(name, m);
+      const arrow = document.createElement('span');
+      arrow.className = 'building-row__arrow';
+      arrow.setAttribute('aria-hidden', 'true');
+      arrow.textContent = '→';
+      a.append(main, arrow);
+      return a;
+    }
+
+    function appendMore() {
+      const slice = filtered.slice(shown, shown + pageSize);
+      const frag = document.createDocumentFragment();
+      for (const it of slice) frag.appendChild(rowEl(it));
+      list!.appendChild(frag);
+      shown += slice.length;
+      if (moreBtn) moreBtn.hidden = shown >= filtered.length;
+      if (countEl) {
+        countEl.textContent = isZh
+          ? `显示 ${shown} / ${filtered.length} 处（共 ${all.length} 处）`
+          : `Showing ${shown} of ${filtered.length} (${all.length} total)`;
+      }
+      if (emptyEl) emptyEl.hidden = filtered.length > 0;
+    }
+
+    function apply() {
+      const term = (q?.value || '').trim().toLowerCase();
+      const ev = eraSel?.value || 'all';
+      const cv = catSel?.value || 'all';
+      filtered = all.filter((it) => {
+        if (ev !== 'all' && it.era !== ev) return false;
+        if (cv !== 'all' && it.category !== cv) return false;
+        if (term) {
+          const hay = `${it.name} ${it.era} ${it.category} ${it.provinceName} ${it.batch}`.toLowerCase();
+          if (!hay.includes(term)) return false;
+        }
+        return true;
+      });
+      list!.innerHTML = '';
+      shown = 0;
+      appendMore();
+    }
+
+    let timer: number | undefined;
+    q?.addEventListener('input', () => {
+      window.clearTimeout(timer);
+      timer = window.setTimeout(apply, 120);
+    });
+    eraSel?.addEventListener('change', apply);
+    catSel?.addEventListener('change', apply);
+    moreBtn?.addEventListener('click', appendMore);
+    apply();
+  }
+
+  function initAll() {
+    document.querySelectorAll<HTMLElement>('[data-list-scope]').forEach(setup);
+  }
+  initAll();
+  document.addEventListener('astro:page-load', initAll);
+</script>

@@ -1,0 +1,143 @@
+---
+// 详情页阅读工具条：目录开关、字号三档、分享/复制链接、地图深链、返回顶部
+import Icon from './Icon.astro';
+
+interface Props {
+  lang?: 'zh' | 'en';
+  tocId?: string;
+  hasToc?: boolean;
+  mapHref?: string;
+  mapLabel?: string;
+}
+const { lang = 'zh', tocId = 'article-toc', hasToc = false, mapHref, mapLabel } = Astro.props;
+const zh = lang === 'zh';
+---
+
+<div class="reading-tools" role="toolbar" aria-label={zh ? '阅读工具' : 'Reading tools'} data-reading-tools>
+  {hasToc && (
+    <button type="button" data-reading-toc-toggle aria-expanded="true" aria-controls={tocId}>
+      <Icon name="list" size="sm" /><span>{zh ? '目录' : 'Contents'}</span>
+    </button>
+  )}
+  <span class="reading-tools__group" role="group" aria-label={zh ? '正文字号' : 'Text size'}>
+    <button type="button" data-font-step="-1" aria-label={zh ? 'A− 减小字号' : 'A− Decrease text size'}>A−</button>
+    <button type="button" data-font-step="0" aria-label={zh ? 'A 恢复默认字号' : 'A Reset text size'}>A</button>
+    <button type="button" data-font-step="1" aria-label={zh ? 'A+ 增大字号' : 'A+ Increase text size'}>A+</button>
+  </span>
+  <span class="reading-tools__spacer"></span>
+  <button type="button" data-reading-share>
+    <Icon name="share" size="sm" /><span>{zh ? '分享' : 'Share'}</span>
+  </button>
+  {mapHref && (
+    <a href={mapHref}>
+      <Icon name="map" size="sm" /><span>{mapLabel || (zh ? '地图查看' : 'View on map')}</span>
+    </a>
+  )}
+  <button type="button" data-reading-top aria-label={zh ? '返回顶部' : 'Back to top'}>
+    <Icon name="arrow-up" size="sm" />
+  </button>
+</div>
+<div class="share-toast" data-share-toast role="status" aria-live="polite"></div>
+
+<script>
+  const FONT_KEY = 'guobao_article_font';
+  const MIN_FONT = 16;
+  const MAX_FONT = 20;
+  const DEFAULT_FONT = 18;
+
+  function readFont(): number {
+    try {
+      const v = Number(localStorage.getItem(FONT_KEY));
+      if (Number.isFinite(v) && v >= MIN_FONT && v <= MAX_FONT) return v;
+    } catch {}
+    return DEFAULT_FONT;
+  }
+  function applyFont(px: number) {
+    const clamped = Math.min(MAX_FONT, Math.max(MIN_FONT, Math.round(px)));
+    document.documentElement.style.setProperty('--article-font-size', `${clamped / 16}rem`);
+    try { localStorage.setItem(FONT_KEY, String(clamped)); } catch {}
+    return clamped;
+  }
+  applyFont(readFont());
+
+  function toast(el: HTMLElement | null, msg: string) {
+    if (!el) return;
+    el.textContent = msg;
+    el.classList.add('is-visible');
+    window.clearTimeout((el as any)._t);
+    (el as any)._t = window.setTimeout(() => el.classList.remove('is-visible'), 2200);
+  }
+
+  document.querySelectorAll<HTMLElement>('[data-reading-tools]').forEach((bar) => {
+    if (bar.dataset.ready === '1') return;
+    bar.dataset.ready = '1';
+    const zh = document.documentElement.lang !== 'en';
+    const toastEl = bar.parentElement?.querySelector<HTMLElement>('[data-share-toast]') || document.querySelector<HTMLElement>('[data-share-toast]');
+
+    bar.querySelectorAll<HTMLButtonElement>('[data-font-step]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const step = Number(btn.dataset.fontStep || '0');
+        const next = step === 0 ? DEFAULT_FONT : applyFont(readFont() + step);
+        if (step !== 0) applyFont(next);
+        toast(toastEl, zh ? `正文字号：${next}px` : `Text size: ${next}px`);
+        bar.querySelectorAll<HTMLButtonElement>('[data-font-step]').forEach((b) => {
+          const active = Number(b.dataset.fontStep) === (next === DEFAULT_FONT ? 0 : Number(b.dataset.fontStep));
+          b.setAttribute('aria-pressed', String(step !== 0 && active));
+        });
+      });
+    });
+
+    // 目录开关
+    const tocBtn = bar.querySelector<HTMLButtonElement>('[data-reading-toc-toggle]');
+    const tocEl = tocBtn ? document.getElementById(tocBtn.getAttribute('aria-controls') || '') : null;
+    if (tocBtn && tocEl) {
+      const setToc = (visible: boolean, persist = true) => {
+        tocEl.hidden = !visible;
+        tocEl.classList.toggle('is-open', visible);
+        tocBtn.setAttribute('aria-expanded', String(visible));
+        if (persist) { try { localStorage.setItem('guobao_toc_open', visible ? '1' : '0'); } catch {} }
+      };
+      // 小屏默认收起目录，把正文留给读者（CSS 已在首帧隐藏，这里只同步状态）
+      let saved: string | null = null;
+      try { saved = localStorage.getItem('guobao_toc_open'); } catch {}
+      const isNarrow = window.matchMedia('(max-width: 1023px)').matches;
+      if (saved === '0' || (saved === null && isNarrow)) setToc(false, false);
+      else if (isNarrow && saved === '1') tocEl.classList.add('is-open');
+      tocBtn.addEventListener('click', () => setToc(tocEl.hidden));
+    }
+
+    // 返回顶部
+    bar.querySelector<HTMLButtonElement>('[data-reading-top]')?.addEventListener('click', () => {
+      const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
+    });
+
+    // 分享 / 复制链接
+    bar.querySelector<HTMLButtonElement>('[data-reading-share]')?.addEventListener('click', async () => {
+      const url = location.href;
+      const title = document.title;
+      const okMsg = zh ? '链接已复制，可粘贴分享' : 'Link copied to clipboard';
+      try {
+        if (navigator.share) {
+          await navigator.share({ title, url });
+          return;
+        }
+      } catch (err: any) {
+        if (err && err.name === 'AbortError') return;
+      }
+      try {
+        await navigator.clipboard.writeText(url);
+        toast(toastEl, okMsg);
+      } catch {
+        const ta = document.createElement('textarea');
+        ta.value = url;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); toast(toastEl, okMsg); } catch { toast(toastEl, url); }
+        ta.remove();
+      }
+    });
+  });
+</script>

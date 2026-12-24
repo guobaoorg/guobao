@@ -54,7 +54,7 @@ export async function decryptCoordinates(encUrl: string): Promise<GeoPoint[]> {
   const keyBytes = hexToBytes(keyHex);
 
   // 3. Web Crypto 解密（AES-256-GCM）
-  const cryptoKey = await crypto.subtle.importKey('raw', keyBytes, { name: 'AES-GCM' }, false, [
+  const cryptoKey = await crypto.subtle.importKey('raw', keyBytes as unknown as BufferSource, { name: 'AES-GCM' }, false, [
     'decrypt',
   ]);
 
@@ -67,7 +67,11 @@ export async function decryptCoordinates(encUrl: string): Promise<GeoPoint[]> {
   combined.set(ciphertext, 0);
   combined.set(tag, ciphertext.length);
 
-  const decrypted = await crypto.subtle.decrypt({ name: 'AES-GCM', iv }, cryptoKey, combined);
+  const decrypted = await crypto.subtle.decrypt(
+    { name: 'AES-GCM', iv: iv as unknown as BufferSource },
+    cryptoKey,
+    combined as unknown as BufferSource
+  );
 
   // 4. 解析明文
   const plaintext = new TextDecoder().decode(decrypted);

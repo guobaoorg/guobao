@@ -1,6 +1,6 @@
 # 内容质量审计报告（content-audit）
 
-> 生成时间：2026-12-18T02:30:35.031Z
+> 生成时间：2026-12-24T15:36:57.518Z
 > 工具：`scripts/verify-content.mjs`（CONTENT-STANDARD v1.1）
 > 模式：CI 门禁 --gate
 

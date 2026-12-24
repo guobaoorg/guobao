@@ -8,7 +8,7 @@ const lang = getLangFromUrl(Astro.url) as Lang;
 const tr = useTranslations(lang);
 
 const collectionName = lang === 'zh' ? 'trails-zh' : 'trails-en';
-const entries = await getCollection(collectionName as any);
+const entries = (await getCollection(collectionName as any)) as any[];
 
 const trails = entries
   .map((e: any) => ({

@@ -184,6 +184,7 @@ const required = [
   '/', '/en/', '/building/', '/en/building/', '/relics/', '/en/relics/', '/nature/', '/en/nature/',
   '/craft/', '/en/craft/', '/trail/', '/en/trail/', '/map/', '/en/map/', '/search/', '/en/search/',
   '/gallery/', '/en/gallery/', '/categories/', '/en/categories/', '/eras/', '/en/eras/',
+  '/explore/', '/en/explore/', '/offline/', '/en/offline/',
   '/404.html', '/en/404/',
 ];
 for (const r of required) {
@@ -194,8 +195,9 @@ console.log(`HTML 页面：${htmlFiles.length}；检查站内链接：${linkCoun
 if (warnings.length) console.log(`警告 ${warnings.length} 条`);
 if (errors.length) {
   console.error(`\n❌ 路由守卫失败：${errors.length} 个问题`);
-  for (const e of errors.slice(0, 80)) console.error(' - ' + e);
-  if (errors.length > 80) console.error(` … 其余 ${errors.length - 80} 条省略`);
+  const limit = Number(process.env.VERIFY_ROUTES_LIMIT || 80);
+  for (const e of errors.slice(0, limit)) console.error(' - ' + e);
+  if (errors.length > limit) console.error(` … 其余 ${errors.length - limit} 条省略`);
   process.exit(1);
 }
 console.log('✅ 路由 / 内链 / 双语元信息 / 搜索索引 / sitemap 全部通过');

@@ -10,6 +10,7 @@
     "build": "astro build",
     "preview": "astro preview",
     "astro": "astro",
+    "check": "astro check",
     "migrate": "node scripts/migrate-excel.mjs",
     "migrate:trail": "node scripts/migrate-trail.mjs",
     "migrate:new": "node scripts/migrate-to-new-format.mjs && node scripts/migrate-trails-full.mjs",
@@ -22,11 +23,13 @@
     "verify:content:gate": "node scripts/verify-content.mjs --gate",
     "verify:routes": "node scripts/verify-routes.mjs",
     "verify:images": "node scripts/verify-images.mjs",
-    "verify:all": "node scripts/verify-migration.mjs && node scripts/verify-content.mjs --gate && node scripts/verify-trails.mjs && node scripts/verify-images.mjs && node scripts/verify-routes.mjs && node scripts/verify-seo.mjs",
+    "verify:all": "node scripts/verify-migration.mjs && node scripts/verify-content.mjs --gate && node scripts/verify-trails.mjs && node scripts/verify-images.mjs && node scripts/verify-routes.mjs && node scripts/verify-seo.mjs && node scripts/verify-a11y.mjs && node scripts/verify-ui-budget.mjs",
     "verify:trails": "node scripts/verify-trails.mjs",
     "images:optimize": "node scripts/optimize-images.mjs",
     "images:ingest": "node scripts/ingest-image.mjs",
     "verify:seo": "node scripts/verify-seo.mjs",
+    "verify:a11y": "node scripts/verify-a11y.mjs",
+    "verify:budget": "node scripts/verify-ui-budget.mjs",
     "subsites:build": "node scripts/build-subsites.mjs",
     "subsites:deploy": "node scripts/deploy-subsites.mjs"
   },
@@ -42,6 +45,8 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
+    "@astrojs/check": "^0.9.4",
+    "@astrojs/language-server": "^2.15.4",
     "@astrojs/sitemap": "^3.2.1",
     "@types/leaflet": "^1.9.12",
     "sharp": "^0.33.5",
