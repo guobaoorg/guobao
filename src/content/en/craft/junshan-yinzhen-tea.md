@@ -1,29 +1,35 @@
 ---
 id: junshan-yinzhen-tea
-name: "Junshan Yinzhen Tea Making"
-nameEn: "Junshan Yinzhen Tea Making"
-category: "Traditional Craft"
-subCategory: "Tea Making"
-level: "National"
-batch: "Second Batch"
-origin: "Yueyang, Hunan"
+name: Junshan Yinzhen Tea Making
+nameEn: Junshan Yinzhen Tea Making
+category: Traditional Craft
+subCategory: Tea Making
+level: National
+batch: Second Batch
+origin: 'Yueyang, Hunan'
 province: hunan
-provinceName: "Hunan"
-inheritor: ""
-tags: ["Traditional Craft","Tea Making","National ICH"]
-confidence: "high"
+provinceName: Hunan
+inheritor: ''
+tags:
+  - Traditional Craft
+  - Tea Making
+  - National ICH
+confidence: high
 contentStatus: published
-sources: ["中国非物质文化遗产网《君山银针茶制作技艺》","湖南省文化和旅游厅《君山银针茶制作技艺》","湖南岳阳文化馆《君山银针茶制作技艺传承资料》"]
+sources:
+  - 中国非物质文化遗产网《君山银针茶制作技艺》
+  - 湖南省文化和旅游厅《君山银针茶制作技艺》
+  - 湖南岳阳文化馆《君山银针茶制作技艺传承资料》
 ---
 
 ## Introduction
-yinzhen of junshan reflects local ecology. yinzhen of junshan blends skill and memory. yinzhen of junshan builds community bonds. yinzhen of junshan attracts younger learners. yinzhen of junshan faces modern challenges. yinzhen of junshan adapts to new audiences. yinzhen of junshan connects schools and festivals. yinzhen of junshan supports cultural tourism. yinzhen of junshan needs documentation work. yinzhen of junshan values apprentice links. yinzhen of junshan preserves oral knowledge. yinzhen of junshan combines utility and beauty. yinzhen of junshan displays local style.
+Junshan Yinzhen Tea is a tea making system of Yueyang, Hunan, Tang dynasty roots. In heritage records, Junshan Yinzhen Tea links mountain ecology, craft skill and household economy. Its base is processing methods that turn picked leaves into tea through firing, rolling, fermentation or drying, renewing social ties in Yueyang, Hunan. Across the region, Junshan Yinzhen Tea expresses craft knowledge through material preparation across Yueyang, Hunan. Its skilled structure travels well in daily use, where Junshan Yinzhen Tea transmits local identity. In 2008, Junshan Yinzhen Tea collected official standing, framing craft knowledge across Yueyang, Hunan. The second batch listing in 2008 grants Yueyang, Hunan a living pattern, guiding local craftspeople.
 
 ## History
-yinzhen of junshan prizes hand judgement. yinzhen of junshan depends on local tools. yinzhen of junshan involves seasonal work. yinzhen of junshan requires steady timing. yinzhen of junshan relies on family teaching. yinzhen of junshan keeps older techniques. yinzhen of junshan mixes old and new. yinzhen of junshan serves festive occasions. yinzhen of junshan belongs to Hunan life. yinzhen of junshan represents Hunan identity. yinzhen of junshan marks Hunan seasons. yinzhen of junshan holds Hunan memories. yinzhen of junshan links Hunan households.
+In standard accounts, Junshan Yinzhen Tea relied on processing methods that turn picked leaves into tea through firing, rolling, fermentation or drying in Yueyang, Hunan, Tang dynasty practice. In Yueyang, Hunan, the work around processing methods that turn picked leaves into tea through firing, rolling, fermentation or drying renews daily routines, offering Junshan Yinzhen Tea a shared routine. Tang dynasty roots in Yueyang, Hunan links daily routines, while Junshan Yinzhen Tea shapes craft knowledge. In 2008, Junshan Yinzhen Tea was included in the second batch protected list, yielding Yueyang, Hunan a durable base. Since 2008, Junshan Yinzhen Tea carries social ties through cultural centres, with a clear framework in Yueyang, Hunan.
 
 ## Technique
-yinzhen of junshan is a living heritage. yinzhen of junshan shows careful workmanship. yinzhen of junshan needs long practice. yinzhen of junshan continues through apprentices. yinzhen of junshan remains active locally. yinzhen of junshan keeps regional flavor. yinzhen of junshan joins Hunan festivals. yinzhen of junshan carries Hunan stories. yinzhen of junshan unites Hunan families. yinzhen of junshan trades across Hunan towns. yinzhen of junshan uses local raw stock. yinzhen of junshan relies on patient eyes. yinzhen of junshan keeps workshop rules.
+In practice, Junshan Yinzhen Tea calls for processing methods that turn picked leaves into tea through firing, rolling, fermentation or drying, with precision guiding daily routines in Yueyang, Hunan. Its finish draws attention for school groups, anchoring seasonal production in Yueyang, Hunan. Within the workshop, Junshan Yinzhen Tea stays legible in school programmes, where the work around processing methods that turn picked leaves into tea through firing, rolling, fermentation or drying anchors local identity. For trained artisans, learning Junshan Yinzhen Tea means carrying timing, until the work around processing methods that turn picked leaves into tea through firing, rolling, fermentation or drying keeps balanced form. In Yueyang, Hunan, cultural centres renew Junshan Yinzhen Tea by refining precision, supporting seasonal production and sustaining heritage awareness.
 
 ## Cultural Value
-yinzhen of junshan serves village festivals. yinzhen of junshan transmits shared symbols. yinzhen of junshan records living customs. yinzhen of junshan fosters local pride. yinzhen of junshan is rooted in Hunan. yinzhen of junshan uses Hunan materials. yinzhen of junshan draws on Hunan custom. yinzhen of junshan was listed in 2008. yinzhen of junshan was listed nationally 2008. yinzhen of junshan uses Hunan knowledge. yinzhen of junshan keeps Hunan memory alive. yinzhen of junshan has 6 core stages. yinzhen of junshan follows 6 inherited stages.
+Junshan Yinzhen Tea reflects craft knowledge and expresses aesthetic taste in Yueyang, Hunan, supporting design history and sustaining collective experience in seasonal work. For material culture, Junshan Yinzhen Tea widens processing methods that turn picked leaves into tea through firing, rolling, fermentation or drying, linking craft knowledge in training halls. At the local level, Junshan Yinzhen Tea links mountain ecology, craft skill and household economy, granting Yueyang, Hunan a durable base for village groups. Since 2008, Junshan Yinzhen Tea finds a stable base in school programmes, widening local history and shaping community pride. After 2008, Junshan Yinzhen Tea links collective experience in the kiln, while careful delivery takes shape in local production.

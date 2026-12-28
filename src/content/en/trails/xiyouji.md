@@ -7,7 +7,7 @@ icon: "🐒"
 color: "#E65100"
 description: "Journey to the West is a romantic fantasy novel by the Ming-dynasty writer Wu Cheng'en, and one of the Four Great Classical Novels of Chinese literature. Built on the historical framework of the Tang "
 stopCount: 6
-sources: ["Wu Cheng'en, Journey to the West (People Literature Publishing House, 1980)","National Cultural Heritage Administration, Atlas of Chinese Cultural Relics: Jiangsu Volume"]
+sources: ["Wu Cheng'en, Journey to the West (People Literature Publishing House, 1980)","National Cultural Heritage Administration, Atlas of Chinese Cultural Relics: Jiangsu Volume","State Administration of Cultural Heritage, National List of Major Historical and Cultural Sites Protected at the National Level"]
 ---
 
 ## Introduction

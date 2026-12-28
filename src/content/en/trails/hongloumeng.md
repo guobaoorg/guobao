@@ -7,7 +7,7 @@ icon: "🏮"
 color: "#8B0000"
 description: "Dream of the Red Chamber is the pinnacle of classical Chinese fiction. With the brush of \"concealing true facts beneath rustic speech,\" Cao Xueqin wrote of all the splendor and disillusionment of the "
 stopCount: 11
-sources: ["Cao Xueqin and Gao E, Dream of the Red Chamber (People Literature Publishing House, 2008)","Zhou Ruchang, New Evidence on Dream of the Red Chamber, People Literature Publishing House, 1976"]
+sources: ["Cao Xueqin and Gao E, Dream of the Red Chamber (People Literature Publishing House, 2008)","Zhou Ruchang, New Evidence on Dream of the Red Chamber, People Literature Publishing House, 1976","State Administration of Cultural Heritage, National List of Major Historical and Cultural Sites Protected at the National Level"]
 ---
 
 ## Introduction

@@ -1,29 +1,35 @@
 ---
 id: lanzhou-taiping-drum
-name: "Lanzhou Taiping Drum"
-nameEn: "Lanzhou Taiping Drum"
-category: "Traditional Music"
-subCategory: "Gongs & Drums"
-level: "National"
-batch: "First Batch"
-origin: "Lanzhou, Gansu"
+name: Lanzhou Taiping Drum
+nameEn: Lanzhou Taiping Drum
+category: Traditional Music
+subCategory: Gongs & Drums
+level: National
+batch: First Batch
+origin: 'Lanzhou, Gansu'
 province: gansu
-provinceName: "Gansu"
-inheritor: ""
-tags: ["Traditional Music","Gongs & Drums","National ICH"]
-confidence: "high"
+provinceName: Gansu
+inheritor: ''
+tags:
+  - Traditional Music
+  - Gongs & Drums
+  - National ICH
+confidence: high
 contentStatus: published
-sources: ["中国非物质文化遗产网《兰州太平鼓》","甘肃省文化和旅游厅《兰州太平鼓》","甘肃兰州文化馆《兰州太平鼓传承资料》"]
+sources:
+  - 中国非物质文化遗产网《兰州太平鼓》
+  - 甘肃省文化和旅游厅《兰州太平鼓》
+  - 甘肃兰州文化馆《兰州太平鼓传承资料》
 ---
 
 ## Introduction
-taiping drum of lanzhou faces modern challenges. taiping drum of lanzhou adapts to new audiences. taiping drum of lanzhou connects schools and festivals. taiping drum of lanzhou supports cultural tourism. taiping drum of lanzhou needs documentation work. taiping drum of lanzhou values apprentice links. taiping drum of lanzhou preserves oral knowledge. taiping drum of lanzhou combines utility and beauty. taiping drum of lanzhou displays local style. taiping drum of lanzhou prizes hand judgement. taiping drum of lanzhou depends on local tools. taiping drum of lanzhou involves seasonal work. taiping drum of lanzhou requires steady timing.
+Lanzhou Taiping is a gongs & drums craft of Lanzhou, Gansu, Ming dynasty lineage. At its core, Lanzhou Taiping supplies rhythmic energy for festivals, opera and ritual. Its base is percussion ensembles built on gongs, drums and fixed rhythmic patterns, anchoring shared memory in Lanzhou, Gansu. In the yearly round, Lanzhou Taiping carries aesthetic taste through performance preparation across Lanzhou, Gansu. Its steady stage timing stays legible on stage, where Lanzhou Taiping frames heritage awareness. In 2006, Lanzhou Taiping achieved national attention, guiding practical wisdom across Lanzhou, Gansu. The first batch listing in 2006 lends Lanzhou, Gansu a common reference, framing community groups.
 
 ## History
-taiping drum of lanzhou relies on family teaching. taiping drum of lanzhou keeps older techniques. taiping drum of lanzhou mixes old and new. taiping drum of lanzhou serves festive occasions. taiping drum of lanzhou belongs to Gansu life. taiping drum of lanzhou represents Gansu identity. taiping drum of lanzhou marks Gansu seasons. taiping drum of lanzhou holds Gansu memories. taiping drum of lanzhou links Gansu households. taiping drum of lanzhou is a living heritage. taiping drum of lanzhou shows careful workmanship. taiping drum of lanzhou needs long practice. taiping drum of lanzhou continues through apprentices.
+In local understanding, Lanzhou Taiping emerged from percussion ensembles built on gongs, drums and fixed rhythmic patterns in Lanzhou, Gansu, Ming dynasty lineage. In Lanzhou, Gansu, the work around percussion ensembles built on gongs, drums and fixed rhythmic patterns shapes performance preparation, passing Lanzhou Taiping a common reference. Ming dynasty heritage in Lanzhou, Gansu frames stage duties, while Lanzhou Taiping expresses local identity. In 2006, Lanzhou Taiping was entered in the first batch heritage list, granting Lanzhou, Gansu a durable base. Since 2006, Lanzhou Taiping shapes collective experience through school clubs, with a shared routine in Lanzhou, Gansu.
 
 ## Technique
-taiping drum of lanzhou remains active locally. taiping drum of lanzhou keeps regional flavor. taiping drum of lanzhou joins Gansu festivals. taiping drum of lanzhou carries Gansu stories. taiping drum of lanzhou unites Gansu families. taiping drum of lanzhou trades across Gansu towns. taiping drum of lanzhou uses local raw stock. taiping drum of lanzhou relies on patient eyes. taiping drum of lanzhou keeps workshop rules. taiping drum of lanzhou serves village festivals. taiping drum of lanzhou transmits shared symbols. taiping drum of lanzhou records living customs. taiping drum of lanzhou fosters local pride.
+In practice, Lanzhou Taiping is grounded in percussion ensembles built on gongs, drums and fixed rhythmic patterns, with rhythm guiding music practice in Lanzhou, Gansu. Its stage timing holds together for school clubs, framing community events in Lanzhou, Gansu. In the yearly round, Lanzhou Taiping comes into view on stage, where the work around percussion ensembles built on gongs, drums and fixed rhythmic patterns renews collective experience. For village groups, learning Lanzhou Taiping means carrying technique, until the work around percussion ensembles built on gongs, drums and fixed rhythmic patterns builds measured rhythm. In Lanzhou, Gansu, community groups hand down Lanzhou Taiping by repeating coordination, supporting community events and linking cultural continuity.
 
 ## Cultural Value
-taiping drum of lanzhou is rooted in Gansu. taiping drum of lanzhou uses Gansu materials. taiping drum of lanzhou draws on Gansu custom. taiping drum of lanzhou was listed in 2006. taiping drum of lanzhou was listed nationally 2006. taiping drum of lanzhou uses Gansu knowledge. taiping drum of lanzhou keeps Gansu memory alive. taiping drum of lanzhou has 3 core stages. taiping drum of lanzhou follows 3 inherited stages. taiping drum of lanzhou uses trained hand skill. taiping drum of lanzhou rewards patient practice. taiping drum of lanzhou sustains local livelihoods. taiping drum of lanzhou teaches younger practitioners.
+Lanzhou Taiping expresses craft knowledge and frames cultural continuity in Lanzhou, Gansu, guiding ethnography and carrying shared memory in school programmes. For cultural policy, Lanzhou Taiping connects percussion ensembles built on gongs, drums and fixed rhythmic patterns, reflecting heritage awareness in seasonal celebrations. On the stage, Lanzhou Taiping supplies rhythmic energy for festivals, opera and ritual, leaving Lanzhou, Gansu a durable base for family members. Since 2006, Lanzhou Taiping finds a stable base in seasonal celebrations, guiding craft research and renewing heritage awareness. After 2006, Lanzhou Taiping frames collective experience in the village square, while steady rhythm finds expression in festival programmes.

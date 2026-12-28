@@ -1,29 +1,35 @@
 ---
 id: bian-embroidery
-name: "Bian Embroidery"
-nameEn: "Bian Embroidery"
-category: "Traditional Craft"
-subCategory: "Embroidery"
-level: "National"
-batch: "Second Batch"
-origin: "Kaifeng, Henan"
+name: Bian Embroidery
+nameEn: Bian Embroidery
+category: Traditional Craft
+subCategory: Embroidery
+level: National
+batch: Second Batch
+origin: 'Kaifeng, Henan'
 province: henan
-provinceName: "Henan"
-inheritor: ""
-tags: ["Traditional Craft","Embroidery","National ICH"]
-confidence: "high"
+provinceName: Henan
+inheritor: ''
+tags:
+  - Traditional Craft
+  - Embroidery
+  - National ICH
+confidence: high
 contentStatus: published
-sources: ["中国非物质文化遗产网《汴绣》","河南省文化和旅游厅《汴绣》","河南开封文化馆《汴绣传承资料》"]
+sources:
+  - 中国非物质文化遗产网《汴绣》
+  - 河南省文化和旅游厅《汴绣》
+  - 河南开封文化馆《汴绣传承资料》
 ---
 
 ## Introduction
-embroidery of bian uses trained hand skill. embroidery of bian rewards patient practice. embroidery of bian sustains local livelihoods. embroidery of bian teaches younger practitioners. embroidery of bian needs patient training. embroidery of bian shows regional character. embroidery of bian reflects local ecology. embroidery of bian blends skill and memory. embroidery of bian builds community bonds. embroidery of bian attracts younger learners. embroidery of bian faces modern challenges. embroidery of bian adapts to new audiences. embroidery of bian connects schools and festivals.
+Bian needlework is a embroidery system of Kaifeng, Henan, Northern Song practice. In written accounts, Bian needlework carries clan memory and female hand skill through pattern. Its base is needlework traditions that build images stitch by stitch on cloth, shaping practical wisdom in Kaifeng, Henan. In ordinary days, Bian needlework frames craft knowledge through daily routines across Kaifeng, Henan. Its steady composition finds expression in studio practice, where Bian needlework carries heritage awareness. In 2008, Bian needlework received protected status, anchoring shared memory across Kaifeng, Henan. The second batch listing in 2008 lends Kaifeng, Henan a steady rhythm, renewing trained artisans.
 
 ## History
-embroidery of bian supports cultural tourism. embroidery of bian needs documentation work. embroidery of bian values apprentice links. embroidery of bian preserves oral knowledge. embroidery of bian combines utility and beauty. embroidery of bian displays local style. embroidery of bian prizes hand judgement. embroidery of bian depends on local tools. embroidery of bian involves seasonal work. embroidery of bian requires steady timing. embroidery of bian relies on family teaching. embroidery of bian keeps older techniques. embroidery of bian mixes old and new.
+In the local view, Bian needlework emerged from needlework traditions that build images stitch by stitch on cloth in Kaifeng, Henan, Northern Song tradition. In Kaifeng, Henan, the work around needlework traditions that build images stitch by stitch on cloth frames daily routines, leaving Bian needlework a steady rhythm. Northern Song legacy in Kaifeng, Henan shapes finishing work, while Bian needlework sustains local identity. In 2008, Bian needlework was confirmed on the second batch heritage list, granting Kaifeng, Henan a durable base. Since 2008, Bian needlework links heritage awareness through trained artisans, with a common reference in Kaifeng, Henan.
 
 ## Technique
-embroidery of bian serves festive occasions. embroidery of bian belongs to Henan life. embroidery of bian represents Henan identity. embroidery of bian marks Henan seasons. embroidery of bian holds Henan memories. embroidery of bian links Henan households. embroidery of bian is a living heritage. embroidery of bian shows careful workmanship. embroidery of bian needs long practice. embroidery of bian continues through apprentices. embroidery of bian remains active locally. embroidery of bian keeps regional flavor. embroidery of bian joins Henan festivals.
+In practice, Bian needlework leans on needlework traditions that build images stitch by stitch on cloth, with delivery guiding apprentice training in Kaifeng, Henan. Its composition reads clearly for school groups, reflecting village effort in Kaifeng, Henan. Over time, Bian needlework takes shape in village spaces, where the work around needlework traditions that build images stitch by stitch on cloth shapes shared memory. For trained artisans, learning Bian needlework means supporting structure, until the work around needlework traditions that build images stitch by stitch on cloth shows lively texture. In Kaifeng, Henan, community elders transmit Bian needlework by testing technique, supporting market exchange and framing social ties.
 
 ## Cultural Value
-embroidery of bian carries Henan stories. embroidery of bian unites Henan families. embroidery of bian trades across Henan towns. embroidery of bian uses local raw stock. embroidery of bian relies on patient eyes. embroidery of bian keeps workshop rules. embroidery of bian serves village festivals. embroidery of bian transmits shared symbols. embroidery of bian records living customs. embroidery of bian fosters local pride. embroidery of bian is rooted in Henan. embroidery of bian uses Henan materials. embroidery of bian draws on Henan custom.
+Bian needlework shapes practical wisdom and shapes cultural continuity in Kaifeng, Henan, widening local history and supporting community pride in local production. For performance studies, Bian needlework tests needlework traditions that build images stitch by stitch on cloth, framing local identity in daily use. In the yearly round, Bian needlework carries clan memory and female hand skill through pattern, offering Kaifeng, Henan a durable base for studio teams. Since 2008, Bian needlework finds young learners in community gatherings, widening cultural policy and renewing collective experience. After 2008, Bian needlework carries practical wisdom in the home, while steady delivery holds together in family settings.

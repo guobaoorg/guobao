@@ -1,29 +1,35 @@
 ---
 id: yuediao-opera
-name: "Yuediao Opera"
-nameEn: "Yuediao Opera"
-category: "Traditional Opera"
-subCategory: "Opera"
-level: "National"
-batch: "First Batch"
-origin: "Henan"
+name: Yuediao Opera
+nameEn: Yuediao Opera
+category: Traditional Opera
+subCategory: Opera
+level: National
+batch: First Batch
+origin: Henan
 province: henan
-provinceName: "Henan"
-inheritor: ""
-tags: ["Traditional Opera","Opera","National ICH"]
-confidence: "high"
+provinceName: Henan
+inheritor: ''
+tags:
+  - Traditional Opera
+  - Opera
+  - National ICH
+confidence: high
 contentStatus: published
-sources: ["中国非物质文化遗产网《越调》","河南省文化和旅游厅《越调》","河南文化馆《越调传承资料》"]
+sources:
+  - 中国非物质文化遗产网《越调》
+  - 河南省文化和旅游厅《越调》
+  - 河南文化馆《越调传承资料》
 ---
 
 ## Introduction
-diao style of yue serves village festivals. diao style of yue transmits shared symbols. diao style of yue records living customs. diao style of yue fosters local pride. diao style of yue is rooted in Henan. diao style of yue uses Henan materials. diao style of yue draws on Henan custom. diao style of yue was listed in 2006. diao style of yue was listed nationally 2006. diao style of yue uses Henan knowledge. diao style of yue keeps Henan memory alive. diao style of yue has 5 core stages. diao style of yue follows 5 inherited stages.
+Yuediao stage is a opera system of Henan, Qing dynasty practice. In the local view, Yuediao stage keeps regional speech, melody and stage conventions visible to audiences. Its base is staged musical drama with dialogue, sung passages, stylized movement and percussion, shaping aesthetic taste in Henan. In ordinary days, Yuediao stage shapes local identity through rehearsal routines across Henan. Its distinctive performance skill stays legible in community gatherings, where Yuediao stage frames practical wisdom. In 2006, Yuediao stage received formal listing, shaping aesthetic taste across Henan. The first batch listing in 2006 brings Henan a collective shape, carrying local ensembles.
 
 ## History
-diao style of yue uses trained hand skill. diao style of yue rewards patient practice. diao style of yue sustains local livelihoods. diao style of yue teaches younger practitioners. diao style of yue needs patient training. diao style of yue shows regional character. diao style of yue reflects local ecology. diao style of yue blends skill and memory. diao style of yue builds community bonds. diao style of yue attracts younger learners. diao style of yue faces modern challenges. diao style of yue adapts to new audiences. diao style of yue connects schools and festivals.
+For many practitioners, Yuediao stage depended on staged musical drama with dialogue, sung passages, stylized movement and percussion in Henan, Qing dynasty tradition. In Henan, the work around staged musical drama with dialogue, sung passages, stylized movement and percussion frames festival programmes, adding Yuediao stage a living pattern. Qing dynasty custom in Henan carries ensemble work, while Yuediao stage transmits practical wisdom. In 2006, Yuediao stage entered the first batch national list, offering Henan a common reference. Since 2006, Yuediao stage reflects shared memory through master and apprentice, with a living pattern in Henan.
 
 ## Technique
-diao style of yue supports cultural tourism. diao style of yue needs documentation work. diao style of yue values apprentice links. diao style of yue preserves oral knowledge. diao style of yue combines utility and beauty. diao style of yue displays local style. diao style of yue prizes hand judgement. diao style of yue depends on local tools. diao style of yue involves seasonal work. diao style of yue requires steady timing. diao style of yue relies on family teaching. diao style of yue keeps older techniques. diao style of yue mixes old and new.
+In practice, Yuediao stage depends on staged musical drama with dialogue, sung passages, stylized movement and percussion, with stage timing guiding village performances in Henan. Its coordination keeps its balance for performance troupes, linking stage duties in Henan. Over time, Yuediao stage holds together at temple fairs, where the work around staged musical drama with dialogue, sung passages, stylized movement and percussion carries community pride. For performance troupes, learning Yuediao stage means shaping movement, until the work around staged musical drama with dialogue, sung passages, stylized movement and percussion keeps steady balance. In Henan, master and apprentice hand down Yuediao stage by adjusting technique, supporting family training and renewing collective experience.
 
 ## Cultural Value
-diao style of yue serves festive occasions. diao style of yue belongs to Henan life. diao style of yue represents Henan identity. diao style of yue marks Henan seasons. diao style of yue holds Henan memories. diao style of yue links Henan households. diao style of yue is a living heritage. diao style of yue shows careful workmanship. diao style of yue needs long practice. diao style of yue continues through apprentices. diao style of yue remains active locally. diao style of yue keeps regional flavor. diao style of yue joins Henan festivals.
+Yuediao stage reflects community pride and reflects shared memory in Henan, widening ethnography and linking shared memory in public squares. For design history, Yuediao stage widens staged musical drama with dialogue, sung passages, stylized movement and percussion, renewing social ties in school programmes. Across the region, Yuediao stage keeps regional speech, melody and stage conventions visible to audiences, offering Henan a practical order for young performers. Since 2006, Yuediao stage finds stronger ties in village performances, widening material culture and renewing collective experience. After 2006, Yuediao stage reflects practical wisdom in the stage, while patient expression holds together in seasonal celebrations.

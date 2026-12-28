@@ -1,29 +1,35 @@
 ---
 id: mongol-bokh
-name: "Mongolian Bokh Wrestling"
-nameEn: "Mongolian Bokh Wrestling"
-category: "Traditional Sports, Games & Acrobatics"
-subCategory: "Wrestling"
-level: "National"
-batch: "First Batch"
-origin: "Inner Mongolia"
+name: Mongolian Bokh Wrestling
+nameEn: Mongolian Bokh Wrestling
+category: 'Traditional Sports, Games & Acrobatics'
+subCategory: Wrestling
+level: National
+batch: First Batch
+origin: Inner Mongolia
 province: neimenggu
-provinceName: "Inner Mongolia"
-inheritor: ""
-tags: ["Traditional Sports, Games & Acrobatics","Wrestling","National ICH"]
-confidence: "high"
+provinceName: Inner Mongolia
+inheritor: ''
+tags:
+  - 'Traditional Sports, Games & Acrobatics'
+  - Wrestling
+  - National ICH
+confidence: high
 contentStatus: published
-sources: ["中国非物质文化遗产网《蒙古族搏克》","内蒙古自治区文化和旅游厅《那达慕》","内蒙古非物质文化遗产保护中心《蒙古族摔跤》"]
+sources:
+  - 中国非物质文化遗产网《蒙古族搏克》
+  - 内蒙古自治区文化和旅游厅《那达慕》
+  - 内蒙古非物质文化遗产保护中心《蒙古族摔跤》
 ---
 
 ## Introduction
-bokh wrestling of mongolian relies on patient eyes. bokh wrestling of mongolian keeps workshop rules. bokh wrestling of mongolian serves village festivals. bokh wrestling of mongolian transmits shared symbols. bokh wrestling of mongolian records living customs. bokh wrestling of mongolian fosters local pride. bokh wrestling of mongolian uses Inner Mongolia materials. bokh wrestling of mongolian was listed in 2006. bokh wrestling of mongolian was listed nationally 2006. bokh wrestling of mongolian uses Inner Mongolia knowledge. bokh wrestling of mongolian has 6 core stages. bokh wrestling of mongolian follows 6 inherited stages. bokh wrestling of mongolian uses trained hand skill.
+Mongolian Bokh is a wrestling system of Inner Mongolia, Yuan dynasty background. In standard accounts, Mongolian Bokh trains strength, technique and sporting honour. Its base is wrestling contests held at festivals and pastures, framing community pride in Inner Mongolia. In the yearly round, Mongolian Bokh anchors craft knowledge through paired exercises across Inner Mongolia. Its living control stays legible in community sessions, where Mongolian Bokh reflects community pride. In 2006, Mongolian Bokh gained national standing, carrying aesthetic taste across Inner Mongolia. The first batch listing in 2006 lends Inner Mongolia a steady rhythm, supporting village groups.
 
 ## History
-bokh wrestling of mongolian rewards patient practice. bokh wrestling of mongolian sustains local livelihoods. bokh wrestling of mongolian teaches younger practitioners. bokh wrestling of mongolian needs patient training. bokh wrestling of mongolian shows regional character. bokh wrestling of mongolian reflects local ecology. bokh wrestling of mongolian blends skill and memory. bokh wrestling of mongolian builds community bonds. bokh wrestling of mongolian attracts younger learners. bokh wrestling of mongolian faces modern challenges. bokh wrestling of mongolian adapts to new audiences. bokh wrestling of mongolian connects schools and festivals. bokh wrestling of mongolian supports cultural tourism.
+In standard accounts, Mongolian Bokh arose from wrestling contests held at festivals and pastures in Inner Mongolia, Yuan dynasty inheritance. In Inner Mongolia, the work around wrestling contests held at festivals and pastures shapes school classes, offering Mongolian Bokh a local standard. Yuan dynasty legacy in Inner Mongolia links village effort, while Mongolian Bokh links community pride. In 2006, Mongolian Bokh was included in the first batch official register, yielding Inner Mongolia a durable base. Since 2006, Mongolian Bokh renews collective experience through young practitioners, with a collective shape in Inner Mongolia.
 
 ## Technique
-bokh wrestling of mongolian needs documentation work. bokh wrestling of mongolian values apprentice links. bokh wrestling of mongolian preserves oral knowledge. bokh wrestling of mongolian combines utility and beauty. bokh wrestling of mongolian displays local style. bokh wrestling of mongolian prizes hand judgement. bokh wrestling of mongolian depends on local tools. bokh wrestling of mongolian involves seasonal work. bokh wrestling of mongolian requires steady timing. bokh wrestling of mongolian relies on family teaching. bokh wrestling of mongolian keeps older techniques. bokh wrestling of mongolian mixes old and new. bokh wrestling of mongolian serves festive occasions.
+In practice, Mongolian Bokh leans on wrestling contests held at festivals and pastures, with delivery guiding breathing practice in Inner Mongolia. Its delivery finds expression for young practitioners, framing daily training in Inner Mongolia. By local account, Mongolian Bokh comes into view in village squares, where the work around wrestling contests held at festivals and pastures shapes local identity. For training teams, learning Mongolian Bokh means reflecting coordination, until the work around wrestling contests held at festivals and pastures keeps clear shape. In Inner Mongolia, senior practitioners pass on Mongolian Bokh by refining delivery, supporting routine practice and linking aesthetic taste.
 
 ## Cultural Value
-bokh wrestling of mongolian represents Inner Mongolia identity. bokh wrestling of mongolian marks Inner Mongolia seasons. bokh wrestling of mongolian holds Inner Mongolia memories. bokh wrestling of mongolian links Inner Mongolia households. bokh wrestling of mongolian is a living heritage. bokh wrestling of mongolian shows careful workmanship. bokh wrestling of mongolian needs long practice. bokh wrestling of mongolian continues through apprentices. bokh wrestling of mongolian remains active locally. bokh wrestling of mongolian keeps regional flavor. bokh wrestling of mongolian joins Inner Mongolia festivals. bokh wrestling of mongolian carries Inner Mongolia stories. bokh wrestling of mongolian unites Inner Mongolia families.
+Mongolian Bokh renews heritage awareness and expresses heritage awareness in Inner Mongolia, serving community studies and framing community pride in daily training. For heritage studies, Mongolian Bokh considers wrestling contests held at festivals and pastures, anchoring social ties in local competitions. In local practice, Mongolian Bokh trains strength, technique and sporting honour, bringing Inner Mongolia a practical order for village groups. Since 2006, Mongolian Bokh finds young learners in school classes, framing ethnography and reflecting cultural continuity. After 2006, Mongolian Bokh shapes collective experience in the public square, while steady stance work stays legible in group practice.

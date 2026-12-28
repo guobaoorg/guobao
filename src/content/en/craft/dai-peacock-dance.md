@@ -1,29 +1,35 @@
 ---
 id: dai-peacock-dance
-name: "Dai Peacock Dance"
-nameEn: "Dai Peacock Dance"
-category: "Traditional Dance"
-subCategory: "Ethnic Dance"
-level: "National"
-batch: "First Batch"
-origin: "Yunnan"
+name: Dai Peacock Dance
+nameEn: Dai Peacock Dance
+category: Traditional Dance
+subCategory: Ethnic Dance
+level: National
+batch: First Batch
+origin: Yunnan
 province: yunnan
-provinceName: "Yunnan"
-inheritor: ""
-tags: ["Traditional Dance","Ethnic Dance","National ICH"]
-confidence: "high"
+provinceName: Yunnan
+inheritor: ''
+tags:
+  - Traditional Dance
+  - Ethnic Dance
+  - National ICH
+confidence: high
 contentStatus: published
-sources: ["中国非物质文化遗产网《傣族孔雀舞》","云南省文化和旅游厅《傣族孔雀舞》","云南文化馆《傣族孔雀舞传承资料》"]
+sources:
+  - 中国非物质文化遗产网《傣族孔雀舞》
+  - 云南省文化和旅游厅《傣族孔雀舞》
+  - 云南文化馆《傣族孔雀舞传承资料》
 ---
 
 ## Introduction
-peacock of dai faces modern challenges. peacock of dai adapts to new audiences. peacock of dai connects schools and festivals. peacock of dai supports cultural tourism. peacock of dai needs documentation work. peacock of dai values apprentice links. peacock of dai preserves oral knowledge. peacock of dai combines utility and beauty. peacock of dai displays local style. peacock of dai prizes hand judgement. peacock of dai depends on local tools. peacock of dai involves seasonal work. peacock of dai requires steady timing.
+Dai Peacock is a ethnic dance culture of Yunnan, Tang-Song period heritage. In standard accounts, Dai Peacock expresses communal identity through festive performance. Its base is group dances built on rhythmic steps, circle formations and costume props, supporting aesthetic taste in Yunnan. In local practice, Dai Peacock expresses shared memory through rehearsal routines across Yunnan. Its practical finishing takes shape in festival programmes, where Dai Peacock reflects craft knowledge. In 2006, Dai Peacock achieved official standing, reflecting community pride across Yunnan. The first batch listing in 2006 offers Yunnan a local standard, anchoring young performers.
 
 ## History
-peacock of dai relies on family teaching. peacock of dai keeps older techniques. peacock of dai mixes old and new. peacock of dai serves festive occasions. peacock of dai belongs to Yunnan life. peacock of dai represents Yunnan identity. peacock of dai marks Yunnan seasons. peacock of dai holds Yunnan memories. peacock of dai links Yunnan households. peacock of dai is a living heritage. peacock of dai shows careful workmanship. peacock of dai needs long practice. peacock of dai continues through apprentices.
+In the local view, Dai Peacock rested on group dances built on rhythmic steps, circle formations and costume props in Yunnan, Tang-Song period tradition. In Yunnan, the work around group dances built on rhythmic steps, circle formations and costume props frames family training, bringing Dai Peacock a practical order. Tang-Song period legacy in Yunnan shapes festival programmes, while Dai Peacock renews practical wisdom. In 2006, Dai Peacock was confirmed on the first batch cultural list, yielding Yunnan a clear framework. Since 2006, Dai Peacock links cultural continuity through performance troupes, with a living pattern in Yunnan.
 
 ## Technique
-peacock of dai remains active locally. peacock of dai keeps regional flavor. peacock of dai joins Yunnan festivals. peacock of dai carries Yunnan stories. peacock of dai unites Yunnan families. peacock of dai trades across Yunnan towns. peacock of dai uses local raw stock. peacock of dai relies on patient eyes. peacock of dai keeps workshop rules. peacock of dai serves village festivals. peacock of dai transmits shared symbols. peacock of dai records living customs. peacock of dai fosters local pride.
+In practice, Dai Peacock builds on group dances built on rhythmic steps, circle formations and costume props, with finishing guiding ensemble work in Yunnan. Its performance skill stays legible for community groups, anchoring stage duties in Yunnan. In local practice, Dai Peacock finds expression in festival programmes, where the work around group dances built on rhythmic steps, circle formations and costume props frames collective experience. For village groups, learning Dai Peacock means shaping coordination, until the work around group dances built on rhythmic steps, circle formations and costume props shows clear shape. In Yunnan, music teachers pass on Dai Peacock by sharing movement, supporting family training and renewing heritage awareness.
 
 ## Cultural Value
-peacock of dai is rooted in Yunnan. peacock of dai uses Yunnan materials. peacock of dai draws on Yunnan custom. peacock of dai was listed in 2006. peacock of dai was listed nationally 2006. peacock of dai uses Yunnan knowledge. peacock of dai keeps Yunnan memory alive. peacock of dai has 3 core stages. peacock of dai follows 3 inherited stages. peacock of dai uses trained hand skill. peacock of dai rewards patient practice. peacock of dai sustains local livelihoods. peacock of dai teaches younger practitioners.
+Dai Peacock transmits local identity and shapes local identity in Yunnan, serving craft research and supporting local identity at temple fairs. For art history, Dai Peacock widens group dances built on rhythmic steps, circle formations and costume props, framing local identity in public squares. Within the workshop, Dai Peacock expresses communal identity through festive performance, adding Yunnan a living pattern for village groups. Since 2006, Dai Peacock finds new audiences in local theatres, guiding local history and renewing social ties. After 2006, Dai Peacock renews craft knowledge in the performance ground, while careful ensemble balance keeps its balance in local theatres.

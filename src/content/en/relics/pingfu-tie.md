@@ -12,7 +12,7 @@ excavation: ""
 tags: ["Painting & Calligraphy","Western Jin","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
-sources: ["Second batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Palace Museum official notes on Lu Ji's Pingfu Tie"]
+sources: ["Second batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)","Palace Museum official notes on Lu Ji's Pingfu Tie","Palace Museum Digital Collection, 'Lu Ji, Pingfu Tie'"]
 ---
 
 ## Introduction

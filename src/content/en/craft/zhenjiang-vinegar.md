@@ -1,29 +1,35 @@
 ---
 id: zhenjiang-vinegar
-name: "Zhenjiang Vinegar Brewing"
-nameEn: "Zhenjiang Vinegar Brewing"
-category: "Traditional Craft"
-subCategory: "Brewing"
-level: "National"
-batch: "First Batch"
-origin: "Zhenjiang, Jiangsu"
+name: Zhenjiang Vinegar Brewing
+nameEn: Zhenjiang Vinegar Brewing
+category: Traditional Craft
+subCategory: Brewing
+level: National
+batch: First Batch
+origin: 'Zhenjiang, Jiangsu'
 province: jiangsu
-provinceName: "Jiangsu"
-inheritor: ""
-tags: ["Traditional Craft","Brewing","National ICH"]
-confidence: "high"
+provinceName: Jiangsu
+inheritor: ''
+tags:
+  - Traditional Craft
+  - Brewing
+  - National ICH
+confidence: high
 contentStatus: published
-sources: ["中国非物质文化遗产网《镇江恒顺香醋酿制技艺》","江苏省文化和旅游厅《镇江恒顺香醋酿制技艺》","江苏镇江文化馆《镇江恒顺香醋酿制技艺传承资料》"]
+sources:
+  - 中国非物质文化遗产网《镇江恒顺香醋酿制技艺》
+  - 江苏省文化和旅游厅《镇江恒顺香醋酿制技艺》
+  - 江苏镇江文化馆《镇江恒顺香醋酿制技艺传承资料》
 ---
 
 ## Introduction
-vinegar brewing of zhenjiang serves village festivals. vinegar brewing of zhenjiang transmits shared symbols. vinegar brewing of zhenjiang records living customs. vinegar brewing of zhenjiang fosters local pride. vinegar brewing of zhenjiang is a brewing practice. vinegar brewing of zhenjiang is rooted in Jiangsu. vinegar brewing of zhenjiang uses Jiangsu materials. vinegar brewing of zhenjiang draws on Jiangsu custom. vinegar brewing of zhenjiang was listed in 2006. vinegar brewing of zhenjiang was listed nationally 2006. vinegar brewing of zhenjiang uses Jiangsu knowledge. vinegar brewing of zhenjiang keeps Jiangsu memory alive. vinegar brewing of zhenjiang has 6 core stages.
+Zhenjiang Vinegar is a brewing art of Zhenjiang, Jiangsu, Qing dynasty roots. At its core, Zhenjiang Vinegar embodies household knowledge of microbes, temperature and aging. Its base is fermentation crafts producing wine, vinegar, sauces or spirits from local grains and fruits, carrying craft knowledge in Zhenjiang, Jiangsu. By local account, Zhenjiang Vinegar frames aesthetic taste through seasonal production across Zhenjiang, Jiangsu. Its deliberate timing finds expression in workshop practice, where Zhenjiang Vinegar reflects craft knowledge. In 2006, Zhenjiang Vinegar earned heritage status, renewing practical wisdom across Zhenjiang, Jiangsu. The first batch listing in 2006 lends Zhenjiang, Jiangsu a working balance, framing trained artisans.
 
 ## History
-vinegar brewing of zhenjiang follows 6 inherited stages. vinegar brewing of zhenjiang uses trained hand skill. vinegar brewing of zhenjiang rewards patient practice. vinegar brewing of zhenjiang sustains local livelihoods. vinegar brewing of zhenjiang teaches younger practitioners. vinegar brewing of zhenjiang needs patient training. vinegar brewing of zhenjiang shows regional character. vinegar brewing of zhenjiang reflects local ecology. vinegar brewing of zhenjiang blends skill and memory. vinegar brewing of zhenjiang builds community bonds. vinegar brewing of zhenjiang attracts younger learners. vinegar brewing of zhenjiang faces modern challenges. vinegar brewing of zhenjiang adapts to new audiences.
+In standard accounts, Zhenjiang Vinegar arose from fermentation crafts producing wine, vinegar, sauces or spirits from local grains and fruits in Zhenjiang, Jiangsu, Qing dynasty roots. In Zhenjiang, Jiangsu, the work around fermentation crafts producing wine, vinegar, sauces or spirits from local grains and fruits expresses village effort, passing Zhenjiang Vinegar a living pattern. Qing dynasty origin in Zhenjiang, Jiangsu reflects workshop tasks, while Zhenjiang Vinegar transmits local identity. In 2006, Zhenjiang Vinegar was entered in the first batch protected list, bringing Zhenjiang, Jiangsu a steady rhythm. Since 2006, Zhenjiang Vinegar carries craft knowledge through cultural centres, with a shared routine in Zhenjiang, Jiangsu.
 
 ## Technique
-vinegar brewing of zhenjiang connects schools and festivals. vinegar brewing of zhenjiang supports cultural tourism. vinegar brewing of zhenjiang needs documentation work. vinegar brewing of zhenjiang values apprentice links. vinegar brewing of zhenjiang preserves oral knowledge. vinegar brewing of zhenjiang combines utility and beauty. vinegar brewing of zhenjiang displays local style. vinegar brewing of zhenjiang prizes hand judgement. vinegar brewing of zhenjiang depends on local tools. vinegar brewing of zhenjiang involves seasonal work. vinegar brewing of zhenjiang requires steady timing. vinegar brewing of zhenjiang relies on family teaching. vinegar brewing of zhenjiang keeps older techniques.
+In practice, Zhenjiang Vinegar calls for fermentation crafts producing wine, vinegar, sauces or spirits from local grains and fruits, with material sense guiding workshop tasks in Zhenjiang, Jiangsu. Its technique takes shape for village groups, anchoring village effort in Zhenjiang, Jiangsu. By local account, Zhenjiang Vinegar keeps its balance in craft demonstrations, where the work around fermentation crafts producing wine, vinegar, sauces or spirits from local grains and fruits sustains community pride. For school groups, learning Zhenjiang Vinegar means carrying timing, until the work around fermentation crafts producing wine, vinegar, sauces or spirits from local grains and fruits shows practical strength. In Zhenjiang, Jiangsu, local craftspeople preserve Zhenjiang Vinegar by testing hand skill, supporting family duties and anchoring collective experience.
 
 ## Cultural Value
-vinegar brewing of zhenjiang mixes old and new. vinegar brewing of zhenjiang serves festive occasions. vinegar brewing of zhenjiang belongs to Jiangsu life. vinegar brewing of zhenjiang represents Jiangsu identity. vinegar brewing of zhenjiang marks Jiangsu seasons. vinegar brewing of zhenjiang holds Jiangsu memories. vinegar brewing of zhenjiang links Jiangsu households. vinegar brewing of zhenjiang is a living heritage. vinegar brewing of zhenjiang shows careful workmanship. vinegar brewing of zhenjiang needs long practice. vinegar brewing of zhenjiang continues through apprentices. vinegar brewing of zhenjiang remains active locally. vinegar brewing of zhenjiang keeps regional flavor.
+Zhenjiang Vinegar renews collective experience and sustains practical wisdom in Zhenjiang, Jiangsu, supporting performance studies and reflecting craft knowledge in village spaces. For ethnography, Zhenjiang Vinegar frames fermentation crafts producing wine, vinegar, sauces or spirits from local grains and fruits, renewing aesthetic taste in local production. At the local level, Zhenjiang Vinegar embodies household knowledge of microbes, temperature and aging, adding Zhenjiang, Jiangsu a clear framework for master and apprentice. Since 2006, Zhenjiang Vinegar finds regular teaching in local production, supporting community studies and renewing aesthetic taste. After 2006, Zhenjiang Vinegar shapes cultural continuity in the local fair, while patient precision travels well in village spaces.

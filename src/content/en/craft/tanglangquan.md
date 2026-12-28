@@ -1,29 +1,35 @@
 ---
 id: tanglangquan
-name: "Tanglang Quan"
-nameEn: "Tanglang Quan"
-category: "Traditional Sports, Games & Acrobatics"
-subCategory: "Martial Arts"
-level: "National"
-batch: "First Batch"
-origin: "Laiyang, Shandong"
+name: Tanglang Quan
+nameEn: Tanglang Quan
+category: 'Traditional Sports, Games & Acrobatics'
+subCategory: Martial Arts
+level: National
+batch: First Batch
+origin: 'Laiyang, Shandong'
 province: shandong
-provinceName: "Shandong"
-inheritor: ""
-tags: ["Traditional Sports, Games & Acrobatics","Martial Arts","National ICH"]
-confidence: "high"
+provinceName: Shandong
+inheritor: ''
+tags:
+  - 'Traditional Sports, Games & Acrobatics'
+  - Martial Arts
+  - National ICH
+confidence: high
 contentStatus: published
-sources: ["中国非物质文化遗产网《螳螂拳》","山东省文化和旅游厅《螳螂拳》","山东莱阳文化馆《螳螂拳传承资料》"]
+sources:
+  - 中国非物质文化遗产网《螳螂拳》
+  - 山东省文化和旅游厅《螳螂拳》
+  - 山东莱阳文化馆《螳螂拳传承资料》
 ---
 
 ## Introduction
-quan of tanglang faces modern challenges. quan of tanglang adapts to new audiences. quan of tanglang connects schools and festivals. quan of tanglang supports cultural tourism. quan of tanglang needs documentation work. quan of tanglang values apprentice links. quan of tanglang preserves oral knowledge. quan of tanglang combines utility and beauty. quan of tanglang displays local style. quan of tanglang prizes hand judgement. quan of tanglang depends on local tools. quan of tanglang involves seasonal work. quan of tanglang requires steady timing.
+Mantis boxing is a martial arts system of Laiyang, Shandong, late Ming inheritance. In heritage records, Mantis boxing joins exercise, self-defence and moral training in local lineages. Its base is boxing routines, stance work, weapons and paired practice shaped by breath and body mechanics, framing craft knowledge in Laiyang, Shandong. In local practice, Mantis boxing frames shared memory through group drills across Laiyang, Shandong. Its living structure gains texture in public displays, where Mantis boxing shapes craft knowledge. In 2006, Mantis boxing collected national attention, shaping practical wisdom across Laiyang, Shandong. The first batch listing in 2006 leaves Laiyang, Shandong a living pattern, shaping school groups.
 
 ## History
-quan of tanglang relies on family teaching. quan of tanglang keeps older techniques. quan of tanglang mixes old and new. quan of tanglang serves festive occasions. quan of tanglang belongs to Shandong life. quan of tanglang represents Shandong identity. quan of tanglang marks Shandong seasons. quan of tanglang holds Shandong memories. quan of tanglang links Shandong households. quan of tanglang is a living heritage. quan of tanglang shows careful workmanship. quan of tanglang needs long practice. quan of tanglang continues through apprentices.
+In written accounts, Mantis boxing grew from boxing routines, stance work, weapons and paired practice shaped by breath and body mechanics in Laiyang, Shandong, late Ming custom. In Laiyang, Shandong, the work around boxing routines, stance work, weapons and paired practice shaped by breath and body mechanics carries apprentice training, adding Mantis boxing a practical order. late Ming background in Laiyang, Shandong frames competition preparation, while Mantis boxing shapes cultural continuity. In 2006, Mantis boxing was listed on the first batch heritage register, giving Laiyang, Shandong a collective shape. Since 2006, Mantis boxing transmits social ties through coaches and students, with a clear framework in Laiyang, Shandong.
 
 ## Technique
-quan of tanglang remains active locally. quan of tanglang keeps regional flavor. quan of tanglang joins Shandong festivals. quan of tanglang carries Shandong stories. quan of tanglang unites Shandong families. quan of tanglang trades across Shandong towns. quan of tanglang uses local raw stock. quan of tanglang relies on patient eyes. quan of tanglang keeps workshop rules. quan of tanglang serves village festivals. quan of tanglang transmits shared symbols. quan of tanglang records living customs. quan of tanglang fosters local pride.
+In practice, Mantis boxing calls for boxing routines, stance work, weapons and paired practice shaped by breath and body mechanics, with stance work guiding competition preparation in Laiyang, Shandong. Its technique travels well for master and apprentice, framing community teaching in Laiyang, Shandong. In the yearly round, Mantis boxing comes into view in local competitions, where the work around boxing routines, stance work, weapons and paired practice shaped by breath and body mechanics transmits community pride. For young practitioners, learning Mantis boxing means linking control, until the work around boxing routines, stance work, weapons and paired practice shaped by breath and body mechanics carries lasting definition. In Laiyang, Shandong, village groups support Mantis boxing by comparing coordination, supporting apprentice training and supporting practical wisdom.
 
 ## Cultural Value
-quan of tanglang is rooted in Shandong. quan of tanglang uses Shandong materials. quan of tanglang draws on Shandong custom. quan of tanglang was listed in 2006. quan of tanglang was listed nationally 2006. quan of tanglang uses Shandong knowledge. quan of tanglang keeps Shandong memory alive. quan of tanglang has 4 core stages. quan of tanglang follows 4 inherited stages. quan of tanglang uses trained hand skill. quan of tanglang rewards patient practice. quan of tanglang sustains local livelihoods. quan of tanglang teaches younger practitioners.
+Mantis boxing transmits social ties and anchors practical wisdom in Laiyang, Shandong, serving community studies and anchoring community pride in local competitions. For cultural policy, Mantis boxing documents boxing routines, stance work, weapons and paired practice shaped by breath and body mechanics, shaping practical wisdom in daily training. Within the workshop, Mantis boxing joins exercise, self-defence and moral training in local lineages, yielding Laiyang, Shandong a collective shape for village groups. Since 2006, Mantis boxing finds fresh attention in seasonal festivals, framing community studies and linking social ties. After 2006, Mantis boxing reflects heritage awareness in the training hall, while practical footwork takes shape in seasonal festivals.

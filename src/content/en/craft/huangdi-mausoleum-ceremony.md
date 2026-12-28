@@ -1,29 +1,35 @@
 ---
 id: huangdi-mausoleum-ceremony
-name: "Huangdi Mausoleum Ceremony"
-nameEn: "Huangdi Mausoleum Ceremony"
-category: "Folk Customs"
-subCategory: "Rituals & Ceremonies"
-level: "National"
-batch: "First Batch"
-origin: "Huangling, Shaanxi"
+name: Huangdi Mausoleum Ceremony
+nameEn: Huangdi Mausoleum Ceremony
+category: Folk Customs
+subCategory: Rituals & Ceremonies
+level: National
+batch: First Batch
+origin: 'Huangling, Shaanxi'
 province: shaanxi
-provinceName: "Shaanxi"
-inheritor: ""
-tags: ["Folk Customs","Rituals & Ceremonies","National ICH"]
-confidence: "high"
+provinceName: Shaanxi
+inheritor: ''
+tags:
+  - Folk Customs
+  - Rituals & Ceremonies
+  - National ICH
+confidence: high
 contentStatus: published
-sources: ["中国非物质文化遗产网《黄帝陵祭典》","陕西省文化和旅游厅《黄帝陵祭典》","陕西黄陵文化馆《黄帝陵祭典传承资料》"]
+sources:
+  - 中国非物质文化遗产网《黄帝陵祭典》
+  - 陕西省文化和旅游厅《黄帝陵祭典》
+  - 陕西黄陵文化馆《黄帝陵祭典传承资料》
 ---
 
 ## Introduction
-mausoleum ceremony of huangdi serves village festivals. mausoleum ceremony of huangdi transmits shared symbols. mausoleum ceremony of huangdi records living customs. mausoleum ceremony of huangdi fosters local pride. mausoleum ceremony of huangdi is rooted in Shaanxi. mausoleum ceremony of huangdi uses Shaanxi materials. mausoleum ceremony of huangdi draws on Shaanxi custom. mausoleum ceremony of huangdi was listed in 2006. mausoleum ceremony of huangdi was listed nationally 2006. mausoleum ceremony of huangdi uses Shaanxi knowledge. mausoleum ceremony of huangdi keeps Shaanxi memory alive. mausoleum ceremony of huangdi has 3 core stages. mausoleum ceremony of huangdi follows 3 inherited stages.
+Huangdi Mausoleum is a rituals & ceremonies tradition of Huangling, Shaanxi, pre-Qin era practice. By common description, Huangdi Mausoleum carries local narrative and ritual order into public life. Its base is ceremonies honouring ancestors, deities or worthies through offerings, music and ordered ritual, anchoring social ties in Huangling, Shaanxi. On the stage, Huangdi Mausoleum frames collective experience through food preparation across Huangling, Shaanxi. Its practical technique comes into view in public celebrations, where Huangdi Mausoleum links collective experience. In 2006, Huangdi Mausoleum obtained heritage status, carrying shared memory across Huangling, Shaanxi. The first batch listing in 2006 gives Huangling, Shaanxi a local standard, sustaining ceremony teams.
 
 ## History
-mausoleum ceremony of huangdi uses trained hand skill. mausoleum ceremony of huangdi rewards patient practice. mausoleum ceremony of huangdi sustains local livelihoods. mausoleum ceremony of huangdi teaches younger practitioners. mausoleum ceremony of huangdi needs patient training. mausoleum ceremony of huangdi shows regional character. mausoleum ceremony of huangdi reflects local ecology. mausoleum ceremony of huangdi blends skill and memory. mausoleum ceremony of huangdi builds community bonds. mausoleum ceremony of huangdi attracts younger learners. mausoleum ceremony of huangdi faces modern challenges. mausoleum ceremony of huangdi adapts to new audiences. mausoleum ceremony of huangdi connects schools and festivals.
+By common description, Huangdi Mausoleum took shape around ceremonies honouring ancestors, deities or worthies through offerings, music and ordered ritual in Huangling, Shaanxi, pre-Qin era tradition. In Huangling, Shaanxi, the work around ceremonies honouring ancestors, deities or worthies through offerings, music and ordered ritual sustains food preparation, giving Huangdi Mausoleum a clear framework. pre-Qin era lineage in Huangling, Shaanxi frames family duties, while Huangdi Mausoleum carries craft knowledge. In 2006, Huangdi Mausoleum was inscribed on the first batch national register, offering Huangling, Shaanxi a common reference. Since 2006, Huangdi Mausoleum carries social ties through village groups, with a common reference in Huangling, Shaanxi.
 
 ## Technique
-mausoleum ceremony of huangdi supports cultural tourism. mausoleum ceremony of huangdi needs documentation work. mausoleum ceremony of huangdi values apprentice links. mausoleum ceremony of huangdi preserves oral knowledge. mausoleum ceremony of huangdi combines utility and beauty. mausoleum ceremony of huangdi displays local style. mausoleum ceremony of huangdi prizes hand judgement. mausoleum ceremony of huangdi depends on local tools. mausoleum ceremony of huangdi involves seasonal work. mausoleum ceremony of huangdi requires steady timing. mausoleum ceremony of huangdi relies on family teaching. mausoleum ceremony of huangdi keeps older techniques. mausoleum ceremony of huangdi mixes old and new.
+In practice, Huangdi Mausoleum turns on ceremonies honouring ancestors, deities or worthies through offerings, music and ordered ritual, with precision guiding village effort in Huangling, Shaanxi. Its technique holds together for family members, framing festival preparation in Huangling, Shaanxi. Across the region, Huangdi Mausoleum keeps its balance in seasonal festivals, where the work around ceremonies honouring ancestors, deities or worthies through offerings, music and ordered ritual expresses heritage awareness. For school groups, learning Huangdi Mausoleum means supporting precision, until the work around ceremonies honouring ancestors, deities or worthies through offerings, music and ordered ritual holds lively texture. In Huangling, Shaanxi, local households renew Huangdi Mausoleum by sharing finish, supporting decorating tasks and shaping shared memory.
 
 ## Cultural Value
-mausoleum ceremony of huangdi serves festive occasions. mausoleum ceremony of huangdi belongs to Shaanxi life. mausoleum ceremony of huangdi represents Shaanxi identity. mausoleum ceremony of huangdi marks Shaanxi seasons. mausoleum ceremony of huangdi holds Shaanxi memories. mausoleum ceremony of huangdi links Shaanxi households. mausoleum ceremony of huangdi is a living heritage. mausoleum ceremony of huangdi shows careful workmanship. mausoleum ceremony of huangdi needs long practice. mausoleum ceremony of huangdi continues through apprentices. mausoleum ceremony of huangdi remains active locally. mausoleum ceremony of huangdi keeps regional flavor. mausoleum ceremony of huangdi joins Shaanxi festivals.
+Huangdi Mausoleum links collective experience and links cultural continuity in Huangling, Shaanxi, opening ethnography and guiding collective experience in daily life. For cultural policy, Huangdi Mausoleum widens ceremonies honouring ancestors, deities or worthies through offerings, music and ordered ritual, renewing cultural continuity in seasonal festivals. In ordinary days, Huangdi Mausoleum carries local narrative and ritual order into public life, bringing Huangling, Shaanxi a common reference for ceremony teams. Since 2006, Huangdi Mausoleum finds regular gatherings in household practice, advancing local history and supporting aesthetic taste. After 2006, Huangdi Mausoleum anchors cultural continuity in the community centre, while local technique keeps its balance in local events.

@@ -7,7 +7,7 @@ icon: "🚂"
 color: "#1565C0"
 description: "Honkai: Star Rail is a space fantasy role-playing game developed by miHoYo. Players board the 'Astral Express' and travel across the galaxy, embarking on adventures among many civilized planets. The C"
 stopCount: 6
-sources: ["miHoYo, Honkai: Star Rail official website","Anhui Provincial Department of Culture and Tourism, Huizhou Cultural Ecology Protection Area Master Plan"]
+sources: ["miHoYo, Honkai: Star Rail official website","Anhui Provincial Department of Culture and Tourism, Huizhou Cultural Ecology Protection Area Master Plan","State Administration of Cultural Heritage, National List of Major Historical and Cultural Sites Protected at the National Level"]
 ---
 
 ## Introduction

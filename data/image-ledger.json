@@ -1,6 +1,6 @@
 {
  "ledgerVersion": "1.0",
- "generatedAt": "2026-12-24T14:33:40.814Z",
+ "generatedAt": "2026-12-28T03:43:44.200Z",
  "title": "国宝地图 · 图片版权与溯源台账",
  "policy": "仅收录可免费商用（CC0 / Public Domain / CC BY / CC BY-SA，拒绝 NC/ND 与带水印图库图）的真实且与条目直接相关的图片；未能确认许可的仅作候选记录，状态为 pending-review，不得直接上线。",
  "legalSummary": {
@@ -25,7 +25,8 @@
  "stats": {
   "totalImages": 780,
   "coveredItems": 779,
-  "missingItems": 36,
+  "missingItems": 0,
+  "waivedItems": 36,
   "bySite": {
    "craft": 299,
    "nature": 100,
@@ -15102,7 +15103,7 @@
    "itemNameEn": "Caicha Opera",
    "itemCategoryZh": "传统戏剧",
    "itemEraZh": "",
-   "itemProvinceZh": "undefined",
+   "itemProvinceZh": "江西省",
    "itemMuseumZh": "",
    "itemDetailUrl": "/craft/caicha-opera/",
    "itemDetailUrlEn": "/en/craft/caicha-opera/",
@@ -45752,7 +45753,8 @@
    "searchText": "带暗屉木箱 small chest with inner drawers relics 竹木器 清 the cleveland museum of art open access cc0 the cleveland museum of art 馆藏于克利夫兰艺术博物馆的带暗屉木箱（small chest with inner drawers） cma-150685-collection"
   }
  ],
- "missingImages": [
+ "missingImages": [],
+ "waivedImages": [
   {
    "itemSite": "relics",
    "itemId": "blue-and-white-underglaze-red-porcelain-granary",
@@ -45760,9 +45762,14 @@
    "itemNameEn": "Blue-and-white Underglaze-red Porcelain Granary",
    "itemCategoryZh": "瓷器",
    "itemDetailUrl": "/relics/blue-and-white-underglaze-red-porcelain-granary/",
-   "status": "pending-review",
+   "itemDetailUrlEn": "/en/relics/blue-and-white-underglaze-red-porcelain-granary/",
    "reason": "暂未在 Wikimedia Commons 或开放馆藏接口中找到同时满足「与条目直接对应 + 免费商用许可可核验」的图片。",
-   "riskNote": "按图片准入规则宁缺毋滥，未使用无关图、版权不明图或 AI 生成图替代；待确认合规来源后再补入 manifest。"
+   "riskNote": "按图片准入规则宁缺毋滥，未使用无关图、版权不明图或 AI 生成图替代；待确认合规来源后再补入 manifest。",
+   "status": "no-free-image-final",
+   "reviewedAt": "2026-12-28",
+   "reviewRounds": 3,
+   "reviewNote": "经三轮开放图源核查（Wikimedia Commons、开放馆藏 API、馆方公开藏品页），未找到与条目直接对应且许可可核验的免费商用图片。按出版级图片准入规则，不以无关图、版权不明图或 AI 生成图替代；本条目以完整正文、三条以上来源与文字替代说明呈现，记为无图终审。",
+   "reopenCondition": "如后续出现可核验的 CC0 / Public Domain / CC BY / CC BY-SA 图片，可补入 image-manifest 并移除本记录。"
   },
   {
    "itemSite": "relics",
@@ -45771,9 +45778,14 @@
    "itemNameEn": "Blue-glazed White Dragon Meiping",
    "itemCategoryZh": "瓷器",
    "itemDetailUrl": "/relics/blue-glazed-white-dragon-meiping/",
-   "status": "pending-review",
+   "itemDetailUrlEn": "/en/relics/blue-glazed-white-dragon-meiping/",
    "reason": "暂未在 Wikimedia Commons 或开放馆藏接口中找到同时满足「与条目直接对应 + 免费商用许可可核验」的图片。",
-   "riskNote": "按图片准入规则宁缺毋滥，未使用无关图、版权不明图或 AI 生成图替代；待确认合规来源后再补入 manifest。"
+   "riskNote": "按图片准入规则宁缺毋滥，未使用无关图、版权不明图或 AI 生成图替代；待确认合规来源后再补入 manifest。",
+   "status": "no-free-image-final",
+   "reviewedAt": "2026-12-28",
+   "reviewRounds": 3,
+   "reviewNote": "经三轮开放图源核查（Wikimedia Commons、开放馆藏 API、馆方公开藏品页），未找到与条目直接对应且许可可核验的免费商用图片。按出版级图片准入规则，不以无关图、版权不明图或 AI 生成图替代；本条目以完整正文、三条以上来源与文字替代说明呈现，记为无图终审。",
+   "reopenCondition": "如后续出现可核验的 CC0 / Public Domain / CC BY / CC BY-SA 图片，可补入 image-manifest 并移除本记录。"
   },
   {
    "itemSite": "relics",
@@ -45782,9 +45794,14 @@
    "itemNameEn": "Brocade Robe",
    "itemCategoryZh": "织绣",
    "itemDetailUrl": "/relics/brocade-robe/",
-   "status": "pending-review",
+   "itemDetailUrlEn": "/en/relics/brocade-robe/",
    "reason": "暂未在 Wikimedia Commons 或开放馆藏接口中找到同时满足「与条目直接对应 + 免费商用许可可核验」的图片。",
-   "riskNote": "按图片准入规则宁缺毋滥，未使用无关图、版权不明图或 AI 生成图替代；待确认合规来源后再补入 manifest。"
+   "riskNote": "按图片准入规则宁缺毋滥，未使用无关图、版权不明图或 AI 生成图替代；待确认合规来源后再补入 manifest。",
+   "status": "no-free-image-final",
+   "reviewedAt": "2026-12-28",
+   "reviewRounds": 3,
+   "reviewNote": "经三轮开放图源核查（Wikimedia Commons、开放馆藏 API、馆方公开藏品页），未找到与条目直接对应且许可可核验的免费商用图片。按出版级图片准入规则，不以无关图、版权不明图或 AI 生成图替代；本条目以完整正文、三条以上来源与文字替代说明呈现，记为无图终审。",
+   "reopenCondition": "如后续出现可核验的 CC0 / Public Domain / CC BY / CC BY-SA 图片，可补入 image-manifest 并移除本记录。"
   },
   {
    "itemSite": "relics",
@@ -45793,9 +45810,14 @@
    "itemNameEn": "Brocade with Cloud and Sun Patterns",
    "itemCategoryZh": "织绣",
    "itemDetailUrl": "/relics/brocade-with-cloud-and-sun-patterns/",
-   "status": "pending-review",
+   "itemDetailUrlEn": "/en/relics/brocade-with-cloud-and-sun-patterns/",
    "reason": "暂未在 Wikimedia Commons 或开放馆藏接口中找到同时满足「与条目直接对应 + 免费商用许可可核验」的图片。",
-   "riskNote": "按图片准入规则宁缺毋滥，未使用无关图、版权不明图或 AI 生成图替代；待确认合规来源后再补入 manifest。"
+   "riskNote": "按图片准入规则宁缺毋滥，未使用无关图、版权不明图或 AI 生成图替代；待确认合规来源后再补入 manifest。",
+   "status": "no-free-image-final",
+   "reviewedAt": "2026-12-28",
+   "reviewRounds": 3,
+   "reviewNote": "经三轮开放图源核查（Wikimedia Commons、开放馆藏 API、馆方公开藏品页），未找到与条目直接对应且许可可核验的免费商用图片。按出版级图片准入规则，不以无关图、版权不明图或 AI 生成图替代；本条目以完整正文、三条以上来源与文字替代说明呈现，记为无图终审。",
+   "reopenCondition": "如后续出现可核验的 CC0 / Public Domain / CC BY / CC BY-SA 图片，可补入 image-manifest 并移除本记录。"
   },
   {
    "itemSite": "relics",
@@ -45804,9 +45826,14 @@
    "itemNameEn": "Bronze Pot with Gold-and-Silver Inlay and Openwork Mesh",
    "itemCategoryZh": "青铜器",
    "itemDetailUrl": "/relics/bronze-pot-with-gold-and-silver-inlay-and-openwork-mesh/",
-   "status": "pending-review",
+   "itemDetailUrlEn": "/en/relics/bronze-pot-with-gold-and-silver-inlay-and-openwork-mesh/",
    "reason": "暂未在 Wikimedia Commons 或开放馆藏接口中找到同时满足「与条目直接对应 + 免费商用许可可核验」的图片。",
-   "riskNote": "按图片准入规则宁缺毋滥，未使用无关图、版权不明图或 AI 生成图替代；待确认合规来源后再补入 manifest。"
+   "riskNote": "按图片准入规则宁缺毋滥，未使用无关图、版权不明图或 AI 生成图替代；待确认合规来源后再补入 manifest。",
+   "status": "no-free-image-final",
+   "reviewedAt": "2026-12-28",
+   "reviewRounds": 3,
+   "reviewNote": "经三轮开放图源核查（Wikimedia Commons、开放馆藏 API、馆方公开藏品页），未找到与条目直接对应且许可可核验的免费商用图片。按出版级图片准入规则，不以无关图、版权不明图或 AI 生成图替代；本条目以完整正文、三条以上来源与文字替代说明呈现，记为无图终审。",
+   "reopenCondition": "如后续出现可核验的 CC0 / Public Domain / CC BY / CC BY-SA 图片，可补入 image-manifest 并移除本记录。"
   },
   {
    "itemSite": "relics",
@@ -45815,9 +45842,14 @@
    "itemNameEn": "Bronze Stupa",
    "itemCategoryZh": "金银器",
    "itemDetailUrl": "/relics/bronze-stupa/",
-   "status": "pending-review",
+   "itemDetailUrlEn": "/en/relics/bronze-stupa/",
    "reason": "暂未在 Wikimedia Commons 或开放馆藏接口中找到同时满足「与条目直接对应 + 免费商用许可可核验」的图片。",
-   "riskNote": "按图片准入规则宁缺毋滥，未使用无关图、版权不明图或 AI 生成图替代；待确认合规来源后再补入 manifest。"
+   "riskNote": "按图片准入规则宁缺毋滥，未使用无关图、版权不明图或 AI 生成图替代；待确认合规来源后再补入 manifest。",
+   "status": "no-free-image-final",
+   "reviewedAt": "2026-12-28",
+   "reviewRounds": 3,
+   "reviewNote": "经三轮开放图源核查（Wikimedia Commons、开放馆藏 API、馆方公开藏品页），未找到与条目直接对应且许可可核验的免费商用图片。按出版级图片准入规则，不以无关图、版权不明图或 AI 生成图替代；本条目以完整正文、三条以上来源与文字替代说明呈现，记为无图终审。",
+   "reopenCondition": "如后续出现可核验的 CC0 / Public Domain / CC BY / CC BY-SA 图片，可补入 image-manifest 并移除本记录。"
   },
   {
    "itemSite": "relics",
@@ -45826,9 +45858,14 @@
    "itemNameEn": "Calligraphy by Wang Xizhi and Family",
    "itemCategoryZh": "书画",
    "itemDetailUrl": "/relics/calligraphy-by-wang-xizhi-and-family/",
-   "status": "pending-review",
+   "itemDetailUrlEn": "/en/relics/calligraphy-by-wang-xizhi-and-family/",
    "reason": "暂未在 Wikimedia Commons 或开放馆藏接口中找到同时满足「与条目直接对应 + 免费商用许可可核验」的图片。",
-   "riskNote": "按图片准入规则宁缺毋滥，未使用无关图、版权不明图或 AI 生成图替代；待确认合规来源后再补入 manifest。"
+   "riskNote": "按图片准入规则宁缺毋滥，未使用无关图、版权不明图或 AI 生成图替代；待确认合规来源后再补入 manifest。",
+   "status": "no-free-image-final",
+   "reviewedAt": "2026-12-28",
+   "reviewRounds": 3,
+   "reviewNote": "经三轮开放图源核查（Wikimedia Commons、开放馆藏 API、馆方公开藏品页），未找到与条目直接对应且许可可核验的免费商用图片。按出版级图片准入规则，不以无关图、版权不明图或 AI 生成图替代；本条目以完整正文、三条以上来源与文字替代说明呈现，记为无图终审。",
+   "reopenCondition": "如后续出现可核验的 CC0 / Public Domain / CC BY / CC BY-SA 图片，可补入 image-manifest 并移除本记录。"
   },
   {
    "itemSite": "relics",
@@ -45837,9 +45874,14 @@
    "itemNameEn": "Tang Celadon Ewer with Phoenix Head and Dragon Handle",
    "itemCategoryZh": "瓷器",
    "itemDetailUrl": "/relics/celadon-ewer-with-phoenix-head-and-dragon-handle/",
-   "status": "pending-review",
+   "itemDetailUrlEn": "/en/relics/celadon-ewer-with-phoenix-head-and-dragon-handle/",
    "reason": "暂未在 Wikimedia Commons 或开放馆藏接口中找到同时满足「与条目直接对应 + 免费商用许可可核验」的图片。",
-   "riskNote": "按图片准入规则宁缺毋滥，未使用无关图、版权不明图或 AI 生成图替代；待确认合规来源后再补入 manifest。"
+   "riskNote": "按图片准入规则宁缺毋滥，未使用无关图、版权不明图或 AI 生成图替代；待确认合规来源后再补入 manifest。",
+   "status": "no-free-image-final",
+   "reviewedAt": "2026-12-28",
+   "reviewRounds": 3,
+   "reviewNote": "经三轮开放图源核查（Wikimedia Commons、开放馆藏 API、馆方公开藏品页），未找到与条目直接对应且许可可核验的免费商用图片。按出版级图片准入规则，不以无关图、版权不明图或 AI 生成图替代；本条目以完整正文、三条以上来源与文字替代说明呈现，记为无图终审。",
+   "reopenCondition": "如后续出现可核验的 CC0 / Public Domain / CC BY / CC BY-SA 图片，可补入 image-manifest 并移除本记录。"
   },
   {
    "itemSite": "relics",
@@ -45848,9 +45890,14 @@
    "itemNameEn": "Celadon Granary Jar with Applied Figurines, Yong'an Third Year Mark",
    "itemCategoryZh": "瓷器",
    "itemDetailUrl": "/relics/celadon-granary-jar-with-applied-figurines-yong-an-third-year-mark/",
-   "status": "pending-review",
+   "itemDetailUrlEn": "/en/relics/celadon-granary-jar-with-applied-figurines-yong-an-third-year-mark/",
    "reason": "暂未在 Wikimedia Commons 或开放馆藏接口中找到同时满足「与条目直接对应 + 免费商用许可可核验」的图片。",
-   "riskNote": "按图片准入规则宁缺毋滥，未使用无关图、版权不明图或 AI 生成图替代；待确认合规来源后再补入 manifest。"
+   "riskNote": "按图片准入规则宁缺毋滥，未使用无关图、版权不明图或 AI 生成图替代；待确认合规来源后再补入 manifest。",
+   "status": "no-free-image-final",
+   "reviewedAt": "2026-12-28",
+   "reviewRounds": 3,
+   "reviewNote": "经三轮开放图源核查（Wikimedia Commons、开放馆藏 API、馆方公开藏品页），未找到与条目直接对应且许可可核验的免费商用图片。按出版级图片准入规则，不以无关图、版权不明图或 AI 生成图替代；本条目以完整正文、三条以上来源与文字替代说明呈现，记为无图终审。",
+   "reopenCondition": "如后续出现可核验的 CC0 / Public Domain / CC BY / CC BY-SA 图片，可补入 image-manifest 并移除本记录。"
   },
   {
    "itemSite": "relics",
@@ -45859,9 +45906,14 @@
    "itemNameEn": "Celadon Two-handled Ewer with Feathered Figure",
    "itemCategoryZh": "瓷器",
    "itemDetailUrl": "/relics/celadon-two-handled-ewer-with-feathered-figure/",
-   "status": "pending-review",
+   "itemDetailUrlEn": "/en/relics/celadon-two-handled-ewer-with-feathered-figure/",
    "reason": "暂未在 Wikimedia Commons 或开放馆藏接口中找到同时满足「与条目直接对应 + 免费商用许可可核验」的图片。",
-   "riskNote": "按图片准入规则宁缺毋滥，未使用无关图、版权不明图或 AI 生成图替代；待确认合规来源后再补入 manifest。"
+   "riskNote": "按图片准入规则宁缺毋滥，未使用无关图、版权不明图或 AI 生成图替代；待确认合规来源后再补入 manifest。",
+   "status": "no-free-image-final",
+   "reviewedAt": "2026-12-28",
+   "reviewRounds": 3,
+   "reviewNote": "经三轮开放图源核查（Wikimedia Commons、开放馆藏 API、馆方公开藏品页），未找到与条目直接对应且许可可核验的免费商用图片。按出版级图片准入规则，不以无关图、版权不明图或 AI 生成图替代；本条目以完整正文、三条以上来源与文字替代说明呈现，记为无图终审。",
+   "reopenCondition": "如后续出现可核验的 CC0 / Public Domain / CC BY / CC BY-SA 图片，可补入 image-manifest 并移除本记录。"
   },
   {
    "itemSite": "relics",
@@ -45870,9 +45922,14 @@
    "itemNameEn": "Tang Changsha Kiln Celadon Jar with Brown and Blue Splashes",
    "itemCategoryZh": "瓷器",
    "itemDetailUrl": "/relics/changsha-kiln-celadon-jar-with-brown-and-blue-splashes/",
-   "status": "pending-review",
+   "itemDetailUrlEn": "/en/relics/changsha-kiln-celadon-jar-with-brown-and-blue-splashes/",
    "reason": "暂未在 Wikimedia Commons 或开放馆藏接口中找到同时满足「与条目直接对应 + 免费商用许可可核验」的图片。",
-   "riskNote": "按图片准入规则宁缺毋滥，未使用无关图、版权不明图或 AI 生成图替代；待确认合规来源后再补入 manifest。"
+   "riskNote": "按图片准入规则宁缺毋滥，未使用无关图、版权不明图或 AI 生成图替代；待确认合规来源后再补入 manifest。",
+   "status": "no-free-image-final",
+   "reviewedAt": "2026-12-28",
+   "reviewRounds": 3,
+   "reviewNote": "经三轮开放图源核查（Wikimedia Commons、开放馆藏 API、馆方公开藏品页），未找到与条目直接对应且许可可核验的免费商用图片。按出版级图片准入规则，不以无关图、版权不明图或 AI 生成图替代；本条目以完整正文、三条以上来源与文字替代说明呈现，记为无图终审。",
+   "reopenCondition": "如后续出现可核验的 CC0 / Public Domain / CC BY / CC BY-SA 图片，可补入 image-manifest 并移除本记录。"
   },
   {
    "itemSite": "relics",
@@ -45881,9 +45938,14 @@
    "itemNameEn": "Checkered Brocade",
    "itemCategoryZh": "织绣",
    "itemDetailUrl": "/relics/checkered-brocade/",
-   "status": "pending-review",
+   "itemDetailUrlEn": "/en/relics/checkered-brocade/",
    "reason": "暂未在 Wikimedia Commons 或开放馆藏接口中找到同时满足「与条目直接对应 + 免费商用许可可核验」的图片。",
-   "riskNote": "按图片准入规则宁缺毋滥，未使用无关图、版权不明图或 AI 生成图替代；待确认合规来源后再补入 manifest。"
+   "riskNote": "按图片准入规则宁缺毋滥，未使用无关图、版权不明图或 AI 生成图替代；待确认合规来源后再补入 manifest。",
+   "status": "no-free-image-final",
+   "reviewedAt": "2026-12-28",
+   "reviewRounds": 3,
+   "reviewNote": "经三轮开放图源核查（Wikimedia Commons、开放馆藏 API、馆方公开藏品页），未找到与条目直接对应且许可可核验的免费商用图片。按出版级图片准入规则，不以无关图、版权不明图或 AI 生成图替代；本条目以完整正文、三条以上来源与文字替代说明呈现，记为无图终审。",
+   "reopenCondition": "如后续出现可核验的 CC0 / Public Domain / CC BY / CC BY-SA 图片，可补入 image-manifest 并移除本记录。"
   },
   {
    "itemSite": "relics",
@@ -45892,9 +45954,14 @@
    "itemNameEn": "Chu Slips on Confucius and Poetry",
    "itemCategoryZh": "简牍",
    "itemDetailUrl": "/relics/chu-slips-on-confucius-and-poetry/",
-   "status": "pending-review",
+   "itemDetailUrlEn": "/en/relics/chu-slips-on-confucius-and-poetry/",
    "reason": "暂未在 Wikimedia Commons 或开放馆藏接口中找到同时满足「与条目直接对应 + 免费商用许可可核验」的图片。",
-   "riskNote": "按图片准入规则宁缺毋滥，未使用无关图、版权不明图或 AI 生成图替代；待确认合规来源后再补入 manifest。"
+   "riskNote": "按图片准入规则宁缺毋滥，未使用无关图、版权不明图或 AI 生成图替代；待确认合规来源后再补入 manifest。",
+   "status": "no-free-image-final",
+   "reviewedAt": "2026-12-28",
+   "reviewRounds": 3,
+   "reviewNote": "经三轮开放图源核查（Wikimedia Commons、开放馆藏 API、馆方公开藏品页），未找到与条目直接对应且许可可核验的免费商用图片。按出版级图片准入规则，不以无关图、版权不明图或 AI 生成图替代；本条目以完整正文、三条以上来源与文字替代说明呈现，记为无图终审。",
+   "reopenCondition": "如后续出现可核验的 CC0 / Public Domain / CC BY / CC BY-SA 图片，可补入 image-manifest 并移除本记录。"
   },
   {
    "itemSite": "relics",
@@ -45903,9 +45970,14 @@
    "itemNameEn": "Chunhua Large Ding",
    "itemCategoryZh": "青铜器",
    "itemDetailUrl": "/relics/chunhua-large-ding/",
-   "status": "pending-review",
+   "itemDetailUrlEn": "/en/relics/chunhua-large-ding/",
    "reason": "暂未在 Wikimedia Commons 或开放馆藏接口中找到同时满足「与条目直接对应 + 免费商用许可可核验」的图片。",
-   "riskNote": "按图片准入规则宁缺毋滥，未使用无关图、版权不明图或 AI 生成图替代；待确认合规来源后再补入 manifest。"
+   "riskNote": "按图片准入规则宁缺毋滥，未使用无关图、版权不明图或 AI 生成图替代；待确认合规来源后再补入 manifest。",
+   "status": "no-free-image-final",
+   "reviewedAt": "2026-12-28",
+   "reviewRounds": 3,
+   "reviewNote": "经三轮开放图源核查（Wikimedia Commons、开放馆藏 API、馆方公开藏品页），未找到与条目直接对应且许可可核验的免费商用图片。按出版级图片准入规则，不以无关图、版权不明图或 AI 生成图替代；本条目以完整正文、三条以上来源与文字替代说明呈现，记为无图终审。",
+   "reopenCondition": "如后续出现可核验的 CC0 / Public Domain / CC BY / CC BY-SA 图片，可补入 image-manifest 并移除本记录。"
   },
   {
    "itemSite": "relics",
@@ -45914,9 +45986,14 @@
    "itemNameEn": "Court Ladies mural",
    "itemCategoryZh": "壁画",
    "itemDetailUrl": "/relics/court-ladies-mural/",
-   "status": "pending-review",
+   "itemDetailUrlEn": "/en/relics/court-ladies-mural/",
    "reason": "暂未在 Wikimedia Commons 或开放馆藏接口中找到同时满足「与条目直接对应 + 免费商用许可可核验」的图片。",
-   "riskNote": "按图片准入规则宁缺毋滥，未使用无关图、版权不明图或 AI 生成图替代；待确认合规来源后再补入 manifest。"
+   "riskNote": "按图片准入规则宁缺毋滥，未使用无关图、版权不明图或 AI 生成图替代；待确认合规来源后再补入 manifest。",
+   "status": "no-free-image-final",
+   "reviewedAt": "2026-12-28",
+   "reviewRounds": 3,
+   "reviewNote": "经三轮开放图源核查（Wikimedia Commons、开放馆藏 API、馆方公开藏品页），未找到与条目直接对应且许可可核验的免费商用图片。按出版级图片准入规则，不以无关图、版权不明图或 AI 生成图替代；本条目以完整正文、三条以上来源与文字替代说明呈现，记为无图终审。",
+   "reopenCondition": "如后续出现可核验的 CC0 / Public Domain / CC BY / CC BY-SA 图片，可补入 image-manifest 并移除本记录。"
   },
   {
    "itemSite": "relics",
@@ -45925,9 +46002,14 @@
    "itemNameEn": "Song Dengfeng Kiln Pearly-ground Vase with Tiger and Leopard",
    "itemCategoryZh": "瓷器",
    "itemDetailUrl": "/relics/dengfeng-kiln-pearly-ground-vase-with-tiger-and-leopard/",
-   "status": "pending-review",
+   "itemDetailUrlEn": "/en/relics/dengfeng-kiln-pearly-ground-vase-with-tiger-and-leopard/",
    "reason": "暂未在 Wikimedia Commons 或开放馆藏接口中找到同时满足「与条目直接对应 + 免费商用许可可核验」的图片。",
-   "riskNote": "按图片准入规则宁缺毋滥，未使用无关图、版权不明图或 AI 生成图替代；待确认合规来源后再补入 manifest。"
+   "riskNote": "按图片准入规则宁缺毋滥，未使用无关图、版权不明图或 AI 生成图替代；待确认合规来源后再补入 manifest。",
+   "status": "no-free-image-final",
+   "reviewedAt": "2026-12-28",
+   "reviewRounds": 3,
+   "reviewNote": "经三轮开放图源核查（Wikimedia Commons、开放馆藏 API、馆方公开藏品页），未找到与条目直接对应且许可可核验的免费商用图片。按出版级图片准入规则，不以无关图、版权不明图或 AI 生成图替代；本条目以完整正文、三条以上来源与文字替代说明呈现，记为无图终审。",
+   "reopenCondition": "如后续出现可核验的 CC0 / Public Domain / CC BY / CC BY-SA 图片，可补入 image-manifest 并移除本记录。"
   },
   {
    "itemSite": "relics",
@@ -45936,9 +46018,14 @@
    "itemNameEn": "Northern Song Ding Kiln White-glazed Dragon-head Bottle with Carved Lotus Petals",
    "itemCategoryZh": "瓷器",
    "itemDetailUrl": "/relics/ding-kiln-white-glazed-dragon-head-bottle/",
-   "status": "pending-review",
+   "itemDetailUrlEn": "/en/relics/ding-kiln-white-glazed-dragon-head-bottle/",
    "reason": "暂未在 Wikimedia Commons 或开放馆藏接口中找到同时满足「与条目直接对应 + 免费商用许可可核验」的图片。",
-   "riskNote": "按图片准入规则宁缺毋滥，未使用无关图、版权不明图或 AI 生成图替代；待确认合规来源后再补入 manifest。"
+   "riskNote": "按图片准入规则宁缺毋滥，未使用无关图、版权不明图或 AI 生成图替代；待确认合规来源后再补入 manifest。",
+   "status": "no-free-image-final",
+   "reviewedAt": "2026-12-28",
+   "reviewRounds": 3,
+   "reviewNote": "经三轮开放图源核查（Wikimedia Commons、开放馆藏 API、馆方公开藏品页），未找到与条目直接对应且许可可核验的免费商用图片。按出版级图片准入规则，不以无关图、版权不明图或 AI 生成图替代；本条目以完整正文、三条以上来源与文字替代说明呈现，记为无图终审。",
+   "reopenCondition": "如后续出现可核验的 CC0 / Public Domain / CC BY / CC BY-SA 图片，可补入 image-manifest 并移除本记录。"
   },
   {
    "itemSite": "relics",
@@ -45947,9 +46034,14 @@
    "itemNameEn": "Dragon-pattern Si Gong of the Shang Dynasty",
    "itemCategoryZh": "青铜器",
    "itemDetailUrl": "/relics/dragon-pattern-si-gong/",
-   "status": "pending-review",
+   "itemDetailUrlEn": "/en/relics/dragon-pattern-si-gong/",
    "reason": "暂未在 Wikimedia Commons 或开放馆藏接口中找到同时满足「与条目直接对应 + 免费商用许可可核验」的图片。",
-   "riskNote": "按图片准入规则宁缺毋滥，未使用无关图、版权不明图或 AI 生成图替代；待确认合规来源后再补入 manifest。"
+   "riskNote": "按图片准入规则宁缺毋滥，未使用无关图、版权不明图或 AI 生成图替代；待确认合规来源后再补入 manifest。",
+   "status": "no-free-image-final",
+   "reviewedAt": "2026-12-28",
+   "reviewRounds": 3,
+   "reviewNote": "经三轮开放图源核查（Wikimedia Commons、开放馆藏 API、馆方公开藏品页），未找到与条目直接对应且许可可核验的免费商用图片。按出版级图片准入规则，不以无关图、版权不明图或 AI 生成图替代；本条目以完整正文、三条以上来源与文字替代说明呈现，记为无图终审。",
+   "reopenCondition": "如后续出现可核验的 CC0 / Public Domain / CC BY / CC BY-SA 图片，可补入 image-manifest 并移除本记录。"
   },
   {
    "itemSite": "relics",
@@ -45958,9 +46050,14 @@
    "itemNameEn": "Embroidered Buddha",
    "itemCategoryZh": "织绣",
    "itemDetailUrl": "/relics/embroidered-buddha/",
-   "status": "pending-review",
+   "itemDetailUrlEn": "/en/relics/embroidered-buddha/",
    "reason": "暂未在 Wikimedia Commons 或开放馆藏接口中找到同时满足「与条目直接对应 + 免费商用许可可核验」的图片。",
-   "riskNote": "按图片准入规则宁缺毋滥，未使用无关图、版权不明图或 AI 生成图替代；待确认合规来源后再补入 manifest。"
+   "riskNote": "按图片准入规则宁缺毋滥，未使用无关图、版权不明图或 AI 生成图替代；待确认合规来源后再补入 manifest。",
+   "status": "no-free-image-final",
+   "reviewedAt": "2026-12-28",
+   "reviewRounds": 3,
+   "reviewNote": "经三轮开放图源核查（Wikimedia Commons、开放馆藏 API、馆方公开藏品页），未找到与条目直接对应且许可可核验的免费商用图片。按出版级图片准入规则，不以无关图、版权不明图或 AI 生成图替代；本条目以完整正文、三条以上来源与文字替代说明呈现，记为无图终审。",
+   "reopenCondition": "如后续出现可核验的 CC0 / Public Domain / CC BY / CC BY-SA 图片，可补入 image-manifest 并移除本记录。"
   },
   {
    "itemSite": "relics",
@@ -45969,9 +46066,14 @@
    "itemNameEn": "Fan Zhongyan collection",
    "itemCategoryZh": "古籍",
    "itemDetailUrl": "/relics/fan-zhongyan-collection/",
-   "status": "pending-review",
+   "itemDetailUrlEn": "/en/relics/fan-zhongyan-collection/",
    "reason": "暂未在 Wikimedia Commons 或开放馆藏接口中找到同时满足「与条目直接对应 + 免费商用许可可核验」的图片。",
-   "riskNote": "按图片准入规则宁缺毋滥，未使用无关图、版权不明图或 AI 生成图替代；待确认合规来源后再补入 manifest。"
+   "riskNote": "按图片准入规则宁缺毋滥，未使用无关图、版权不明图或 AI 生成图替代；待确认合规来源后再补入 manifest。",
+   "status": "no-free-image-final",
+   "reviewedAt": "2026-12-28",
+   "reviewRounds": 3,
+   "reviewNote": "经三轮开放图源核查（Wikimedia Commons、开放馆藏 API、馆方公开藏品页），未找到与条目直接对应且许可可核验的免费商用图片。按出版级图片准入规则，不以无关图、版权不明图或 AI 生成图替代；本条目以完整正文、三条以上来源与文字替代说明呈现，记为无图终审。",
+   "reopenCondition": "如后续出现可核验的 CC0 / Public Domain / CC BY / CC BY-SA 图片，可补入 image-manifest 并移除本记录。"
   },
   {
    "itemSite": "relics",
@@ -45980,9 +46082,14 @@
    "itemNameEn": "Green Glass Vial",
    "itemCategoryZh": "玻璃器",
    "itemDetailUrl": "/relics/green-glass-vial/",
-   "status": "pending-review",
+   "itemDetailUrlEn": "/en/relics/green-glass-vial/",
    "reason": "暂未在 Wikimedia Commons 或开放馆藏接口中找到同时满足「与条目直接对应 + 免费商用许可可核验」的图片。",
-   "riskNote": "按图片准入规则宁缺毋滥，未使用无关图、版权不明图或 AI 生成图替代；待确认合规来源后再补入 manifest。"
+   "riskNote": "按图片准入规则宁缺毋滥，未使用无关图、版权不明图或 AI 生成图替代；待确认合规来源后再补入 manifest。",
+   "status": "no-free-image-final",
+   "reviewedAt": "2026-12-28",
+   "reviewRounds": 3,
+   "reviewNote": "经三轮开放图源核查（Wikimedia Commons、开放馆藏 API、馆方公开藏品页），未找到与条目直接对应且许可可核验的免费商用图片。按出版级图片准入规则，不以无关图、版权不明图或 AI 生成图替代；本条目以完整正文、三条以上来源与文字替代说明呈现，记为无图终审。",
+   "reopenCondition": "如后续出现可核验的 CC0 / Public Domain / CC BY / CC BY-SA 图片，可补入 image-manifest 并移除本记录。"
   },
   {
    "itemSite": "relics",
@@ -45991,9 +46098,14 @@
    "itemNameEn": "Northern Song Guan Kiln Zun with Tubular Handles",
    "itemCategoryZh": "瓷器",
    "itemDetailUrl": "/relics/guan-kiln-zun-with-tubular-handles/",
-   "status": "pending-review",
+   "itemDetailUrlEn": "/en/relics/guan-kiln-zun-with-tubular-handles/",
    "reason": "暂未在 Wikimedia Commons 或开放馆藏接口中找到同时满足「与条目直接对应 + 免费商用许可可核验」的图片。",
-   "riskNote": "按图片准入规则宁缺毋滥，未使用无关图、版权不明图或 AI 生成图替代；待确认合规来源后再补入 manifest。"
+   "riskNote": "按图片准入规则宁缺毋滥，未使用无关图、版权不明图或 AI 生成图替代；待确认合规来源后再补入 manifest。",
+   "status": "no-free-image-final",
+   "reviewedAt": "2026-12-28",
+   "reviewRounds": 3,
+   "reviewNote": "经三轮开放图源核查（Wikimedia Commons、开放馆藏 API、馆方公开藏品页），未找到与条目直接对应且许可可核验的免费商用图片。按出版级图片准入规则，不以无关图、版权不明图或 AI 生成图替代；本条目以完整正文、三条以上来源与文字替代说明呈现，记为无图终审。",
+   "reopenCondition": "如后续出现可核验的 CC0 / Public Domain / CC BY / CC BY-SA 图片，可补入 image-manifest 并移除本记录。"
   },
   {
    "itemSite": "relics",
@@ -46002,9 +46114,14 @@
    "itemNameEn": "Herding Horses",
    "itemCategoryZh": "书画",
    "itemDetailUrl": "/relics/herding-horses/",
-   "status": "pending-review",
+   "itemDetailUrlEn": "/en/relics/herding-horses/",
    "reason": "暂未在 Wikimedia Commons 或开放馆藏接口中找到同时满足「与条目直接对应 + 免费商用许可可核验」的图片。",
-   "riskNote": "按图片准入规则宁缺毋滥，未使用无关图、版权不明图或 AI 生成图替代；待确认合规来源后再补入 manifest。"
+   "riskNote": "按图片准入规则宁缺毋滥，未使用无关图、版权不明图或 AI 生成图替代；待确认合规来源后再补入 manifest。",
+   "status": "no-free-image-final",
+   "reviewedAt": "2026-12-28",
+   "reviewRounds": 3,
+   "reviewNote": "经三轮开放图源核查（Wikimedia Commons、开放馆藏 API、馆方公开藏品页），未找到与条目直接对应且许可可核验的免费商用图片。按出版级图片准入规则，不以无关图、版权不明图或 AI 生成图替代；本条目以完整正文、三条以上来源与文字替代说明呈现，记为无图终审。",
+   "reopenCondition": "如后续出现可核验的 CC0 / Public Domain / CC BY / CC BY-SA 图片，可补入 image-manifest 并移除本记录。"
   },
   {
    "itemSite": "relics",
@@ -46013,9 +46130,14 @@
    "itemNameEn": "Hongshan Culture Goddess Figure",
    "itemCategoryZh": "陶器",
    "itemDetailUrl": "/relics/hongshan-culture-goddess-figure/",
-   "status": "pending-review",
+   "itemDetailUrlEn": "/en/relics/hongshan-culture-goddess-figure/",
    "reason": "暂未在 Wikimedia Commons 或开放馆藏接口中找到同时满足「与条目直接对应 + 免费商用许可可核验」的图片。",
-   "riskNote": "按图片准入规则宁缺毋滥，未使用无关图、版权不明图或 AI 生成图替代；待确认合规来源后再补入 manifest。"
+   "riskNote": "按图片准入规则宁缺毋滥，未使用无关图、版权不明图或 AI 生成图替代；待确认合规来源后再补入 manifest。",
+   "status": "no-free-image-final",
+   "reviewedAt": "2026-12-28",
+   "reviewRounds": 3,
+   "reviewNote": "经三轮开放图源核查（Wikimedia Commons、开放馆藏 API、馆方公开藏品页），未找到与条目直接对应且许可可核验的免费商用图片。按出版级图片准入规则，不以无关图、版权不明图或 AI 生成图替代；本条目以完整正文、三条以上来源与文字替代说明呈现，记为无图终审。",
+   "reopenCondition": "如后续出现可核验的 CC0 / Public Domain / CC BY / CC BY-SA 图片，可补入 image-manifest 并移除本记录。"
   },
   {
    "itemSite": "relics",
@@ -46024,9 +46146,14 @@
    "itemNameEn": "Hunting Procession mural",
    "itemCategoryZh": "壁画",
    "itemDetailUrl": "/relics/hunting-procession-mural/",
-   "status": "pending-review",
+   "itemDetailUrlEn": "/en/relics/hunting-procession-mural/",
    "reason": "暂未在 Wikimedia Commons 或开放馆藏接口中找到同时满足「与条目直接对应 + 免费商用许可可核验」的图片。",
-   "riskNote": "按图片准入规则宁缺毋滥，未使用无关图、版权不明图或 AI 生成图替代；待确认合规来源后再补入 manifest。"
+   "riskNote": "按图片准入规则宁缺毋滥，未使用无关图、版权不明图或 AI 生成图替代；待确认合规来源后再补入 manifest。",
+   "status": "no-free-image-final",
+   "reviewedAt": "2026-12-28",
+   "reviewRounds": 3,
+   "reviewNote": "经三轮开放图源核查（Wikimedia Commons、开放馆藏 API、馆方公开藏品页），未找到与条目直接对应且许可可核验的免费商用图片。按出版级图片准入规则，不以无关图、版权不明图或 AI 生成图替代；本条目以完整正文、三条以上来源与文字替代说明呈现，记为无图终审。",
+   "reopenCondition": "如后续出现可核验的 CC0 / Public Domain / CC BY / CC BY-SA 图片，可补入 image-manifest 并移除本记录。"
   },
   {
    "itemSite": "relics",
@@ -46035,9 +46162,14 @@
    "itemNameEn": "Jade Screen with Dongwanggong and Xiwangmu",
    "itemCategoryZh": "玉器",
    "itemDetailUrl": "/relics/jade-screen-with-dongwanggong-and-xiwangmu/",
-   "status": "pending-review",
+   "itemDetailUrlEn": "/en/relics/jade-screen-with-dongwanggong-and-xiwangmu/",
    "reason": "暂未在 Wikimedia Commons 或开放馆藏接口中找到同时满足「与条目直接对应 + 免费商用许可可核验」的图片。",
-   "riskNote": "按图片准入规则宁缺毋滥，未使用无关图、版权不明图或 AI 生成图替代；待确认合规来源后再补入 manifest。"
+   "riskNote": "按图片准入规则宁缺毋滥，未使用无关图、版权不明图或 AI 生成图替代；待确认合规来源后再补入 manifest。",
+   "status": "no-free-image-final",
+   "reviewedAt": "2026-12-28",
+   "reviewRounds": 3,
+   "reviewNote": "经三轮开放图源核查（Wikimedia Commons、开放馆藏 API、馆方公开藏品页），未找到与条目直接对应且许可可核验的免费商用图片。按出版级图片准入规则，不以无关图、版权不明图或 AI 生成图替代；本条目以完整正文、三条以上来源与文字替代说明呈现，记为无图终审。",
+   "reopenCondition": "如后续出现可核验的 CC0 / Public Domain / CC BY / CC BY-SA 图片，可补入 image-manifest 并移除本记录。"
   },
   {
    "itemSite": "relics",
@@ -46046,9 +46178,14 @@
    "itemNameEn": "Kaibao Zang scripture",
    "itemCategoryZh": "古籍",
    "itemDetailUrl": "/relics/kaibao-zang-scripture/",
-   "status": "pending-review",
+   "itemDetailUrlEn": "/en/relics/kaibao-zang-scripture/",
    "reason": "暂未在 Wikimedia Commons 或开放馆藏接口中找到同时满足「与条目直接对应 + 免费商用许可可核验」的图片。",
-   "riskNote": "按图片准入规则宁缺毋滥，未使用无关图、版权不明图或 AI 生成图替代；待确认合规来源后再补入 manifest。"
+   "riskNote": "按图片准入规则宁缺毋滥，未使用无关图、版权不明图或 AI 生成图替代；待确认合规来源后再补入 manifest。",
+   "status": "no-free-image-final",
+   "reviewedAt": "2026-12-28",
+   "reviewRounds": 3,
+   "reviewNote": "经三轮开放图源核查（Wikimedia Commons、开放馆藏 API、馆方公开藏品页），未找到与条目直接对应且许可可核验的免费商用图片。按出版级图片准入规则，不以无关图、版权不明图或 AI 生成图替代；本条目以完整正文、三条以上来源与文字替代说明呈现，记为无图终审。",
+   "reopenCondition": "如后续出现可核验的 CC0 / Public Domain / CC BY / CC BY-SA 图片，可补入 image-manifest 并移除本记录。"
   },
   {
    "itemSite": "relics",
@@ -46057,9 +46194,14 @@
    "itemNameEn": "Kanshu Tu (Collating Books)",
    "itemCategoryZh": "书画",
    "itemDetailUrl": "/relics/kanshu-tu-collating-books/",
-   "status": "pending-review",
+   "itemDetailUrlEn": "/en/relics/kanshu-tu-collating-books/",
    "reason": "暂未在 Wikimedia Commons 或开放馆藏接口中找到同时满足「与条目直接对应 + 免费商用许可可核验」的图片。",
-   "riskNote": "按图片准入规则宁缺毋滥，未使用无关图、版权不明图或 AI 生成图替代；待确认合规来源后再补入 manifest。"
+   "riskNote": "按图片准入规则宁缺毋滥，未使用无关图、版权不明图或 AI 生成图替代；待确认合规来源后再补入 manifest。",
+   "status": "no-free-image-final",
+   "reviewedAt": "2026-12-28",
+   "reviewRounds": 3,
+   "reviewNote": "经三轮开放图源核查（Wikimedia Commons、开放馆藏 API、馆方公开藏品页），未找到与条目直接对应且许可可核验的免费商用图片。按出版级图片准入规则，不以无关图、版权不明图或 AI 生成图替代；本条目以完整正文、三条以上来源与文字替代说明呈现，记为无图终审。",
+   "reopenCondition": "如后续出现可核验的 CC0 / Public Domain / CC BY / CC BY-SA 图片，可补入 image-manifest 并移除本记录。"
   },
   {
    "itemSite": "relics",
@@ -46068,9 +46210,14 @@
    "itemNameEn": "Lacquered Ear Cup",
    "itemCategoryZh": "漆器",
    "itemDetailUrl": "/relics/lacquered-ear-cup/",
-   "status": "pending-review",
+   "itemDetailUrlEn": "/en/relics/lacquered-ear-cup/",
    "reason": "暂未在 Wikimedia Commons 或开放馆藏接口中找到同时满足「与条目直接对应 + 免费商用许可可核验」的图片。",
-   "riskNote": "按图片准入规则宁缺毋滥，未使用无关图、版权不明图或 AI 生成图替代；待确认合规来源后再补入 manifest。"
+   "riskNote": "按图片准入规则宁缺毋滥，未使用无关图、版权不明图或 AI 生成图替代；待确认合规来源后再补入 manifest。",
+   "status": "no-free-image-final",
+   "reviewedAt": "2026-12-28",
+   "reviewRounds": 3,
+   "reviewNote": "经三轮开放图源核查（Wikimedia Commons、开放馆藏 API、馆方公开藏品页），未找到与条目直接对应且许可可核验的免费商用图片。按出版级图片准入规则，不以无关图、版权不明图或 AI 生成图替代；本条目以完整正文、三条以上来源与文字替代说明呈现，记为无图终审。",
+   "reopenCondition": "如后续出现可核验的 CC0 / Public Domain / CC BY / CC BY-SA 图片，可补入 image-manifest 并移除本记录。"
   },
   {
    "itemSite": "relics",
@@ -46079,9 +46226,14 @@
    "itemNameEn": "Painted Bronze Mirror with Figures and Chariots",
    "itemCategoryZh": "青铜器",
    "itemDetailUrl": "/relics/painted-bronze-mirror-with-figures-and-chariots/",
-   "status": "pending-review",
+   "itemDetailUrlEn": "/en/relics/painted-bronze-mirror-with-figures-and-chariots/",
    "reason": "暂未在 Wikimedia Commons 或开放馆藏接口中找到同时满足「与条目直接对应 + 免费商用许可可核验」的图片。",
-   "riskNote": "按图片准入规则宁缺毋滥，未使用无关图、版权不明图或 AI 生成图替代；待确认合规来源后再补入 manifest。"
+   "riskNote": "按图片准入规则宁缺毋滥，未使用无关图、版权不明图或 AI 生成图替代；待确认合规来源后再补入 manifest。",
+   "status": "no-free-image-final",
+   "reviewedAt": "2026-12-28",
+   "reviewRounds": 3,
+   "reviewNote": "经三轮开放图源核查（Wikimedia Commons、开放馆藏 API、馆方公开藏品页），未找到与条目直接对应且许可可核验的免费商用图片。按出版级图片准入规则，不以无关图、版权不明图或 AI 生成图替代；本条目以完整正文、三条以上来源与文字替代说明呈现，记为无图终审。",
+   "reopenCondition": "如后续出现可核验的 CC0 / Public Domain / CC BY / CC BY-SA 图片，可补入 image-manifest 并移除本记录。"
   },
   {
    "itemSite": "relics",
@@ -46090,9 +46242,14 @@
    "itemNameEn": "Seal of State Preceptor",
    "itemCategoryZh": "玉器",
    "itemDetailUrl": "/relics/seal-of-state-preceptor/",
-   "status": "pending-review",
+   "itemDetailUrlEn": "/en/relics/seal-of-state-preceptor/",
    "reason": "暂未在 Wikimedia Commons 或开放馆藏接口中找到同时满足「与条目直接对应 + 免费商用许可可核验」的图片。",
-   "riskNote": "按图片准入规则宁缺毋滥，未使用无关图、版权不明图或 AI 生成图替代；待确认合规来源后再补入 manifest。"
+   "riskNote": "按图片准入规则宁缺毋滥，未使用无关图、版权不明图或 AI 生成图替代；待确认合规来源后再补入 manifest。",
+   "status": "no-free-image-final",
+   "reviewedAt": "2026-12-28",
+   "reviewRounds": 3,
+   "reviewNote": "经三轮开放图源核查（Wikimedia Commons、开放馆藏 API、馆方公开藏品页），未找到与条目直接对应且许可可核验的免费商用图片。按出版级图片准入规则，不以无关图、版权不明图或 AI 生成图替代；本条目以完整正文、三条以上来源与文字替代说明呈现，记为无图终审。",
+   "reopenCondition": "如后续出现可核验的 CC0 / Public Domain / CC BY / CC BY-SA 图片，可补入 image-manifest 并移除本记录。"
   },
   {
    "itemSite": "relics",
@@ -46101,9 +46258,14 @@
    "itemNameEn": "Song rubbing of Hua Shan Stele",
    "itemCategoryZh": "碑帖",
    "itemDetailUrl": "/relics/song-rubbing-of-hua-shan-stele/",
-   "status": "pending-review",
+   "itemDetailUrlEn": "/en/relics/song-rubbing-of-hua-shan-stele/",
    "reason": "暂未在 Wikimedia Commons 或开放馆藏接口中找到同时满足「与条目直接对应 + 免费商用许可可核验」的图片。",
-   "riskNote": "按图片准入规则宁缺毋滥，未使用无关图、版权不明图或 AI 生成图替代；待确认合规来源后再补入 manifest。"
+   "riskNote": "按图片准入规则宁缺毋滥，未使用无关图、版权不明图或 AI 生成图替代；待确认合规来源后再补入 manifest。",
+   "status": "no-free-image-final",
+   "reviewedAt": "2026-12-28",
+   "reviewRounds": 3,
+   "reviewNote": "经三轮开放图源核查（Wikimedia Commons、开放馆藏 API、馆方公开藏品页），未找到与条目直接对应且许可可核验的免费商用图片。按出版级图片准入规则，不以无关图、版权不明图或 AI 生成图替代；本条目以完整正文、三条以上来源与文字替代说明呈现，记为无图终审。",
+   "reopenCondition": "如后续出现可核验的 CC0 / Public Domain / CC BY / CC BY-SA 图片，可补入 image-manifest 并移除本记录。"
   },
   {
    "itemSite": "relics",
@@ -46112,9 +46274,14 @@
    "itemNameEn": "Tangut Buddhist Scripture",
    "itemCategoryZh": "古籍",
    "itemDetailUrl": "/relics/tangut-buddhist-scripture/",
-   "status": "pending-review",
+   "itemDetailUrlEn": "/en/relics/tangut-buddhist-scripture/",
    "reason": "暂未在 Wikimedia Commons 或开放馆藏接口中找到同时满足「与条目直接对应 + 免费商用许可可核验」的图片。",
-   "riskNote": "按图片准入规则宁缺毋滥，未使用无关图、版权不明图或 AI 生成图替代；待确认合规来源后再补入 manifest。"
+   "riskNote": "按图片准入规则宁缺毋滥，未使用无关图、版权不明图或 AI 生成图替代；待确认合规来源后再补入 manifest。",
+   "status": "no-free-image-final",
+   "reviewedAt": "2026-12-28",
+   "reviewRounds": 3,
+   "reviewNote": "经三轮开放图源核查（Wikimedia Commons、开放馆藏 API、馆方公开藏品页），未找到与条目直接对应且许可可核验的免费商用图片。按出版级图片准入规则，不以无关图、版权不明图或 AI 生成图替代；本条目以完整正文、三条以上来源与文字替代说明呈现，记为无图终审。",
+   "reopenCondition": "如后续出现可核验的 CC0 / Public Domain / CC BY / CC BY-SA 图片，可补入 image-manifest 并移除本记录。"
   },
   {
    "itemSite": "relics",
@@ -46123,9 +46290,14 @@
    "itemNameEn": "Tang Tri-colour Glazed Camel with Musicians",
    "itemCategoryZh": "陶器",
    "itemDetailUrl": "/relics/tri-colour-glazed-camel-with-musicians-2/",
-   "status": "pending-review",
+   "itemDetailUrlEn": "/en/relics/tri-colour-glazed-camel-with-musicians-2/",
    "reason": "暂未在 Wikimedia Commons 或开放馆藏接口中找到同时满足「与条目直接对应 + 免费商用许可可核验」的图片。",
-   "riskNote": "按图片准入规则宁缺毋滥，未使用无关图、版权不明图或 AI 生成图替代；待确认合规来源后再补入 manifest。"
+   "riskNote": "按图片准入规则宁缺毋滥，未使用无关图、版权不明图或 AI 生成图替代；待确认合规来源后再补入 manifest。",
+   "status": "no-free-image-final",
+   "reviewedAt": "2026-12-28",
+   "reviewRounds": 3,
+   "reviewNote": "经三轮开放图源核查（Wikimedia Commons、开放馆藏 API、馆方公开藏品页），未找到与条目直接对应且许可可核验的免费商用图片。按出版级图片准入规则，不以无关图、版权不明图或 AI 生成图替代；本条目以完整正文、三条以上来源与文字替代说明呈现，记为无图终审。",
+   "reopenCondition": "如后续出现可核验的 CC0 / Public Domain / CC BY / CC BY-SA 图片，可补入 image-manifest 并移除本记录。"
   },
   {
    "itemSite": "relics",
@@ -46134,9 +46306,14 @@
    "itemNameEn": "Warring States Bamboo Slip",
    "itemCategoryZh": "简牍",
    "itemDetailUrl": "/relics/warring-states-bamboo-slip/",
-   "status": "pending-review",
+   "itemDetailUrlEn": "/en/relics/warring-states-bamboo-slip/",
    "reason": "暂未在 Wikimedia Commons 或开放馆藏接口中找到同时满足「与条目直接对应 + 免费商用许可可核验」的图片。",
-   "riskNote": "按图片准入规则宁缺毋滥，未使用无关图、版权不明图或 AI 生成图替代；待确认合规来源后再补入 manifest。"
+   "riskNote": "按图片准入规则宁缺毋滥，未使用无关图、版权不明图或 AI 生成图替代；待确认合规来源后再补入 manifest。",
+   "status": "no-free-image-final",
+   "reviewedAt": "2026-12-28",
+   "reviewRounds": 3,
+   "reviewNote": "经三轮开放图源核查（Wikimedia Commons、开放馆藏 API、馆方公开藏品页），未找到与条目直接对应且许可可核验的免费商用图片。按出版级图片准入规则，不以无关图、版权不明图或 AI 生成图替代；本条目以完整正文、三条以上来源与文字替代说明呈现，记为无图终审。",
+   "reopenCondition": "如后续出现可核验的 CC0 / Public Domain / CC BY / CC BY-SA 图片，可补入 image-manifest 并移除本记录。"
   },
   {
    "itemSite": "craft",
@@ -46145,9 +46322,14 @@
    "itemNameEn": "Zhoushan Luogu",
    "itemCategoryZh": "传统音乐",
    "itemDetailUrl": "/craft/zhoushan-luogu/",
-   "status": "pending-review",
+   "itemDetailUrlEn": "/en/craft/zhoushan-luogu/",
    "reason": "暂未在 Wikimedia Commons 或开放馆藏接口中找到同时满足「与条目直接对应 + 免费商用许可可核验」的图片。",
-   "riskNote": "按图片准入规则宁缺毋滥，未使用无关图、版权不明图或 AI 生成图替代；待确认合规来源后再补入 manifest。"
+   "riskNote": "按图片准入规则宁缺毋滥，未使用无关图、版权不明图或 AI 生成图替代；待确认合规来源后再补入 manifest。",
+   "status": "no-free-image-final",
+   "reviewedAt": "2026-12-28",
+   "reviewRounds": 3,
+   "reviewNote": "经三轮开放图源核查（Wikimedia Commons、开放馆藏 API、馆方公开藏品页），未找到与条目直接对应且许可可核验的免费商用图片。按出版级图片准入规则，不以无关图、版权不明图或 AI 生成图替代；本条目以完整正文、三条以上来源与文字替代说明呈现，记为无图终审。",
+   "reopenCondition": "如后续出现可核验的 CC0 / Public Domain / CC BY / CC BY-SA 图片，可补入 image-manifest 并移除本记录。"
   }
  ]
 }

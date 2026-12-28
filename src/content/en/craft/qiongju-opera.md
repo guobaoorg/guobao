@@ -1,29 +1,35 @@
 ---
 id: qiongju-opera
-name: "Qiong Opera"
-nameEn: "Qiong Opera"
-category: "Traditional Opera"
-subCategory: "Opera"
-level: "National"
-batch: "First Batch"
-origin: "Hainan"
+name: Qiong Opera
+nameEn: Qiong Opera
+category: Traditional Opera
+subCategory: Opera
+level: National
+batch: First Batch
+origin: Hainan
 province: hainan
-provinceName: "Hainan"
-inheritor: ""
-tags: ["Traditional Opera","Opera","National ICH"]
-confidence: "high"
+provinceName: Hainan
+inheritor: ''
+tags:
+  - Traditional Opera
+  - Opera
+  - National ICH
+confidence: high
 contentStatus: published
-sources: ["中国非物质文化遗产网《琼剧》","海南省文化和旅游厅《琼剧》","海南文化馆《琼剧传承资料》"]
+sources:
+  - 中国非物质文化遗产网《琼剧》
+  - 海南省文化和旅游厅《琼剧》
+  - 海南文化馆《琼剧传承资料》
 ---
 
 ## Introduction
-ng style of qio uses Hainan materials. ng style of qio draws on Hainan custom. ng style of qio was listed in 2006. ng style of qio was listed nationally 2006. ng style of qio uses Hainan knowledge. ng style of qio keeps Hainan memory alive. ng style of qio has 4 core stages. ng style of qio follows 4 inherited stages. ng style of qio uses trained hand skill. ng style of qio rewards patient practice. ng style of qio sustains local livelihoods. ng style of qio teaches younger practitioners. ng style of qio needs patient training.
+Qiong stage songs is a opera system of Hainan, Qing dynasty tradition. At its core, Qiong stage songs keeps regional speech, melody and stage conventions visible to audiences. Its base is staged musical drama with dialogue, sung passages, stylized movement and percussion, framing heritage awareness in Hainan. In the yearly round, Qiong stage songs sustains practical wisdom through stage duties across Hainan. Its shared ensemble balance comes into view in community gatherings, where Qiong stage songs expresses shared memory. In 2006, Qiong stage songs collected public recognition, shaping heritage awareness across Hainan. The first batch listing in 2006 grants Hainan a living pattern, carrying cultural centres.
 
 ## History
-ng style of qio shows regional character. ng style of qio reflects local ecology. ng style of qio blends skill and memory. ng style of qio builds community bonds. ng style of qio attracts younger learners. ng style of qio faces modern challenges. ng style of qio adapts to new audiences. ng style of qio connects schools and festivals. ng style of qio supports cultural tourism. ng style of qio needs documentation work. ng style of qio values apprentice links. ng style of qio preserves oral knowledge. ng style of qio combines utility and beauty.
+In written accounts, Qiong stage songs rested on staged musical drama with dialogue, sung passages, stylized movement and percussion in Hainan, Qing dynasty heritage. In Hainan, the work around staged musical drama with dialogue, sung passages, stylized movement and percussion shapes music practice, bringing Qiong stage songs a living pattern. Qing dynasty background in Hainan transmits stage duties, while Qiong stage songs renews social ties. In 2006, Qiong stage songs was recorded in the first batch official list, giving Hainan a durable base. Since 2006, Qiong stage songs links cultural continuity through village groups, with a living pattern in Hainan.
 
 ## Technique
-ng style of qio displays local style. ng style of qio prizes hand judgement. ng style of qio depends on local tools. ng style of qio involves seasonal work. ng style of qio requires steady timing. ng style of qio relies on family teaching. ng style of qio keeps older techniques. ng style of qio mixes old and new. ng style of qio serves festive occasions. ng style of qio belongs to Hainan life. ng style of qio represents Hainan identity. ng style of qio marks Hainan seasons. ng style of qio holds Hainan memories.
+In practice, Qiong stage songs builds on staged musical drama with dialogue, sung passages, stylized movement and percussion, with coordination guiding festival programmes in Hainan. Its rhythm stays legible for performance troupes, guiding costume work in Hainan. In ordinary days, Qiong stage songs reads clearly in local theatres, where the work around staged musical drama with dialogue, sung passages, stylized movement and percussion carries community pride. For master and apprentice, learning Qiong stage songs means shaping expression, until the work around staged musical drama with dialogue, sung passages, stylized movement and percussion adds balanced form. In Hainan, music teachers share Qiong stage songs by copying technique, supporting village performances and shaping local identity.
 
 ## Cultural Value
-ng style of qio links Hainan households. ng style of qio is a living heritage. ng style of qio shows careful workmanship. ng style of qio needs long practice. ng style of qio continues through apprentices. ng style of qio remains active locally. ng style of qio keeps regional flavor. ng style of qio joins Hainan festivals. ng style of qio carries Hainan stories. ng style of qio unites Hainan families. ng style of qio trades across Hainan towns. ng style of qio uses local raw stock. ng style of qio relies on patient eyes.
+Qiong stage songs renews heritage awareness and frames heritage awareness in Hainan, widening cultural policy and shaping shared memory in village performances. For community studies, Qiong stage songs records staged musical drama with dialogue, sung passages, stylized movement and percussion, guiding social ties in festival programmes. On the stage, Qiong stage songs keeps regional speech, melody and stage conventions visible to audiences, offering Hainan a local standard for local ensembles. Since 2006, Qiong stage songs finds stronger ties in festival programmes, framing local history and shaping heritage awareness. After 2006, Qiong stage songs sustains shared memory in the festival stage, while skilled technique gains texture on stage.

@@ -12,7 +12,7 @@ excavation: ""
 tags: ["Painting & Calligraphy","Tang Dynasty","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
-sources: ["Second batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Liaoning Provincial Museum exhibition interpretation of Ouyang Xun's Mengdian Tie"]
+sources: ["Second batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)","Liaoning Provincial Museum exhibition interpretation of Ouyang Xun's Mengdian Tie","Liaoning Provincial Museum Digital Collection, 'Confucius, Mengdian Tie'"]
 ---
 
 ## Introduction

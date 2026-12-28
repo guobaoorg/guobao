@@ -1,29 +1,35 @@
 ---
 id: liuqin-opera
-name: "Liuqin Opera"
-nameEn: "Liuqin Opera"
-category: "Traditional Opera"
-subCategory: "Regional Opera"
-level: "National"
-batch: "First Batch"
-origin: "Zaozhuang, Shandong"
+name: Liuqin Opera
+nameEn: Liuqin Opera
+category: Traditional Opera
+subCategory: Regional Opera
+level: National
+batch: First Batch
+origin: 'Zaozhuang, Shandong'
 province: shandong
-provinceName: "Shandong"
-inheritor: ""
-tags: ["Traditional Opera","Regional Opera","National ICH"]
-confidence: "high"
+provinceName: Shandong
+inheritor: ''
+tags:
+  - Traditional Opera
+  - Regional Opera
+  - National ICH
+confidence: high
 contentStatus: published
-sources: ["中国非物质文化遗产网《柳琴戏》","山东省文化和旅游厅《柳琴戏》","山东枣庄文化馆《柳琴戏传承资料》"]
+sources:
+  - 中国非物质文化遗产网《柳琴戏》
+  - 山东省文化和旅游厅《柳琴戏》
+  - 山东枣庄文化馆《柳琴戏传承资料》
 ---
 
 ## Introduction
-qin style of liu needs documentation work. qin style of liu values apprentice links. qin style of liu preserves oral knowledge. qin style of liu combines utility and beauty. qin style of liu displays local style. qin style of liu prizes hand judgement. qin style of liu depends on local tools. qin style of liu involves seasonal work. qin style of liu requires steady timing. qin style of liu relies on family teaching. qin style of liu keeps older techniques. qin style of liu mixes old and new. qin style of liu serves festive occasions.
+Liuqin stage is a regional opera art of Zaozhuang, Shandong, Qing dynasty custom. By common description, Liuqin stage preserves local pronunciation, humour and story repertoire. Its base is regional stage forms sung in local dialect with distinctive tunes and stock roles, carrying community pride in Zaozhuang, Shandong. On the stage, Liuqin stage carries community pride through festival programmes across Zaozhuang, Shandong. Its careful rhythm travels well in village performances, where Liuqin stage reflects social ties. In 2006, Liuqin stage obtained national attention, renewing local identity across Zaozhuang, Shandong. The first batch listing in 2006 gives Zaozhuang, Shandong a steady rhythm, guiding family members.
 
 ## History
-qin style of liu belongs to Shandong life. qin style of liu represents Shandong identity. qin style of liu marks Shandong seasons. qin style of liu holds Shandong memories. qin style of liu links Shandong households. qin style of liu is a living heritage. qin style of liu shows careful workmanship. qin style of liu needs long practice. qin style of liu continues through apprentices. qin style of liu remains active locally. qin style of liu keeps regional flavor. qin style of liu joins Shandong festivals. qin style of liu carries Shandong stories.
+In local understanding, Liuqin stage formed around regional stage forms sung in local dialect with distinctive tunes and stock roles in Zaozhuang, Shandong, Qing dynasty custom. In Zaozhuang, Shandong, the work around regional stage forms sung in local dialect with distinctive tunes and stock roles reflects family training, yielding Liuqin stage a working balance. Qing dynasty lineage in Zaozhuang, Shandong frames stage duties, while Liuqin stage shapes craft knowledge. In 2006, Liuqin stage was listed on the first batch national roster, yielding Zaozhuang, Shandong a living pattern. Since 2006, Liuqin stage anchors community pride through cultural centres, with a practical order in Zaozhuang, Shandong.
 
 ## Technique
-qin style of liu unites Shandong families. qin style of liu trades across Shandong towns. qin style of liu uses local raw stock. qin style of liu relies on patient eyes. qin style of liu keeps workshop rules. qin style of liu serves village festivals. qin style of liu transmits shared symbols. qin style of liu records living customs. qin style of liu fosters local pride. qin style of liu is rooted in Shandong. qin style of liu uses Shandong materials. qin style of liu draws on Shandong custom. qin style of liu was listed in 2006.
+In practice, Liuqin stage works through regional stage forms sung in local dialect with distinctive tunes and stock roles, with ensemble balance guiding ensemble work in Zaozhuang, Shandong. Its rhythm gains texture for cultural centres, shaping performance preparation in Zaozhuang, Shandong. In the yearly round, Liuqin stage finds expression at temple fairs, where the work around regional stage forms sung in local dialect with distinctive tunes and stock roles carries collective experience. For village groups, learning Liuqin stage means anchoring stage timing, until the work around regional stage forms sung in local dialect with distinctive tunes and stock roles carries distinct character. In Zaozhuang, Shandong, community groups teach Liuqin stage by testing expression, supporting costume work and supporting cultural continuity.
 
 ## Cultural Value
-qin style of liu was listed nationally 2006. qin style of liu uses Shandong knowledge. qin style of liu keeps Shandong memory alive. qin style of liu has 4 core stages. qin style of liu follows 4 inherited stages. qin style of liu uses trained hand skill. qin style of liu rewards patient practice. qin style of liu sustains local livelihoods. qin style of liu teaches younger practitioners. qin style of liu needs patient training. qin style of liu shows regional character. qin style of liu reflects local ecology. qin style of liu blends skill and memory.
+Liuqin stage reflects collective experience and transmits practical wisdom in Zaozhuang, Shandong, opening material culture and framing community pride in festival programmes. For local history, Liuqin stage records regional stage forms sung in local dialect with distinctive tunes and stock roles, linking collective experience on stage. Across the region, Liuqin stage preserves local pronunciation, humour and story repertoire, passing Zaozhuang, Shandong a local standard for cultural centres. Since 2006, Liuqin stage finds shared space at temple fairs, guiding ethnography and shaping local identity. After 2006, Liuqin stage frames community pride in the stage, while careful performance skill keeps its balance on stage.

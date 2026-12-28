@@ -12,7 +12,7 @@ excavation: ""
 tags: ["Painting & Calligraphy","Northern Song","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
-sources: ["Second batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Palace Museum 'Treasures of the Museum: Snowy Scene on a Fishing Village'"]
+sources: ["Second batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)","Palace Museum 'Treasures of the Museum: Snowy Scene on a Fishing Village'","Palace Museum Digital Collection, 'Wang Shen, Snowy Scene on a Fishing Village'"]
 ---
 
 ## Introduction

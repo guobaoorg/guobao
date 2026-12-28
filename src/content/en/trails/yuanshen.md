@@ -7,7 +7,7 @@ icon: "🌙"
 color: "#FF9800"
 description: "Genshin Impact is an open-world role-playing game developed by miHoYo, set in the vast fantasy world of 'Teyvat.' The China-inspired region of 'Liyue' fuses the towering peaks of Zhangjiajie, the land"
 stopCount: 6
-sources: ["miHoYo, Genshin Impact official website","National Cultural Heritage Administration, Atlas of Chinese Cultural Relics: Sichuan Volume"]
+sources: ["miHoYo, Genshin Impact official website","National Cultural Heritage Administration, Atlas of Chinese Cultural Relics: Sichuan Volume","State Administration of Cultural Heritage, National List of Major Historical and Cultural Sites Protected at the National Level"]
 ---
 
 ## Introduction

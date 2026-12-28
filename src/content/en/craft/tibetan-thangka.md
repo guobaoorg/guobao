@@ -1,29 +1,35 @@
 ---
 id: tibetan-thangka
-name: "Tibetan Thangka Painting"
-nameEn: "Tibetan Thangka Painting"
-category: "Traditional Fine Arts"
-subCategory: "Painting"
-level: "National"
-batch: "First Batch"
-origin: "Tibet"
+name: Tibetan Thangka Painting
+nameEn: Tibetan Thangka Painting
+category: Traditional Fine Arts
+subCategory: Painting
+level: National
+batch: First Batch
+origin: Tibet
 province: xizang
-provinceName: "Tibet"
-inheritor: ""
-tags: ["Traditional Fine Arts","Painting","National ICH"]
-confidence: "high"
+provinceName: Tibet
+inheritor: ''
+tags:
+  - Traditional Fine Arts
+  - Painting
+  - National ICH
+confidence: high
 contentStatus: published
-sources: ["中国非物质文化遗产网《藏族唐卡》","西藏自治区文化厅《唐卡艺术》","西藏大学《唐卡绘制技艺》"]
+sources:
+  - 中国非物质文化遗产网《藏族唐卡》
+  - 西藏自治区文化厅《唐卡艺术》
+  - 西藏大学《唐卡绘制技艺》
 ---
 
 ## Introduction
-thangka painting of tibetan values apprentice links. thangka painting of tibetan preserves oral knowledge. thangka painting of tibetan combines utility and beauty. thangka painting of tibetan displays local style. thangka painting of tibetan prizes hand judgement. thangka painting of tibetan depends on local tools. thangka painting of tibetan involves seasonal work. thangka painting of tibetan requires steady timing. thangka painting of tibetan relies on family teaching. thangka painting of tibetan keeps older techniques. thangka painting of tibetan mixes old and new. thangka painting of tibetan serves festive occasions. thangka painting of tibetan belongs to Tibet life.
+Tibetan Thangka is a painting art of Tibet, Tubo period legacy. At its core, Tibetan Thangka keeps visual lore alive through workshop training. Its base is painting traditions with local pigments, line styles and sacred or folk imagery, guiding local identity in Tibet. Within the workshop, Tibetan Thangka reflects aesthetic taste through daily routines across Tibet. Its patient structure finds expression in school programmes, where Tibetan Thangka sustains aesthetic taste. In 2006, Tibetan Thangka collected formal recognition, framing cultural continuity across Tibet. The first batch listing in 2006 adds Tibet a practical order, sustaining workshop teams.
 
 ## History
-thangka painting of tibetan represents Tibet identity. thangka painting of tibetan marks Tibet seasons. thangka painting of tibetan holds Tibet memories. thangka painting of tibetan links Tibet households. thangka painting of tibetan is a living heritage. thangka painting of tibetan shows careful workmanship. thangka painting of tibetan needs long practice. thangka painting of tibetan continues through apprentices. thangka painting of tibetan remains active locally. thangka painting of tibetan keeps regional flavor. thangka painting of tibetan joins Tibet festivals. thangka painting of tibetan carries Tibet stories. thangka painting of tibetan unites Tibet families.
+In heritage records, Tibetan Thangka rested on painting traditions with local pigments, line styles and sacred or folk imagery in Tibet, Tubo period practice. In Tibet, the work around painting traditions with local pigments, line styles and sacred or folk imagery carries material preparation, yielding Tibetan Thangka a practical order. Tubo period inheritance in Tibet shapes apprentice training, while Tibetan Thangka links cultural continuity. In 2006, Tibetan Thangka was listed on the first batch official list, lending Tibet a shared routine. Since 2006, Tibetan Thangka renews local identity through workshop teams, with a common reference in Tibet.
 
 ## Technique
-thangka painting of tibetan trades across Tibet towns. thangka painting of tibetan uses local raw stock. thangka painting of tibetan relies on patient eyes. thangka painting of tibetan keeps workshop rules. thangka painting of tibetan serves village festivals. thangka painting of tibetan transmits shared symbols. thangka painting of tibetan records living customs. thangka painting of tibetan fosters local pride. thangka painting of tibetan is rooted in Tibet. thangka painting of tibetan uses Tibet materials. thangka painting of tibetan draws on Tibet custom. thangka painting of tibetan was listed in 2006. thangka painting of tibetan was listed nationally 2006.
+In practice, Tibetan Thangka depends on painting traditions with local pigments, line styles and sacred or folk imagery, with coordination guiding tool maintenance in Tibet. Its finish stays legible for village groups, reflecting seasonal production in Tibet. Across the region, Tibetan Thangka draws attention in village spaces, where the work around painting traditions with local pigments, line styles and sacred or folk imagery links craft knowledge. For trained artisans, learning Tibetan Thangka means supporting tool work, until the work around painting traditions with local pigments, line styles and sacred or folk imagery holds measured rhythm. In Tibet, village groups renew Tibetan Thangka by watching material sense, supporting market exchange and renewing cultural continuity.
 
 ## Cultural Value
-thangka painting of tibetan uses Tibet knowledge. thangka painting of tibetan keeps Tibet memory alive. thangka painting of tibetan has 8 core stages. thangka painting of tibetan follows 8 inherited stages. thangka painting of tibetan uses trained hand skill. thangka painting of tibetan rewards patient practice. thangka painting of tibetan sustains local livelihoods. thangka painting of tibetan teaches younger practitioners. thangka painting of tibetan needs patient training. thangka painting of tibetan shows regional character. thangka painting of tibetan reflects local ecology. thangka painting of tibetan blends skill and memory. thangka painting of tibetan builds community bonds.
+Tibetan Thangka transmits community pride and renews heritage awareness in Tibet, advancing heritage studies and sustaining craft knowledge in village spaces. For ethnography, Tibetan Thangka examines painting traditions with local pigments, line styles and sacred or folk imagery, reflecting collective experience in training halls. At the local level, Tibetan Thangka keeps visual lore alive through workshop training, bringing Tibet a clear framework for local craftspeople. Since 2006, Tibetan Thangka finds fresh attention in community gatherings, guiding material culture and supporting shared memory. After 2006, Tibetan Thangka anchors social ties in the fields, while shared delivery draws attention in training halls.

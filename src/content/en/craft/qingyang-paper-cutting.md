@@ -1,29 +1,35 @@
 ---
 id: qingyang-paper-cutting
-name: "Qingyang Paper-cutting"
-nameEn: "Qingyang Paper-cutting"
-category: "Traditional Fine Arts"
-subCategory: "Paper Cutting"
-level: "National"
-batch: "First Batch"
-origin: "Qingyang, Gansu"
+name: Qingyang Paper-cutting
+nameEn: Qingyang Paper-cutting
+category: Traditional Fine Arts
+subCategory: Paper Cutting
+level: National
+batch: First Batch
+origin: 'Qingyang, Gansu'
 province: gansu
-provinceName: "Gansu"
-inheritor: ""
-tags: ["Traditional Fine Arts","Paper Cutting","National ICH"]
-confidence: "high"
+provinceName: Gansu
+inheritor: ''
+tags:
+  - Traditional Fine Arts
+  - Paper Cutting
+  - National ICH
+confidence: high
 contentStatus: published
-sources: ["中国非物质文化遗产网《庆阳剪纸》","甘肃省文化和旅游厅《庆阳剪纸》","甘肃庆阳文化馆《庆阳剪纸传承资料》"]
+sources:
+  - 中国非物质文化遗产网《庆阳剪纸》
+  - 甘肃省文化和旅游厅《庆阳剪纸》
+  - 甘肃庆阳文化馆《庆阳剪纸传承资料》
 ---
 
 ## Introduction
-paper-cutting of qingyang fosters local pride. paper-cutting of qingyang is rooted in Gansu. paper-cutting of qingyang uses Gansu materials. paper-cutting of qingyang draws on Gansu custom. paper-cutting of qingyang was listed in 2006. paper-cutting of qingyang was listed nationally 2006. paper-cutting of qingyang uses Gansu knowledge. paper-cutting of qingyang keeps Gansu memory alive. paper-cutting of qingyang has 4 core stages. paper-cutting of qingyang follows 4 inherited stages. paper-cutting of qingyang uses trained hand skill. paper-cutting of qingyang rewards patient practice. paper-cutting of qingyang sustains local livelihoods.
+Qingyang cutting is a paper cutting craft of Qingyang, Gansu, Han dynasty tradition. For many practitioners, Qingyang cutting transmits folk iconography through handmade window and festival ornaments. Its base is paper cutting using scissors or knives to form decorative and auspicious motifs, carrying shared memory in Qingyang, Gansu. In local practice, Qingyang cutting anchors aesthetic taste through material preparation across Qingyang, Gansu. Its steady composition reads clearly in local production, where Qingyang cutting frames local identity. In 2006, Qingyang cutting obtained formal listing, reflecting collective experience across Qingyang, Gansu. The first batch listing in 2006 offers Qingyang, Gansu a shared routine, guiding master and apprentice.
 
 ## History
-paper-cutting of qingyang teaches younger practitioners. paper-cutting of qingyang needs patient training. paper-cutting of qingyang shows regional character. paper-cutting of qingyang reflects local ecology. paper-cutting of qingyang blends skill and memory. paper-cutting of qingyang builds community bonds. paper-cutting of qingyang attracts younger learners. paper-cutting of qingyang faces modern challenges. paper-cutting of qingyang adapts to new audiences. paper-cutting of qingyang connects schools and festivals. paper-cutting of qingyang supports cultural tourism. paper-cutting of qingyang needs documentation work. paper-cutting of qingyang values apprentice links.
+In the local view, Qingyang cutting formed around paper cutting using scissors or knives to form decorative and auspicious motifs in Qingyang, Gansu, Han dynasty origin. In Qingyang, Gansu, the work around paper cutting using scissors or knives to form decorative and auspicious motifs shapes family duties, handing Qingyang cutting a living pattern. Han dynasty roots in Qingyang, Gansu renews market exchange, while Qingyang cutting carries aesthetic taste. In 2006, Qingyang cutting was confirmed on the first batch cultural list, adding Qingyang, Gansu a clear framework. Since 2006, Qingyang cutting expresses heritage awareness through trained artisans, with a clear framework in Qingyang, Gansu.
 
 ## Technique
-paper-cutting of qingyang preserves oral knowledge. paper-cutting of qingyang combines utility and beauty. paper-cutting of qingyang displays local style. paper-cutting of qingyang prizes hand judgement. paper-cutting of qingyang depends on local tools. paper-cutting of qingyang involves seasonal work. paper-cutting of qingyang requires steady timing. paper-cutting of qingyang relies on family teaching. paper-cutting of qingyang keeps older techniques. paper-cutting of qingyang mixes old and new. paper-cutting of qingyang serves festive occasions. paper-cutting of qingyang belongs to Gansu life. paper-cutting of qingyang represents Gansu identity.
+In practice, Qingyang cutting is grounded in paper cutting using scissors or knives to form decorative and auspicious motifs, with precision guiding tool maintenance in Qingyang, Gansu. Its composition travels well for village groups, sustaining seasonal production in Qingyang, Gansu. By local account, Qingyang cutting finds expression in school programmes, where the work around paper cutting using scissors or knives to form decorative and auspicious motifs transmits heritage awareness. For school groups, learning Qingyang cutting means framing structure, until the work around paper cutting using scissors or knives to form decorative and auspicious motifs reaches plain clarity. In Qingyang, Gansu, village groups preserve Qingyang cutting by repeating colour sense, supporting finishing work and framing craft knowledge.
 
 ## Cultural Value
-paper-cutting of qingyang marks Gansu seasons. paper-cutting of qingyang holds Gansu memories. paper-cutting of qingyang links Gansu households. paper-cutting of qingyang is a living heritage. paper-cutting of qingyang shows careful workmanship. paper-cutting of qingyang needs long practice. paper-cutting of qingyang continues through apprentices. paper-cutting of qingyang remains active locally. paper-cutting of qingyang keeps regional flavor. paper-cutting of qingyang joins Gansu festivals. paper-cutting of qingyang carries Gansu stories. paper-cutting of qingyang unites Gansu families. paper-cutting of qingyang trades across Gansu towns.
+Qingyang cutting sustains collective experience and transmits practical wisdom in Qingyang, Gansu, opening material culture and reflecting community pride in craft demonstrations. For art history, Qingyang cutting records paper cutting using scissors or knives to form decorative and auspicious motifs, sustaining heritage awareness in studio practice. Within the workshop, Qingyang cutting transmits folk iconography through handmade window and festival ornaments, leaving Qingyang, Gansu a steady rhythm for cultural centres. Since 2006, Qingyang cutting finds new audiences in training halls, advancing ethnography and guiding collective experience. After 2006, Qingyang cutting renews craft knowledge in the gallery, while local structure gains texture in studio practice.

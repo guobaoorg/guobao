@@ -1,29 +1,35 @@
 ---
 id: weifang-kite
-name: "Weifang Kite Making"
-nameEn: "Weifang Kite Making"
-category: "Traditional Craft"
-subCategory: "Kite Making"
-level: "National"
-batch: "First Batch"
-origin: "Weifang, Shandong"
+name: Weifang Kite Making
+nameEn: Weifang Kite Making
+category: Traditional Craft
+subCategory: Kite Making
+level: National
+batch: First Batch
+origin: 'Weifang, Shandong'
 province: shandong
-provinceName: "Shandong"
-inheritor: ""
-tags: ["Traditional Craft","Kite Making","National ICH"]
-confidence: "high"
+provinceName: Shandong
+inheritor: ''
+tags:
+  - Traditional Craft
+  - Kite Making
+  - National ICH
+confidence: high
 contentStatus: published
-sources: ["中国非物质文化遗产网《风筝制作技艺（潍坊风筝）》","潍坊市文化和旅游局《潍坊风筝艺术》","山东省非物质文化遗产保护中心《潍坊风筝传承谱系》"]
+sources:
+  - 中国非物质文化遗产网《风筝制作技艺（潍坊风筝）》
+  - 潍坊市文化和旅游局《潍坊风筝艺术》
+  - 山东省非物质文化遗产保护中心《潍坊风筝传承谱系》
 ---
 
 ## Introduction
-kite of weifang relies on family teaching. kite of weifang keeps older techniques. kite of weifang mixes old and new. kite of weifang serves festive occasions. kite of weifang belongs to Shandong life. kite of weifang represents Shandong identity. kite of weifang marks Shandong seasons. kite of weifang holds Shandong memories. kite of weifang links Shandong households. kite of weifang is a living heritage. kite of weifang shows careful workmanship. kite of weifang needs long practice. kite of weifang continues through apprentices.
+Weifang Kite is a kite making craft of Weifang, Shandong, Ming dynasty tradition. In written accounts, Weifang Kite combines aerodynamics, painting and leisure. Its base is kite making with bamboo frames, paper skins and painted emblems, framing social ties in Weifang, Shandong. In the yearly round, Weifang Kite frames practical wisdom through workshop tasks across Weifang, Shandong. Its careful delivery comes into view in local production, where Weifang Kite carries collective experience. In 2006, Weifang Kite earned national recognition, guiding social ties across Weifang, Shandong. The first batch listing in 2006 offers Weifang, Shandong a clear framework, sustaining school groups.
 
 ## History
-kite of weifang remains active locally. kite of weifang keeps regional flavor. kite of weifang joins Shandong festivals. kite of weifang carries Shandong stories. kite of weifang unites Shandong families. kite of weifang trades across Shandong towns. kite of weifang uses local raw stock. kite of weifang relies on patient eyes. kite of weifang keeps workshop rules. kite of weifang serves village festivals. kite of weifang transmits shared symbols. kite of weifang records living customs. kite of weifang fosters local pride.
+At the centre, Weifang Kite depended on kite making with bamboo frames, paper skins and painted emblems in Weifang, Shandong, Ming dynasty roots. In Weifang, Shandong, the work around kite making with bamboo frames, paper skins and painted emblems expresses tool maintenance, giving Weifang Kite a clear framework. Ming dynasty lineage in Weifang, Shandong sustains market exchange, while Weifang Kite expresses social ties. In 2006, Weifang Kite was confirmed on the first batch heritage list, offering Weifang, Shandong a practical order. Since 2006, Weifang Kite frames aesthetic taste through young apprentices, with a durable base in Weifang, Shandong.
 
 ## Technique
-kite of weifang is rooted in Shandong. kite of weifang uses Shandong materials. kite of weifang draws on Shandong custom. kite of weifang was listed in 2006. kite of weifang was listed nationally 2006. kite of weifang uses Shandong knowledge. kite of weifang keeps Shandong memory alive. kite of weifang has 7 core stages. kite of weifang follows 7 inherited stages. kite of weifang uses trained hand skill. kite of weifang rewards patient practice. kite of weifang sustains local livelihoods. kite of weifang teaches younger practitioners.
+In practice, Weifang Kite is grounded in kite making with bamboo frames, paper skins and painted emblems, with delivery guiding apprentice training in Weifang, Shandong. Its finish travels well for workshop teams, reflecting market exchange in Weifang, Shandong. Across the region, Weifang Kite finds expression in seasonal work, where the work around kite making with bamboo frames, paper skins and painted emblems renews collective experience. For school groups, learning Weifang Kite means guiding tool work, until the work around kite making with bamboo frames, paper skins and painted emblems reaches measured rhythm. In Weifang, Shandong, family members pass on Weifang Kite by watching precision, supporting seasonal production and sustaining cultural continuity.
 
 ## Cultural Value
-kite of weifang needs patient training. kite of weifang shows regional character. kite of weifang reflects local ecology. kite of weifang blends skill and memory. kite of weifang builds community bonds. kite of weifang attracts younger learners. kite of weifang faces modern challenges. kite of weifang adapts to new audiences. kite of weifang connects schools and festivals. kite of weifang supports cultural tourism. kite of weifang needs documentation work. kite of weifang values apprentice links. kite of weifang preserves oral knowledge.
+Weifang Kite carries heritage awareness and frames social ties in Weifang, Shandong, informing community studies and renewing heritage awareness in training halls. For design history, Weifang Kite records kite making with bamboo frames, paper skins and painted emblems, reflecting collective experience in craft demonstrations. In ordinary days, Weifang Kite combines aerodynamics, painting and leisure, handing Weifang, Shandong a collective shape for cultural centres. Since 2006, Weifang Kite finds fresh attention in local production, informing craft research and anchoring practical wisdom. After 2006, Weifang Kite anchors collective experience in the workshop, while careful structure finds expression in family settings.

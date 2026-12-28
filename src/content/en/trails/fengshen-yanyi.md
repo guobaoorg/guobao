@@ -7,7 +7,7 @@ icon: "🔱"
 color: "#4A148C"
 description: "The Investiture of the Gods is a full-length fantasy novel of gods and demons by the Ming-dynasty writer Xu Zhonglin (or, by some accounts, Lu Xixing), comprising one hundred chapters. Built on the hi"
 stopCount: 6
-sources: ["Xu Zhonglin, Investiture of the Gods (People Literature Publishing House, 1997)","Sima Qian, Records of the Grand Historian: Annals of Zhou (Zhonghua Book Company, 1959)"]
+sources: ["Xu Zhonglin, Investiture of the Gods (People Literature Publishing House, 1997)","Sima Qian, Records of the Grand Historian: Annals of Zhou (Zhonghua Book Company, 1959)","State Administration of Cultural Heritage, National List of Major Historical and Cultural Sites Protected at the National Level"]
 ---
 
 ## Introduction

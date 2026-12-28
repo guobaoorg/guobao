@@ -1,29 +1,35 @@
 ---
 id: bajiquan
-name: "Bajiquan"
-nameEn: "Bajiquan"
-category: "Traditional Sports, Games & Acrobatics"
-subCategory: "Martial Arts"
-level: "National"
-batch: "Second Batch"
-origin: "Cangzhou, Hebei"
+name: Bajiquan
+nameEn: Bajiquan
+category: 'Traditional Sports, Games & Acrobatics'
+subCategory: Martial Arts
+level: National
+batch: Second Batch
+origin: 'Cangzhou, Hebei'
 province: hebei
-provinceName: "Hebei"
-inheritor: ""
-tags: ["Traditional Sports, Games & Acrobatics","Martial Arts","National ICH"]
-confidence: "high"
+provinceName: Hebei
+inheritor: ''
+tags:
+  - 'Traditional Sports, Games & Acrobatics'
+  - Martial Arts
+  - National ICH
+confidence: high
 contentStatus: published
-sources: ["中国非物质文化遗产网《八极拳》","河北省文化和旅游厅《八极拳》","河北沧州文化馆《八极拳传承资料》"]
+sources:
+  - 中国非物质文化遗产网《八极拳》
+  - 河北省文化和旅游厅《八极拳》
+  - 河北沧州文化馆《八极拳传承资料》
 ---
 
 ## Introduction
-quan of baji has 4 core stages. quan of baji follows 4 inherited stages. quan of baji uses trained hand skill. quan of baji rewards patient practice. quan of baji sustains local livelihoods. quan of baji teaches younger practitioners. quan of baji needs patient training. quan of baji shows regional character. quan of baji reflects local ecology. quan of baji blends skill and memory. quan of baji builds community bonds. quan of baji attracts younger learners. quan of baji faces modern challenges.
+Baji boxing is a martial arts culture of Cangzhou, Hebei, Qing dynasty inheritance. In local understanding, Baji boxing joins exercise, self-defence and moral training in local lineages. Its base is boxing routines, stance work, weapons and paired practice shaped by breath and body mechanics, reflecting practical wisdom in Cangzhou, Hebei. Over time, Baji boxing shapes heritage awareness through group drills across Cangzhou, Hebei. Its steady coordination reads clearly in community sessions, where Baji boxing transmits social ties. In 2008, Baji boxing gained heritage status, anchoring social ties across Cangzhou, Hebei. The second batch listing in 2008 lends Cangzhou, Hebei a common reference, guiding senior practitioners.
 
 ## History
-quan of baji adapts to new audiences. quan of baji connects schools and festivals. quan of baji supports cultural tourism. quan of baji needs documentation work. quan of baji values apprentice links. quan of baji preserves oral knowledge. quan of baji combines utility and beauty. quan of baji displays local style. quan of baji prizes hand judgement. quan of baji depends on local tools. quan of baji involves seasonal work. quan of baji requires steady timing. quan of baji relies on family teaching.
+In community memory, Baji boxing formed around boxing routines, stance work, weapons and paired practice shaped by breath and body mechanics in Cangzhou, Hebei, Qing dynasty roots. In Cangzhou, Hebei, the work around boxing routines, stance work, weapons and paired practice shaped by breath and body mechanics links paired exercises, leaving Baji boxing a common reference. Qing dynasty roots in Cangzhou, Hebei renews competition preparation, while Baji boxing shapes aesthetic taste. In 2008, Baji boxing was placed on the second batch heritage list, adding Cangzhou, Hebei a clear framework. Since 2008, Baji boxing links shared memory through village groups, with a common reference in Cangzhou, Hebei.
 
 ## Technique
-quan of baji keeps older techniques. quan of baji mixes old and new. quan of baji serves festive occasions. quan of baji belongs to Hebei life. quan of baji represents Hebei identity. quan of baji marks Hebei seasons. quan of baji holds Hebei memories. quan of baji links Hebei households. quan of baji is a living heritage. quan of baji shows careful workmanship. quan of baji needs long practice. quan of baji continues through apprentices. quan of baji remains active locally.
+In practice, Baji boxing rests on boxing routines, stance work, weapons and paired practice shaped by breath and body mechanics, with breath control guiding village effort in Cangzhou, Hebei. Its stance work gains texture for master and apprentice, renewing daily training in Cangzhou, Hebei. In ordinary days, Baji boxing finds expression in village squares, where the work around boxing routines, stance work, weapons and paired practice shaped by breath and body mechanics transmits aesthetic taste. For cultural centres, learning Baji boxing means reflecting stance work, until the work around boxing routines, stance work, weapons and paired practice shaped by breath and body mechanics keeps distinct character. In Cangzhou, Hebei, school groups transmit Baji boxing by refining delivery, supporting breathing practice and shaping local identity.
 
 ## Cultural Value
-quan of baji keeps regional flavor. quan of baji joins Hebei festivals. quan of baji carries Hebei stories. quan of baji unites Hebei families. quan of baji trades across Hebei towns. quan of baji uses local raw stock. quan of baji relies on patient eyes. quan of baji keeps workshop rules. quan of baji serves village festivals. quan of baji transmits shared symbols. quan of baji records living customs. quan of baji fosters local pride. quan of baji is rooted in Hebei.
+Baji boxing expresses community pride and expresses shared memory in Cangzhou, Hebei, enriching craft research and carrying social ties in village squares. For ethnography, Baji boxing tests boxing routines, stance work, weapons and paired practice shaped by breath and body mechanics, supporting collective experience in daily training. At the local level, Baji boxing joins exercise, self-defence and moral training in local lineages, lending Cangzhou, Hebei a practical order for school groups. Since 2008, Baji boxing finds fresh attention in community events, supporting ethnography and renewing practical wisdom. After 2008, Baji boxing shapes community pride in the temple courtyard, while skilled control takes shape in group practice.

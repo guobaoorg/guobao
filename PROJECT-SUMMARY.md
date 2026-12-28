@@ -1,9 +1,23 @@
 # 国宝地图（guobao.org）项目总结报告
 
-> 文档日期：2026-12-24  
-> 版本：v3.1（2026-12-24 全站体验提升 M1–M4 收口；原基线 `907f5226`）  
+> 文档日期：2026-12-28  
+> 版本：v3.2（2026-12-28 非国保内容出版级达标收口；基线 `c85707a4` + 本次出版级内容与呈现提交）  
 > 适用读者：项目负责人、后续开发者、接手 AI  
-> 配套文档：`HANDOFF.md`（AI 交接文档）、`CONTENT-STANDARD.md`（内容标准 v1.1）、`DEPLOYMENT.md`（部署手册）、`CONTENT-UPGRADE-PLAN.md`（内容升级计划）、`OVERSEAS-COLLECTION-PLAN.md`（海外馆藏计划）
+> 配套文档：`HANDOFF.md`（AI 交接文档）、`CONTENT-STANDARD.md`（内容标准 v1.2）、`DEPLOYMENT.md`（部署手册）、`NONBUILDING-PUBLICATION-PLAN.md`（非国保出版级达标计划 v1.0）、`CONTENT-UPGRADE-PLAN.md`（历史内容升级计划）、`OVERSEAS-COLLECTION-PLAN.md`（海外馆藏计划）
+
+---
+
+## 0. 2026-12-28 非国保出版级达标更新
+
+按《国宝地图 · 非国保内容出版级达标计划 v1.0》完成全站除 5,469 条国保建筑（buildings）以外全部内容的出版级收口，**国保建筑重做项目尚未启动**。
+
+- **内容达标**：relics 415/415（国内 195 + 海外 220）、nature 100/100、craft 300/300，中英双语均通过 `verify-content --gate`（0 fail / 0 warn）与 `audit-content-deep --gate`（阻断项全 0）；trails 49 组双语通过。
+- **本轮重写与复读**：CMA 文物 110 条中英文独立重写（中文做同义变体降重、英文去除逐句 accession 灌水）；craft 180 条中英文按模式词池重写；290 条 100% 二轮复读通过，整句复读 0；保留内容 20% 抽检 115 条（relics 61 / nature 20 / craft 24 / trails 10）全部通过，抽检发现并修正 2 处英文复读（`aic-28444`、`aic-75574`）。详见 `reports/editorial-review-2026-12-28.md`。
+- **图片台账**：780 张图片，`verify-images` 0 fail / 0 warn；`activeMissingImages` 0；36 条无合规图已走无图终审（`data/image-waivers.json`），不再挂 `pending-review`。
+- **策展专题**：6 个专题、57 条条目引用 + 8 条路线引用全部有效（坏引用 0），中英文导语/注记/图片 alt 已校对。
+- **内容呈现**：给 nature / craft / trail 六套中英文详情模板补齐可见“参考来源”块；修复移动端来源长 URL 导致的横向溢出（`met-39942`）；手机 375 / 平板 768 / 桌面 1440 三端对 20 组中英文内容页（40 页 × 3 = 120 项）做真实浏览器检查并留存 36 张代表截图，详见 `reports/PUBLICATION-ACCEPTANCE-2026-12-28.md`。
+- **构建与门禁**：`npx astro check` 0 error / 0 warning / 22 hints；`npm run build` 成功，14,351 页；`npm run verify:all` 全绿（590,169 条站内链接、SEO 重复标题/描述 0、a11y 扫描、体积预算、深度审计全通过）。
+- **发布边界**：仅推 `test` 验证；生产 `guobao.org` 仍保持旧站，未切换。下一阶段才启动 5,469 条国保建筑重做。
 
 ---
 
@@ -17,7 +31,7 @@
 
 | 指标 | 当前数值 | 说明 |
 |---|---|---:|
-| 当前代码基线 | `907f5226` + 全站体验提升 M1–M4 收口（`main`） | 已推送 `main` 与远端 `test`；GitHub Actions 构建校验与 `test` 部署成功 |
+| 当前代码基线 | `c85707a4` + 2026-12-28 非国保出版级达标提交 | 本地已提交；测试站由 `main:test` 推送触发 Actions 构建部署 |
 | 已发布内容条目 | **6,284** | relics 415 + nature 100 + craft 300 + buildings 5,469；trails 49 单独校验 |
 | 中英双语 Markdown | **12,666** 个文件 | 6,333 组条目，中英同 id 对称 |
 | 静态构建页面 | **14,351** 页 | `npm run build` 全量输出 `dist/`（+4 个新页面：探索/离线/中英） |
@@ -43,6 +57,7 @@
 | 2026-12-18 | 内容升级阶段 0–6 完成 | relics 415（国内 195 + 海外 220）、nature 100、craft 300、buildings 5,469、trails 49；780 图；6 策展专题；地图 JSON 拆包；全量验收 |
 | 2026-12-18 | 首页地球连续缩放修复 | 由 Three.js 单纹理 + Leaflet z18 覆盖层重构为 **MapLibre GL JS Globe + Esri World Imagery 单画布连续缩放至 20 级**；`three` 依赖移除 |
 | 2026-12-24 | 文档更新与线上复查 | 更新项目总结与 AI 交接文档；复查 test 主站与 8 个分站全部 200 |
+| 2026-12-28 | 非国保内容出版级达标 | CMA 110 条与 craft 180 条中英文重写、保留内容精修与 115 条抽检、图片无图终审闭环、6 策展专题、内容呈现来源块与移动端溢出修复、三端 120 项检查、最终 build 14,351 页、verify:all 全绿、test 发布 |
 
 ---
 

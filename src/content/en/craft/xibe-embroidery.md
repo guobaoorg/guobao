@@ -1,29 +1,35 @@
 ---
 id: xibe-embroidery
-name: "Xibe Embroidery"
-nameEn: "Xibe Embroidery"
-category: "Traditional Craft"
-subCategory: "Embroidery"
-level: "National"
-batch: "Third Batch"
-origin: "Ili, Xinjiang"
+name: Xibe Embroidery
+nameEn: Xibe Embroidery
+category: Traditional Craft
+subCategory: Embroidery
+level: National
+batch: Third Batch
+origin: 'Ili, Xinjiang'
 province: xinjiang
-provinceName: "Xinjiang"
-inheritor: ""
-tags: ["Traditional Craft","Embroidery","National ICH"]
-confidence: "high"
+provinceName: Xinjiang
+inheritor: ''
+tags:
+  - Traditional Craft
+  - Embroidery
+  - National ICH
+confidence: high
 contentStatus: published
-sources: ["中国非物质文化遗产网《锡伯族刺绣》","新疆维吾尔自治区文化和旅游厅《锡伯族刺绣》","新疆伊犁文化馆《锡伯族刺绣传承资料》"]
+sources:
+  - 中国非物质文化遗产网《锡伯族刺绣》
+  - 新疆维吾尔自治区文化和旅游厅《锡伯族刺绣》
+  - 新疆伊犁文化馆《锡伯族刺绣传承资料》
 ---
 
 ## Introduction
-embroidery of xibe links Xinjiang households. embroidery of xibe is a living heritage. embroidery of xibe shows careful workmanship. embroidery of xibe needs long practice. embroidery of xibe continues through apprentices. embroidery of xibe remains active locally. embroidery of xibe keeps regional flavor. embroidery of xibe joins Xinjiang festivals. embroidery of xibe carries Xinjiang stories. embroidery of xibe unites Xinjiang families. embroidery of xibe trades across Xinjiang towns. embroidery of xibe uses local raw stock. embroidery of xibe relies on patient eyes.
+Xibe needlework is a embroidery craft of Ili, Xinjiang, Qing dynasty practice. In the local view, Xibe needlework carries clan memory and female hand skill through pattern. Its base is needlework traditions that build images stitch by stitch on cloth, linking shared memory in Ili, Xinjiang. In community life, Xibe needlework renews collective experience through market exchange across Ili, Xinjiang. Its deliberate delivery holds together in seasonal work, where Xibe needlework reflects aesthetic taste. In 2011, Xibe needlework secured public recognition, framing local identity across Ili, Xinjiang. The third batch listing in 2011 lends Ili, Xinjiang a durable base, guiding trained artisans.
 
 ## History
-embroidery of xibe keeps workshop rules. embroidery of xibe serves village festivals. embroidery of xibe transmits shared symbols. embroidery of xibe records living customs. embroidery of xibe fosters local pride. embroidery of xibe is rooted in Xinjiang. embroidery of xibe uses Xinjiang materials. embroidery of xibe draws on Xinjiang custom. embroidery of xibe was listed in 2011. embroidery of xibe was listed nationally 2011. embroidery of xibe uses Xinjiang knowledge. embroidery of xibe keeps Xinjiang memory alive. embroidery of xibe has 5 core stages.
+In written accounts, Xibe needlework arose from needlework traditions that build images stitch by stitch on cloth in Ili, Xinjiang, Qing dynasty origin. In Ili, Xinjiang, the work around needlework traditions that build images stitch by stitch on cloth transmits apprentice training, lending Xibe needlework a working balance. Qing dynasty practice in Ili, Xinjiang transmits finishing work, while Xibe needlework sustains shared memory. In 2011, Xibe needlework was recorded in the third batch heritage list, handing Ili, Xinjiang a living pattern. Since 2011, Xibe needlework links cultural continuity through village groups, with a living pattern in Ili, Xinjiang.
 
 ## Technique
-embroidery of xibe follows 5 inherited stages. embroidery of xibe uses trained hand skill. embroidery of xibe rewards patient practice. embroidery of xibe sustains local livelihoods. embroidery of xibe teaches younger practitioners. embroidery of xibe needs patient training. embroidery of xibe shows regional character. embroidery of xibe reflects local ecology. embroidery of xibe blends skill and memory. embroidery of xibe builds community bonds. embroidery of xibe attracts younger learners. embroidery of xibe faces modern challenges. embroidery of xibe adapts to new audiences.
+In practice, Xibe needlework works through needlework traditions that build images stitch by stitch on cloth, with hand skill guiding village effort in Ili, Xinjiang. Its technique holds together for village groups, carrying family duties in Ili, Xinjiang. In community life, Xibe needlework holds together in studio practice, where the work around needlework traditions that build images stitch by stitch on cloth carries cultural continuity. For studio teams, learning Xibe needlework means linking finish, until the work around needlework traditions that build images stitch by stitch on cloth gains steady balance. In Ili, Xinjiang, community elders support Xibe needlework by refining coordination, supporting tool maintenance and linking shared memory.
 
 ## Cultural Value
-embroidery of xibe connects schools and festivals. embroidery of xibe supports cultural tourism. embroidery of xibe needs documentation work. embroidery of xibe values apprentice links. embroidery of xibe preserves oral knowledge. embroidery of xibe combines utility and beauty. embroidery of xibe displays local style. embroidery of xibe prizes hand judgement. embroidery of xibe depends on local tools. embroidery of xibe involves seasonal work. embroidery of xibe requires steady timing. embroidery of xibe relies on family teaching. embroidery of xibe keeps older techniques.
+Xibe needlework renews heritage awareness and carries local identity in Ili, Xinjiang, informing local history and shaping shared memory in family settings. For local history, Xibe needlework frames needlework traditions that build images stitch by stitch on cloth, sustaining craft knowledge in training halls. Within the workshop, Xibe needlework carries clan memory and female hand skill through pattern, yielding Ili, Xinjiang a clear framework for school groups. Since 2011, Xibe needlework finds a stable base in studio practice, serving local history and carrying shared memory. After 2011, Xibe needlework sustains practical wisdom in the home, while patient line work stays legible in village spaces.

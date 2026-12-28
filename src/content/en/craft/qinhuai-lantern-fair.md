@@ -1,29 +1,35 @@
 ---
 id: qinhuai-lantern-fair
-name: "Qinhuai Lantern Fair"
-nameEn: "Qinhuai Lantern Fair"
-category: "Folk Customs"
-subCategory: "Festivals"
-level: "National"
-batch: "First Batch"
-origin: "Nanjing, Jiangsu"
+name: Qinhuai Lantern Fair
+nameEn: Qinhuai Lantern Fair
+category: Folk Customs
+subCategory: Festivals
+level: National
+batch: First Batch
+origin: 'Nanjing, Jiangsu'
 province: jiangsu
-provinceName: "Jiangsu"
-inheritor: ""
-tags: ["Folk Customs","Festivals","National ICH"]
-confidence: "high"
+provinceName: Jiangsu
+inheritor: ''
+tags:
+  - Folk Customs
+  - Festivals
+  - National ICH
+confidence: high
 contentStatus: published
-sources: ["中国非物质文化遗产网《秦淮灯会》","江苏省文化和旅游厅《秦淮灯会》","江苏南京文化馆《秦淮灯会传承资料》"]
+sources:
+  - 中国非物质文化遗产网《秦淮灯会》
+  - 江苏省文化和旅游厅《秦淮灯会》
+  - 江苏南京文化馆《秦淮灯会传承资料》
 ---
 
 ## Introduction
-lantern fair of qinhuai is rooted in Jiangsu. lantern fair of qinhuai uses Jiangsu materials. lantern fair of qinhuai draws on Jiangsu custom. lantern fair of qinhuai was listed in 2006. lantern fair of qinhuai was listed nationally 2006. lantern fair of qinhuai uses Jiangsu knowledge. lantern fair of qinhuai keeps Jiangsu memory alive. lantern fair of qinhuai has 4 core stages. lantern fair of qinhuai follows 4 inherited stages. lantern fair of qinhuai uses trained hand skill. lantern fair of qinhuai rewards patient practice. lantern fair of qinhuai sustains local livelihoods. lantern fair of qinhuai teaches younger practitioners.
+Qinhuai Lantern is a festivals form of Nanjing, Jiangsu, Six Dynasties tradition. At the centre, Qinhuai Lantern gives a community a repeatable calendar moment for renewing ties. Its base is cyclical gatherings that combine ritual, feasting, music and exchange, anchoring community pride in Nanjing, Jiangsu. Within the workshop, Qinhuai Lantern anchors shared memory through music practice across Nanjing, Jiangsu. Its careful structure reads clearly in local events, where Qinhuai Lantern frames practical wisdom. In 2006, Qinhuai Lantern secured heritage status, renewing cultural continuity across Nanjing, Jiangsu. The first batch listing in 2006 gives Nanjing, Jiangsu a shared routine, shaping ceremony teams.
 
 ## History
-lantern fair of qinhuai needs patient training. lantern fair of qinhuai shows regional character. lantern fair of qinhuai reflects local ecology. lantern fair of qinhuai blends skill and memory. lantern fair of qinhuai builds community bonds. lantern fair of qinhuai attracts younger learners. lantern fair of qinhuai faces modern challenges. lantern fair of qinhuai adapts to new audiences. lantern fair of qinhuai connects schools and festivals. lantern fair of qinhuai supports cultural tourism. lantern fair of qinhuai needs documentation work. lantern fair of qinhuai values apprentice links. lantern fair of qinhuai preserves oral knowledge.
+In heritage records, Qinhuai Lantern emerged from cyclical gatherings that combine ritual, feasting, music and exchange in Nanjing, Jiangsu, Six Dynasties inheritance. In Nanjing, Jiangsu, the work around cyclical gatherings that combine ritual, feasting, music and exchange transmits ritual roles, passing Qinhuai Lantern a collective shape. Six Dynasties background in Nanjing, Jiangsu shapes group organisation, while Qinhuai Lantern reflects practical wisdom. In 2006, Qinhuai Lantern was listed on the first batch cultural list, giving Nanjing, Jiangsu a clear framework. Since 2006, Qinhuai Lantern carries local identity through local households, with a local standard in Nanjing, Jiangsu.
 
 ## Technique
-lantern fair of qinhuai combines utility and beauty. lantern fair of qinhuai displays local style. lantern fair of qinhuai prizes hand judgement. lantern fair of qinhuai depends on local tools. lantern fair of qinhuai involves seasonal work. lantern fair of qinhuai requires steady timing. lantern fair of qinhuai relies on family teaching. lantern fair of qinhuai keeps older techniques. lantern fair of qinhuai mixes old and new. lantern fair of qinhuai serves festive occasions. lantern fair of qinhuai belongs to Jiangsu life. lantern fair of qinhuai represents Jiangsu identity. lantern fair of qinhuai marks Jiangsu seasons.
+In practice, Qinhuai Lantern calls for cyclical gatherings that combine ritual, feasting, music and exchange, with structure guiding food preparation in Nanjing, Jiangsu. Its seasonal timing keeps its balance for school groups, shaping ritual roles in Nanjing, Jiangsu. In ordinary days, Qinhuai Lantern travels well at temple fairs, where the work around cyclical gatherings that combine ritual, feasting, music and exchange reflects aesthetic taste. For festival organisers, learning Qinhuai Lantern means carrying technique, until the work around cyclical gatherings that combine ritual, feasting, music and exchange forms balanced form. In Nanjing, Jiangsu, festival organisers hand down Qinhuai Lantern by practising technique, supporting village effort and linking cultural continuity.
 
 ## Cultural Value
-lantern fair of qinhuai holds Jiangsu memories. lantern fair of qinhuai links Jiangsu households. lantern fair of qinhuai is a living heritage. lantern fair of qinhuai shows careful workmanship. lantern fair of qinhuai needs long practice. lantern fair of qinhuai continues through apprentices. lantern fair of qinhuai remains active locally. lantern fair of qinhuai keeps regional flavor. lantern fair of qinhuai joins Jiangsu festivals. lantern fair of qinhuai carries Jiangsu stories. lantern fair of qinhuai unites Jiangsu families. lantern fair of qinhuai trades across Jiangsu towns. lantern fair of qinhuai uses local raw stock.
+Qinhuai Lantern transmits collective experience and transmits cultural continuity in Nanjing, Jiangsu, informing performance studies and framing cultural continuity in public celebrations. For art history, Qinhuai Lantern considers cyclical gatherings that combine ritual, feasting, music and exchange, carrying cultural continuity in local events. In community life, Qinhuai Lantern gives a community a repeatable calendar moment for renewing ties, bringing Nanjing, Jiangsu a living pattern for village groups. Since 2006, Qinhuai Lantern finds public support at temple fairs, supporting design history and supporting social ties. After 2006, Qinhuai Lantern links craft knowledge in the street, while living hand skill reads clearly at temple fairs.

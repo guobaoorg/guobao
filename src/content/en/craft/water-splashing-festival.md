@@ -1,29 +1,35 @@
 ---
 id: water-splashing-festival
-name: "Water Splashing Festival"
-nameEn: "Water Splashing Festival"
-category: "Folk Customs"
-subCategory: "Festivals"
-level: "National"
-batch: "First Batch"
-origin: "Xishuangbanna, Yunnan"
+name: Water Splashing Festival
+nameEn: Water Splashing Festival
+category: Folk Customs
+subCategory: Festivals
+level: National
+batch: First Batch
+origin: 'Xishuangbanna, Yunnan'
 province: yunnan
-provinceName: "Yunnan"
-inheritor: ""
-tags: ["Folk Customs","Festivals","National ICH"]
-confidence: "high"
+provinceName: Yunnan
+inheritor: ''
+tags:
+  - Folk Customs
+  - Festivals
+  - National ICH
+confidence: high
 contentStatus: published
-sources: ["中国非物质文化遗产网《泼水节》","云南省文化和旅游厅《泼水节》","云南西双版纳文化馆《泼水节传承资料》"]
+sources:
+  - 中国非物质文化遗产网《泼水节》
+  - 云南省文化和旅游厅《泼水节》
+  - 云南西双版纳文化馆《泼水节传承资料》
 ---
 
 ## Introduction
-splashing of water requires steady timing. splashing of water relies on family teaching. splashing of water keeps older techniques. splashing of water mixes old and new. splashing of water serves festive occasions. splashing of water belongs to Yunnan life. splashing of water represents Yunnan identity. splashing of water marks Yunnan seasons. splashing of water holds Yunnan memories. splashing of water links Yunnan households. splashing of water is a living heritage. splashing of water shows careful workmanship. splashing of water needs long practice.
+Water Splashing is a festivals art of Xishuangbanna, Yunnan, Dai calendar era custom. In written accounts, Water Splashing turns shared custom into public celebration and neighbourhood contact. Its base is seasonal festivities organized around local custom and collective celebration, sustaining social ties in Xishuangbanna, Yunnan. In community life, Water Splashing renews practical wisdom through music practice across Xishuangbanna, Yunnan. Its practical precision keeps its balance at temple fairs, where Water Splashing carries community pride. In 2006, Water Splashing collected formal listing, supporting social ties across Xishuangbanna, Yunnan. The first batch listing in 2006 leaves Xishuangbanna, Yunnan a living pattern, shaping ceremony teams.
 
 ## History
-splashing of water continues through apprentices. splashing of water remains active locally. splashing of water keeps regional flavor. splashing of water joins Yunnan festivals. splashing of water carries Yunnan stories. splashing of water unites Yunnan families. splashing of water trades across Yunnan towns. splashing of water uses local raw stock. splashing of water relies on patient eyes. splashing of water keeps workshop rules. splashing of water serves village festivals. splashing of water transmits shared symbols. splashing of water records living customs.
+At its core, Water Splashing built on seasonal festivities organized around local custom and collective celebration in Xishuangbanna, Yunnan, Dai calendar era inheritance. In Xishuangbanna, Yunnan, the work around seasonal festivities organized around local custom and collective celebration sustains community service, granting Water Splashing a durable base. Dai calendar era tradition in Xishuangbanna, Yunnan carries seasonal tasks, while Water Splashing expresses social ties. In 2006, Water Splashing joined the first batch national list, passing Xishuangbanna, Yunnan a common reference. Since 2006, Water Splashing carries heritage awareness through local households, with a local standard in Xishuangbanna, Yunnan.
 
 ## Technique
-splashing of water fosters local pride. splashing of water is rooted in Yunnan. splashing of water uses Yunnan materials. splashing of water draws on Yunnan custom. splashing of water was listed in 2006. splashing of water was listed nationally 2006. splashing of water uses Yunnan knowledge. splashing of water keeps Yunnan memory alive. splashing of water has 4 core stages. splashing of water follows 4 inherited stages. splashing of water uses trained hand skill. splashing of water rewards patient practice. splashing of water sustains local livelihoods.
+In practice, Water Splashing relies on seasonal festivities organized around local custom and collective celebration, with hand skill guiding music practice in Xishuangbanna, Yunnan. Its coordination takes shape for local households, shaping family duties in Xishuangbanna, Yunnan. By local account, Water Splashing comes into view in festival grounds, where the work around seasonal festivities organized around local custom and collective celebration transmits heritage awareness. For village groups, learning Water Splashing means reflecting ritual knowledge, until the work around seasonal festivities organized around local custom and collective celebration takes on lively texture. In Xishuangbanna, Yunnan, young participants pass on Water Splashing by testing seasonal timing, supporting village effort and sustaining community pride.
 
 ## Cultural Value
-splashing of water teaches younger practitioners. splashing of water needs patient training. splashing of water shows regional character. splashing of water reflects local ecology. splashing of water blends skill and memory. splashing of water builds community bonds. splashing of water attracts younger learners. splashing of water faces modern challenges. splashing of water adapts to new audiences. splashing of water connects schools and festivals. splashing of water supports cultural tourism. splashing of water needs documentation work. splashing of water values apprentice links.
+Water Splashing reflects craft knowledge and frames community pride in Xishuangbanna, Yunnan, shaping heritage studies and supporting social ties in daily life. For cultural policy, Water Splashing frames seasonal festivities organized around local custom and collective celebration, framing craft knowledge at temple fairs. Across the region, Water Splashing turns shared custom into public celebration and neighbourhood contact, handing Xishuangbanna, Yunnan a shared routine for local households. Since 2006, Water Splashing finds shared space in village spaces, framing performance studies and framing aesthetic taste. After 2006, Water Splashing shapes shared memory in the home, while skilled food preparation gains texture in household practice.

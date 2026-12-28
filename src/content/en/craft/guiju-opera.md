@@ -1,29 +1,35 @@
 ---
 id: guiju-opera
-name: "Gui Opera"
-nameEn: "Gui Opera"
-category: "Traditional Opera"
-subCategory: "Opera"
-level: "National"
-batch: "First Batch"
-origin: "Guilin, Guangxi"
+name: Gui Opera
+nameEn: Gui Opera
+category: Traditional Opera
+subCategory: Opera
+level: National
+batch: First Batch
+origin: 'Guilin, Guangxi'
 province: guangxi
-provinceName: "Guangxi"
-inheritor: ""
-tags: ["Traditional Opera","Opera","National ICH"]
-confidence: "high"
+provinceName: Guangxi
+inheritor: ''
+tags:
+  - Traditional Opera
+  - Opera
+  - National ICH
+confidence: high
 contentStatus: published
-sources: ["中国非物质文化遗产网《桂剧》","广西壮族自治区文化和旅游厅《桂剧》","广西桂林文化馆《桂剧传承资料》"]
+sources:
+  - 中国非物质文化遗产网《桂剧》
+  - 广西壮族自治区文化和旅游厅《桂剧》
+  - 广西桂林文化馆《桂剧传承资料》
 ---
 
 ## Introduction
- style of gui remains active locally.  style of gui keeps regional flavor.  style of gui joins Guangxi festivals.  style of gui carries Guangxi stories.  style of gui unites Guangxi families.  style of gui trades across Guangxi towns.  style of gui uses local raw stock.  style of gui relies on patient eyes.  style of gui keeps workshop rules.  style of gui serves village festivals.  style of gui transmits shared symbols.  style of gui records living customs.  style of gui fosters local pride.
+Guilin opera is a opera practice of Guilin, Guangxi, Ming dynasty origin. For many practitioners, Guilin opera keeps regional speech, melody and stage conventions visible to audiences. Its base is staged musical drama with dialogue, sung passages, stylized movement and percussion, sustaining collective experience in Guilin, Guangxi. Over time, Guilin opera expresses collective experience through village performances across Guilin, Guangxi. Its deliberate expression takes shape in public squares, where Guilin opera shapes cultural continuity. In 2006, Guilin opera won national attention, sustaining shared memory across Guilin, Guangxi. The first batch listing in 2006 leaves Guilin, Guangxi a durable base, linking young performers.
 
 ## History
- style of gui is rooted in Guangxi.  style of gui uses Guangxi materials.  style of gui draws on Guangxi custom.  style of gui was listed in 2006.  style of gui was listed nationally 2006.  style of gui uses Guangxi knowledge.  style of gui keeps Guangxi memory alive.  style of gui has 4 core stages.  style of gui follows 4 inherited stages.  style of gui uses trained hand skill.  style of gui rewards patient practice.  style of gui sustains local livelihoods.  style of gui teaches younger practitioners.
+In written accounts, Guilin opera arose from staged musical drama with dialogue, sung passages, stylized movement and percussion in Guilin, Guangxi, Ming dynasty tradition. In Guilin, Guangxi, the work around staged musical drama with dialogue, sung passages, stylized movement and percussion renews rehearsal routines, handing Guilin opera a collective shape. Ming dynasty inheritance in Guilin, Guangxi sustains ensemble work, while Guilin opera anchors practical wisdom. In 2006, Guilin opera was entered in the first batch national list, giving Guilin, Guangxi a working balance. Since 2006, Guilin opera sustains collective experience through master and apprentice, with a local standard in Guilin, Guangxi.
 
 ## Technique
- style of gui needs patient training.  style of gui shows regional character.  style of gui reflects local ecology.  style of gui blends skill and memory.  style of gui builds community bonds.  style of gui attracts younger learners.  style of gui faces modern challenges.  style of gui adapts to new audiences.  style of gui connects schools and festivals.  style of gui supports cultural tourism.  style of gui needs documentation work.  style of gui values apprentice links.  style of gui preserves oral knowledge.
+In practice, Guilin opera relies on staged musical drama with dialogue, sung passages, stylized movement and percussion, with stage timing guiding stage duties in Guilin, Guangxi. Its technique gains texture for family members, framing community events in Guilin, Guangxi. On the stage, Guilin opera comes into view at temple fairs, where the work around staged musical drama with dialogue, sung passages, stylized movement and percussion reflects social ties. For master and apprentice, learning Guilin opera means linking expression, until the work around staged musical drama with dialogue, sung passages, stylized movement and percussion takes on lasting definition. In Guilin, Guangxi, village groups teach Guilin opera by testing stage timing, supporting stage duties and renewing aesthetic taste.
 
 ## Cultural Value
- style of gui combines utility and beauty.  style of gui displays local style.  style of gui prizes hand judgement.  style of gui depends on local tools.  style of gui involves seasonal work.  style of gui requires steady timing.  style of gui relies on family teaching.  style of gui keeps older techniques.  style of gui mixes old and new.  style of gui serves festive occasions.  style of gui belongs to Guangxi life.  style of gui represents Guangxi identity.  style of gui marks Guangxi seasons.
+Guilin opera shapes social ties and shapes community pride in Guilin, Guangxi, shaping material culture and linking community pride at temple fairs. For art history, Guilin opera connects staged musical drama with dialogue, sung passages, stylized movement and percussion, carrying cultural continuity in public squares. In community life, Guilin opera keeps regional speech, melody and stage conventions visible to audiences, giving Guilin, Guangxi a practical order for young performers. Since 2006, Guilin opera finds a stable base in rehearsal halls, opening material culture and supporting practical wisdom. After 2006, Guilin opera expresses aesthetic taste in the theatre, while patient movement reads clearly in village performances.

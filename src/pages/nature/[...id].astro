@@ -94,6 +94,15 @@ const mapHref = `${localePath('/map', lang)}?theme=nature&id=${encodeURIComponen
           </footer>
         )}
 
+        {data.sources && data.sources.length > 0 && (
+          <footer class="detail-sources">
+            <h2>{lang === 'zh' ? '参考来源' : 'Sources'}</h2>
+            <ul>
+              {data.sources.map((s: string) => <li>{s}</li>)}
+            </ul>
+          </footer>
+        )}
+
         <RelatedItems site="nature" id={data.id} lang={lang} />
         <PrevNext prev={prev} next={next} lang={lang} prevLabel={lang === 'zh' ? '上一项' : 'Previous'} nextLabel={lang === 'zh' ? '下一项' : 'Next'} />
       </div>

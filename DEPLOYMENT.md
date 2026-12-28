@@ -1,7 +1,7 @@
-# 部署手册（DEPLOYMENT.md）v3
+# 部署手册（DEPLOYMENT.md）v4
 
-> 更新日期：2026-12-17
-> 状态：主站 `test.guobao.org` + 8 个三级域名分站（4 内容分站 + 4 图片分站）已全部上线并验证 200
+> 更新日期：2026-12-28
+> 状态：主站 `test.guobao.org` + 8 个三级域名分站（4 内容分站 + 4 图片分站）已全部上线；本轮非国保出版级内容已通过 `test` 分支部署验证，生产 `guobao.org` 未切换
  
 ---
 
@@ -13,11 +13,11 @@
 | 主站验收 | `test.guobao.org` | `guobaoorg/guobao`（`test`） | GitHub Actions → GitHub Pages | 完整门户 + 全路径页面，push 自动构建部署 |
 | 主站构建校验 | — | `guobaoorg/guobao`（`main`） | GitHub Actions（不部署） | push 仅跑校验 + 构建 |
 | 建筑分站 | `sites.guobao.org` | `guobaoorg/sites`（`main`） | Pages legacy（静态产物） | 国保建筑（5469 条，中英） |
-| 文物分站 | `relics.guobao.org` | `guobaoorg/relics`（`main`） | Pages legacy（静态产物） | 国宝文物（195 条，中英） |
+| 文物分站 | `relics.guobao.org` | `guobaoorg/relics`（`main`） | Pages legacy（静态产物） | 国宝文物（415 条：国内 195 + 海外 220，中英） |
 | 自然分站 | `nature.guobao.org` | `guobaoorg/nature`（`main`） | Pages legacy（静态产物） | 自然遗产/物种（100 条，中英） |
 | 非遗分站 | `craft.guobao.org` | `guobaoorg/craft`（`main`） | Pages legacy（静态产物） | 非物质文化遗产（300 条，中英） |
 | 建筑图片站 | `sitesimg.guobao.org` | `guobaoorg/sitesimg`（`main`） | Pages legacy（静态产物） | 暂无建筑图片，说明页（0 张） |
-| 文物图片站 | `relicsimg.guobao.org` | `guobaoorg/relicsimg`（`main`） | Pages legacy（静态产物） | 157 张瀑布流图库 |
+| 文物图片站 | `relicsimg.guobao.org` | `guobaoorg/relicsimg`（`main`） | Pages legacy（静态产物） | 381 张瀑布流图库 |
 | 自然图片站 | `natureimg.guobao.org` | `guobaoorg/natureimg`（`main`） | Pages legacy（静态产物） | 100 张瀑布流图库 |
 | 非遗图片站 | `craftimg.guobao.org` | `guobaoorg/craftimg`（`main`） | Pages legacy（静态产物） | 299 张瀑布流图库 |
 
@@ -57,7 +57,9 @@ job: build（ubuntu-latest，Node 22）
    ├── node scripts/extract-site-coordinates.mjs    # 三站 240 坐标加密（data/site-coordinates.enc.json）
    ├── node scripts/verify-migration.mjs            # 迁移一致性
    ├── node scripts/verify-content.mjs --gate       # 内容质量门：published 必须全部 pass
-   ├── npm run build（prebuild：坐标/密钥/搜索索引/CNAME → astro build；SITE_URL/SITE_DOMAIN 按分支注入）
+   ├── node scripts/audit-content-deep.mjs --gate   # 出版级深度审计门禁（阻断项必须全 0）
+   ├── npm run build（prebuild：坐标/密钥/搜索索引/图片台账/CNAME → astro build；SITE_URL/SITE_DOMAIN 按分支注入）
+   ├── node scripts/verify-routes.mjs / verify-seo.mjs（对 dist 构建产物校验）
    └── [仅 test] configure-pages → upload-pages-artifact（dist）
    ↓
 job: deploy-test（仅 test，needs build）
@@ -76,15 +78,18 @@ job: deploy-test（仅 test，needs build）
 
 ```powershell
 cd C:\Users\yuyan\Desktop\guobao
-npm run build                 # 全量构建（prebuild + astro build，约 13400+ 页，5–7 分钟）
+npm run build                 # 全量构建（prebuild + astro build，约 14,351 页，5–8 分钟）
 npm run verify:migration      # 迁移一致性 + id 坐标对齐
 npm run verify:content        # 全量内容审计（写 reports/content-audit.md / .json）
 npm run verify:content:gate   # 质量门：published 必须全部 pass
-npm run verify:trails         # 43 对中英主题路线校验
-npm run verify:images         # 图片 manifest / 许可 / 文件 / 变体校验
+node scripts/audit-content-deep.mjs --gate   # 出版级深度审计门禁（阻断项必须全 0）
+npm run verify:trails         # 49 对中英主题路线校验
+npm run verify:images         # 图片 manifest / 许可 / 文件 / 变体校验（含 780 张图台账）
 npm run verify:routes         # 全站路由 / 内链 / hreflang / sitemap / 搜索索引（64 线程，约 5 秒）
 npm run verify:seo            # 标题 / 描述去重与长度 / OG / Twitter / JSON-LD
-npm run verify:all            # 以上校验串行执行
+npm run verify:a11y           # 无障碍静态审计
+npm run verify:budget         # JS/CSS 体积预算
+npm run verify:all            # 以上校验串行执行（含 audit-content-deep --gate）
 ```
 
 ### 性能基线（按需运行）

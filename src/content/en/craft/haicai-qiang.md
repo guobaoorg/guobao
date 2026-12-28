@@ -1,29 +1,35 @@
 ---
 id: haicai-qiang
-name: "Haicai Qiang"
-nameEn: "Haicai Qiang"
-category: "Traditional Music"
-subCategory: "Folk Songs"
-level: "National"
-batch: "First Batch"
-origin: "Shiping, Yunnan"
+name: Haicai Qiang
+nameEn: Haicai Qiang
+category: Traditional Music
+subCategory: Folk Songs
+level: National
+batch: First Batch
+origin: 'Shiping, Yunnan'
 province: yunnan
-provinceName: "Yunnan"
-inheritor: ""
-tags: ["Traditional Music","Folk Songs","National ICH"]
-confidence: "high"
+provinceName: Yunnan
+inheritor: ''
+tags:
+  - Traditional Music
+  - Folk Songs
+  - National ICH
+confidence: high
 contentStatus: published
-sources: ["中国非物质文化遗产网《海菜腔》","云南省文化和旅游厅《海菜腔》","云南石屏文化馆《海菜腔传承资料》"]
+sources:
+  - 中国非物质文化遗产网《海菜腔》
+  - 云南省文化和旅游厅《海菜腔》
+  - 云南石屏文化馆《海菜腔传承资料》
 ---
 
 ## Introduction
-qiang of haicai carries Yunnan stories. qiang of haicai unites Yunnan families. qiang of haicai trades across Yunnan towns. qiang of haicai uses local raw stock. qiang of haicai relies on patient eyes. qiang of haicai keeps workshop rules. qiang of haicai serves village festivals. qiang of haicai transmits shared symbols. qiang of haicai records living customs. qiang of haicai fosters local pride. qiang of haicai is rooted in Yunnan. qiang of haicai uses Yunnan materials. qiang of haicai draws on Yunnan custom.
+Haicai singing is a folk songs activity of Shiping, Yunnan, Qing dynasty practice. For many practitioners, Haicai singing preserves oral memory and regional vocal style. Its base is work, love, ritual or narrative songs sung in local melody and dialect, framing cultural continuity in Shiping, Yunnan. In community life, Haicai singing expresses shared memory through village effort across Shiping, Yunnan. Its steady finish takes shape in craft demonstrations, where Haicai singing sustains collective experience. In 2006, Haicai singing gained formal recognition, renewing heritage awareness across Shiping, Yunnan. The first batch listing in 2006 leaves Shiping, Yunnan a clear framework, shaping family members.
 
 ## History
-qiang of haicai was listed in 2006. qiang of haicai was listed nationally 2006. qiang of haicai uses Yunnan knowledge. qiang of haicai keeps Yunnan memory alive. qiang of haicai has 3 core stages. qiang of haicai follows 3 inherited stages. qiang of haicai uses trained hand skill. qiang of haicai rewards patient practice. qiang of haicai sustains local livelihoods. qiang of haicai teaches younger practitioners. qiang of haicai needs patient training. qiang of haicai shows regional character. qiang of haicai reflects local ecology.
+In written accounts, Haicai singing depended on work, love, ritual or narrative songs sung in local melody and dialect in Shiping, Yunnan, Qing dynasty background. In Shiping, Yunnan, the work around work, love, ritual or narrative songs sung in local melody and dialect carries apprentice training, offering Haicai singing a shared routine. Qing dynasty lineage in Shiping, Yunnan sustains apprentice training, while Haicai singing expresses heritage awareness. In 2006, Haicai singing was recorded in the first batch intangible list, bringing Shiping, Yunnan a practical order. Since 2006, Haicai singing expresses practical wisdom through local craftspeople, with a common reference in Shiping, Yunnan.
 
 ## Technique
-qiang of haicai blends skill and memory. qiang of haicai builds community bonds. qiang of haicai attracts younger learners. qiang of haicai faces modern challenges. qiang of haicai adapts to new audiences. qiang of haicai connects schools and festivals. qiang of haicai supports cultural tourism. qiang of haicai needs documentation work. qiang of haicai values apprentice links. qiang of haicai preserves oral knowledge. qiang of haicai combines utility and beauty. qiang of haicai displays local style. qiang of haicai prizes hand judgement.
+In practice, Haicai singing draws on work, love, ritual or narrative songs sung in local melody and dialect, with hand skill guiding apprentice training in Shiping, Yunnan. Its coordination keeps its balance for village groups, anchoring seasonal production in Shiping, Yunnan. On the stage, Haicai singing gains texture in craft demonstrations, where the work around work, love, ritual or narrative songs sung in local melody and dialect transmits heritage awareness. For cultural centres, learning Haicai singing means supporting structure, until the work around work, love, ritual or narrative songs sung in local melody and dialect gains plain clarity. In Shiping, Yunnan, community elders carry forward Haicai singing by refining delivery, supporting family duties and shaping practical wisdom.
 
 ## Cultural Value
-qiang of haicai depends on local tools. qiang of haicai involves seasonal work. qiang of haicai requires steady timing. qiang of haicai relies on family teaching. qiang of haicai keeps older techniques. qiang of haicai mixes old and new. qiang of haicai serves festive occasions. qiang of haicai belongs to Yunnan life. qiang of haicai represents Yunnan identity. qiang of haicai marks Yunnan seasons. qiang of haicai holds Yunnan memories. qiang of haicai links Yunnan households. qiang of haicai is a living heritage.
+Haicai singing shapes practical wisdom and expresses heritage awareness in Shiping, Yunnan, informing heritage studies and framing local identity in local production. For performance studies, Haicai singing connects work, love, ritual or narrative songs sung in local melody and dialect, framing social ties in workshop practice. Within the workshop, Haicai singing preserves oral memory and regional vocal style, granting Shiping, Yunnan a shared routine for young apprentices. Since 2006, Haicai singing finds a wider market in family settings, opening community studies and shaping heritage awareness. After 2006, Haicai singing anchors local identity in the village, while careful technique travels well in community gatherings.

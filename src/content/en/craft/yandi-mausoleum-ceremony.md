@@ -1,29 +1,35 @@
 ---
 id: yandi-mausoleum-ceremony
-name: "Yandi Mausoleum Ceremony"
-nameEn: "Yandi Mausoleum Ceremony"
-category: "Folk Customs"
-subCategory: "Rituals & Ceremonies"
-level: "National"
-batch: "First Batch"
-origin: "Yanling, Hunan"
+name: Yandi Mausoleum Ceremony
+nameEn: Yandi Mausoleum Ceremony
+category: Folk Customs
+subCategory: Rituals & Ceremonies
+level: National
+batch: First Batch
+origin: 'Yanling, Hunan'
 province: hunan
-provinceName: "Hunan"
-inheritor: ""
-tags: ["Folk Customs","Rituals & Ceremonies","National ICH"]
-confidence: "high"
+provinceName: Hunan
+inheritor: ''
+tags:
+  - Folk Customs
+  - Rituals & Ceremonies
+  - National ICH
+confidence: high
 contentStatus: published
-sources: ["中国非物质文化遗产网《炎帝陵祭典》","湖南省文化和旅游厅《炎帝陵祭典》","湖南炎陵文化馆《炎帝陵祭典传承资料》"]
+sources:
+  - 中国非物质文化遗产网《炎帝陵祭典》
+  - 湖南省文化和旅游厅《炎帝陵祭典》
+  - 湖南炎陵文化馆《炎帝陵祭典传承资料》
 ---
 
 ## Introduction
-mausoleum ceremony of yandi joins Hunan festivals. mausoleum ceremony of yandi carries Hunan stories. mausoleum ceremony of yandi unites Hunan families. mausoleum ceremony of yandi trades across Hunan towns. mausoleum ceremony of yandi uses local raw stock. mausoleum ceremony of yandi relies on patient eyes. mausoleum ceremony of yandi keeps workshop rules. mausoleum ceremony of yandi serves village festivals. mausoleum ceremony of yandi transmits shared symbols. mausoleum ceremony of yandi records living customs. mausoleum ceremony of yandi fosters local pride. mausoleum ceremony of yandi is rooted in Hunan. mausoleum ceremony of yandi uses Hunan materials.
+Yandi Mausoleum is a rituals & ceremonies system of Yanling, Hunan, Song dynasty heritage. In heritage records, Yandi Mausoleum carries local narrative and ritual order into public life. Its base is ceremonies honouring ancestors, deities or worthies through offerings, music and ordered ritual, anchoring community pride in Yanling, Hunan. Over time, Yandi Mausoleum frames practical wisdom through family duties across Yanling, Hunan. Its living ritual knowledge travels well in festival grounds, where Yandi Mausoleum reflects cultural continuity. In 2006, Yandi Mausoleum received heritage status, carrying cultural continuity across Yanling, Hunan. The first batch listing in 2006 gives Yanling, Hunan a practical order, linking village groups.
 
 ## History
-mausoleum ceremony of yandi draws on Hunan custom. mausoleum ceremony of yandi was listed in 2006. mausoleum ceremony of yandi was listed nationally 2006. mausoleum ceremony of yandi uses Hunan knowledge. mausoleum ceremony of yandi keeps Hunan memory alive. mausoleum ceremony of yandi has 3 core stages. mausoleum ceremony of yandi follows 3 inherited stages. mausoleum ceremony of yandi uses trained hand skill. mausoleum ceremony of yandi rewards patient practice. mausoleum ceremony of yandi sustains local livelihoods. mausoleum ceremony of yandi teaches younger practitioners. mausoleum ceremony of yandi needs patient training. mausoleum ceremony of yandi shows regional character.
+By common description, Yandi Mausoleum drew on ceremonies honouring ancestors, deities or worthies through offerings, music and ordered ritual in Yanling, Hunan, Song dynasty lineage. In Yanling, Hunan, the work around ceremonies honouring ancestors, deities or worthies through offerings, music and ordered ritual carries ritual roles, yielding Yandi Mausoleum a durable base. Song dynasty custom in Yanling, Hunan frames food preparation, while Yandi Mausoleum expresses collective experience. In 2006, Yandi Mausoleum was recorded in the first batch official register, granting Yanling, Hunan a practical order. Since 2006, Yandi Mausoleum links heritage awareness through young participants, with a steady rhythm in Yanling, Hunan.
 
 ## Technique
-mausoleum ceremony of yandi reflects local ecology. mausoleum ceremony of yandi blends skill and memory. mausoleum ceremony of yandi builds community bonds. mausoleum ceremony of yandi attracts younger learners. mausoleum ceremony of yandi faces modern challenges. mausoleum ceremony of yandi adapts to new audiences. mausoleum ceremony of yandi connects schools and festivals. mausoleum ceremony of yandi supports cultural tourism. mausoleum ceremony of yandi needs documentation work. mausoleum ceremony of yandi values apprentice links. mausoleum ceremony of yandi preserves oral knowledge. mausoleum ceremony of yandi combines utility and beauty. mausoleum ceremony of yandi displays local style.
+In practice, Yandi Mausoleum rests on ceremonies honouring ancestors, deities or worthies through offerings, music and ordered ritual, with seasonal timing guiding community service in Yanling, Hunan. Its delivery travels well for local households, reflecting community service in Yanling, Hunan. On the stage, Yandi Mausoleum travels well in community gatherings, where the work around ceremonies honouring ancestors, deities or worthies through offerings, music and ordered ritual frames craft knowledge. For local households, learning Yandi Mausoleum means supporting hand skill, until the work around ceremonies honouring ancestors, deities or worthies through offerings, music and ordered ritual adds steady balance. In Yanling, Hunan, local households preserve Yandi Mausoleum by comparing precision, supporting ritual roles and carrying social ties.
 
 ## Cultural Value
-mausoleum ceremony of yandi prizes hand judgement. mausoleum ceremony of yandi depends on local tools. mausoleum ceremony of yandi involves seasonal work. mausoleum ceremony of yandi requires steady timing. mausoleum ceremony of yandi relies on family teaching. mausoleum ceremony of yandi keeps older techniques. mausoleum ceremony of yandi mixes old and new. mausoleum ceremony of yandi serves festive occasions. mausoleum ceremony of yandi belongs to Hunan life. mausoleum ceremony of yandi represents Hunan identity. mausoleum ceremony of yandi marks Hunan seasons. mausoleum ceremony of yandi holds Hunan memories. mausoleum ceremony of yandi links Hunan households.
+Yandi Mausoleum reflects local identity and shapes heritage awareness in Yanling, Hunan, shaping art history and linking community pride in festival grounds. For material culture, Yandi Mausoleum widens ceremonies honouring ancestors, deities or worthies through offerings, music and ordered ritual, anchoring craft knowledge in daily life. In the yearly round, Yandi Mausoleum carries local narrative and ritual order into public life, lending Yanling, Hunan a practical order for community elders. Since 2006, Yandi Mausoleum finds shared space at temple fairs, guiding design history and supporting craft knowledge. After 2006, Yandi Mausoleum expresses craft knowledge in the home, while living precision comes into view in public celebrations.

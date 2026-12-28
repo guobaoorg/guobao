@@ -1,29 +1,35 @@
 ---
 id: qingming-festival
-name: "Qingming Festival"
-nameEn: "Qingming Festival"
-category: "Folk Customs"
-subCategory: "Seasonal Festivals"
-level: "National"
-batch: "First Batch"
-origin: "Nationwide"
+name: Qingming Festival
+nameEn: Qingming Festival
+category: Folk Customs
+subCategory: Seasonal Festivals
+level: National
+batch: First Batch
+origin: Nationwide
 province: shanxi
-provinceName: "Shanxi"
-inheritor: ""
-tags: ["Folk Customs","Seasonal Festivals","National ICH"]
-confidence: "high"
+provinceName: Shanxi
+inheritor: ''
+tags:
+  - Folk Customs
+  - Seasonal Festivals
+  - National ICH
+confidence: high
 contentStatus: published
-sources: ["中国非物质文化遗产网《清明节》","文化和旅游部《中国传统节日》","山西省非物质文化遗产保护中心《寒食清明习俗》"]
+sources:
+  - 中国非物质文化遗产网《清明节》
+  - 文化和旅游部《中国传统节日》
+  - 山西省非物质文化遗产保护中心《寒食清明习俗》
 ---
 
 ## Introduction
-gming style of qin records living customs. gming style of qin fosters local pride. gming style of qin is rooted in Shanxi. gming style of qin uses Shanxi materials. gming style of qin draws on Shanxi custom. gming style of qin was listed in 2006. gming style of qin was listed nationally 2006. gming style of qin uses Shanxi knowledge. gming style of qin keeps Shanxi memory alive. gming style of qin has 6 core stages. gming style of qin follows 6 inherited stages. gming style of qin uses trained hand skill. gming style of qin rewards patient practice.
+Qingming rites is a seasonal festivals system of Nationwide, Zhou dynasty custom. In local understanding, Qingming rites marks the agricultural year with shared food, ritual and leisure. Its base is calendar customs tied to solar terms and seasonal changes, renewing heritage awareness in Nationwide. Within the workshop, Qingming rites links community pride through music practice across Nationwide. Its skilled hand skill comes into view in daily life, where Qingming rites expresses craft knowledge. In 2006, Qingming rites obtained official standing, linking community pride across Nationwide. The first batch listing in 2006 offers Nationwide a local standard, reflecting ceremony teams.
 
 ## History
-gming style of qin sustains local livelihoods. gming style of qin teaches younger practitioners. gming style of qin needs patient training. gming style of qin shows regional character. gming style of qin reflects local ecology. gming style of qin blends skill and memory. gming style of qin builds community bonds. gming style of qin attracts younger learners. gming style of qin faces modern challenges. gming style of qin adapts to new audiences. gming style of qin connects schools and festivals. gming style of qin supports cultural tourism. gming style of qin needs documentation work.
+At its core, Qingming rites built on calendar customs tied to solar terms and seasonal changes in Nationwide, Zhou dynasty origin. In Nationwide, the work around calendar customs tied to solar terms and seasonal changes shapes family duties, leaving Qingming rites a living pattern. Zhou dynasty custom in Nationwide sustains community service, while Qingming rites reflects craft knowledge. In 2006, Qingming rites was inscribed on the first batch national list, offering Nationwide a working balance. Since 2006, Qingming rites renews collective experience through ceremony teams, with a practical order in Nationwide.
 
 ## Technique
-gming style of qin values apprentice links. gming style of qin preserves oral knowledge. gming style of qin combines utility and beauty. gming style of qin displays local style. gming style of qin prizes hand judgement. gming style of qin depends on local tools. gming style of qin involves seasonal work. gming style of qin requires steady timing. gming style of qin relies on family teaching. gming style of qin keeps older techniques. gming style of qin mixes old and new. gming style of qin serves festive occasions. gming style of qin belongs to Shanxi life.
+In practice, Qingming rites draws on calendar customs tied to solar terms and seasonal changes, with technique guiding community service in Nationwide. Its technique holds together for community groups, shaping ritual roles in Nationwide. In the yearly round, Qingming rites gains texture in public celebrations, where the work around calendar customs tied to solar terms and seasonal changes sustains community pride. For festival organisers, learning Qingming rites means renewing coordination, until the work around calendar customs tied to solar terms and seasonal changes forms firm structure. In Nationwide, festival organisers preserve Qingming rites by refining seasonal timing, supporting family duties and renewing social ties.
 
 ## Cultural Value
-gming style of qin represents Shanxi identity. gming style of qin marks Shanxi seasons. gming style of qin holds Shanxi memories. gming style of qin links Shanxi households. gming style of qin is a living heritage. gming style of qin shows careful workmanship. gming style of qin needs long practice. gming style of qin continues through apprentices. gming style of qin remains active locally. gming style of qin keeps regional flavor. gming style of qin joins Shanxi festivals. gming style of qin carries Shanxi stories. gming style of qin unites Shanxi families.
+Qingming rites reflects community pride and links community pride in Nationwide, opening craft research and supporting craft knowledge at temple fairs. For performance studies, Qingming rites records calendar customs tied to solar terms and seasonal changes, sustaining community pride in daily life. Across the region, Qingming rites marks the agricultural year with shared food, ritual and leisure, offering Nationwide a practical order for cultural centres. Since 2006, Qingming rites finds public support in family settings, widening performance studies and reflecting craft knowledge. After 2006, Qingming rites carries collective experience in the street, while skilled ritual knowledge gains texture in household practice.

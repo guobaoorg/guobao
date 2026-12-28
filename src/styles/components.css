@@ -907,6 +907,8 @@
 .detail-sources { margin-top: 1.75rem; padding-top: 1rem; border-top: 1px solid var(--border-color); }
 .detail-sources h2, .detail-sources h3 { font-size: 0.875rem; color: var(--text-secondary); margin: 0 0 0.5rem; border: 0; padding: 0; display: block; }
 .detail-sources ul { font-size: 0.75rem; color: var(--text-muted); padding-left: 1.25rem; margin: 0; }
+.detail-sources li { overflow-wrap: anywhere; word-break: break-word; }
+.article-section p, .article-section li, .trail-prose p, .trail-prose li { overflow-wrap: anywhere; }
 .detail-dist { margin-top: 1.25rem; padding: 0.75rem; background: var(--bg-card); border-radius: var(--radius); font-size: 0.8125rem; color: var(--text-secondary); }
 
 /* meta-tag 兜底变体（令牌化，暗色自动适配） */

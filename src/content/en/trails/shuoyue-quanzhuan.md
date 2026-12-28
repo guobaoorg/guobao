@@ -7,7 +7,7 @@ icon: "🦅"
 color: "#D84315"
 description: "The Complete Story of Yue Fei is a full-length heroic legend compiled by the Qing-dynasty writer Qian Cai and expanded by Jin Feng, comprising eighty chapters. Centered on Yue Fei's campaigns against "
 stopCount: 6
-sources: ["Qian Cai, The Complete Story of Yue Fei (People Literature Publishing House, 1981)","Tuotuo et al., History of Song (Zhonghua Book Company, 1977)"]
+sources: ["Qian Cai, The Complete Story of Yue Fei (People Literature Publishing House, 1981)","Tuotuo et al., History of Song (Zhonghua Book Company, 1977)","State Administration of Cultural Heritage, National List of Major Historical and Cultural Sites Protected at the National Level"]
 ---
 
 ## Introduction

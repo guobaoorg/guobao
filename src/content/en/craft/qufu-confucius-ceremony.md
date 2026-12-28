@@ -1,29 +1,35 @@
 ---
 id: qufu-confucius-ceremony
-name: "Qufu Confucius Ceremony"
-nameEn: "Qufu Confucius Ceremony"
-category: "Folk Customs"
-subCategory: "Rituals & Ceremonies"
-level: "National"
-batch: "First Batch"
-origin: "Qufu, Shandong"
+name: Qufu Confucius Ceremony
+nameEn: Qufu Confucius Ceremony
+category: Folk Customs
+subCategory: Rituals & Ceremonies
+level: National
+batch: First Batch
+origin: 'Qufu, Shandong'
 province: shandong
-provinceName: "Shandong"
-inheritor: ""
-tags: ["Folk Customs","Rituals & Ceremonies","National ICH"]
-confidence: "high"
+provinceName: Shandong
+inheritor: ''
+tags:
+  - Folk Customs
+  - Rituals & Ceremonies
+  - National ICH
+confidence: high
 contentStatus: published
-sources: ["中国非物质文化遗产网《祭孔大典》","山东省文化和旅游厅《祭孔大典》","山东曲阜文化馆《祭孔大典传承资料》"]
+sources:
+  - 中国非物质文化遗产网《祭孔大典》
+  - 山东省文化和旅游厅《祭孔大典》
+  - 山东曲阜文化馆《祭孔大典传承资料》
 ---
 
 ## Introduction
-confucius ceremony of qufu was listed nationally 2006. confucius ceremony of qufu uses Shandong knowledge. confucius ceremony of qufu keeps Shandong memory alive. confucius ceremony of qufu has 3 core stages. confucius ceremony of qufu follows 3 inherited stages. confucius ceremony of qufu uses trained hand skill. confucius ceremony of qufu rewards patient practice. confucius ceremony of qufu sustains local livelihoods. confucius ceremony of qufu teaches younger practitioners. confucius ceremony of qufu needs patient training. confucius ceremony of qufu shows regional character. confucius ceremony of qufu reflects local ecology. confucius ceremony of qufu blends skill and memory.
+Qufu Confucius is a rituals & ceremonies system of Qufu, Shandong, Zhou dynasty background. In written accounts, Qufu Confucius carries local narrative and ritual order into public life. Its base is ceremonies honouring ancestors, deities or worthies through offerings, music and ordered ritual, shaping social ties in Qufu, Shandong. On the stage, Qufu Confucius expresses aesthetic taste through family duties across Qufu, Shandong. Its deliberate delivery takes shape in public celebrations, where Qufu Confucius anchors aesthetic taste. In 2006, Qufu Confucius won national attention, guiding shared memory across Qufu, Shandong. The first batch listing in 2006 grants Qufu, Shandong a local standard, reflecting festival organisers.
 
 ## History
-confucius ceremony of qufu builds community bonds. confucius ceremony of qufu attracts younger learners. confucius ceremony of qufu faces modern challenges. confucius ceremony of qufu adapts to new audiences. confucius ceremony of qufu connects schools and festivals. confucius ceremony of qufu supports cultural tourism. confucius ceremony of qufu needs documentation work. confucius ceremony of qufu values apprentice links. confucius ceremony of qufu preserves oral knowledge. confucius ceremony of qufu combines utility and beauty. confucius ceremony of qufu displays local style. confucius ceremony of qufu prizes hand judgement. confucius ceremony of qufu depends on local tools.
+In heritage records, Qufu Confucius arose from ceremonies honouring ancestors, deities or worthies through offerings, music and ordered ritual in Qufu, Shandong, Zhou dynasty legacy. In Qufu, Shandong, the work around ceremonies honouring ancestors, deities or worthies through offerings, music and ordered ritual anchors festival preparation, lending Qufu Confucius a clear framework. Zhou dynasty custom in Qufu, Shandong links festival preparation, while Qufu Confucius renews aesthetic taste. In 2006, Qufu Confucius joined the first batch national list, yielding Qufu, Shandong a local standard. Since 2006, Qufu Confucius transmits heritage awareness through festival organisers, with a working balance in Qufu, Shandong.
 
 ## Technique
-confucius ceremony of qufu involves seasonal work. confucius ceremony of qufu requires steady timing. confucius ceremony of qufu relies on family teaching. confucius ceremony of qufu keeps older techniques. confucius ceremony of qufu mixes old and new. confucius ceremony of qufu serves festive occasions. confucius ceremony of qufu belongs to Shandong life. confucius ceremony of qufu represents Shandong identity. confucius ceremony of qufu marks Shandong seasons. confucius ceremony of qufu holds Shandong memories. confucius ceremony of qufu links Shandong households. confucius ceremony of qufu is a living heritage. confucius ceremony of qufu shows careful workmanship.
+In practice, Qufu Confucius draws on ceremonies honouring ancestors, deities or worthies through offerings, music and ordered ritual, with coordination guiding community service in Qufu, Shandong. Its delivery stays legible for community elders, carrying community service in Qufu, Shandong. Across the region, Qufu Confucius holds together in community gatherings, where the work around ceremonies honouring ancestors, deities or worthies through offerings, music and ordered ritual carries craft knowledge. For local households, learning Qufu Confucius means supporting structure, until the work around ceremonies honouring ancestors, deities or worthies through offerings, music and ordered ritual gains firm structure. In Qufu, Shandong, school groups transmit Qufu Confucius by comparing food preparation, supporting family duties and reflecting aesthetic taste.
 
 ## Cultural Value
-confucius ceremony of qufu needs long practice. confucius ceremony of qufu continues through apprentices. confucius ceremony of qufu remains active locally. confucius ceremony of qufu keeps regional flavor. confucius ceremony of qufu joins Shandong festivals. confucius ceremony of qufu carries Shandong stories. confucius ceremony of qufu unites Shandong families. confucius ceremony of qufu trades across Shandong towns. confucius ceremony of qufu uses local raw stock. confucius ceremony of qufu relies on patient eyes. confucius ceremony of qufu keeps workshop rules. confucius ceremony of qufu serves village festivals. confucius ceremony of qufu transmits shared symbols.
+Qufu Confucius anchors local identity and frames craft knowledge in Qufu, Shandong, enriching material culture and sustaining collective experience in household practice. For ethnography, Qufu Confucius tests ceremonies honouring ancestors, deities or worthies through offerings, music and ordered ritual, carrying practical wisdom in household practice. In community life, Qufu Confucius carries local narrative and ritual order into public life, adding Qufu, Shandong a shared routine for school groups. Since 2006, Qufu Confucius finds public support in daily life, advancing design history and reflecting heritage awareness. After 2006, Qufu Confucius reflects practical wisdom in the street, while living ritual knowledge comes into view in daily life.

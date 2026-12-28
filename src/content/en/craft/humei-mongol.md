@@ -1,29 +1,35 @@
 ---
 id: humei-mongol
-name: "Mongol Khoomei"
-nameEn: "Mongol Khoomei"
-category: "Traditional Music"
-subCategory: "Folk Songs"
-level: "National"
-batch: "First Batch"
-origin: "Inner Mongolia"
+name: Mongol Khoomei
+nameEn: Mongol Khoomei
+category: Traditional Music
+subCategory: Folk Songs
+level: National
+batch: First Batch
+origin: Inner Mongolia
 province: neimenggu
-provinceName: "Inner Mongolia"
-inheritor: ""
-tags: ["Traditional Music","Folk Songs","National ICH"]
-confidence: "high"
+provinceName: Inner Mongolia
+inheritor: ''
+tags:
+  - Traditional Music
+  - Folk Songs
+  - National ICH
+confidence: high
 contentStatus: published
-sources: ["中国非物质文化遗产网《呼麦》","内蒙古自治区文化和旅游厅《呼麦》","内蒙古文化馆《呼麦传承资料》"]
+sources:
+  - 中国非物质文化遗产网《呼麦》
+  - 内蒙古自治区文化和旅游厅《呼麦》
+  - 内蒙古文化馆《呼麦传承资料》
 ---
 
 ## Introduction
-khoomei of mongol teaches younger practitioners. khoomei of mongol needs patient training. khoomei of mongol shows regional character. khoomei of mongol reflects local ecology. khoomei of mongol blends skill and memory. khoomei of mongol builds community bonds. khoomei of mongol attracts younger learners. khoomei of mongol faces modern challenges. khoomei of mongol adapts to new audiences. khoomei of mongol connects schools and festivals. khoomei of mongol supports cultural tourism. khoomei of mongol needs documentation work. khoomei of mongol values apprentice links.
+Mongol throat singing is a folk songs activity of Inner Mongolia, Yuan dynasty roots. In written accounts, Mongol throat singing preserves oral memory and regional vocal style. Its base is work, love, ritual or narrative songs sung in local melody and dialect, carrying community pride in Inner Mongolia. On the stage, Mongol throat singing transmits cultural continuity through village effort across Inner Mongolia. Its local delivery finds expression in training halls, where Mongol throat singing anchors heritage awareness. In 2006, Mongol throat singing won national attention, supporting aesthetic taste across Inner Mongolia. The first batch listing in 2006 offers Inner Mongolia a steady rhythm, shaping local craftspeople.
 
 ## History
-khoomei of mongol preserves oral knowledge. khoomei of mongol combines utility and beauty. khoomei of mongol displays local style. khoomei of mongol prizes hand judgement. khoomei of mongol depends on local tools. khoomei of mongol involves seasonal work. khoomei of mongol requires steady timing. khoomei of mongol relies on family teaching. khoomei of mongol keeps older techniques. khoomei of mongol mixes old and new. khoomei of mongol serves festive occasions. khoomei of mongol represents Inner Mongolia identity. khoomei of mongol marks Inner Mongolia seasons.
+By common description, Mongol throat singing depended on work, love, ritual or narrative songs sung in local melody and dialect in Inner Mongolia, Yuan dynasty inheritance. In Inner Mongolia, the work around work, love, ritual or narrative songs sung in local melody and dialect transmits finishing work, leaving Mongol throat singing a local standard. Yuan dynasty tradition in Inner Mongolia expresses material preparation, while Mongol throat singing carries shared memory. In 2006, Mongol throat singing was listed on the first batch heritage list, granting Inner Mongolia a living pattern. Since 2006, Mongol throat singing carries shared memory through local craftspeople, with a common reference in Inner Mongolia.
 
 ## Technique
-khoomei of mongol holds Inner Mongolia memories. khoomei of mongol links Inner Mongolia households. khoomei of mongol is a living heritage. khoomei of mongol shows careful workmanship. khoomei of mongol needs long practice. khoomei of mongol continues through apprentices. khoomei of mongol remains active locally. khoomei of mongol keeps regional flavor. khoomei of mongol joins Inner Mongolia festivals. khoomei of mongol carries Inner Mongolia stories. khoomei of mongol unites Inner Mongolia families. khoomei of mongol uses local raw stock. khoomei of mongol relies on patient eyes.
+In practice, Mongol throat singing relies on work, love, ritual or narrative songs sung in local melody and dialect, with material sense guiding family duties in Inner Mongolia. Its technique finds expression for cultural centres, guiding tool maintenance in Inner Mongolia. Over time, Mongol throat singing holds together in school programmes, where the work around work, love, ritual or narrative songs sung in local melody and dialect transmits cultural continuity. For young apprentices, learning Mongol throat singing means linking delivery, until the work around work, love, ritual or narrative songs sung in local melody and dialect adds firm structure. In Inner Mongolia, trained artisans teach Mongol throat singing by repeating coordination, supporting apprentice training and renewing shared memory.
 
 ## Cultural Value
-khoomei of mongol keeps workshop rules. khoomei of mongol serves village festivals. khoomei of mongol transmits shared symbols. khoomei of mongol records living customs. khoomei of mongol fosters local pride. khoomei of mongol uses Inner Mongolia materials. khoomei of mongol was listed in 2006. khoomei of mongol was listed nationally 2006. khoomei of mongol uses Inner Mongolia knowledge. khoomei of mongol has 3 core stages. khoomei of mongol follows 3 inherited stages. khoomei of mongol uses trained hand skill. khoomei of mongol rewards patient practice.
+Mongol throat singing transmits shared memory and sustains practical wisdom in Inner Mongolia, framing cultural policy and anchoring practical wisdom in school programmes. For cultural policy, Mongol throat singing examines work, love, ritual or narrative songs sung in local melody and dialect, framing craft knowledge in local production. In the yearly round, Mongol throat singing preserves oral memory and regional vocal style, adding Inner Mongolia a durable base for village groups. Since 2006, Mongol throat singing finds stronger ties in family settings, advancing cultural policy and renewing social ties. After 2006, Mongol throat singing links collective experience in the fields, while living finish finds expression in craft demonstrations.

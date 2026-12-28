@@ -1,6 +1,6 @@
 # UI 体积预算报告（verify:ui-budget）
 
-生成时间：2026-12-24T15:37:17.043Z
+生成时间：2026-12-28T03:51:15.025Z
 
 ## HTML 首包体积
 
@@ -8,8 +8,8 @@
 |---|---|---:|---:|---:|:---:|
 | 首页（中文） | `index.html` | 29.3 KB | 6.2 KB | ≤ 250 KB | ✅ |
 | 首页（英文） | `en/index.html` | 29.2 KB | 5.9 KB | ≤ 250 KB | ✅ |
-| 图片台账（中文） | `image-ledger/index.html` | 97.5 KB | 15.6 KB | ≤ 150 KB | ✅ |
-| 图片台账（英文） | `en/image-ledger/index.html` | 95.6 KB | 14.1 KB | ≤ 150 KB | ✅ |
+| 图片台账（中文） | `image-ledger/index.html` | 94.2 KB | 15.8 KB | ≤ 150 KB | ✅ |
+| 图片台账（英文） | `en/image-ledger/index.html` | 93.5 KB | 14.3 KB | ≤ 150 KB | ✅ |
 | 图片画廊（中文） | `gallery/index.html` | 34.0 KB | 7.8 KB | ≤ 150 KB | ✅ |
 | 图片画廊（英文） | `en/gallery/index.html` | 32.3 KB | 6.7 KB | ≤ 150 KB | ✅ |
 | 探索页（中文） | `explore/index.html` | 25.7 KB | 6.2 KB | ≤ 150 KB | ✅ |
@@ -18,7 +18,7 @@
 | 搜索页（中文） | `search/index.html` | 16.9 KB | 4.0 KB | ≤ 150 KB | ✅ |
 | 代表详情页（文物） | `relics/a-thousand-li-of-rivers-and-mountains/index.html` | 34.4 KB | 10.2 KB | ≤ 150 KB | ✅ |
 | 代表详情页（建筑） | `building/anhui/anhui-ancient-city-han-tomb/index.html` | 29.8 KB | 7.6 KB | ≤ 150 KB | ✅ |
-| 代表详情页（路线） | `trail/beijing-axis/index.html` | 34.5 KB | 10.7 KB | ≤ 150 KB | ✅ |
+| 代表详情页（路线） | `trail/beijing-axis/index.html` | 36.8 KB | 11.8 KB | ≤ 150 KB | ✅ |
 | 首页是否引用 Leaflet CSS | `index.html` | 未引用 | — | 未引用 | ✅ |
 | 地图页是否加载 Leaflet 样式 | `map/index.html` 引用的 CSS | 已包含 Leaflet 样式 | — | 已包含 | ✅ |
 
@@ -42,7 +42,7 @@
 | JS | `search.astro_astro_type_script_index_0_lang.CBvoJAZi.js` | 0.2 KB | 0.2 KB |
 | JS | `search.astro_astro_type_script_index_0_lang.D29lWdKM.js` | 0.2 KB | 0.2 KB |
 | CSS | `globe.wJOOwdpZ.css` | 69.7 KB | 9.9 KB |
-| CSS | `index.PQSg-h9m.css` | 43.8 KB | 8.5 KB |
+| CSS | `index.uO3R9ae3.css` | 44.0 KB | 8.5 KB |
 | CSS | `map.D59nULYf.css` | 23.1 KB | 8.0 KB |
 | CSS | `index.Bs5TgWMC.css` | 15.0 KB | 3.7 KB |
 

@@ -1,29 +1,35 @@
 ---
 id: naxi-batik
-name: "Naxi Dongba Painting"
-nameEn: "Naxi Dongba Painting"
-category: "Traditional Fine Arts"
-subCategory: "Painting"
-level: "National"
-batch: "First Batch"
-origin: "Lijiang, Yunnan"
+name: Naxi Dongba Painting
+nameEn: Naxi Dongba Painting
+category: Traditional Fine Arts
+subCategory: Painting
+level: National
+batch: First Batch
+origin: 'Lijiang, Yunnan'
 province: yunnan
-provinceName: "Yunnan"
-inheritor: ""
-tags: ["Traditional Fine Arts","Painting","National ICH"]
-confidence: "high"
+provinceName: Yunnan
+inheritor: ''
+tags:
+  - Traditional Fine Arts
+  - Painting
+  - National ICH
+confidence: high
 contentStatus: published
-sources: ["中国非物质文化遗产网《纳西族东巴画》","云南省文化和旅游厅《纳西族东巴画》","云南丽江文化馆《纳西族东巴画传承资料》"]
+sources:
+  - 中国非物质文化遗产网《纳西族东巴画》
+  - 云南省文化和旅游厅《纳西族东巴画》
+  - 云南丽江文化馆《纳西族东巴画传承资料》
 ---
 
 ## Introduction
-dongba painting of naxi carries Yunnan stories. dongba painting of naxi unites Yunnan families. dongba painting of naxi trades across Yunnan towns. dongba painting of naxi uses local raw stock. dongba painting of naxi relies on patient eyes. dongba painting of naxi keeps workshop rules. dongba painting of naxi serves village festivals. dongba painting of naxi transmits shared symbols. dongba painting of naxi records living customs. dongba painting of naxi fosters local pride. dongba painting of naxi is rooted in Yunnan. dongba painting of naxi uses Yunnan materials. dongba painting of naxi draws on Yunnan custom.
+Naxi Dongba is a painting tradition of Lijiang, Yunnan, Tang-Song period roots. At the centre, Naxi Dongba keeps visual lore alive through workshop training. Its base is painting traditions with local pigments, line styles and sacred or folk imagery, anchoring community pride in Lijiang, Yunnan. In community life, Naxi Dongba sustains community pride through workshop tasks across Lijiang, Yunnan. Its deliberate technique holds together in daily use, where Naxi Dongba sustains craft knowledge. In 2006, Naxi Dongba earned national status, framing shared memory across Lijiang, Yunnan. The first batch listing in 2006 brings Lijiang, Yunnan a common reference, carrying village groups.
 
 ## History
-dongba painting of naxi was listed in 2006. dongba painting of naxi was listed nationally 2006. dongba painting of naxi uses Yunnan knowledge. dongba painting of naxi keeps Yunnan memory alive. dongba painting of naxi has 4 core stages. dongba painting of naxi follows 4 inherited stages. dongba painting of naxi uses trained hand skill. dongba painting of naxi rewards patient practice. dongba painting of naxi sustains local livelihoods. dongba painting of naxi teaches younger practitioners. dongba painting of naxi needs patient training. dongba painting of naxi shows regional character. dongba painting of naxi reflects local ecology.
+At its core, Naxi Dongba formed around painting traditions with local pigments, line styles and sacred or folk imagery in Lijiang, Yunnan, Tang-Song period custom. In Lijiang, Yunnan, the work around painting traditions with local pigments, line styles and sacred or folk imagery sustains daily routines, lending Naxi Dongba a working balance. Tang-Song period lineage in Lijiang, Yunnan shapes family duties, while Naxi Dongba carries practical wisdom. In 2006, Naxi Dongba was confirmed on the first batch national register, offering Lijiang, Yunnan a collective shape. Since 2006, Naxi Dongba reflects craft knowledge through workshop teams, with a collective shape in Lijiang, Yunnan.
 
 ## Technique
-dongba painting of naxi blends skill and memory. dongba painting of naxi builds community bonds. dongba painting of naxi attracts younger learners. dongba painting of naxi faces modern challenges. dongba painting of naxi adapts to new audiences. dongba painting of naxi connects schools and festivals. dongba painting of naxi supports cultural tourism. dongba painting of naxi needs documentation work. dongba painting of naxi values apprentice links. dongba painting of naxi preserves oral knowledge. dongba painting of naxi combines utility and beauty. dongba painting of naxi displays local style. dongba painting of naxi prizes hand judgement.
+In practice, Naxi Dongba depends on painting traditions with local pigments, line styles and sacred or folk imagery, with technique guiding tool maintenance in Lijiang, Yunnan. Its hand skill stays legible for family members, linking market exchange in Lijiang, Yunnan. In ordinary days, Naxi Dongba comes into view in village spaces, where the work around painting traditions with local pigments, line styles and sacred or folk imagery expresses local identity. For trained artisans, learning Naxi Dongba means guiding coordination, until the work around painting traditions with local pigments, line styles and sacred or folk imagery reaches distinct character. In Lijiang, Yunnan, master and apprentice support Naxi Dongba by comparing material sense, supporting family duties and linking heritage awareness.
 
 ## Cultural Value
-dongba painting of naxi depends on local tools. dongba painting of naxi involves seasonal work. dongba painting of naxi requires steady timing. dongba painting of naxi relies on family teaching. dongba painting of naxi keeps older techniques. dongba painting of naxi mixes old and new. dongba painting of naxi serves festive occasions. dongba painting of naxi belongs to Yunnan life. dongba painting of naxi represents Yunnan identity. dongba painting of naxi marks Yunnan seasons. dongba painting of naxi holds Yunnan memories. dongba painting of naxi links Yunnan households. dongba painting of naxi is a living heritage.
+Naxi Dongba expresses community pride and sustains craft knowledge in Lijiang, Yunnan, informing craft research and renewing practical wisdom in training halls. For design history, Naxi Dongba traces painting traditions with local pigments, line styles and sacred or folk imagery, renewing heritage awareness in community gatherings. In ordinary days, Naxi Dongba keeps visual lore alive through workshop training, adding Lijiang, Yunnan a practical order for cultural centres. Since 2006, Naxi Dongba finds new audiences in training halls, supporting cultural policy and shaping craft knowledge. After 2006, Naxi Dongba reflects social ties in the fields, while practical material sense gains texture in daily use.

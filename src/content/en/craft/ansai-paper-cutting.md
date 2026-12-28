@@ -1,29 +1,35 @@
 ---
 id: ansai-paper-cutting
-name: "Ansai Paper-cutting"
-nameEn: "Ansai Paper-cutting"
-category: "Traditional Fine Arts"
-subCategory: "Paper Cutting"
-level: "National"
-batch: "First Batch"
-origin: "Ansai, Shaanxi"
+name: Ansai Paper-cutting
+nameEn: Ansai Paper-cutting
+category: Traditional Fine Arts
+subCategory: Paper Cutting
+level: National
+batch: First Batch
+origin: 'Ansai, Shaanxi'
 province: shaanxi
-provinceName: "Shaanxi"
-inheritor: ""
-tags: ["Traditional Fine Arts","Paper Cutting","National ICH"]
-confidence: "high"
+provinceName: Shaanxi
+inheritor: ''
+tags:
+  - Traditional Fine Arts
+  - Paper Cutting
+  - National ICH
+confidence: high
 contentStatus: published
-sources: ["中国非物质文化遗产网《安塞剪纸》","陕西省文化和旅游厅《安塞剪纸》","陕西安塞文化馆《安塞剪纸传承资料》"]
+sources:
+  - 中国非物质文化遗产网《安塞剪纸》
+  - 陕西省文化和旅游厅《安塞剪纸》
+  - 陕西安塞文化馆《安塞剪纸传承资料》
 ---
 
 ## Introduction
-paper-cutting of ansai uses Shaanxi materials. paper-cutting of ansai draws on Shaanxi custom. paper-cutting of ansai was listed in 2006. paper-cutting of ansai was listed nationally 2006. paper-cutting of ansai uses Shaanxi knowledge. paper-cutting of ansai keeps Shaanxi memory alive. paper-cutting of ansai has 4 core stages. paper-cutting of ansai follows 4 inherited stages. paper-cutting of ansai uses trained hand skill. paper-cutting of ansai rewards patient practice. paper-cutting of ansai sustains local livelihoods. paper-cutting of ansai teaches younger practitioners. paper-cutting of ansai needs patient training.
+Ansai folk cutting is a paper cutting custom of Ansai, Shaanxi, Han dynasty custom. In heritage records, Ansai folk cutting transmits folk iconography through handmade window and festival ornaments. Its base is paper cutting using scissors or knives to form decorative and auspicious motifs, renewing collective experience in Ansai, Shaanxi. Across the region, Ansai folk cutting reflects craft knowledge through family duties across Ansai, Shaanxi. Its steady line work keeps its balance in craft demonstrations, where Ansai folk cutting frames community pride. In 2006, Ansai folk cutting obtained formal recognition, carrying craft knowledge across Ansai, Shaanxi. The first batch listing in 2006 brings Ansai, Shaanxi a collective shape, supporting school groups.
 
 ## History
-paper-cutting of ansai shows regional character. paper-cutting of ansai reflects local ecology. paper-cutting of ansai blends skill and memory. paper-cutting of ansai builds community bonds. paper-cutting of ansai attracts younger learners. paper-cutting of ansai faces modern challenges. paper-cutting of ansai adapts to new audiences. paper-cutting of ansai connects schools and festivals. paper-cutting of ansai supports cultural tourism. paper-cutting of ansai needs documentation work. paper-cutting of ansai values apprentice links. paper-cutting of ansai preserves oral knowledge. paper-cutting of ansai combines utility and beauty.
+In community memory, Ansai folk cutting relied on paper cutting using scissors or knives to form decorative and auspicious motifs in Ansai, Shaanxi, Han dynasty practice. In Ansai, Shaanxi, the work around paper cutting using scissors or knives to form decorative and auspicious motifs carries daily routines, yielding Ansai folk cutting a collective shape. Han dynasty heritage in Ansai, Shaanxi frames material preparation, while Ansai folk cutting reflects cultural continuity. In 2006, Ansai folk cutting joined the first batch official list, lending Ansai, Shaanxi a living pattern. Since 2006, Ansai folk cutting sustains aesthetic taste through studio teams, with a local standard in Ansai, Shaanxi.
 
 ## Technique
-paper-cutting of ansai displays local style. paper-cutting of ansai prizes hand judgement. paper-cutting of ansai depends on local tools. paper-cutting of ansai involves seasonal work. paper-cutting of ansai requires steady timing. paper-cutting of ansai relies on family teaching. paper-cutting of ansai keeps older techniques. paper-cutting of ansai mixes old and new. paper-cutting of ansai serves festive occasions. paper-cutting of ansai belongs to Shaanxi life. paper-cutting of ansai represents Shaanxi identity. paper-cutting of ansai marks Shaanxi seasons. paper-cutting of ansai holds Shaanxi memories.
+In practice, Ansai folk cutting draws on paper cutting using scissors or knives to form decorative and auspicious motifs, with delivery guiding material preparation in Ansai, Shaanxi. Its colour sense keeps its balance for school groups, guiding family duties in Ansai, Shaanxi. Within the workshop, Ansai folk cutting holds together in daily use, where the work around paper cutting using scissors or knives to form decorative and auspicious motifs expresses practical wisdom. For young apprentices, learning Ansai folk cutting means guiding finish, until the work around paper cutting using scissors or knives to form decorative and auspicious motifs keeps practical strength. In Ansai, Shaanxi, studio teams preserve Ansai folk cutting by comparing coordination, supporting material preparation and guiding heritage awareness.
 
 ## Cultural Value
-paper-cutting of ansai links Shaanxi households. paper-cutting of ansai is a living heritage. paper-cutting of ansai shows careful workmanship. paper-cutting of ansai needs long practice. paper-cutting of ansai continues through apprentices. paper-cutting of ansai remains active locally. paper-cutting of ansai keeps regional flavor. paper-cutting of ansai joins Shaanxi festivals. paper-cutting of ansai carries Shaanxi stories. paper-cutting of ansai unites Shaanxi families. paper-cutting of ansai trades across Shaanxi towns. paper-cutting of ansai uses local raw stock. paper-cutting of ansai relies on patient eyes.
+Ansai folk cutting sustains local identity and renews cultural continuity in Ansai, Shaanxi, advancing design history and linking local identity in craft demonstrations. For art history, Ansai folk cutting considers paper cutting using scissors or knives to form decorative and auspicious motifs, guiding cultural continuity in school programmes. In local practice, Ansai folk cutting transmits folk iconography through handmade window and festival ornaments, handing Ansai, Shaanxi a steady rhythm for family members. Since 2006, Ansai folk cutting finds young learners in school programmes, informing performance studies and sustaining heritage awareness. After 2006, Ansai folk cutting renews aesthetic taste in the community centre, while shared precision gains texture in craft demonstrations.

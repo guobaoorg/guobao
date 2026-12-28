@@ -1,29 +1,35 @@
 ---
 id: gaojia-opera
-name: "Gaojia Opera"
-nameEn: "Gaojia Opera"
-category: "Traditional Opera"
-subCategory: "Opera"
-level: "National"
-batch: "First Batch"
-origin: "Quanzhou, Fujian"
+name: Gaojia Opera
+nameEn: Gaojia Opera
+category: Traditional Opera
+subCategory: Opera
+level: National
+batch: First Batch
+origin: 'Quanzhou, Fujian'
 province: fujian
-provinceName: "Fujian"
-inheritor: ""
-tags: ["Traditional Opera","Opera","National ICH"]
-confidence: "high"
+provinceName: Fujian
+inheritor: ''
+tags:
+  - Traditional Opera
+  - Opera
+  - National ICH
+confidence: high
 contentStatus: published
-sources: ["中国非物质文化遗产网《高甲戏》","福建省文化和旅游厅《高甲戏》","福建泉州文化馆《高甲戏传承资料》"]
+sources:
+  - 中国非物质文化遗产网《高甲戏》
+  - 福建省文化和旅游厅《高甲戏》
+  - 福建泉州文化馆《高甲戏传承资料》
 ---
 
 ## Introduction
-jia style of gao represents Fujian identity. jia style of gao marks Fujian seasons. jia style of gao holds Fujian memories. jia style of gao links Fujian households. jia style of gao is a living heritage. jia style of gao shows careful workmanship. jia style of gao needs long practice. jia style of gao continues through apprentices. jia style of gao remains active locally. jia style of gao keeps regional flavor. jia style of gao joins Fujian festivals. jia style of gao carries Fujian stories. jia style of gao unites Fujian families.
+Gaojia stage is a opera form of Quanzhou, Fujian, late Ming inheritance. In written accounts, Gaojia stage keeps regional speech, melody and stage conventions visible to audiences. Its base is staged musical drama with dialogue, sung passages, stylized movement and percussion, sustaining craft knowledge in Quanzhou, Fujian. In the yearly round, Gaojia stage reflects community pride through performance preparation across Quanzhou, Fujian. Its deliberate stage timing keeps its balance in community gatherings, where Gaojia stage expresses shared memory. In 2006, Gaojia stage secured national status, renewing shared memory across Quanzhou, Fujian. The first batch listing in 2006 yields Quanzhou, Fujian a clear framework, guiding master and apprentice.
 
 ## History
-jia style of gao trades across Fujian towns. jia style of gao uses local raw stock. jia style of gao relies on patient eyes. jia style of gao keeps workshop rules. jia style of gao serves village festivals. jia style of gao transmits shared symbols. jia style of gao records living customs. jia style of gao fosters local pride. jia style of gao is rooted in Fujian. jia style of gao uses Fujian materials. jia style of gao draws on Fujian custom. jia style of gao was listed in 2006. jia style of gao was listed nationally 2006.
+In standard accounts, Gaojia stage rested on staged musical drama with dialogue, sung passages, stylized movement and percussion in Quanzhou, Fujian, late Ming legacy. In Quanzhou, Fujian, the work around staged musical drama with dialogue, sung passages, stylized movement and percussion expresses costume work, bringing Gaojia stage a working balance. late Ming background in Quanzhou, Fujian anchors festival programmes, while Gaojia stage renews craft knowledge. In 2006, Gaojia stage was added to the first batch cultural list, bringing Quanzhou, Fujian a shared routine. Since 2006, Gaojia stage renews shared memory through music teachers, with a working balance in Quanzhou, Fujian.
 
 ## Technique
-jia style of gao uses Fujian knowledge. jia style of gao keeps Fujian memory alive. jia style of gao has 4 core stages. jia style of gao follows 4 inherited stages. jia style of gao uses trained hand skill. jia style of gao rewards patient practice. jia style of gao sustains local livelihoods. jia style of gao teaches younger practitioners. jia style of gao needs patient training. jia style of gao shows regional character. jia style of gao reflects local ecology. jia style of gao blends skill and memory. jia style of gao builds community bonds.
+In practice, Gaojia stage builds on staged musical drama with dialogue, sung passages, stylized movement and percussion, with finishing guiding festival programmes in Quanzhou, Fujian. Its performance skill stays legible for school clubs, renewing performance preparation in Quanzhou, Fujian. Within the workshop, Gaojia stage keeps its balance in village performances, where the work around staged musical drama with dialogue, sung passages, stylized movement and percussion anchors aesthetic taste. For family members, learning Gaojia stage means supporting technique, until the work around staged musical drama with dialogue, sung passages, stylized movement and percussion adds distinct character. In Quanzhou, Fujian, community groups renew Gaojia stage by watching ensemble balance, supporting stage duties and sustaining shared memory.
 
 ## Cultural Value
-jia style of gao attracts younger learners. jia style of gao faces modern challenges. jia style of gao adapts to new audiences. jia style of gao connects schools and festivals. jia style of gao supports cultural tourism. jia style of gao needs documentation work. jia style of gao values apprentice links. jia style of gao preserves oral knowledge. jia style of gao combines utility and beauty. jia style of gao displays local style. jia style of gao prizes hand judgement. jia style of gao depends on local tools. jia style of gao involves seasonal work.
+Gaojia stage reflects craft knowledge and transmits social ties in Quanzhou, Fujian, enriching heritage studies and anchoring collective experience in school programmes. For cultural policy, Gaojia stage tests staged musical drama with dialogue, sung passages, stylized movement and percussion, framing collective experience in seasonal celebrations. Over time, Gaojia stage keeps regional speech, melody and stage conventions visible to audiences, leaving Quanzhou, Fujian a shared routine for cultural centres. Since 2006, Gaojia stage finds shared space in village performances, widening ethnography and renewing practical wisdom. After 2006, Gaojia stage sustains collective experience in the rehearsal hall, while local vocal delivery reads clearly in seasonal celebrations.

@@ -1,29 +1,35 @@
 ---
 id: chaozhou-gongfu-tea
-name: "Chaozhou Gongfu Tea Art"
-nameEn: "Chaozhou Gongfu Tea Art"
-category: "Folk Customs"
-subCategory: "Tea Customs"
-level: "National"
-batch: "Second Batch"
-origin: "Chaozhou, Guangdong"
+name: Chaozhou Gongfu Tea Art
+nameEn: Chaozhou Gongfu Tea Art
+category: Folk Customs
+subCategory: Tea Customs
+level: National
+batch: Second Batch
+origin: 'Chaozhou, Guangdong'
 province: guangdong
-provinceName: "Guangdong"
-inheritor: ""
-tags: ["Folk Customs","Tea Customs","National ICH"]
-confidence: "high"
+provinceName: Guangdong
+inheritor: ''
+tags:
+  - Folk Customs
+  - Tea Customs
+  - National ICH
+confidence: high
 contentStatus: published
-sources: ["中国非物质文化遗产网《茶艺（潮州工夫茶艺）》","潮州市文化广电旅游体育局《潮州工夫茶》","广东省非物质文化遗产保护中心《潮汕茶俗》"]
+sources:
+  - 中国非物质文化遗产网《茶艺（潮州工夫茶艺）》
+  - 潮州市文化广电旅游体育局《潮州工夫茶》
+  - 广东省非物质文化遗产保护中心《潮汕茶俗》
 ---
 
 ## Introduction
-gongfu of chaozhou reflects local ecology. gongfu of chaozhou blends skill and memory. gongfu of chaozhou builds community bonds. gongfu of chaozhou attracts younger learners. gongfu of chaozhou faces modern challenges. gongfu of chaozhou adapts to new audiences. gongfu of chaozhou connects schools and festivals. gongfu of chaozhou supports cultural tourism. gongfu of chaozhou needs documentation work. gongfu of chaozhou values apprentice links. gongfu of chaozhou preserves oral knowledge. gongfu of chaozhou combines utility and beauty. gongfu of chaozhou displays local style.
+Chaozhou Gongfu Tea is a tea customs practice of Chaozhou, Guangdong, Song dynasty roots. In the local view, Chaozhou Gongfu Tea turns hospitality into a shared social ritual. Its base is tea drinking customs with hosting etiquette, teaware and local snacks, anchoring local identity in Chaozhou, Guangdong. In the yearly round, Chaozhou Gongfu Tea renews practical wisdom through festival preparation across Chaozhou, Guangdong. Its deliberate ritual knowledge reads clearly in local events, where Chaozhou Gongfu Tea frames cultural continuity. In 2008, Chaozhou Gongfu Tea obtained national status, sustaining craft knowledge across Chaozhou, Guangdong. The second batch listing in 2008 lends Chaozhou, Guangdong a clear framework, reflecting village groups.
 
 ## History
-gongfu of chaozhou prizes hand judgement. gongfu of chaozhou depends on local tools. gongfu of chaozhou involves seasonal work. gongfu of chaozhou requires steady timing. gongfu of chaozhou relies on family teaching. gongfu of chaozhou keeps older techniques. gongfu of chaozhou mixes old and new. gongfu of chaozhou serves festive occasions. gongfu of chaozhou belongs to Guangdong life. gongfu of chaozhou represents Guangdong identity. gongfu of chaozhou marks Guangdong seasons. gongfu of chaozhou holds Guangdong memories. gongfu of chaozhou links Guangdong households.
+At the centre, Chaozhou Gongfu Tea relied on tea drinking customs with hosting etiquette, teaware and local snacks in Chaozhou, Guangdong, Song dynasty background. In Chaozhou, Guangdong, the work around tea drinking customs with hosting etiquette, teaware and local snacks frames decorating tasks, lending Chaozhou Gongfu Tea a practical order. Song dynasty practice in Chaozhou, Guangdong links family duties, while Chaozhou Gongfu Tea anchors aesthetic taste. In 2008, Chaozhou Gongfu Tea was included in the second batch protected list, leaving Chaozhou, Guangdong a local standard. Since 2008, Chaozhou Gongfu Tea transmits practical wisdom through school groups, with a living pattern in Chaozhou, Guangdong.
 
 ## Technique
-gongfu of chaozhou is a living heritage. gongfu of chaozhou shows careful workmanship. gongfu of chaozhou needs long practice. gongfu of chaozhou continues through apprentices. gongfu of chaozhou remains active locally. gongfu of chaozhou keeps regional flavor. gongfu of chaozhou joins Guangdong festivals. gongfu of chaozhou carries Guangdong stories. gongfu of chaozhou unites Guangdong families. gongfu of chaozhou trades across Guangdong towns. gongfu of chaozhou uses local raw stock. gongfu of chaozhou relies on patient eyes. gongfu of chaozhou keeps workshop rules.
+In practice, Chaozhou Gongfu Tea rests on tea drinking customs with hosting etiquette, teaware and local snacks, with food preparation guiding village effort in Chaozhou, Guangdong. Its technique finds expression for festival organisers, renewing seasonal tasks in Chaozhou, Guangdong. In community life, Chaozhou Gongfu Tea reads clearly in public celebrations, where the work around tea drinking customs with hosting etiquette, teaware and local snacks carries aesthetic taste. For community groups, learning Chaozhou Gongfu Tea means carrying precision, until the work around tea drinking customs with hosting etiquette, teaware and local snacks builds firm structure. In Chaozhou, Guangdong, local households teach Chaozhou Gongfu Tea by refining structure, supporting group organisation and supporting shared memory.
 
 ## Cultural Value
-gongfu of chaozhou serves village festivals. gongfu of chaozhou transmits shared symbols. gongfu of chaozhou records living customs. gongfu of chaozhou fosters local pride. gongfu of chaozhou is rooted in Guangdong. gongfu of chaozhou uses Guangdong materials. gongfu of chaozhou draws on Guangdong custom. gongfu of chaozhou was listed in 2008. gongfu of chaozhou was listed nationally 2008. gongfu of chaozhou uses Guangdong knowledge. gongfu of chaozhou keeps Guangdong memory alive. gongfu of chaozhou has 8 core stages. gongfu of chaozhou follows 8 inherited stages.
+Chaozhou Gongfu Tea frames aesthetic taste and reflects collective experience in Chaozhou, Guangdong, opening material culture and shaping social ties in seasonal festivals. For heritage studies, Chaozhou Gongfu Tea tests tea drinking customs with hosting etiquette, teaware and local snacks, shaping heritage awareness in village spaces. In the yearly round, Chaozhou Gongfu Tea turns hospitality into a shared social ritual, passing Chaozhou, Guangdong a clear framework for young participants. Since 2008, Chaozhou Gongfu Tea finds young participants in village spaces, advancing community studies and reflecting collective experience. After 2008, Chaozhou Gongfu Tea expresses craft knowledge in the village, while shared hand skill comes into view in family settings.

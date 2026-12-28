@@ -23,7 +23,7 @@
     "verify:content:gate": "node scripts/verify-content.mjs --gate",
     "verify:routes": "node scripts/verify-routes.mjs",
     "verify:images": "node scripts/verify-images.mjs",
-    "verify:all": "node scripts/verify-migration.mjs && node scripts/verify-content.mjs --gate && node scripts/verify-trails.mjs && node scripts/verify-images.mjs && node scripts/verify-routes.mjs && node scripts/verify-seo.mjs && node scripts/verify-a11y.mjs && node scripts/verify-ui-budget.mjs",
+    "verify:all": "node scripts/verify-migration.mjs && node scripts/verify-content.mjs --gate && node scripts/verify-trails.mjs && node scripts/verify-images.mjs && node scripts/verify-routes.mjs && node scripts/verify-seo.mjs && node scripts/verify-a11y.mjs && node scripts/verify-ui-budget.mjs && node scripts/audit-content-deep.mjs --gate",
     "verify:trails": "node scripts/verify-trails.mjs",
     "images:optimize": "node scripts/optimize-images.mjs",
     "images:ingest": "node scripts/ingest-image.mjs",
@@ -41,6 +41,7 @@
     "leaflet": "^1.9.4",
     "leaflet.markercluster": "^1.5.3",
     "maplibre-gl": "^6.22.0",
+    "opencc-js": "^1.4.2",
     "xlsx": "^0.18.5",
     "zod": "^4.6.7"
   },

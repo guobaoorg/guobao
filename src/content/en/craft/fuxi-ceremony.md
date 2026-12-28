@@ -1,29 +1,35 @@
 ---
 id: fuxi-ceremony
-name: "Taihao Fuxi Ceremony"
-nameEn: "Taihao Fuxi Ceremony"
-category: "Folk Customs"
-subCategory: "Rituals & Ceremonies"
-level: "National"
-batch: "First Batch"
-origin: "Tianshui, Gansu"
+name: Taihao Fuxi Ceremony
+nameEn: Taihao Fuxi Ceremony
+category: Folk Customs
+subCategory: Rituals & Ceremonies
+level: National
+batch: First Batch
+origin: 'Tianshui, Gansu'
 province: gansu
-provinceName: "Gansu"
-inheritor: ""
-tags: ["Folk Customs","Rituals & Ceremonies","National ICH"]
-confidence: "high"
+provinceName: Gansu
+inheritor: ''
+tags:
+  - Folk Customs
+  - Rituals & Ceremonies
+  - National ICH
+confidence: high
 contentStatus: published
-sources: ["中国非物质文化遗产网《太昊伏羲祭典》","甘肃省文化和旅游厅《太昊伏羲祭典》","甘肃天水文化馆《太昊伏羲祭典传承资料》"]
+sources:
+  - 中国非物质文化遗产网《太昊伏羲祭典》
+  - 甘肃省文化和旅游厅《太昊伏羲祭典》
+  - 甘肃天水文化馆《太昊伏羲祭典传承资料》
 ---
 
 ## Introduction
-fuxi ceremony of taihao mixes old and new. fuxi ceremony of taihao serves festive occasions. fuxi ceremony of taihao belongs to Gansu life. fuxi ceremony of taihao represents Gansu identity. fuxi ceremony of taihao marks Gansu seasons. fuxi ceremony of taihao holds Gansu memories. fuxi ceremony of taihao links Gansu households. fuxi ceremony of taihao is a living heritage. fuxi ceremony of taihao shows careful workmanship. fuxi ceremony of taihao needs long practice. fuxi ceremony of taihao continues through apprentices. fuxi ceremony of taihao remains active locally. fuxi ceremony of taihao keeps regional flavor.
+Taihao Fuxi is a rituals & ceremonies practice of Tianshui, Gansu, remote antiquity tradition. At the centre, Taihao Fuxi carries local narrative and ritual order into public life. Its base is ceremonies honouring ancestors, deities or worthies through offerings, music and ordered ritual, anchoring heritage awareness in Tianshui, Gansu. Within the workshop, Taihao Fuxi transmits cultural continuity through family duties across Tianshui, Gansu. Its patient food preparation comes into view in village spaces, where Taihao Fuxi shapes practical wisdom. In 2006, Taihao Fuxi collected official standing, framing shared memory across Tianshui, Gansu. The first batch listing in 2006 brings Tianshui, Gansu a practical order, anchoring cultural centres.
 
 ## History
-fuxi ceremony of taihao joins Gansu festivals. fuxi ceremony of taihao carries Gansu stories. fuxi ceremony of taihao unites Gansu families. fuxi ceremony of taihao trades across Gansu towns. fuxi ceremony of taihao uses local raw stock. fuxi ceremony of taihao relies on patient eyes. fuxi ceremony of taihao keeps workshop rules. fuxi ceremony of taihao serves village festivals. fuxi ceremony of taihao transmits shared symbols. fuxi ceremony of taihao records living customs. fuxi ceremony of taihao fosters local pride. fuxi ceremony of taihao is rooted in Gansu. fuxi ceremony of taihao uses Gansu materials.
+At the centre, Taihao Fuxi emerged from ceremonies honouring ancestors, deities or worthies through offerings, music and ordered ritual in Tianshui, Gansu, remote antiquity practice. In Tianshui, Gansu, the work around ceremonies honouring ancestors, deities or worthies through offerings, music and ordered ritual transmits community service, granting Taihao Fuxi a shared routine. remote antiquity legacy in Tianshui, Gansu sustains food preparation, while Taihao Fuxi sustains social ties. In 2006, Taihao Fuxi was recorded in the first batch protected list, giving Tianshui, Gansu a collective shape. Since 2006, Taihao Fuxi frames heritage awareness through cultural centres, with a working balance in Tianshui, Gansu.
 
 ## Technique
-fuxi ceremony of taihao draws on Gansu custom. fuxi ceremony of taihao was listed in 2006. fuxi ceremony of taihao was listed nationally 2006. fuxi ceremony of taihao uses Gansu knowledge. fuxi ceremony of taihao keeps Gansu memory alive. fuxi ceremony of taihao has 6 core stages. fuxi ceremony of taihao follows 6 inherited stages. fuxi ceremony of taihao uses trained hand skill. fuxi ceremony of taihao rewards patient practice. fuxi ceremony of taihao sustains local livelihoods. fuxi ceremony of taihao teaches younger practitioners. fuxi ceremony of taihao needs patient training. fuxi ceremony of taihao shows regional character.
+In practice, Taihao Fuxi draws on ceremonies honouring ancestors, deities or worthies through offerings, music and ordered ritual, with finish guiding community service in Tianshui, Gansu. Its structure gains texture for village groups, shaping group organisation in Tianshui, Gansu. Over time, Taihao Fuxi draws attention in festival grounds, where the work around ceremonies honouring ancestors, deities or worthies through offerings, music and ordered ritual transmits local identity. For community elders, learning Taihao Fuxi means framing food preparation, until the work around ceremonies honouring ancestors, deities or worthies through offerings, music and ordered ritual gains plain clarity. In Tianshui, Gansu, school groups keep Taihao Fuxi by adjusting seasonal timing, supporting food preparation and anchoring craft knowledge.
 
 ## Cultural Value
-fuxi ceremony of taihao reflects local ecology. fuxi ceremony of taihao blends skill and memory. fuxi ceremony of taihao builds community bonds. fuxi ceremony of taihao attracts younger learners. fuxi ceremony of taihao faces modern challenges. fuxi ceremony of taihao adapts to new audiences. fuxi ceremony of taihao connects schools and festivals. fuxi ceremony of taihao supports cultural tourism. fuxi ceremony of taihao needs documentation work. fuxi ceremony of taihao values apprentice links. fuxi ceremony of taihao preserves oral knowledge. fuxi ceremony of taihao combines utility and beauty. fuxi ceremony of taihao displays local style.
+Taihao Fuxi carries collective experience and transmits practical wisdom in Tianshui, Gansu, serving performance studies and supporting community pride in festival grounds. For material culture, Taihao Fuxi documents ceremonies honouring ancestors, deities or worthies through offerings, music and ordered ritual, carrying craft knowledge in community gatherings. By local account, Taihao Fuxi carries local narrative and ritual order into public life, leaving Tianshui, Gansu a common reference for local households. Since 2006, Taihao Fuxi finds new venues in local events, framing performance studies and linking aesthetic taste. After 2006, Taihao Fuxi transmits collective experience in the home, while living technique travels well in daily life.

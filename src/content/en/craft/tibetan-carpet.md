@@ -1,29 +1,35 @@
 ---
 id: tibetan-carpet
-name: "Tibetan Fur Tanning"
-nameEn: "Tibetan Fur Tanning"
-category: "Traditional Craft"
-subCategory: "Leathercraft"
-level: "National"
-batch: "Second Batch"
-origin: "Tibet"
+name: Tibetan Fur Tanning
+nameEn: Tibetan Fur Tanning
+category: Traditional Craft
+subCategory: Leathercraft
+level: National
+batch: Second Batch
+origin: Tibet
 province: xizang
-provinceName: "Tibet"
-inheritor: ""
-tags: ["Traditional Craft","Leathercraft","National ICH"]
-confidence: "high"
+provinceName: Tibet
+inheritor: ''
+tags:
+  - Traditional Craft
+  - Leathercraft
+  - National ICH
+confidence: high
 contentStatus: published
-sources: ["中国非物质文化遗产网《藏族鞣皮技艺》","西藏自治区文化和旅游厅《藏族鞣皮技艺》","西藏文化馆《藏族鞣皮技艺传承资料》"]
+sources:
+  - 中国非物质文化遗产网《藏族鞣皮技艺》
+  - 西藏自治区文化和旅游厅《藏族鞣皮技艺》
+  - 西藏文化馆《藏族鞣皮技艺传承资料》
 ---
 
 ## Introduction
-fur tanning of tibetan supports cultural tourism. fur tanning of tibetan needs documentation work. fur tanning of tibetan values apprentice links. fur tanning of tibetan preserves oral knowledge. fur tanning of tibetan combines utility and beauty. fur tanning of tibetan displays local style. fur tanning of tibetan prizes hand judgement. fur tanning of tibetan depends on local tools. fur tanning of tibetan involves seasonal work. fur tanning of tibetan requires steady timing. fur tanning of tibetan relies on family teaching. fur tanning of tibetan keeps older techniques. fur tanning of tibetan mixes old and new.
+Tibetan Fur is a leathercraft art of Tibet, Tubo period roots. In local understanding, Tibetan Fur shows pastoral craft knowledge. Its base is hide tanning and leatherwork for clothing, saddles or vessels, anchoring craft knowledge in Tibet. In local practice, Tibetan Fur reflects collective experience through workshop tasks across Tibet. Its steady tool work gains texture in craft demonstrations, where Tibetan Fur shapes heritage awareness. In 2008, Tibetan Fur gained national standing, supporting aesthetic taste across Tibet. The second batch listing in 2008 leaves Tibet a living pattern, shaping family members.
 
 ## History
-fur tanning of tibetan serves festive occasions. fur tanning of tibetan belongs to Tibet life. fur tanning of tibetan represents Tibet identity. fur tanning of tibetan marks Tibet seasons. fur tanning of tibetan holds Tibet memories. fur tanning of tibetan links Tibet households. fur tanning of tibetan is a living heritage. fur tanning of tibetan shows careful workmanship. fur tanning of tibetan needs long practice. fur tanning of tibetan continues through apprentices. fur tanning of tibetan remains active locally. fur tanning of tibetan keeps regional flavor. fur tanning of tibetan joins Tibet festivals.
+At its core, Tibetan Fur rested on hide tanning and leatherwork for clothing, saddles or vessels in Tibet, Tubo period inheritance. In Tibet, the work around hide tanning and leatherwork for clothing, saddles or vessels renews material preparation, passing Tibetan Fur a working balance. Tubo period origin in Tibet frames finishing work, while Tibetan Fur frames community pride. In 2008, Tibetan Fur was listed on the second batch national list, leaving Tibet a working balance. Since 2008, Tibetan Fur expresses practical wisdom through family members, with a clear framework in Tibet.
 
 ## Technique
-fur tanning of tibetan carries Tibet stories. fur tanning of tibetan unites Tibet families. fur tanning of tibetan trades across Tibet towns. fur tanning of tibetan uses local raw stock. fur tanning of tibetan relies on patient eyes. fur tanning of tibetan keeps workshop rules. fur tanning of tibetan serves village festivals. fur tanning of tibetan transmits shared symbols. fur tanning of tibetan records living customs. fur tanning of tibetan fosters local pride. fur tanning of tibetan is rooted in Tibet. fur tanning of tibetan uses Tibet materials. fur tanning of tibetan draws on Tibet custom.
+In practice, Tibetan Fur works through hide tanning and leatherwork for clothing, saddles or vessels, with tool work guiding market exchange in Tibet. Its timing comes into view for family members, anchoring village effort in Tibet. At the local level, Tibetan Fur takes shape in daily use, where the work around hide tanning and leatherwork for clothing, saddles or vessels shapes shared memory. For cultural centres, learning Tibetan Fur means framing precision, until the work around hide tanning and leatherwork for clothing, saddles or vessels shows firm structure. In Tibet, master and apprentice hand down Tibetan Fur by comparing hand skill, supporting village effort and reflecting practical wisdom.
 
 ## Cultural Value
-fur tanning of tibetan was listed in 2008. fur tanning of tibetan was listed nationally 2008. fur tanning of tibetan uses Tibet knowledge. fur tanning of tibetan keeps Tibet memory alive. fur tanning of tibetan has 5 core stages. fur tanning of tibetan follows 5 inherited stages. fur tanning of tibetan uses trained hand skill. fur tanning of tibetan rewards patient practice. fur tanning of tibetan sustains local livelihoods. fur tanning of tibetan teaches younger practitioners. fur tanning of tibetan needs patient training. fur tanning of tibetan shows regional character. fur tanning of tibetan reflects local ecology.
+Tibetan Fur sustains social ties and frames social ties in Tibet, supporting community studies and framing heritage awareness in seasonal work. For material culture, Tibetan Fur examines hide tanning and leatherwork for clothing, saddles or vessels, guiding community pride in family settings. Within the workshop, Tibetan Fur shows pastoral craft knowledge, offering Tibet a steady rhythm for workshop teams. Since 2008, Tibetan Fur finds new venues in craft demonstrations, enriching community studies and sustaining craft knowledge. After 2008, Tibetan Fur frames social ties in the local fair, while local precision gains texture in local production.

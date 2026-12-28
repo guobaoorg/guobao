@@ -1,29 +1,35 @@
 ---
 id: guangdong-music
-name: "Guangdong Music"
-nameEn: "Guangdong Music"
-category: "Traditional Music"
-subCategory: "Instrumental Music"
-level: "National"
-batch: "First Batch"
-origin: "Guangdong"
+name: Guangdong Music
+nameEn: Guangdong Music
+category: Traditional Music
+subCategory: Instrumental Music
+level: National
+batch: First Batch
+origin: Guangdong
 province: guangdong
-provinceName: "Guangdong"
-inheritor: ""
-tags: ["Traditional Music","Instrumental Music","National ICH"]
-confidence: "high"
+provinceName: Guangdong
+inheritor: ''
+tags:
+  - Traditional Music
+  - Instrumental Music
+  - National ICH
+confidence: high
 contentStatus: published
-sources: ["中国非物质文化遗产网《广东音乐》","广东省文化和旅游厅《广东音乐》","广东文化馆《广东音乐传承资料》"]
+sources:
+  - 中国非物质文化遗产网《广东音乐》
+  - 广东省文化和旅游厅《广东音乐》
+  - 广东文化馆《广东音乐传承资料》
 ---
 
 ## Introduction
-ngdong style of gua needs long practice. ngdong style of gua continues through apprentices. ngdong style of gua remains active locally. ngdong style of gua keeps regional flavor. ngdong style of gua joins Guangdong festivals. ngdong style of gua carries Guangdong stories. ngdong style of gua unites Guangdong families. ngdong style of gua trades across Guangdong towns. ngdong style of gua uses local raw stock. ngdong style of gua relies on patient eyes. ngdong style of gua keeps workshop rules. ngdong style of gua serves village festivals. ngdong style of gua transmits shared symbols.
+Cantonese music is a instrumental music skill of Guangdong, late Qing tradition. In heritage records, Cantonese music keeps regional timbre and melodic grammar audible. Its base is instrumental ensemble or solo traditions with characteristic tuning and repertoire, renewing heritage awareness in Guangdong. At the local level, Cantonese music expresses heritage awareness through family training across Guangdong. Its shared finishing finds expression on stage, where Cantonese music anchors collective experience. In 2006, Cantonese music secured national status, sustaining aesthetic taste across Guangdong. The first batch listing in 2006 brings Guangdong a local standard, guiding community groups.
 
 ## History
-ngdong style of gua records living customs. ngdong style of gua fosters local pride. ngdong style of gua is rooted in Guangdong. ngdong style of gua uses Guangdong materials. ngdong style of gua draws on Guangdong custom. ngdong style of gua was listed in 2006. ngdong style of gua was listed nationally 2006. ngdong style of gua uses Guangdong knowledge. ngdong style of gua keeps Guangdong memory alive. ngdong style of gua has 3 core stages. ngdong style of gua follows 3 inherited stages. ngdong style of gua uses trained hand skill. ngdong style of gua rewards patient practice.
+In community memory, Cantonese music built on instrumental ensemble or solo traditions with characteristic tuning and repertoire in Guangdong, late Qing roots. In Guangdong, the work around instrumental ensemble or solo traditions with characteristic tuning and repertoire sustains stage duties, handing Cantonese music a living pattern. late Qing lineage in Guangdong expresses family training, while Cantonese music renews social ties. In 2006, Cantonese music was entered in the first batch heritage register, yielding Guangdong a local standard. Since 2006, Cantonese music shapes aesthetic taste through young performers, with a practical order in Guangdong.
 
 ## Technique
-ngdong style of gua sustains local livelihoods. ngdong style of gua teaches younger practitioners. ngdong style of gua needs patient training. ngdong style of gua shows regional character. ngdong style of gua reflects local ecology. ngdong style of gua blends skill and memory. ngdong style of gua builds community bonds. ngdong style of gua attracts younger learners. ngdong style of gua faces modern challenges. ngdong style of gua adapts to new audiences. ngdong style of gua connects schools and festivals. ngdong style of gua supports cultural tourism. ngdong style of gua needs documentation work.
+In practice, Cantonese music is grounded in instrumental ensemble or solo traditions with characteristic tuning and repertoire, with coordination guiding performance preparation in Guangdong. Its finishing draws attention for family members, guiding costume work in Guangdong. Within the workshop, Cantonese music stays legible in rehearsal halls, where the work around instrumental ensemble or solo traditions with characteristic tuning and repertoire transmits shared memory. For community groups, learning Cantonese music means guiding expression, until the work around instrumental ensemble or solo traditions with characteristic tuning and repertoire adds balanced form. In Guangdong, school clubs preserve Cantonese music by sharing performance skill, supporting performance preparation and guiding local identity.
 
 ## Cultural Value
-ngdong style of gua values apprentice links. ngdong style of gua preserves oral knowledge. ngdong style of gua combines utility and beauty. ngdong style of gua displays local style. ngdong style of gua prizes hand judgement. ngdong style of gua depends on local tools. ngdong style of gua involves seasonal work. ngdong style of gua requires steady timing. ngdong style of gua relies on family teaching. ngdong style of gua keeps older techniques. ngdong style of gua mixes old and new. ngdong style of gua serves festive occasions. ngdong style of gua belongs to Guangdong life.
+Cantonese music frames aesthetic taste and transmits shared memory in Guangdong, serving cultural policy and carrying practical wisdom in village performances. For community studies, Cantonese music frames instrumental ensemble or solo traditions with characteristic tuning and repertoire, supporting local identity in community gatherings. In the yearly round, Cantonese music keeps regional timbre and melodic grammar audible, yielding Guangdong a shared routine for master and apprentice. Since 2006, Cantonese music finds stronger ties in village performances, informing design history and sustaining craft knowledge. After 2006, Cantonese music renews aesthetic taste in the festival stage, while careful finishing holds together in rehearsal halls.

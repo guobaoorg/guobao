@@ -7,7 +7,7 @@ icon: "🏯"
 color: "#6D4C41"
 description: "The Great Wall of China is one of the greatest construction projects in world history. First built during the Spring and Autumn and Warring States periods, it was connected by Qin Shihuang. Stretching from Hushan in Liaoning to Jiayuguan in Gansu, it spans approximately 21,000 km across 15 provinces."
 stopCount: 5
-sources: ["National Cultural Heritage Administration, Master Plan for the Conservation of the Great Wall (2019)","Dong Yaohui, Perspectives on the Great Wall, People Publishing House, 2005"]
+sources: ["National Cultural Heritage Administration, Master Plan for the Conservation of the Great Wall (2019)","Dong Yaohui, Perspectives on the Great Wall, People Publishing House, 2005","State Administration of Cultural Heritage, National List of Major Historical and Cultural Sites Protected at the National Level"]
 ---
 
 ## Introduction

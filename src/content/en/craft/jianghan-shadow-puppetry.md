@@ -1,29 +1,35 @@
 ---
 id: jianghan-shadow-puppetry
-name: "Jianghan Shadow Puppetry"
-nameEn: "Jianghan Shadow Puppetry"
-category: "Traditional Opera"
-subCategory: "Shadow Puppetry"
-level: "National"
-batch: "First Batch"
-origin: "Tianmen, Hubei"
+name: Jianghan Shadow Puppetry
+nameEn: Jianghan Shadow Puppetry
+category: Traditional Opera
+subCategory: Shadow Puppetry
+level: National
+batch: First Batch
+origin: 'Tianmen, Hubei'
 province: hubei
-provinceName: "Hubei"
-inheritor: ""
-tags: ["Traditional Opera","Shadow Puppetry","National ICH"]
-confidence: "high"
+provinceName: Hubei
+inheritor: ''
+tags:
+  - Traditional Opera
+  - Shadow Puppetry
+  - National ICH
+confidence: high
 contentStatus: published
-sources: ["中国非物质文化遗产网《江汉平原皮影戏》","湖北省文化和旅游厅《江汉平原皮影戏》","湖北天门文化馆《江汉平原皮影戏传承资料》"]
+sources:
+  - 中国非物质文化遗产网《江汉平原皮影戏》
+  - 湖北省文化和旅游厅《江汉平原皮影戏》
+  - 湖北天门文化馆《江汉平原皮影戏传承资料》
 ---
 
 ## Introduction
-shadow puppetry of jianghan has 5 core stages. shadow puppetry of jianghan follows 5 inherited stages. shadow puppetry of jianghan uses trained hand skill. shadow puppetry of jianghan rewards patient practice. shadow puppetry of jianghan sustains local livelihoods. shadow puppetry of jianghan teaches younger practitioners. shadow puppetry of jianghan needs patient training. shadow puppetry of jianghan shows regional character. shadow puppetry of jianghan reflects local ecology. shadow puppetry of jianghan blends skill and memory. shadow puppetry of jianghan builds community bonds. shadow puppetry of jianghan attracts younger learners. shadow puppetry of jianghan faces modern challenges.
+Jianghan Shadow is a shadow puppetry craft of Tianmen, Hubei, Qing dynasty practice. In written accounts, Jianghan Shadow combines carving, storytelling and stage music in one folk medium. Its base is shadow theatre using carved translucent figures, backlit screens, song and puppetry, reflecting local identity in Tianmen, Hubei. Across the region, Jianghan Shadow carries local identity through finishing work across Tianmen, Hubei. Its local technique finds expression in local production, where Jianghan Shadow expresses practical wisdom. In 2006, Jianghan Shadow received national standing, anchoring collective experience across Tianmen, Hubei. The first batch listing in 2006 yields Tianmen, Hubei a living pattern, renewing trained artisans.
 
 ## History
-shadow puppetry of jianghan adapts to new audiences. shadow puppetry of jianghan connects schools and festivals. shadow puppetry of jianghan supports cultural tourism. shadow puppetry of jianghan needs documentation work. shadow puppetry of jianghan values apprentice links. shadow puppetry of jianghan preserves oral knowledge. shadow puppetry of jianghan combines utility and beauty. shadow puppetry of jianghan displays local style. shadow puppetry of jianghan prizes hand judgement. shadow puppetry of jianghan depends on local tools. shadow puppetry of jianghan involves seasonal work. shadow puppetry of jianghan requires steady timing. shadow puppetry of jianghan relies on family teaching.
+At its core, Jianghan Shadow depended on shadow theatre using carved translucent figures, backlit screens, song and puppetry in Tianmen, Hubei, Qing dynasty heritage. In Tianmen, Hubei, the work around shadow theatre using carved translucent figures, backlit screens, song and puppetry anchors apprentice training, offering Jianghan Shadow a collective shape. Qing dynasty custom in Tianmen, Hubei carries family duties, while Jianghan Shadow expresses cultural continuity. In 2006, Jianghan Shadow was entered in the first batch official register, yielding Tianmen, Hubei a shared routine. Since 2006, Jianghan Shadow links social ties through master and apprentice, with a collective shape in Tianmen, Hubei.
 
 ## Technique
-shadow puppetry of jianghan keeps older techniques. shadow puppetry of jianghan mixes old and new. shadow puppetry of jianghan serves festive occasions. shadow puppetry of jianghan belongs to Hubei life. shadow puppetry of jianghan represents Hubei identity. shadow puppetry of jianghan marks Hubei seasons. shadow puppetry of jianghan holds Hubei memories. shadow puppetry of jianghan links Hubei households. shadow puppetry of jianghan is a living heritage. shadow puppetry of jianghan shows careful workmanship. shadow puppetry of jianghan needs long practice. shadow puppetry of jianghan continues through apprentices. shadow puppetry of jianghan remains active locally.
+In practice, Jianghan Shadow calls for shadow theatre using carved translucent figures, backlit screens, song and puppetry, with hand skill guiding material preparation in Tianmen, Hubei. Its precision finds expression for young apprentices, shaping market exchange in Tianmen, Hubei. In community life, Jianghan Shadow keeps its balance in studio practice, where the work around shadow theatre using carved translucent figures, backlit screens, song and puppetry shapes aesthetic taste. For cultural centres, learning Jianghan Shadow means guiding technique, until the work around shadow theatre using carved translucent figures, backlit screens, song and puppetry adds clear shape. In Tianmen, Hubei, cultural centres share Jianghan Shadow by comparing coordination, supporting village effort and reflecting local identity.
 
 ## Cultural Value
-shadow puppetry of jianghan keeps regional flavor. shadow puppetry of jianghan joins Hubei festivals. shadow puppetry of jianghan carries Hubei stories. shadow puppetry of jianghan unites Hubei families. shadow puppetry of jianghan trades across Hubei towns. shadow puppetry of jianghan uses local raw stock. shadow puppetry of jianghan relies on patient eyes. shadow puppetry of jianghan keeps workshop rules. shadow puppetry of jianghan serves village festivals. shadow puppetry of jianghan transmits shared symbols. shadow puppetry of jianghan records living customs. shadow puppetry of jianghan fosters local pride. shadow puppetry of jianghan is rooted in Hubei.
+Jianghan Shadow carries practical wisdom and renews community pride in Tianmen, Hubei, shaping design history and shaping social ties in seasonal work. For material culture, Jianghan Shadow examines shadow theatre using carved translucent figures, backlit screens, song and puppetry, linking community pride in daily use. By local account, Jianghan Shadow combines carving, storytelling and stage music in one folk medium, passing Tianmen, Hubei a common reference for family members. Since 2006, Jianghan Shadow finds regular teaching in daily use, framing local history and renewing community pride. After 2006, Jianghan Shadow links heritage awareness in the home, while distinctive line work keeps its balance in studio practice.

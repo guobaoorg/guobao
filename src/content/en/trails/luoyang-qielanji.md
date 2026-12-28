@@ -7,7 +7,7 @@ icon: "🛕"
 color: "#4A148C"
 description: "Yang Xuanzhi, a native of Beiping of the Northern Wei with little known of his life. In the fifth year of the Eastern Wei Wuding reign (547), he revisited Luoyang and witnessed the desolation of its B"
 stopCount: 6
-sources: ["Yang Xuanzhi, A Record of Buddhist Monasteries in Luoyang (annotated by Zhou Zumo, Zhonghua Book Company, 1963)","National Cultural Heritage Administration, Atlas of Chinese Cultural Relics: Henan Volume"]
+sources: ["Yang Xuanzhi, A Record of Buddhist Monasteries in Luoyang (annotated by Zhou Zumo, Zhonghua Book Company, 1963)","National Cultural Heritage Administration, Atlas of Chinese Cultural Relics: Henan Volume","State Administration of Cultural Heritage, National List of Major Historical and Cultural Sites Protected at the National Level"]
 ---
 
 ## Introduction

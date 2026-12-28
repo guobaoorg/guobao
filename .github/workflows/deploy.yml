@@ -62,6 +62,9 @@ jobs:
       - name: Verify content quality gate
         run: node scripts/verify-content.mjs --gate
 
+      - name: Verify publication deep audit
+        run: node scripts/audit-content-deep.mjs --gate
+
       - name: Verify trail routes
         run: node scripts/verify-trails.mjs
 

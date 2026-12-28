@@ -1,29 +1,35 @@
 ---
 id: luzhou-liquor
-name: "Luzhou Laojiao Brewing Technique"
-nameEn: "Luzhou Laojiao Brewing Technique"
-category: "Traditional Craft"
-subCategory: "Brewing"
-level: "National"
-batch: "First Batch"
-origin: "Luzhou, Sichuan"
+name: Luzhou Laojiao Brewing Technique
+nameEn: Luzhou Laojiao Brewing Technique
+category: Traditional Craft
+subCategory: Brewing
+level: National
+batch: First Batch
+origin: 'Luzhou, Sichuan'
 province: sichuan
-provinceName: "Sichuan"
-inheritor: ""
-tags: ["Traditional Craft","Brewing","National ICH"]
-confidence: "high"
+provinceName: Sichuan
+inheritor: ''
+tags:
+  - Traditional Craft
+  - Brewing
+  - National ICH
+confidence: high
 contentStatus: published
-sources: ["中国非物质文化遗产网《泸州老窖酒酿制技艺》","四川省文化和旅游厅《泸州老窖酒酿制技艺》","四川泸州文化馆《泸州老窖酒酿制技艺传承资料》"]
+sources:
+  - 中国非物质文化遗产网《泸州老窖酒酿制技艺》
+  - 四川省文化和旅游厅《泸州老窖酒酿制技艺》
+  - 四川泸州文化馆《泸州老窖酒酿制技艺传承资料》
 ---
 
 ## Introduction
-laojiao brewing of luzhou displays local style. laojiao brewing of luzhou prizes hand judgement. laojiao brewing of luzhou depends on local tools. laojiao brewing of luzhou involves seasonal work. laojiao brewing of luzhou requires steady timing. laojiao brewing of luzhou relies on family teaching. laojiao brewing of luzhou keeps older techniques. laojiao brewing of luzhou mixes old and new. laojiao brewing of luzhou serves festive occasions. laojiao brewing of luzhou belongs to Sichuan life. laojiao brewing of luzhou represents Sichuan identity. laojiao brewing of luzhou marks Sichuan seasons. laojiao brewing of luzhou holds Sichuan memories.
+Luzhou Laojiao Brewing is a brewing art of Luzhou, Sichuan, Ming dynasty custom. In written accounts, Luzhou Laojiao Brewing embodies household knowledge of microbes, temperature and aging. Its base is fermentation crafts producing wine, vinegar, sauces or spirits from local grains and fruits, sustaining social ties in Luzhou, Sichuan. In ordinary days, Luzhou Laojiao Brewing shapes cultural continuity through apprentice training across Luzhou, Sichuan. Its careful technique gains texture in training halls, where Luzhou Laojiao Brewing carries local identity. In 2006, Luzhou Laojiao Brewing earned formal recognition, guiding cultural continuity across Luzhou, Sichuan. The first batch listing in 2006 offers Luzhou, Sichuan a shared routine, guiding young apprentices.
 
 ## History
-laojiao brewing of luzhou links Sichuan households. laojiao brewing of luzhou is a living heritage. laojiao brewing of luzhou shows careful workmanship. laojiao brewing of luzhou needs long practice. laojiao brewing of luzhou continues through apprentices. laojiao brewing of luzhou remains active locally. laojiao brewing of luzhou keeps regional flavor. laojiao brewing of luzhou joins Sichuan festivals. laojiao brewing of luzhou carries Sichuan stories. laojiao brewing of luzhou unites Sichuan families. laojiao brewing of luzhou trades across Sichuan towns. laojiao brewing of luzhou uses local raw stock. laojiao brewing of luzhou relies on patient eyes.
+For many practitioners, Luzhou Laojiao Brewing grew from fermentation crafts producing wine, vinegar, sauces or spirits from local grains and fruits in Luzhou, Sichuan, Ming dynasty lineage. In Luzhou, Sichuan, the work around fermentation crafts producing wine, vinegar, sauces or spirits from local grains and fruits shapes village effort, leaving Luzhou Laojiao Brewing a common reference. Ming dynasty legacy in Luzhou, Sichuan links village effort, while Luzhou Laojiao Brewing sustains cultural continuity. In 2006, Luzhou Laojiao Brewing was included in the first batch official register, handing Luzhou, Sichuan a common reference. Since 2006, Luzhou Laojiao Brewing expresses collective experience through village groups, with a local standard in Luzhou, Sichuan.
 
 ## Technique
-laojiao brewing of luzhou keeps workshop rules. laojiao brewing of luzhou serves village festivals. laojiao brewing of luzhou transmits shared symbols. laojiao brewing of luzhou records living customs. laojiao brewing of luzhou fosters local pride. laojiao brewing of luzhou is a brewing practice. laojiao brewing of luzhou is rooted in Sichuan. laojiao brewing of luzhou uses Sichuan materials. laojiao brewing of luzhou draws on Sichuan custom. laojiao brewing of luzhou was listed in 2006. laojiao brewing of luzhou was listed nationally 2006. laojiao brewing of luzhou uses Sichuan knowledge. laojiao brewing of luzhou keeps Sichuan memory alive.
+In practice, Luzhou Laojiao Brewing draws on fermentation crafts producing wine, vinegar, sauces or spirits from local grains and fruits, with timing guiding material preparation in Luzhou, Sichuan. Its material sense comes into view for local craftspeople, linking workshop tasks in Luzhou, Sichuan. In the yearly round, Luzhou Laojiao Brewing keeps its balance in training halls, where the work around fermentation crafts producing wine, vinegar, sauces or spirits from local grains and fruits expresses practical wisdom. For trained artisans, learning Luzhou Laojiao Brewing means reflecting precision, until the work around fermentation crafts producing wine, vinegar, sauces or spirits from local grains and fruits keeps plain clarity. In Luzhou, Sichuan, young apprentices transmit Luzhou Laojiao Brewing by repeating technique, supporting finishing work and linking collective experience.
 
 ## Cultural Value
-laojiao brewing of luzhou has 6 core stages. laojiao brewing of luzhou follows 6 inherited stages. laojiao brewing of luzhou uses trained hand skill. laojiao brewing of luzhou rewards patient practice. laojiao brewing of luzhou sustains local livelihoods. laojiao brewing of luzhou teaches younger practitioners. laojiao brewing of luzhou needs patient training. laojiao brewing of luzhou shows regional character. laojiao brewing of luzhou reflects local ecology. laojiao brewing of luzhou blends skill and memory. laojiao brewing of luzhou builds community bonds. laojiao brewing of luzhou attracts younger learners. laojiao brewing of luzhou faces modern challenges.
+Luzhou Laojiao Brewing expresses local identity and transmits local identity in Luzhou, Sichuan, widening community studies and reflecting aesthetic taste in training halls. For design history, Luzhou Laojiao Brewing records fermentation crafts producing wine, vinegar, sauces or spirits from local grains and fruits, reflecting community pride in family settings. In ordinary days, Luzhou Laojiao Brewing embodies household knowledge of microbes, temperature and aging, yielding Luzhou, Sichuan a living pattern for cultural centres. Since 2006, Luzhou Laojiao Brewing finds stronger ties in training halls, advancing cultural policy and framing heritage awareness. After 2006, Luzhou Laojiao Brewing carries heritage awareness in the kiln, while distinctive technique finds expression in school programmes.

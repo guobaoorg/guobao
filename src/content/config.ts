@@ -38,6 +38,7 @@ const trailSchema = z.object({
   color: z.string().default('#B22222'),
   description: z.string().default(''),
   stopCount: z.number().default(0),
+  sources: z.array(z.string()).default([]),
   // loader 附加字段
   sections: z.record(z.string(), z.string()).default({}),
   body: z.string().default(''),

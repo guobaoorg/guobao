@@ -1,29 +1,35 @@
 ---
 id: tantou-woodblock
-name: "Tantou Woodblock New Year Picture"
-nameEn: "Tantou Woodblock New Year Picture"
-category: "Traditional Fine Arts"
-subCategory: "New Year Prints"
-level: "National"
-batch: "First Batch"
-origin: "Longhui, Hunan"
+name: Tantou Woodblock New Year Picture
+nameEn: Tantou Woodblock New Year Picture
+category: Traditional Fine Arts
+subCategory: New Year Prints
+level: National
+batch: First Batch
+origin: 'Longhui, Hunan'
 province: hunan
-provinceName: "Hunan"
-inheritor: ""
-tags: ["Traditional Fine Arts","New Year Prints","National ICH"]
-confidence: "high"
+provinceName: Hunan
+inheritor: ''
+tags:
+  - Traditional Fine Arts
+  - New Year Prints
+  - National ICH
+confidence: high
 contentStatus: published
-sources: ["中国非物质文化遗产网《滩头木版年画》","湖南省文化和旅游厅《滩头木版年画》","湖南隆回文化馆《滩头木版年画传承资料》"]
+sources:
+  - 中国非物质文化遗产网《滩头木版年画》
+  - 湖南省文化和旅游厅《滩头木版年画》
+  - 湖南隆回文化馆《滩头木版年画传承资料》
 ---
 
 ## Introduction
-woodblock new year picture of tantou adapts to new audiences. woodblock new year picture of tantou connects schools and festivals. woodblock new year picture of tantou supports cultural tourism. woodblock new year picture of tantou needs documentation work. woodblock new year picture of tantou values apprentice links. woodblock new year picture of tantou preserves oral knowledge. woodblock new year picture of tantou combines utility and beauty. woodblock new year picture of tantou displays local style. woodblock new year picture of tantou prizes hand judgement. woodblock new year picture of tantou depends on local tools. woodblock new year picture of tantou involves seasonal work. woodblock new year picture of tantou requires steady timing. woodblock new year picture of tantou relies on family teaching.
+Tantou Woodblock New Year is a new year prints craft of Longhui, Hunan, Qing dynasty inheritance. For many practitioners, Tantou Woodblock New Year reflects popular wishes for family peace and prosperity. Its base is woodblock festive prints with bright pigments and auspicious subjects, reflecting local identity in Longhui, Hunan. In the yearly round, Tantou Woodblock New Year links collective experience through village effort across Longhui, Hunan. Its steady coordination finds expression in daily use, where Tantou Woodblock New Year reflects social ties. In 2006, Tantou Woodblock New Year received formal listing, framing collective experience across Longhui, Hunan. The first batch listing in 2006 offers Longhui, Hunan a clear framework, guiding young apprentices.
 
 ## History
-woodblock new year picture of tantou keeps older techniques. woodblock new year picture of tantou mixes old and new. woodblock new year picture of tantou serves festive occasions. woodblock new year picture of tantou belongs to Hunan life. woodblock new year picture of tantou represents Hunan identity. woodblock new year picture of tantou marks Hunan seasons. woodblock new year picture of tantou holds Hunan memories. woodblock new year picture of tantou links Hunan households. woodblock new year picture of tantou is a living heritage. woodblock new year picture of tantou shows careful workmanship. woodblock new year picture of tantou needs long practice. woodblock new year picture of tantou continues through apprentices. woodblock new year picture of tantou remains active locally.
+By common description, Tantou Woodblock New Year drew on woodblock festive prints with bright pigments and auspicious subjects in Longhui, Hunan, Qing dynasty custom. In Longhui, Hunan, the work around woodblock festive prints with bright pigments and auspicious subjects transmits village effort, granting Tantou Woodblock New Year a practical order. Qing dynasty heritage in Longhui, Hunan expresses village effort, while Tantou Woodblock New Year expresses cultural continuity. In 2006, Tantou Woodblock New Year was entered in the first batch cultural list, yielding Longhui, Hunan a common reference. Since 2006, Tantou Woodblock New Year anchors local identity through school groups, with a common reference in Longhui, Hunan.
 
 ## Technique
-woodblock new year picture of tantou keeps regional flavor. woodblock new year picture of tantou joins Hunan festivals. woodblock new year picture of tantou carries Hunan stories. woodblock new year picture of tantou unites Hunan families. woodblock new year picture of tantou trades across Hunan towns. woodblock new year picture of tantou uses local raw stock. woodblock new year picture of tantou relies on patient eyes. woodblock new year picture of tantou keeps workshop rules. woodblock new year picture of tantou serves village festivals. woodblock new year picture of tantou transmits shared symbols. woodblock new year picture of tantou records living customs. woodblock new year picture of tantou fosters local pride. woodblock new year picture of tantou is rooted in Hunan.
+In practice, Tantou Woodblock New Year calls for woodblock festive prints with bright pigments and auspicious subjects, with finish guiding village effort in Longhui, Hunan. Its technique finds expression for family members, reflecting family duties in Longhui, Hunan. On the stage, Tantou Woodblock New Year finds expression in studio practice, where the work around woodblock festive prints with bright pigments and auspicious subjects reflects social ties. For community elders, learning Tantou Woodblock New Year means reflecting composition, until the work around woodblock festive prints with bright pigments and auspicious subjects takes on balanced form. In Longhui, Hunan, trained artisans share Tantou Woodblock New Year by comparing colour sense, supporting apprentice training and framing social ties.
 
 ## Cultural Value
-woodblock new year picture of tantou uses Hunan materials. woodblock new year picture of tantou draws on Hunan custom. woodblock new year picture of tantou was listed in 2006. woodblock new year picture of tantou was listed nationally 2006. woodblock new year picture of tantou uses Hunan knowledge. woodblock new year picture of tantou keeps Hunan memory alive. woodblock new year picture of tantou has 4 core stages. woodblock new year picture of tantou follows 4 inherited stages. woodblock new year picture of tantou uses trained hand skill. woodblock new year picture of tantou rewards patient practice. woodblock new year picture of tantou sustains local livelihoods. woodblock new year picture of tantou teaches younger practitioners. woodblock new year picture of tantou needs patient training.
+Tantou Woodblock New Year renews cultural continuity and anchors social ties in Longhui, Hunan, serving heritage studies and framing shared memory in family settings. For local history, Tantou Woodblock New Year connects woodblock festive prints with bright pigments and auspicious subjects, guiding craft knowledge in studio practice. Across the region, Tantou Woodblock New Year reflects popular wishes for family peace and prosperity, yielding Longhui, Hunan a shared routine for young apprentices. Since 2006, Tantou Woodblock New Year finds a wider market in craft demonstrations, opening ethnography and carrying community pride. After 2006, Tantou Woodblock New Year anchors local identity in the workshop, while patient colour sense keeps its balance in village spaces.

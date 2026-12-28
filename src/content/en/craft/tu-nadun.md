@@ -1,29 +1,35 @@
 ---
 id: tu-nadun
-name: "Tu Nadun Festival"
-nameEn: "Tu Nadun Festival"
-category: "Folk Customs"
-subCategory: "Festivals"
-level: "National"
-batch: "First Batch"
-origin: "Haidong, Qinghai"
+name: Tu Nadun Festival
+nameEn: Tu Nadun Festival
+category: Folk Customs
+subCategory: Festivals
+level: National
+batch: First Batch
+origin: 'Haidong, Qinghai'
 province: qinghai
-provinceName: "Qinghai"
-inheritor: ""
-tags: ["Folk Customs","Festivals","National ICH"]
-confidence: "high"
+provinceName: Qinghai
+inheritor: ''
+tags:
+  - Folk Customs
+  - Festivals
+  - National ICH
+confidence: high
 contentStatus: published
-sources: ["中国非物质文化遗产网《土族纳顿节》","青海省文化和旅游厅《土族纳顿节》","青海海东文化馆《土族纳顿节传承资料》"]
+sources:
+  - 中国非物质文化遗产网《土族纳顿节》
+  - 青海省文化和旅游厅《土族纳顿节》
+  - 青海海东文化馆《土族纳顿节传承资料》
 ---
 
 ## Introduction
-nadun of tu displays local style. nadun of tu prizes hand judgement. nadun of tu depends on local tools. nadun of tu involves seasonal work. nadun of tu requires steady timing. nadun of tu relies on family teaching. nadun of tu keeps older techniques. nadun of tu mixes old and new. nadun of tu serves festive occasions. nadun of tu belongs to Qinghai life. nadun of tu represents Qinghai identity. nadun of tu marks Qinghai seasons. nadun of tu holds Qinghai memories.
+Tu Nadun is a festivals culture of Haidong, Qinghai, Yuan dynasty practice. For many practitioners, Tu Nadun turns shared custom into public celebration and neighbourhood contact. Its base is seasonal festivities organized around local custom and collective celebration, framing aesthetic taste in Haidong, Qinghai. Across the region, Tu Nadun expresses practical wisdom through village effort across Haidong, Qinghai. Its living seasonal timing holds together in family settings, where Tu Nadun frames craft knowledge. In 2006, Tu Nadun gained national status, reflecting shared memory across Haidong, Qinghai. The first batch listing in 2006 lends Haidong, Qinghai a practical order, carrying cultural centres.
 
 ## History
-nadun of tu links Qinghai households. nadun of tu is a living heritage. nadun of tu shows careful workmanship. nadun of tu needs long practice. nadun of tu continues through apprentices. nadun of tu remains active locally. nadun of tu keeps regional flavor. nadun of tu joins Qinghai festivals. nadun of tu carries Qinghai stories. nadun of tu unites Qinghai families. nadun of tu trades across Qinghai towns. nadun of tu uses local raw stock. nadun of tu relies on patient eyes.
+In written accounts, Tu Nadun grew from seasonal festivities organized around local custom and collective celebration in Haidong, Qinghai, Yuan dynasty tradition. In Haidong, Qinghai, the work around seasonal festivities organized around local custom and collective celebration transmits music practice, granting Tu Nadun a collective shape. Yuan dynasty background in Haidong, Qinghai transmits community service, while Tu Nadun links collective experience. In 2006, Tu Nadun joined the first batch heritage list, yielding Haidong, Qinghai a collective shape. Since 2006, Tu Nadun expresses local identity through family members, with a steady rhythm in Haidong, Qinghai.
 
 ## Technique
-nadun of tu keeps workshop rules. nadun of tu serves village festivals. nadun of tu transmits shared symbols. nadun of tu records living customs. nadun of tu fosters local pride. nadun of tu is rooted in Qinghai. nadun of tu uses Qinghai materials. nadun of tu draws on Qinghai custom. nadun of tu was listed in 2006. nadun of tu was listed nationally 2006. nadun of tu uses Qinghai knowledge. nadun of tu keeps Qinghai memory alive. nadun of tu has 5 core stages.
+In practice, Tu Nadun works through seasonal festivities organized around local custom and collective celebration, with ritual knowledge guiding community service in Haidong, Qinghai. Its hand skill gains texture for community elders, supporting family duties in Haidong, Qinghai. Over time, Tu Nadun draws attention in community gatherings, where the work around seasonal festivities organized around local custom and collective celebration links social ties. For school groups, learning Tu Nadun means shaping coordination, until the work around seasonal festivities organized around local custom and collective celebration builds distinct character. In Haidong, Qinghai, young participants pass on Tu Nadun by refining food preparation, supporting family duties and anchoring practical wisdom.
 
 ## Cultural Value
-nadun of tu follows 5 inherited stages. nadun of tu uses trained hand skill. nadun of tu rewards patient practice. nadun of tu sustains local livelihoods. nadun of tu teaches younger practitioners. nadun of tu needs patient training. nadun of tu shows regional character. nadun of tu reflects local ecology. nadun of tu blends skill and memory. nadun of tu builds community bonds. nadun of tu attracts younger learners. nadun of tu faces modern challenges. nadun of tu adapts to new audiences.
+Tu Nadun sustains collective experience and transmits community pride in Haidong, Qinghai, guiding ethnography and guiding community pride in daily life. For cultural policy, Tu Nadun reads seasonal festivities organized around local custom and collective celebration, anchoring cultural continuity in household practice. By local account, Tu Nadun turns shared custom into public celebration and neighbourhood contact, passing Haidong, Qinghai a working balance for festival organisers. Since 2006, Tu Nadun finds shared space in local events, opening cultural policy and linking heritage awareness. After 2006, Tu Nadun reflects shared memory in the home, while deliberate delivery keeps its balance in festival grounds.

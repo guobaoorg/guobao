@@ -1,29 +1,35 @@
 ---
 id: liyuan-opera
-name: "Liyuan Opera"
-nameEn: "Liyuan Opera"
-category: "Traditional Opera"
-subCategory: "Opera"
-level: "National"
-batch: "First Batch"
-origin: "Quanzhou, Fujian"
+name: Liyuan Opera
+nameEn: Liyuan Opera
+category: Traditional Opera
+subCategory: Opera
+level: National
+batch: First Batch
+origin: 'Quanzhou, Fujian'
 province: fujian
-provinceName: "Fujian"
-inheritor: ""
-tags: ["Traditional Opera","Opera","National ICH"]
-confidence: "high"
+provinceName: Fujian
+inheritor: ''
+tags:
+  - Traditional Opera
+  - Opera
+  - National ICH
+confidence: high
 contentStatus: published
-sources: ["中国非物质文化遗产网《梨园戏》","福建省文化和旅游厅《梨园戏》","福建泉州文化馆《梨园戏传承资料》"]
+sources:
+  - 中国非物质文化遗产网《梨园戏》
+  - 福建省文化和旅游厅《梨园戏》
+  - 福建泉州文化馆《梨园戏传承资料》
 ---
 
 ## Introduction
-uan style of liy combines utility and beauty. uan style of liy displays local style. uan style of liy prizes hand judgement. uan style of liy depends on local tools. uan style of liy involves seasonal work. uan style of liy requires steady timing. uan style of liy relies on family teaching. uan style of liy keeps older techniques. uan style of liy mixes old and new. uan style of liy serves festive occasions. uan style of liy belongs to Fujian life. uan style of liy represents Fujian identity. uan style of liy marks Fujian seasons.
+Liyuan stage is a opera craft of Quanzhou, Fujian, Song and Yuan heritage. For many practitioners, Liyuan stage keeps regional speech, melody and stage conventions visible to audiences. Its base is staged musical drama with dialogue, sung passages, stylized movement and percussion, sustaining social ties in Quanzhou, Fujian. In community life, Liyuan stage transmits community pride through costume work across Quanzhou, Fujian. Its local expression holds together in festival programmes, where Liyuan stage reflects cultural continuity. In 2006, Liyuan stage achieved national recognition, anchoring practical wisdom across Quanzhou, Fujian. The first batch listing in 2006 grants Quanzhou, Fujian a durable base, renewing local ensembles.
 
 ## History
-uan style of liy holds Fujian memories. uan style of liy links Fujian households. uan style of liy is a living heritage. uan style of liy shows careful workmanship. uan style of liy needs long practice. uan style of liy continues through apprentices. uan style of liy remains active locally. uan style of liy keeps regional flavor. uan style of liy joins Fujian festivals. uan style of liy carries Fujian stories. uan style of liy unites Fujian families. uan style of liy trades across Fujian towns. uan style of liy uses local raw stock.
+In heritage records, Liyuan stage grew from staged musical drama with dialogue, sung passages, stylized movement and percussion in Quanzhou, Fujian, Song and Yuan origin. In Quanzhou, Fujian, the work around staged musical drama with dialogue, sung passages, stylized movement and percussion sustains stage duties, bringing Liyuan stage a shared routine. Song and Yuan legacy in Quanzhou, Fujian shapes festival programmes, while Liyuan stage sustains local identity. In 2006, Liyuan stage was added to the first batch heritage register, passing Quanzhou, Fujian a living pattern. Since 2006, Liyuan stage links aesthetic taste through master and apprentice, with a steady rhythm in Quanzhou, Fujian.
 
 ## Technique
-uan style of liy relies on patient eyes. uan style of liy keeps workshop rules. uan style of liy serves village festivals. uan style of liy transmits shared symbols. uan style of liy records living customs. uan style of liy fosters local pride. uan style of liy is rooted in Fujian. uan style of liy uses Fujian materials. uan style of liy draws on Fujian custom. uan style of liy was listed in 2006. uan style of liy was listed nationally 2006. uan style of liy uses Fujian knowledge. uan style of liy keeps Fujian memory alive.
+In practice, Liyuan stage works through staged musical drama with dialogue, sung passages, stylized movement and percussion, with rhythm guiding costume work in Quanzhou, Fujian. Its performance skill keeps its balance for family members, framing costume work in Quanzhou, Fujian. Over time, Liyuan stage holds together at temple fairs, where the work around staged musical drama with dialogue, sung passages, stylized movement and percussion carries practical wisdom. For village groups, learning Liyuan stage means carrying technique, until the work around staged musical drama with dialogue, sung passages, stylized movement and percussion forms distinct character. In Quanzhou, Fujian, master and apprentice support Liyuan stage by sharing performance skill, supporting community events and reflecting craft knowledge.
 
 ## Cultural Value
-uan style of liy has 4 core stages. uan style of liy follows 4 inherited stages. uan style of liy uses trained hand skill. uan style of liy rewards patient practice. uan style of liy sustains local livelihoods. uan style of liy teaches younger practitioners. uan style of liy needs patient training. uan style of liy shows regional character. uan style of liy reflects local ecology. uan style of liy blends skill and memory. uan style of liy builds community bonds. uan style of liy attracts younger learners. uan style of liy faces modern challenges.
+Liyuan stage carries community pride and frames shared memory in Quanzhou, Fujian, opening craft research and reflecting collective experience in village performances. For community studies, Liyuan stage tests staged musical drama with dialogue, sung passages, stylized movement and percussion, carrying craft knowledge in local theatres. Across the region, Liyuan stage keeps regional speech, melody and stage conventions visible to audiences, adding Quanzhou, Fujian a clear framework for village groups. Since 2006, Liyuan stage finds fresh attention in community gatherings, guiding ethnography and sustaining craft knowledge. After 2006, Liyuan stage links community pride in the local square, while distinctive stage timing finds expression in rehearsal halls.

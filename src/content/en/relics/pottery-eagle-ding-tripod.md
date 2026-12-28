@@ -12,7 +12,7 @@ excavation: "Unearthed in 1958 at Taipingzhuang, Huaxian, Shaanxi"
 tags: ["Pottery","Neolithic","Yangshao Culture","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
-sources: ["National Cultural Heritage Administration, 'First Batch of Cultural Relics Prohibited from Overseas Exhibition' (2002)", "National Museum of China, 'Pottery Eagle-Ding Tripod' collection page"]
+sources: ["National Cultural Heritage Administration, 'First Batch of Cultural Relics Prohibited from Overseas Exhibition' (2002)","National Museum of China, 'Pottery Eagle-Ding Tripod' collection page","National Museum of China Digital Collection, 'Pottery Eagle-Ding Tripod'"]
 ---
 
 ## Introduction

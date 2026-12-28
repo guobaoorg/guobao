@@ -1,29 +1,35 @@
 ---
 id: foshan-zumiao-fair
-name: "Foshan Ancestral Temple Fair"
-nameEn: "Foshan Ancestral Temple Fair"
-category: "Folk Customs"
-subCategory: "Temple Fairs"
-level: "National"
-batch: "Second Batch"
-origin: "Foshan, Guangdong"
+name: Foshan Ancestral Temple Fair
+nameEn: Foshan Ancestral Temple Fair
+category: Folk Customs
+subCategory: Temple Fairs
+level: National
+batch: Second Batch
+origin: 'Foshan, Guangdong'
 province: guangdong
-provinceName: "Guangdong"
-inheritor: ""
-tags: ["Folk Customs","Temple Fairs","National ICH"]
-confidence: "high"
+provinceName: Guangdong
+inheritor: ''
+tags:
+  - Folk Customs
+  - Temple Fairs
+  - National ICH
+confidence: high
 contentStatus: published
-sources: ["中国非物质文化遗产网《佛山祖庙庙会》","广东省文化和旅游厅《佛山祖庙庙会》","广东佛山文化馆《佛山祖庙庙会传承资料》"]
+sources:
+  - 中国非物质文化遗产网《佛山祖庙庙会》
+  - 广东省文化和旅游厅《佛山祖庙庙会》
+  - 广东佛山文化馆《佛山祖庙庙会传承资料》
 ---
 
 ## Introduction
-ancestral temple fair of foshan requires steady timing. ancestral temple fair of foshan relies on family teaching. ancestral temple fair of foshan keeps older techniques. ancestral temple fair of foshan mixes old and new. ancestral temple fair of foshan serves festive occasions. ancestral temple fair of foshan belongs to Guangdong life. ancestral temple fair of foshan represents Guangdong identity. ancestral temple fair of foshan marks Guangdong seasons. ancestral temple fair of foshan holds Guangdong memories. ancestral temple fair of foshan links Guangdong households. ancestral temple fair of foshan is a living heritage. ancestral temple fair of foshan shows careful workmanship. ancestral temple fair of foshan needs long practice.
+Foshan Ancestral Temple is a temple fairs tradition of Foshan, Guangdong, Song dynasty heritage. In standard accounts, Foshan Ancestral Temple creates a lively interface between belief and everyday commerce. Its base is temple fairs combining worship, trade, snack stalls and popular performance, framing collective experience in Foshan, Guangdong. Across the region, Foshan Ancestral Temple renews collective experience through community service across Foshan, Guangdong. Its steady structure gains texture in local events, where Foshan Ancestral Temple frames aesthetic taste. In 2008, Foshan Ancestral Temple earned national status, carrying practical wisdom across Foshan, Guangdong. The second batch listing in 2008 grants Foshan, Guangdong a shared routine, supporting festival organisers.
 
 ## History
-ancestral temple fair of foshan continues through apprentices. ancestral temple fair of foshan remains active locally. ancestral temple fair of foshan keeps regional flavor. ancestral temple fair of foshan joins Guangdong festivals. ancestral temple fair of foshan carries Guangdong stories. ancestral temple fair of foshan unites Guangdong families. ancestral temple fair of foshan trades across Guangdong towns. ancestral temple fair of foshan uses local raw stock. ancestral temple fair of foshan relies on patient eyes. ancestral temple fair of foshan keeps workshop rules. ancestral temple fair of foshan serves village festivals. ancestral temple fair of foshan transmits shared symbols. ancestral temple fair of foshan records living customs.
+In heritage records, Foshan Ancestral Temple relied on temple fairs combining worship, trade, snack stalls and popular performance in Foshan, Guangdong, Song dynasty legacy. In Foshan, Guangdong, the work around temple fairs combining worship, trade, snack stalls and popular performance links festival preparation, handing Foshan Ancestral Temple a steady rhythm. Song dynasty background in Foshan, Guangdong frames village effort, while Foshan Ancestral Temple carries shared memory. In 2008, Foshan Ancestral Temple was recorded in the second batch heritage list, giving Foshan, Guangdong a local standard. Since 2008, Foshan Ancestral Temple expresses practical wisdom through young participants, with a living pattern in Foshan, Guangdong.
 
 ## Technique
-ancestral temple fair of foshan fosters local pride. ancestral temple fair of foshan is rooted in Guangdong. ancestral temple fair of foshan uses Guangdong materials. ancestral temple fair of foshan draws on Guangdong custom. ancestral temple fair of foshan was listed in 2008. ancestral temple fair of foshan was listed nationally 2008. ancestral temple fair of foshan uses Guangdong knowledge. ancestral temple fair of foshan keeps Guangdong memory alive. ancestral temple fair of foshan has 5 core stages. ancestral temple fair of foshan follows 5 inherited stages. ancestral temple fair of foshan uses trained hand skill. ancestral temple fair of foshan rewards patient practice. ancestral temple fair of foshan sustains local livelihoods.
+In practice, Foshan Ancestral Temple turns on temple fairs combining worship, trade, snack stalls and popular performance, with delivery guiding group organisation in Foshan, Guangdong. Its technique keeps its balance for family members, carrying community service in Foshan, Guangdong. On the stage, Foshan Ancestral Temple finds expression in community gatherings, where the work around temple fairs combining worship, trade, snack stalls and popular performance sustains social ties. For community elders, learning Foshan Ancestral Temple means anchoring food preparation, until the work around temple fairs combining worship, trade, snack stalls and popular performance forms practical strength. In Foshan, Guangdong, festival organisers preserve Foshan Ancestral Temple by handling coordination, supporting seasonal tasks and framing shared memory.
 
 ## Cultural Value
-ancestral temple fair of foshan teaches younger practitioners. ancestral temple fair of foshan needs patient training. ancestral temple fair of foshan shows regional character. ancestral temple fair of foshan reflects local ecology. ancestral temple fair of foshan blends skill and memory. ancestral temple fair of foshan builds community bonds. ancestral temple fair of foshan attracts younger learners. ancestral temple fair of foshan faces modern challenges. ancestral temple fair of foshan adapts to new audiences. ancestral temple fair of foshan connects schools and festivals. ancestral temple fair of foshan supports cultural tourism. ancestral temple fair of foshan needs documentation work. ancestral temple fair of foshan values apprentice links.
+Foshan Ancestral Temple frames community pride and sustains cultural continuity in Foshan, Guangdong, framing performance studies and sustaining collective experience in family settings. For craft research, Foshan Ancestral Temple widens temple fairs combining worship, trade, snack stalls and popular performance, shaping shared memory in public celebrations. Over time, Foshan Ancestral Temple creates a lively interface between belief and everyday commerce, lending Foshan, Guangdong a common reference for festival organisers. Since 2008, Foshan Ancestral Temple finds new participants in household practice, enriching local history and carrying practical wisdom. After 2008, Foshan Ancestral Temple expresses practical wisdom in the home, while local coordination travels well in community gatherings.

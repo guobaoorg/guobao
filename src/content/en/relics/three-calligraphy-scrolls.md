@@ -12,7 +12,7 @@ excavation: ""
 tags: ["Painting & Calligraphy","Northern Song","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
-sources: ["Second batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Palace Museum study on the dating of Wen Yanbo's Three Letters Scroll"]
+sources: ["Second batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)","Palace Museum study on the dating of Wen Yanbo's Three Letters Scroll","Palace Museum Digital Collection, 'Wen Yanbo, Three Letters'"]
 ---
 
 ## Introduction

@@ -12,7 +12,7 @@ excavation: "Unearthed in 1959 in Ningxiang, Hunan"
 tags: ["Bronze","Shang","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
-sources: ["National Cultural Heritage Administration, 'Third Batch of Cultural Relics Prohibited from Overseas Exhibition' (2013)", "Hunan Museum, 'Dahe Human-face Square Ding' collection page"]
+sources: ["National Cultural Heritage Administration, 'Third Batch of Cultural Relics Prohibited from Overseas Exhibition' (2013)","Hunan Museum, 'Dahe Human-face Square Ding' collection page","Hunan Museum Digital Collection, 'Dahe Human-face Square Ding'"]
 ---
 
 ## Introduction

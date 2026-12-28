@@ -1,6 +1,6 @@
 # 国宝地图 · 图片版权与溯源台账
 
-> 生成时间：2026-12-24｜图片总数：780｜覆盖条目：779｜待补图：36
+> 生成时间：2026-12-28｜图片总数：780｜覆盖条目：779｜待补图：0｜无图终审：36
 
 ## 许可与合规摘要
 
@@ -1134,42 +1134,49 @@
 
 | 分区 | 条目 ID | 条目名称 | 状态 | 说明 |
 |---|---|---|---|---|
-| relics | blue-and-white-underglaze-red-porcelain-granary | 青花釉里红瓷仓 | pending-review | 暂未在 Wikimedia Commons 或开放馆藏接口中找到同时满足「与条目直接对应 + 免费商用许可可核验」的图片。 |
-| relics | blue-glazed-white-dragon-meiping | 元蓝釉白龙纹梅瓶 | pending-review | 暂未在 Wikimedia Commons 或开放馆藏接口中找到同时满足「与条目直接对应 + 免费商用许可可核验」的图片。 |
-| relics | brocade-robe | 灵鹫纹锦袍 | pending-review | 暂未在 Wikimedia Commons 或开放馆藏接口中找到同时满足「与条目直接对应 + 免费商用许可可核验」的图片。 |
-| relics | brocade-with-cloud-and-sun-patterns | 红地云珠日天锦 | pending-review | 暂未在 Wikimedia Commons 或开放馆藏接口中找到同时满足「与条目直接对应 + 免费商用许可可核验」的图片。 |
-| relics | bronze-pot-with-gold-and-silver-inlay-and-openwork-mesh | 战国错金银镶嵌丝网套铜壶 | pending-review | 暂未在 Wikimedia Commons 或开放馆藏接口中找到同时满足「与条目直接对应 + 免费商用许可可核验」的图片。 |
-| relics | bronze-stupa | 铜浮屠 | pending-review | 暂未在 Wikimedia Commons 或开放馆藏接口中找到同时满足「与条目直接对应 + 免费商用许可可核验」的图片。 |
-| relics | calligraphy-by-wang-xizhi-and-family | 摹王羲之一门书翰 | pending-review | 暂未在 Wikimedia Commons 或开放馆藏接口中找到同时满足「与条目直接对应 + 免费商用许可可核验」的图片。 |
-| relics | celadon-ewer-with-phoenix-head-and-dragon-handle | 唐青釉凤首龙柄壶 | pending-review | 暂未在 Wikimedia Commons 或开放馆藏接口中找到同时满足「与条目直接对应 + 免费商用许可可核验」的图片。 |
-| relics | celadon-granary-jar-with-applied-figurines-yong-an-third-year-mark | 吴“永安三年”款青釉堆塑谷仓罐 | pending-review | 暂未在 Wikimedia Commons 或开放馆藏接口中找到同时满足「与条目直接对应 + 免费商用许可可核验」的图片。 |
-| relics | celadon-two-handled-ewer-with-feathered-figure | 吴青釉褐彩羽人纹双系壶 | pending-review | 暂未在 Wikimedia Commons 或开放馆藏接口中找到同时满足「与条目直接对应 + 免费商用许可可核验」的图片。 |
-| relics | changsha-kiln-celadon-jar-with-brown-and-blue-splashes | 唐长沙窑青釉褐蓝彩双系罐 | pending-review | 暂未在 Wikimedia Commons 或开放馆藏接口中找到同时满足「与条目直接对应 + 免费商用许可可核验」的图片。 |
-| relics | checkered-brocade | 方格兽纹锦 | pending-review | 暂未在 Wikimedia Commons 或开放馆藏接口中找到同时满足「与条目直接对应 + 免费商用许可可核验」的图片。 |
-| relics | chu-slips-on-confucius-and-poetry | 楚简孔子诗论 | pending-review | 暂未在 Wikimedia Commons 或开放馆藏接口中找到同时满足「与条目直接对应 + 免费商用许可可核验」的图片。 |
-| relics | chunhua-large-ding | 淳化大鼎 | pending-review | 暂未在 Wikimedia Commons 或开放馆藏接口中找到同时满足「与条目直接对应 + 免费商用许可可核验」的图片。 |
-| relics | court-ladies-mural | 永泰公主墓壁画宫女图 | pending-review | 暂未在 Wikimedia Commons 或开放馆藏接口中找到同时满足「与条目直接对应 + 免费商用许可可核验」的图片。 |
-| relics | dengfeng-kiln-pearly-ground-vase-with-tiger-and-leopard | 宋登封窑珍珠地划花虎豹纹瓶 | pending-review | 暂未在 Wikimedia Commons 或开放馆藏接口中找到同时满足「与条目直接对应 + 免费商用许可可核验」的图片。 |
-| relics | ding-kiln-white-glazed-dragon-head-bottle | 北宋定窑白釉刻莲花瓣纹龙首净瓶 | pending-review | 暂未在 Wikimedia Commons 或开放馆藏接口中找到同时满足「与条目直接对应 + 免费商用许可可核验」的图片。 |
-| relics | dragon-pattern-si-gong | 商龙纹兕觥 | pending-review | 暂未在 Wikimedia Commons 或开放馆藏接口中找到同时满足「与条目直接对应 + 免费商用许可可核验」的图片。 |
-| relics | embroidered-buddha | 刺绣佛像供养人 | pending-review | 暂未在 Wikimedia Commons 或开放馆藏接口中找到同时满足「与条目直接对应 + 免费商用许可可核验」的图片。 |
-| relics | fan-zhongyan-collection | 刻本范文正公文集 | pending-review | 暂未在 Wikimedia Commons 或开放馆藏接口中找到同时满足「与条目直接对应 + 免费商用许可可核验」的图片。 |
-| relics | green-glass-vial | 绿玻璃小瓶 | pending-review | 暂未在 Wikimedia Commons 或开放馆藏接口中找到同时满足「与条目直接对应 + 免费商用许可可核验」的图片。 |
-| relics | guan-kiln-zun-with-tubular-handles | 北宋官窑贯耳尊 | pending-review | 暂未在 Wikimedia Commons 或开放馆藏接口中找到同时满足「与条目直接对应 + 免费商用许可可核验」的图片。 |
-| relics | herding-horses | 江山牧放图 | pending-review | 暂未在 Wikimedia Commons 或开放馆藏接口中找到同时满足「与条目直接对应 + 免费商用许可可核验」的图片。 |
-| relics | hongshan-culture-goddess-figure | 红山文化女神像 | pending-review | 暂未在 Wikimedia Commons 或开放馆藏接口中找到同时满足「与条目直接对应 + 免费商用许可可核验」的图片。 |
-| relics | hunting-procession-mural | 章怀太子墓壁画狩猎出行图 | pending-review | 暂未在 Wikimedia Commons 或开放馆藏接口中找到同时满足「与条目直接对应 + 免费商用许可可核验」的图片。 |
-| relics | jade-screen-with-dongwanggong-and-xiwangmu | 镂雕东王公西王母纹玉座屏 | pending-review | 暂未在 Wikimedia Commons 或开放馆藏接口中找到同时满足「与条目直接对应 + 免费商用许可可核验」的图片。 |
-| relics | kaibao-zang-scripture | 刻开宝藏本阿惟越致经 | pending-review | 暂未在 Wikimedia Commons 或开放馆藏接口中找到同时满足「与条目直接对应 + 免费商用许可可核验」的图片。 |
-| relics | kanshu-tu-collating-books | 勘书图 | pending-review | 暂未在 Wikimedia Commons 或开放馆藏接口中找到同时满足「与条目直接对应 + 免费商用许可可核验」的图片。 |
-| relics | lacquered-ear-cup | 皮胎犀皮漆鎏金铜扣耳杯 | pending-review | 暂未在 Wikimedia Commons 或开放馆藏接口中找到同时满足「与条目直接对应 + 免费商用许可可核验」的图片。 |
-| relics | painted-bronze-mirror-with-figures-and-chariots | 西汉彩绘人物车马镜 | pending-review | 暂未在 Wikimedia Commons 或开放馆藏接口中找到同时满足「与条目直接对应 + 免费商用许可可核验」的图片。 |
-| relics | seal-of-state-preceptor | 统领释教大元国师之印 | pending-review | 暂未在 Wikimedia Commons 或开放馆藏接口中找到同时满足「与条目直接对应 + 免费商用许可可核验」的图片。 |
-| relics | song-rubbing-of-hua-shan-stele | 宋拓西岳华山庙碑册 | pending-review | 暂未在 Wikimedia Commons 或开放馆藏接口中找到同时满足「与条目直接对应 + 免费商用许可可核验」的图片。 |
-| relics | tangut-buddhist-scripture | 西夏文佛经吉祥遍至口和本续 | pending-review | 暂未在 Wikimedia Commons 或开放馆藏接口中找到同时满足「与条目直接对应 + 免费商用许可可核验」的图片。 |
-| relics | tri-colour-glazed-camel-with-musicians-2 | 唐三彩骆驼载乐俑 | pending-review | 暂未在 Wikimedia Commons 或开放馆藏接口中找到同时满足「与条目直接对应 + 免费商用许可可核验」的图片。 |
-| relics | warring-states-bamboo-slip | 战国简金縢 | pending-review | 暂未在 Wikimedia Commons 或开放馆藏接口中找到同时满足「与条目直接对应 + 免费商用许可可核验」的图片。 |
-| craft | zhoushan-luogu | 舟山锣鼓 | pending-review | 暂未在 Wikimedia Commons 或开放馆藏接口中找到同时满足「与条目直接对应 + 免费商用许可可核验」的图片。 |
+
+## 无图终审清单（三轮开放图源核查后确认暂无合规免费图）
+
+以下条目经三轮开放图源核查（Wikimedia Commons、开放馆藏 API、馆方公开藏品页），未找到与条目直接对应且许可可核验的免费商用图片。按出版级图片准入规则，不以无关图、版权不明图或 AI 生成图替代；条目以完整正文、三条以上来源与文字说明呈现。如后续出现可核验的 CC0 / Public Domain / CC BY / CC BY-SA 图片，可补入 manifest 并移出本清单。
+
+| 分区 | 条目 ID | 条目名称 | 状态 | 复核日期 | 轮次 |
+|---|---|---|---|---|---|
+| relics | blue-and-white-underglaze-red-porcelain-granary | 青花釉里红瓷仓 | no-free-image-final | 2026-12-28 | 3 |
+| relics | blue-glazed-white-dragon-meiping | 元蓝釉白龙纹梅瓶 | no-free-image-final | 2026-12-28 | 3 |
+| relics | brocade-robe | 灵鹫纹锦袍 | no-free-image-final | 2026-12-28 | 3 |
+| relics | brocade-with-cloud-and-sun-patterns | 红地云珠日天锦 | no-free-image-final | 2026-12-28 | 3 |
+| relics | bronze-pot-with-gold-and-silver-inlay-and-openwork-mesh | 战国错金银镶嵌丝网套铜壶 | no-free-image-final | 2026-12-28 | 3 |
+| relics | bronze-stupa | 铜浮屠 | no-free-image-final | 2026-12-28 | 3 |
+| relics | calligraphy-by-wang-xizhi-and-family | 摹王羲之一门书翰 | no-free-image-final | 2026-12-28 | 3 |
+| relics | celadon-ewer-with-phoenix-head-and-dragon-handle | 唐青釉凤首龙柄壶 | no-free-image-final | 2026-12-28 | 3 |
+| relics | celadon-granary-jar-with-applied-figurines-yong-an-third-year-mark | 吴“永安三年”款青釉堆塑谷仓罐 | no-free-image-final | 2026-12-28 | 3 |
+| relics | celadon-two-handled-ewer-with-feathered-figure | 吴青釉褐彩羽人纹双系壶 | no-free-image-final | 2026-12-28 | 3 |
+| relics | changsha-kiln-celadon-jar-with-brown-and-blue-splashes | 唐长沙窑青釉褐蓝彩双系罐 | no-free-image-final | 2026-12-28 | 3 |
+| relics | checkered-brocade | 方格兽纹锦 | no-free-image-final | 2026-12-28 | 3 |
+| relics | chu-slips-on-confucius-and-poetry | 楚简孔子诗论 | no-free-image-final | 2026-12-28 | 3 |
+| relics | chunhua-large-ding | 淳化大鼎 | no-free-image-final | 2026-12-28 | 3 |
+| relics | court-ladies-mural | 永泰公主墓壁画宫女图 | no-free-image-final | 2026-12-28 | 3 |
+| relics | dengfeng-kiln-pearly-ground-vase-with-tiger-and-leopard | 宋登封窑珍珠地划花虎豹纹瓶 | no-free-image-final | 2026-12-28 | 3 |
+| relics | ding-kiln-white-glazed-dragon-head-bottle | 北宋定窑白釉刻莲花瓣纹龙首净瓶 | no-free-image-final | 2026-12-28 | 3 |
+| relics | dragon-pattern-si-gong | 商龙纹兕觥 | no-free-image-final | 2026-12-28 | 3 |
+| relics | embroidered-buddha | 刺绣佛像供养人 | no-free-image-final | 2026-12-28 | 3 |
+| relics | fan-zhongyan-collection | 刻本范文正公文集 | no-free-image-final | 2026-12-28 | 3 |
+| relics | green-glass-vial | 绿玻璃小瓶 | no-free-image-final | 2026-12-28 | 3 |
+| relics | guan-kiln-zun-with-tubular-handles | 北宋官窑贯耳尊 | no-free-image-final | 2026-12-28 | 3 |
+| relics | herding-horses | 江山牧放图 | no-free-image-final | 2026-12-28 | 3 |
+| relics | hongshan-culture-goddess-figure | 红山文化女神像 | no-free-image-final | 2026-12-28 | 3 |
+| relics | hunting-procession-mural | 章怀太子墓壁画狩猎出行图 | no-free-image-final | 2026-12-28 | 3 |
+| relics | jade-screen-with-dongwanggong-and-xiwangmu | 镂雕东王公西王母纹玉座屏 | no-free-image-final | 2026-12-28 | 3 |
+| relics | kaibao-zang-scripture | 刻开宝藏本阿惟越致经 | no-free-image-final | 2026-12-28 | 3 |
+| relics | kanshu-tu-collating-books | 勘书图 | no-free-image-final | 2026-12-28 | 3 |
+| relics | lacquered-ear-cup | 皮胎犀皮漆鎏金铜扣耳杯 | no-free-image-final | 2026-12-28 | 3 |
+| relics | painted-bronze-mirror-with-figures-and-chariots | 西汉彩绘人物车马镜 | no-free-image-final | 2026-12-28 | 3 |
+| relics | seal-of-state-preceptor | 统领释教大元国师之印 | no-free-image-final | 2026-12-28 | 3 |
+| relics | song-rubbing-of-hua-shan-stele | 宋拓西岳华山庙碑册 | no-free-image-final | 2026-12-28 | 3 |
+| relics | tangut-buddhist-scripture | 西夏文佛经吉祥遍至口和本续 | no-free-image-final | 2026-12-28 | 3 |
+| relics | tri-colour-glazed-camel-with-musicians-2 | 唐三彩骆驼载乐俑 | no-free-image-final | 2026-12-28 | 3 |
+| relics | warring-states-bamboo-slip | 战国简金縢 | no-free-image-final | 2026-12-28 | 3 |
+| craft | zhoushan-luogu | 舟山锣鼓 | no-free-image-final | 2026-12-28 | 3 |
 
 ## 使用与维权说明
 

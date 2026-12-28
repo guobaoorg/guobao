@@ -1,29 +1,35 @@
 ---
 id: maoqiang-opera
-name: "Maoqiang Opera"
-nameEn: "Maoqiang Opera"
-category: "Traditional Opera"
-subCategory: "Regional Opera"
-level: "National"
-batch: "First Batch"
-origin: "Qingdao, Shandong"
+name: Maoqiang Opera
+nameEn: Maoqiang Opera
+category: Traditional Opera
+subCategory: Regional Opera
+level: National
+batch: First Batch
+origin: 'Qingdao, Shandong'
 province: shandong
-provinceName: "Shandong"
-inheritor: ""
-tags: ["Traditional Opera","Regional Opera","National ICH"]
-confidence: "high"
+provinceName: Shandong
+inheritor: ''
+tags:
+  - Traditional Opera
+  - Regional Opera
+  - National ICH
+confidence: high
 contentStatus: published
-sources: ["中国非物质文化遗产网《茂腔》","山东省文化和旅游厅《茂腔》","山东青岛文化馆《茂腔传承资料》"]
+sources:
+  - 中国非物质文化遗产网《茂腔》
+  - 山东省文化和旅游厅《茂腔》
+  - 山东青岛文化馆《茂腔传承资料》
 ---
 
 ## Introduction
-qiang style of mao involves seasonal work. qiang style of mao requires steady timing. qiang style of mao relies on family teaching. qiang style of mao keeps older techniques. qiang style of mao mixes old and new. qiang style of mao serves festive occasions. qiang style of mao belongs to Shandong life. qiang style of mao represents Shandong identity. qiang style of mao marks Shandong seasons. qiang style of mao holds Shandong memories. qiang style of mao links Shandong households. qiang style of mao is a living heritage. qiang style of mao shows careful workmanship.
+Maoqiang tunes is a regional opera form of Qingdao, Shandong, late Qing custom. At the centre, Maoqiang tunes preserves local pronunciation, humour and story repertoire. Its base is regional stage forms sung in local dialect with distinctive tunes and stock roles, framing social ties in Qingdao, Shandong. Across the region, Maoqiang tunes reflects social ties through village performances across Qingdao, Shandong. Its skilled vocal delivery draws attention on stage, where Maoqiang tunes shapes social ties. In 2006, Maoqiang tunes obtained national status, guiding practical wisdom across Qingdao, Shandong. The first batch listing in 2006 offers Qingdao, Shandong a living pattern, framing cultural centres.
 
 ## History
-qiang style of mao needs long practice. qiang style of mao continues through apprentices. qiang style of mao remains active locally. qiang style of mao keeps regional flavor. qiang style of mao joins Shandong festivals. qiang style of mao carries Shandong stories. qiang style of mao unites Shandong families. qiang style of mao trades across Shandong towns. qiang style of mao uses local raw stock. qiang style of mao relies on patient eyes. qiang style of mao keeps workshop rules. qiang style of mao serves village festivals. qiang style of mao transmits shared symbols.
+In local understanding, Maoqiang tunes drew on regional stage forms sung in local dialect with distinctive tunes and stock roles in Qingdao, Shandong, late Qing tradition. In Qingdao, Shandong, the work around regional stage forms sung in local dialect with distinctive tunes and stock roles links village performances, giving Maoqiang tunes a working balance. late Qing origin in Qingdao, Shandong expresses ensemble work, while Maoqiang tunes sustains craft knowledge. In 2006, Maoqiang tunes was added to the first batch official register, adding Qingdao, Shandong a practical order. Since 2006, Maoqiang tunes transmits community pride through cultural centres, with a working balance in Qingdao, Shandong.
 
 ## Technique
-qiang style of mao records living customs. qiang style of mao fosters local pride. qiang style of mao is rooted in Shandong. qiang style of mao uses Shandong materials. qiang style of mao draws on Shandong custom. qiang style of mao was listed in 2006. qiang style of mao was listed nationally 2006. qiang style of mao uses Shandong knowledge. qiang style of mao keeps Shandong memory alive. qiang style of mao has 5 core stages. qiang style of mao follows 5 inherited stages. qiang style of mao uses trained hand skill. qiang style of mao rewards patient practice.
+In practice, Maoqiang tunes draws on regional stage forms sung in local dialect with distinctive tunes and stock roles, with coordination guiding family training in Qingdao, Shandong. Its vocal delivery reads clearly for community groups, guiding festival programmes in Qingdao, Shandong. In local practice, Maoqiang tunes comes into view on stage, where the work around regional stage forms sung in local dialect with distinctive tunes and stock roles reflects collective experience. For master and apprentice, learning Maoqiang tunes means renewing stage timing, until the work around regional stage forms sung in local dialect with distinctive tunes and stock roles keeps practical strength. In Qingdao, Shandong, local ensembles preserve Maoqiang tunes by comparing coordination, supporting festival programmes and renewing practical wisdom.
 
 ## Cultural Value
-qiang style of mao sustains local livelihoods. qiang style of mao teaches younger practitioners. qiang style of mao needs patient training. qiang style of mao shows regional character. qiang style of mao reflects local ecology. qiang style of mao blends skill and memory. qiang style of mao builds community bonds. qiang style of mao attracts younger learners. qiang style of mao faces modern challenges. qiang style of mao adapts to new audiences. qiang style of mao connects schools and festivals. qiang style of mao supports cultural tourism. qiang style of mao needs documentation work.
+Maoqiang tunes expresses cultural continuity and transmits aesthetic taste in Qingdao, Shandong, informing ethnography and shaping collective experience on stage. For heritage studies, Maoqiang tunes tests regional stage forms sung in local dialect with distinctive tunes and stock roles, guiding heritage awareness in school programmes. Within the workshop, Maoqiang tunes preserves local pronunciation, humour and story repertoire, handing Qingdao, Shandong a local standard for community groups. Since 2006, Maoqiang tunes finds regular performances in festival programmes, supporting heritage studies and framing craft knowledge. After 2006, Maoqiang tunes reflects cultural continuity in the festival stage, while local stage timing travels well in seasonal celebrations.

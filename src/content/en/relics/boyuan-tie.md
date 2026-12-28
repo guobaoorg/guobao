@@ -12,7 +12,7 @@ excavation: ""
 tags: ["Painting & Calligraphy","Eastern Jin","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
-sources: ["Second batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Palace Museum official notes on Wang Xun's letter to Boyuan"]
+sources: ["Second batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)","Palace Museum official notes on Wang Xun's letter to Boyuan","Palace Museum Digital Collection, 'Wang Xun, Boyuan Tie'"]
 ---
 
 ## Introduction

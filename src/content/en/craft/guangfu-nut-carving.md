@@ -1,29 +1,35 @@
 ---
 id: guangfu-nut-carving
-name: "Guangfu Pit Carving"
-nameEn: "Guangfu Pit Carving"
-category: "Traditional Craft"
-subCategory: "Carving"
-level: "National"
-batch: "Second Batch"
-origin: "Suzhou, Jiangsu"
+name: Guangfu Pit Carving
+nameEn: Guangfu Pit Carving
+category: Traditional Craft
+subCategory: Carving
+level: National
+batch: Second Batch
+origin: 'Suzhou, Jiangsu'
 province: jiangsu
-provinceName: "Jiangsu"
-inheritor: ""
-tags: ["Traditional Craft","Carving","National ICH"]
-confidence: "high"
+provinceName: Jiangsu
+inheritor: ''
+tags:
+  - Traditional Craft
+  - Carving
+  - National ICH
+confidence: high
 contentStatus: published
-sources: ["中国非物质文化遗产网《光福核雕》","江苏省文化和旅游厅《光福核雕》","江苏苏州文化馆《光福核雕传承资料》"]
+sources:
+  - 中国非物质文化遗产网《光福核雕》
+  - 江苏省文化和旅游厅《光福核雕》
+  - 江苏苏州文化馆《光福核雕传承资料》
 ---
 
 ## Introduction
-pit carving of guangfu continues through apprentices. pit carving of guangfu remains active locally. pit carving of guangfu keeps regional flavor. pit carving of guangfu joins Jiangsu festivals. pit carving of guangfu carries Jiangsu stories. pit carving of guangfu unites Jiangsu families. pit carving of guangfu trades across Jiangsu towns. pit carving of guangfu uses local raw stock. pit carving of guangfu relies on patient eyes. pit carving of guangfu keeps workshop rules. pit carving of guangfu serves village festivals. pit carving of guangfu transmits shared symbols. pit carving of guangfu records living customs.
+Guangfu Pit is a carving practice of Suzhou, Jiangsu, Ming and Qing roots. In standard accounts, Guangfu Pit shows regional decorative vocabulary and hand skill. Its base is fine carving in wood, stone, horn or other local materials, linking aesthetic taste in Suzhou, Jiangsu. In ordinary days, Guangfu Pit shapes aesthetic taste through finishing work across Suzhou, Jiangsu. Its practical technique travels well in studio practice, where Guangfu Pit sustains cultural continuity. In 2008, Guangfu Pit collected official standing, supporting heritage awareness across Suzhou, Jiangsu. The second batch listing in 2008 lends Suzhou, Jiangsu a local standard, reflecting school groups.
 
 ## History
-pit carving of guangfu fosters local pride. pit carving of guangfu is rooted in Jiangsu. pit carving of guangfu uses Jiangsu materials. pit carving of guangfu draws on Jiangsu custom. pit carving of guangfu was listed in 2008. pit carving of guangfu was listed nationally 2008. pit carving of guangfu uses Jiangsu knowledge. pit carving of guangfu keeps Jiangsu memory alive. pit carving of guangfu has 6 core stages. pit carving of guangfu follows 6 inherited stages. pit carving of guangfu uses trained hand skill. pit carving of guangfu rewards patient practice. pit carving of guangfu sustains local livelihoods.
+In heritage records, Guangfu Pit grew from fine carving in wood, stone, horn or other local materials in Suzhou, Jiangsu, Ming and Qing lineage. In Suzhou, Jiangsu, the work around fine carving in wood, stone, horn or other local materials sustains studio tasks, offering Guangfu Pit a clear framework. Ming and Qing tradition in Suzhou, Jiangsu transmits material preparation, while Guangfu Pit expresses shared memory. In 2008, Guangfu Pit was listed on the second batch national list, granting Suzhou, Jiangsu a durable base. Since 2008, Guangfu Pit sustains aesthetic taste through school groups, with a common reference in Suzhou, Jiangsu.
 
 ## Technique
-pit carving of guangfu teaches younger practitioners. pit carving of guangfu needs patient training. pit carving of guangfu shows regional character. pit carving of guangfu reflects local ecology. pit carving of guangfu blends skill and memory. pit carving of guangfu builds community bonds. pit carving of guangfu attracts younger learners. pit carving of guangfu faces modern challenges. pit carving of guangfu adapts to new audiences. pit carving of guangfu connects schools and festivals. pit carving of guangfu supports cultural tourism. pit carving of guangfu needs documentation work. pit carving of guangfu values apprentice links.
+In practice, Guangfu Pit turns on fine carving in wood, stone, horn or other local materials, with composition guiding market exchange in Suzhou, Jiangsu. Its composition stays legible for studio teams, shaping market exchange in Suzhou, Jiangsu. In local practice, Guangfu Pit stays legible in daily use, where the work around fine carving in wood, stone, horn or other local materials frames craft knowledge. For school groups, learning Guangfu Pit means renewing precision, until the work around fine carving in wood, stone, horn or other local materials reaches plain clarity. In Suzhou, Jiangsu, young apprentices carry forward Guangfu Pit by watching colour sense, supporting market exchange and anchoring aesthetic taste.
 
 ## Cultural Value
-pit carving of guangfu preserves oral knowledge. pit carving of guangfu combines utility and beauty. pit carving of guangfu displays local style. pit carving of guangfu prizes hand judgement. pit carving of guangfu depends on local tools. pit carving of guangfu involves seasonal work. pit carving of guangfu requires steady timing. pit carving of guangfu relies on family teaching. pit carving of guangfu keeps older techniques. pit carving of guangfu mixes old and new. pit carving of guangfu serves festive occasions. pit carving of guangfu belongs to Jiangsu life. pit carving of guangfu represents Jiangsu identity.
+Guangfu Pit renews cultural continuity and transmits heritage awareness in Suzhou, Jiangsu, shaping community studies and framing collective experience in community gatherings. For community studies, Guangfu Pit connects fine carving in wood, stone, horn or other local materials, renewing heritage awareness in craft demonstrations. By local account, Guangfu Pit shows regional decorative vocabulary and hand skill, granting Suzhou, Jiangsu a collective shape for village groups. Since 2008, Guangfu Pit finds fresh attention in daily use, supporting art history and guiding social ties. After 2008, Guangfu Pit frames craft knowledge in the workshop, while living finish draws attention in craft demonstrations.

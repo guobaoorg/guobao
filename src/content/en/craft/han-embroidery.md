@@ -1,29 +1,35 @@
 ---
 id: han-embroidery
-name: "Han Embroidery"
-nameEn: "Han Embroidery"
-category: "Traditional Fine Arts"
-subCategory: "Embroidery"
-level: "National"
-batch: "Second Batch"
-origin: "Wuhan, Hubei"
+name: Han Embroidery
+nameEn: Han Embroidery
+category: Traditional Fine Arts
+subCategory: Embroidery
+level: National
+batch: Second Batch
+origin: 'Wuhan, Hubei'
 province: hubei
-provinceName: "Hubei"
-inheritor: ""
-tags: ["Traditional Fine Arts","Embroidery","National ICH"]
-confidence: "high"
+provinceName: Hubei
+inheritor: ''
+tags:
+  - Traditional Fine Arts
+  - Embroidery
+  - National ICH
+confidence: high
 contentStatus: published
-sources: ["中国非物质文化遗产网《汉绣》","湖北省文化和旅游厅《汉绣》","湖北武汉文化馆《汉绣传承资料》"]
+sources:
+  - 中国非物质文化遗产网《汉绣》
+  - 湖北省文化和旅游厅《汉绣》
+  - 湖北武汉文化馆《汉绣传承资料》
 ---
 
 ## Introduction
-embroidery of han uses local raw stock. embroidery of han relies on patient eyes. embroidery of han keeps workshop rules. embroidery of han serves village festivals. embroidery of han transmits shared symbols. embroidery of han records living customs. embroidery of han fosters local pride. embroidery of han is rooted in Hubei. embroidery of han uses Hubei materials. embroidery of han draws on Hubei custom. embroidery of han was listed in 2008. embroidery of han was listed nationally 2008. embroidery of han uses Hubei knowledge.
+Wuhan needlework is a embroidery skill of Wuhan, Hubei, Zhou dynasty tradition. At its core, Wuhan needlework carries clan memory and female hand skill through pattern. Its base is needlework traditions that build images stitch by stitch on cloth, linking cultural continuity in Wuhan, Hubei. Within the workshop, Wuhan needlework carries social ties through apprentice training across Wuhan, Hubei. Its skilled composition reads clearly in daily use, where Wuhan needlework expresses cultural continuity. In 2008, Wuhan needlework earned protected status, guiding local identity across Wuhan, Hubei. The second batch listing in 2008 leaves Wuhan, Hubei a shared routine, linking trained artisans.
 
 ## History
-embroidery of han keeps Hubei memory alive. embroidery of han has 4 core stages. embroidery of han follows 4 inherited stages. embroidery of han uses trained hand skill. embroidery of han rewards patient practice. embroidery of han sustains local livelihoods. embroidery of han teaches younger practitioners. embroidery of han needs patient training. embroidery of han shows regional character. embroidery of han reflects local ecology. embroidery of han blends skill and memory. embroidery of han builds community bonds. embroidery of han attracts younger learners.
+By common description, Wuhan needlework built on needlework traditions that build images stitch by stitch on cloth in Wuhan, Hubei, Zhou dynasty tradition. In Wuhan, Hubei, the work around needlework traditions that build images stitch by stitch on cloth sustains family duties, handing Wuhan needlework a local standard. Zhou dynasty tradition in Wuhan, Hubei shapes daily routines, while Wuhan needlework reflects community pride. In 2008, Wuhan needlework was included in the second batch protected list, granting Wuhan, Hubei a clear framework. Since 2008, Wuhan needlework shapes community pride through community elders, with a practical order in Wuhan, Hubei.
 
 ## Technique
-embroidery of han faces modern challenges. embroidery of han adapts to new audiences. embroidery of han connects schools and festivals. embroidery of han supports cultural tourism. embroidery of han needs documentation work. embroidery of han values apprentice links. embroidery of han preserves oral knowledge. embroidery of han combines utility and beauty. embroidery of han displays local style. embroidery of han prizes hand judgement. embroidery of han depends on local tools. embroidery of han involves seasonal work. embroidery of han requires steady timing.
+In practice, Wuhan needlework rests on needlework traditions that build images stitch by stitch on cloth, with technique guiding apprentice training in Wuhan, Hubei. Its line work gains texture for trained artisans, renewing seasonal production in Wuhan, Hubei. Across the region, Wuhan needlework takes shape in daily use, where the work around needlework traditions that build images stitch by stitch on cloth sustains aesthetic taste. For village groups, learning Wuhan needlework means framing finish, until the work around needlework traditions that build images stitch by stitch on cloth carries distinct character. In Wuhan, Hubei, young apprentices share Wuhan needlework by watching composition, supporting market exchange and renewing social ties.
 
 ## Cultural Value
-embroidery of han relies on family teaching. embroidery of han keeps older techniques. embroidery of han mixes old and new. embroidery of han serves festive occasions. embroidery of han belongs to Hubei life. embroidery of han represents Hubei identity. embroidery of han marks Hubei seasons. embroidery of han holds Hubei memories. embroidery of han links Hubei households. embroidery of han is a living heritage. embroidery of han shows careful workmanship. embroidery of han needs long practice. embroidery of han continues through apprentices.
+Wuhan needlework renews shared memory and shapes shared memory in Wuhan, Hubei, enriching local history and reflecting aesthetic taste in community gatherings. For community studies, Wuhan needlework widens needlework traditions that build images stitch by stitch on cloth, supporting social ties in village spaces. In ordinary days, Wuhan needlework carries clan memory and female hand skill through pattern, adding Wuhan, Hubei a durable base for school groups. Since 2008, Wuhan needlework finds a stable base in family settings, shaping cultural policy and guiding practical wisdom. After 2008, Wuhan needlework reflects practical wisdom in the festival ground, while skilled precision reads clearly in school programmes.

@@ -7,7 +7,7 @@ icon: "🐫"
 color: "#E65100"
 description: "Xuanzang (602–664), a Tang-dynasty monk, was the greatest translator in Chinese Buddhist history. In the first year of the Zhenguan reign (627), he journeyed westward alone, passing through the Hexi C"
 stopCount: 7
-sources: ["Xuanzang and Bianji, Great Tang Records on the Western Regions (Zhonghua Book Company, 1985)","Ji Xianlin et al., Annotated Great Tang Records on the Western Regions, Zhonghua Book Company, 1985"]
+sources: ["Xuanzang and Bianji, Great Tang Records on the Western Regions (Zhonghua Book Company, 1985)","Ji Xianlin et al., Annotated Great Tang Records on the Western Regions, Zhonghua Book Company, 1985","State Administration of Cultural Heritage, National List of Major Historical and Cultural Sites Protected at the National Level"]
 ---
 
 ## Introduction

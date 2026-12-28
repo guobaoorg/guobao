@@ -7,7 +7,7 @@ icon: "🧱"
 color: "#BF360C"
 description: "The Qi Great Wall is the oldest surviving Great Wall with accurate archaeological evidence, known as the 'Father of the Great Wall.'"
 stopCount: 3
-sources: ["Shandong Provincial People's Congress, Regulations on the Protection of the Great Wall of Qi (2022)","National Cultural Heritage Administration, Atlas of Chinese Cultural Relics: Shandong Volume"]
+sources: ["Shandong Provincial People's Congress, Regulations on the Protection of the Great Wall of Qi (2022)","National Cultural Heritage Administration, Atlas of Chinese Cultural Relics: Shandong Volume","State Administration of Cultural Heritage, National List of Major Historical and Cultural Sites Protected at the National Level"]
 ---
 
 ## Introduction
@@ -42,3 +42,15 @@ The Great Wall of Qi is among the earliest surviving long walls in China. Built 
 The remains include wall foundations, passes such as Jinyang Pass and Muling Pass, beacon sites and associated settlements. Much of the wall has weathered into low stone banks and earthen ridges that must be identified through archaeological survey, remote sensing and documentary research. The site is protected as a national key cultural relic, and Shandong has enacted dedicated regulations for its conservation. The Great Wall of Qi National Cultural Park connects the wall with Qi cultural sites, traditional villages and local landscapes. Visitors should keep to marked trails, avoid walking on fragile wall bases and respect the agricultural land and villages along the route.
 
 Local communities are essential to the protection of the Great Wall of Qi. Many surviving sections lie among farmland, orchards and woodlands, where villagers have long known the stone ridges and their stories. Heritage authorities work with local guardians, schools and museums to carry out patrols, field documentation and public archaeology programmes. Because the remains are ancient and fragile, visitors should not climb, dig or remove stones, and tourism development must respect the landscape setting of the wall.
+
+
+The Qi Great Wall is older than the more famous Qin wall: its earliest sections were built during the Spring and Autumn period and expanded during the Warring States period by the state of Qi, reaching roughly 600 kilometres from what is now Changqing in Jinan to the Yellow Sea coast near Qingdao. Its builders made use of mountain ridges and rivers, combining rammed earth, piled stone and natural cliffs rather than maintaining one uniform wall. Passes such as Muli Pass and Qing Shiguan controlled roads between the Shandong plain and the interior, and beacon platforms were spaced along the line for signalling. Much of the surviving fabric is low and overgrown, so visits require care: walk on marked trails, do not climb fragile walls, and combine the route with local museums and village guides who can point out gate sites and pottery fragments in the surrounding fields.
+
+
+Local museums help distinguish surviving rammed-earth sections from reconstructed markers and explain how the wall fitted into the wider defence system.
+
+
+Visitors should also note that some sections lie on private farmland, so access is best arranged through marked routes and local guides.
+
+
+Allow extra time for walking between dispersed remains, as many sections are not connected by a single visitor path.

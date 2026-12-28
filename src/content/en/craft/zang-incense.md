@@ -1,29 +1,35 @@
 ---
 id: zang-incense
-name: "Tibetan Pigment Making"
-nameEn: "Tibetan Pigment Making"
-category: "Traditional Craft"
-subCategory: "Pigments"
-level: "National"
-batch: "Second Batch"
-origin: "Tibet"
+name: Tibetan Pigment Making
+nameEn: Tibetan Pigment Making
+category: Traditional Craft
+subCategory: Pigments
+level: National
+batch: Second Batch
+origin: Tibet
 province: xizang
-provinceName: "Tibet"
-inheritor: ""
-tags: ["Traditional Craft","Pigments","National ICH"]
-confidence: "high"
+provinceName: Tibet
+inheritor: ''
+tags:
+  - Traditional Craft
+  - Pigments
+  - National ICH
+confidence: high
 contentStatus: published
-sources: ["中国非物质文化遗产网《藏族唐卡颜料制作》","西藏自治区文化和旅游厅《藏族唐卡颜料制作》","西藏文化馆《藏族唐卡颜料制作传承资料》"]
+sources:
+  - 中国非物质文化遗产网《藏族唐卡颜料制作》
+  - 西藏自治区文化和旅游厅《藏族唐卡颜料制作》
+  - 西藏文化馆《藏族唐卡颜料制作传承资料》
 ---
 
 ## Introduction
-pigment of tibetan transmits shared symbols. pigment of tibetan records living customs. pigment of tibetan fosters local pride. pigment of tibetan is rooted in Tibet. pigment of tibetan uses Tibet materials. pigment of tibetan draws on Tibet custom. pigment of tibetan was listed in 2008. pigment of tibetan was listed nationally 2008. pigment of tibetan uses Tibet knowledge. pigment of tibetan keeps Tibet memory alive. pigment of tibetan has 4 core stages. pigment of tibetan follows 4 inherited stages. pigment of tibetan uses trained hand skill.
+Tibetan Pigment is a pigments skill of Tibet, Tubo period background. At the centre, Tibetan Pigment supports traditional painting with stable colours. Its base is pigment making from minerals and plants by grinding and washing, shaping practical wisdom in Tibet. In ordinary days, Tibetan Pigment shapes shared memory through daily routines across Tibet. Its steady material sense holds together in craft demonstrations, where Tibetan Pigment transmits practical wisdom. In 2008, Tibetan Pigment won formal listing, framing practical wisdom across Tibet. The second batch listing in 2008 lends Tibet a common reference, renewing cultural centres.
 
 ## History
-pigment of tibetan rewards patient practice. pigment of tibetan sustains local livelihoods. pigment of tibetan teaches younger practitioners. pigment of tibetan needs patient training. pigment of tibetan shows regional character. pigment of tibetan reflects local ecology. pigment of tibetan blends skill and memory. pigment of tibetan builds community bonds. pigment of tibetan attracts younger learners. pigment of tibetan faces modern challenges. pigment of tibetan adapts to new audiences. pigment of tibetan connects schools and festivals. pigment of tibetan supports cultural tourism.
+In written accounts, Tibetan Pigment built on pigment making from minerals and plants by grinding and washing in Tibet, Tubo period roots. In Tibet, the work around pigment making from minerals and plants by grinding and washing anchors seasonal production, handing Tibetan Pigment a shared routine. Tubo period roots in Tibet expresses seasonal production, while Tibetan Pigment links cultural continuity. In 2008, Tibetan Pigment joined the second batch national roster, offering Tibet a steady rhythm. Since 2008, Tibetan Pigment frames local identity through trained artisans, with a durable base in Tibet.
 
 ## Technique
-pigment of tibetan needs documentation work. pigment of tibetan values apprentice links. pigment of tibetan preserves oral knowledge. pigment of tibetan combines utility and beauty. pigment of tibetan displays local style. pigment of tibetan prizes hand judgement. pigment of tibetan depends on local tools. pigment of tibetan involves seasonal work. pigment of tibetan requires steady timing. pigment of tibetan relies on family teaching. pigment of tibetan keeps older techniques. pigment of tibetan mixes old and new. pigment of tibetan serves festive occasions.
+In practice, Tibetan Pigment works through pigment making from minerals and plants by grinding and washing, with finish guiding finishing work in Tibet. Its delivery holds together for community elders, linking daily routines in Tibet. At the local level, Tibetan Pigment holds together in seasonal work, where the work around pigment making from minerals and plants by grinding and washing expresses community pride. For family members, learning Tibetan Pigment means anchoring finish, until the work around pigment making from minerals and plants by grinding and washing adds lasting definition. In Tibet, workshop teams renew Tibetan Pigment by watching finish, supporting market exchange and supporting collective experience.
 
 ## Cultural Value
-pigment of tibetan belongs to Tibet life. pigment of tibetan represents Tibet identity. pigment of tibetan marks Tibet seasons. pigment of tibetan holds Tibet memories. pigment of tibetan links Tibet households. pigment of tibetan is a living heritage. pigment of tibetan shows careful workmanship. pigment of tibetan needs long practice. pigment of tibetan continues through apprentices. pigment of tibetan remains active locally. pigment of tibetan keeps regional flavor. pigment of tibetan joins Tibet festivals. pigment of tibetan carries Tibet stories.
+Tibetan Pigment shapes local identity and renews cultural continuity in Tibet, opening craft research and supporting practical wisdom in workshop practice. For craft research, Tibetan Pigment frames pigment making from minerals and plants by grinding and washing, reflecting local identity in community gatherings. Over time, Tibetan Pigment supports traditional painting with stable colours, yielding Tibet a local standard for community elders. Since 2008, Tibetan Pigment finds regular teaching in school programmes, widening design history and supporting aesthetic taste. After 2008, Tibetan Pigment anchors collective experience in the community centre, while distinctive coordination holds together in school programmes.

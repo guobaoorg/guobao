@@ -7,7 +7,7 @@ icon: "⚔️"
 color: "#795548"
 description: "Naraka: Bladepoint is a martial arts-style multiplayer action battle royale game developed by 24 Entertainment Studio under NetEase Games. Players take the form of various warriors, competing for survival in cold-we"
 stopCount: 6
-sources: ["24 Entertainment, Naraka: Bladepoint official website","National Cultural Heritage Administration, Atlas of Chinese Cultural Relics: Gansu Volume"]
+sources: ["24 Entertainment, Naraka: Bladepoint official website","National Cultural Heritage Administration, Atlas of Chinese Cultural Relics: Gansu Volume","State Administration of Cultural Heritage, National List of Major Historical and Cultural Sites Protected at the National Level"]
 ---
 
 ## Introduction

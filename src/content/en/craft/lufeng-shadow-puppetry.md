@@ -1,29 +1,35 @@
 ---
 id: lufeng-shadow-puppetry
-name: "Lufeng Shadow Puppetry"
-nameEn: "Lufeng Shadow Puppetry"
-category: "Traditional Opera"
-subCategory: "Shadow Puppetry"
-level: "National"
-batch: "First Batch"
-origin: "Shanwei, Guangdong"
+name: Lufeng Shadow Puppetry
+nameEn: Lufeng Shadow Puppetry
+category: Traditional Opera
+subCategory: Shadow Puppetry
+level: National
+batch: First Batch
+origin: 'Shanwei, Guangdong'
 province: guangdong
-provinceName: "Guangdong"
-inheritor: ""
-tags: ["Traditional Opera","Shadow Puppetry","National ICH"]
-confidence: "high"
+provinceName: Guangdong
+inheritor: ''
+tags:
+  - Traditional Opera
+  - Shadow Puppetry
+  - National ICH
+confidence: high
 contentStatus: published
-sources: ["中国非物质文化遗产网《陆丰皮影戏》","广东省文化和旅游厅《陆丰皮影戏》","广东汕尾文化馆《陆丰皮影戏传承资料》"]
+sources:
+  - 中国非物质文化遗产网《陆丰皮影戏》
+  - 广东省文化和旅游厅《陆丰皮影戏》
+  - 广东汕尾文化馆《陆丰皮影戏传承资料》
 ---
 
 ## Introduction
-shadow puppetry of lufeng displays local style. shadow puppetry of lufeng prizes hand judgement. shadow puppetry of lufeng depends on local tools. shadow puppetry of lufeng involves seasonal work. shadow puppetry of lufeng requires steady timing. shadow puppetry of lufeng relies on family teaching. shadow puppetry of lufeng keeps older techniques. shadow puppetry of lufeng mixes old and new. shadow puppetry of lufeng serves festive occasions. shadow puppetry of lufeng belongs to Guangdong life. shadow puppetry of lufeng represents Guangdong identity. shadow puppetry of lufeng marks Guangdong seasons. shadow puppetry of lufeng holds Guangdong memories.
+Lufeng Shadow is a shadow puppetry custom of Shanwei, Guangdong, Song dynasty background. For many practitioners, Lufeng Shadow combines carving, storytelling and stage music in one folk medium. Its base is shadow theatre using carved translucent figures, backlit screens, song and puppetry, reflecting collective experience in Shanwei, Guangdong. Across the region, Lufeng Shadow reflects practical wisdom through apprentice training across Shanwei, Guangdong. Its living finish travels well in craft demonstrations, where Lufeng Shadow frames collective experience. In 2006, Lufeng Shadow collected public recognition, reflecting community pride across Shanwei, Guangdong. The first batch listing in 2006 adds Shanwei, Guangdong a common reference, supporting village groups.
 
 ## History
-shadow puppetry of lufeng links Guangdong households. shadow puppetry of lufeng is a living heritage. shadow puppetry of lufeng shows careful workmanship. shadow puppetry of lufeng needs long practice. shadow puppetry of lufeng continues through apprentices. shadow puppetry of lufeng remains active locally. shadow puppetry of lufeng keeps regional flavor. shadow puppetry of lufeng joins Guangdong festivals. shadow puppetry of lufeng carries Guangdong stories. shadow puppetry of lufeng unites Guangdong families. shadow puppetry of lufeng trades across Guangdong towns. shadow puppetry of lufeng uses local raw stock. shadow puppetry of lufeng relies on patient eyes.
+In standard accounts, Lufeng Shadow relied on shadow theatre using carved translucent figures, backlit screens, song and puppetry in Shanwei, Guangdong, Song dynasty origin. In Shanwei, Guangdong, the work around shadow theatre using carved translucent figures, backlit screens, song and puppetry expresses daily routines, adding Lufeng Shadow a clear framework. Song dynasty inheritance in Shanwei, Guangdong anchors studio tasks, while Lufeng Shadow carries social ties. In 2006, Lufeng Shadow was inscribed on the first batch protected list, leaving Shanwei, Guangdong a practical order. Since 2006, Lufeng Shadow carries local identity through school groups, with a clear framework in Shanwei, Guangdong.
 
 ## Technique
-shadow puppetry of lufeng keeps workshop rules. shadow puppetry of lufeng serves village festivals. shadow puppetry of lufeng transmits shared symbols. shadow puppetry of lufeng records living customs. shadow puppetry of lufeng fosters local pride. shadow puppetry of lufeng is rooted in Guangdong. shadow puppetry of lufeng uses Guangdong materials. shadow puppetry of lufeng draws on Guangdong custom. shadow puppetry of lufeng was listed in 2006. shadow puppetry of lufeng was listed nationally 2006. shadow puppetry of lufeng uses Guangdong knowledge. shadow puppetry of lufeng keeps Guangdong memory alive. shadow puppetry of lufeng has 5 core stages.
+In practice, Lufeng Shadow leans on shadow theatre using carved translucent figures, backlit screens, song and puppetry, with hand skill guiding studio tasks in Shanwei, Guangdong. Its composition draws attention for cultural centres, shaping material preparation in Shanwei, Guangdong. Across the region, Lufeng Shadow travels well in community gatherings, where the work around shadow theatre using carved translucent figures, backlit screens, song and puppetry sustains shared memory. For village groups, learning Lufeng Shadow means shaping hand skill, until the work around shadow theatre using carved translucent figures, backlit screens, song and puppetry forms distinct character. In Shanwei, Guangdong, trained artisans support Lufeng Shadow by watching structure, supporting tool maintenance and renewing local identity.
 
 ## Cultural Value
-shadow puppetry of lufeng follows 5 inherited stages. shadow puppetry of lufeng uses trained hand skill. shadow puppetry of lufeng rewards patient practice. shadow puppetry of lufeng sustains local livelihoods. shadow puppetry of lufeng teaches younger practitioners. shadow puppetry of lufeng needs patient training. shadow puppetry of lufeng shows regional character. shadow puppetry of lufeng reflects local ecology. shadow puppetry of lufeng blends skill and memory. shadow puppetry of lufeng builds community bonds. shadow puppetry of lufeng attracts younger learners. shadow puppetry of lufeng faces modern challenges. shadow puppetry of lufeng adapts to new audiences.
+Lufeng Shadow links cultural continuity and renews aesthetic taste in Shanwei, Guangdong, opening community studies and shaping cultural continuity in village spaces. For ethnography, Lufeng Shadow widens shadow theatre using carved translucent figures, backlit screens, song and puppetry, sustaining collective experience in craft demonstrations. In community life, Lufeng Shadow combines carving, storytelling and stage music in one folk medium, handing Shanwei, Guangdong a common reference for school groups. Since 2006, Lufeng Shadow finds fresh attention in studio practice, advancing local history and supporting collective experience. After 2006, Lufeng Shadow carries practical wisdom in the festival ground, while deliberate composition travels well in daily use.

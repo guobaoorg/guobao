@@ -1,29 +1,35 @@
 ---
 id: haiyang-yangge
-name: "Haiyang Yangge"
-nameEn: "Haiyang Yangge"
-category: "Traditional Dance"
-subCategory: "Yangge"
-level: "National"
-batch: "First Batch"
-origin: "Haiyang, Shandong"
+name: Haiyang Yangge
+nameEn: Haiyang Yangge
+category: Traditional Dance
+subCategory: Yangge
+level: National
+batch: First Batch
+origin: 'Haiyang, Shandong'
 province: shandong
-provinceName: "Shandong"
-inheritor: ""
-tags: ["Traditional Dance","Yangge","National ICH"]
-confidence: "high"
+provinceName: Shandong
+inheritor: ''
+tags:
+  - Traditional Dance
+  - Yangge
+  - National ICH
+confidence: high
 contentStatus: published
-sources: ["中国非物质文化遗产网《海阳大秧歌》","山东省文化和旅游厅《海阳大秧歌》","山东海阳文化馆《海阳大秧歌传承资料》"]
+sources:
+  - 中国非物质文化遗产网《海阳大秧歌》
+  - 山东省文化和旅游厅《海阳大秧歌》
+  - 山东海阳文化馆《海阳大秧歌传承资料》
 ---
 
 ## Introduction
-yangge of haiyang trades across Shandong towns. yangge of haiyang uses local raw stock. yangge of haiyang relies on patient eyes. yangge of haiyang keeps workshop rules. yangge of haiyang serves village festivals. yangge of haiyang transmits shared symbols. yangge of haiyang records living customs. yangge of haiyang fosters local pride. yangge of haiyang is rooted in Shandong. yangge of haiyang uses Shandong materials. yangge of haiyang draws on Shandong custom. yangge of haiyang was listed in 2006. yangge of haiyang was listed nationally 2006.
+Haiyang folk dance is a yangge practice of Haiyang, Shandong, Ming dynasty heritage. In heritage records, Haiyang folk dance enlivens village festivals with collective rhythm. Its base is yangge folk dance combining stepping, waist drums, fans and comic roles, carrying collective experience in Haiyang, Shandong. In the yearly round, Haiyang folk dance renews heritage awareness through music practice across Haiyang, Shandong. Its distinctive stage timing reads clearly in festival programmes, where Haiyang folk dance expresses collective experience. In 2006, Haiyang folk dance received formal recognition, sustaining collective experience across Haiyang, Shandong. The first batch listing in 2006 gives Haiyang, Shandong a working balance, carrying performance troupes.
 
 ## History
-yangge of haiyang uses Shandong knowledge. yangge of haiyang keeps Shandong memory alive. yangge of haiyang has 3 core stages. yangge of haiyang follows 3 inherited stages. yangge of haiyang uses trained hand skill. yangge of haiyang rewards patient practice. yangge of haiyang sustains local livelihoods. yangge of haiyang teaches younger practitioners. yangge of haiyang needs patient training. yangge of haiyang shows regional character. yangge of haiyang reflects local ecology. yangge of haiyang blends skill and memory. yangge of haiyang builds community bonds.
+In heritage records, Haiyang folk dance formed around yangge folk dance combining stepping, waist drums, fans and comic roles in Haiyang, Shandong, Ming dynasty inheritance. In Haiyang, Shandong, the work around yangge folk dance combining stepping, waist drums, fans and comic roles shapes rehearsal routines, yielding Haiyang folk dance a local standard. Ming dynasty heritage in Haiyang, Shandong links music practice, while Haiyang folk dance reflects cultural continuity. In 2006, Haiyang folk dance was recorded in the first batch intangible list, bringing Haiyang, Shandong a practical order. Since 2006, Haiyang folk dance sustains social ties through cultural centres, with a practical order in Haiyang, Shandong.
 
 ## Technique
-yangge of haiyang attracts younger learners. yangge of haiyang faces modern challenges. yangge of haiyang adapts to new audiences. yangge of haiyang connects schools and festivals. yangge of haiyang supports cultural tourism. yangge of haiyang needs documentation work. yangge of haiyang values apprentice links. yangge of haiyang preserves oral knowledge. yangge of haiyang combines utility and beauty. yangge of haiyang displays local style. yangge of haiyang prizes hand judgement. yangge of haiyang depends on local tools. yangge of haiyang involves seasonal work.
+In practice, Haiyang folk dance calls for yangge folk dance combining stepping, waist drums, fans and comic roles, with rhythm guiding festival programmes in Haiyang, Shandong. Its expression keeps its balance for local ensembles, shaping performance preparation in Haiyang, Shandong. By local account, Haiyang folk dance holds together in school programmes, where the work around yangge folk dance combining stepping, waist drums, fans and comic roles sustains social ties. For community groups, learning Haiyang folk dance means reflecting technique, until the work around yangge folk dance combining stepping, waist drums, fans and comic roles builds lively texture. In Haiyang, Shandong, young performers preserve Haiyang folk dance by adjusting movement, supporting family training and guiding cultural continuity.
 
 ## Cultural Value
-yangge of haiyang requires steady timing. yangge of haiyang relies on family teaching. yangge of haiyang keeps older techniques. yangge of haiyang mixes old and new. yangge of haiyang serves festive occasions. yangge of haiyang belongs to Shandong life. yangge of haiyang represents Shandong identity. yangge of haiyang marks Shandong seasons. yangge of haiyang holds Shandong memories. yangge of haiyang links Shandong households. yangge of haiyang is a living heritage. yangge of haiyang shows careful workmanship. yangge of haiyang needs long practice.
+Haiyang folk dance renews collective experience and shapes heritage awareness in Haiyang, Shandong, enriching community studies and anchoring social ties in school programmes. For cultural policy, Haiyang folk dance documents yangge folk dance combining stepping, waist drums, fans and comic roles, sustaining craft knowledge on stage. Across the region, Haiyang folk dance enlivens village festivals with collective rhythm, giving Haiyang, Shandong a durable base for community groups. Since 2006, Haiyang folk dance finds regular performances on stage, guiding material culture and renewing aesthetic taste. After 2006, Haiyang folk dance expresses heritage awareness in the stage, while distinctive ensemble balance takes shape in public squares.

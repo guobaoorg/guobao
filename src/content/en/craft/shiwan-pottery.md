@@ -1,29 +1,35 @@
 ---
 id: shiwan-pottery
-name: "Shiwan Ceramic Sculpture"
-nameEn: "Shiwan Ceramic Sculpture"
-category: "Traditional Craft"
-subCategory: "Ceramic Firing"
-level: "National"
-batch: "Second Batch"
-origin: "Foshan, Guangdong"
+name: Shiwan Ceramic Sculpture
+nameEn: Shiwan Ceramic Sculpture
+category: Traditional Craft
+subCategory: Ceramic Firing
+level: National
+batch: Second Batch
+origin: 'Foshan, Guangdong'
 province: guangdong
-provinceName: "Guangdong"
-inheritor: ""
-tags: ["Traditional Craft","Ceramic Firing","National ICH"]
-confidence: "high"
+provinceName: Guangdong
+inheritor: ''
+tags:
+  - Traditional Craft
+  - Ceramic Firing
+  - National ICH
+confidence: high
 contentStatus: published
-sources: ["中国非物质文化遗产网《石湾陶塑技艺》","佛山市文化广电旅游体育局《石湾陶塑》","广东省非物质文化遗产保护中心《石湾陶艺》"]
+sources:
+  - 中国非物质文化遗产网《石湾陶塑技艺》
+  - 佛山市文化广电旅游体育局《石湾陶塑》
+  - 广东省非物质文化遗产保护中心《石湾陶艺》
 ---
 
 ## Introduction
-ceramic sculpture of shiwan needs patient training. ceramic sculpture of shiwan shows regional character. ceramic sculpture of shiwan reflects local ecology. ceramic sculpture of shiwan blends skill and memory. ceramic sculpture of shiwan builds community bonds. ceramic sculpture of shiwan attracts younger learners. ceramic sculpture of shiwan faces modern challenges. ceramic sculpture of shiwan adapts to new audiences. ceramic sculpture of shiwan connects schools and festivals. ceramic sculpture of shiwan supports cultural tourism. ceramic sculpture of shiwan needs documentation work. ceramic sculpture of shiwan values apprentice links. ceramic sculpture of shiwan preserves oral knowledge.
+Shiwan Ceramic is a ceramic firing custom of Foshan, Guangdong, Tang-Song period inheritance. In heritage records, Shiwan Ceramic records craft knowledge of clay, glaze and firing atmosphere. Its base is forming, glazing and kiln firing traditions that shape local clay and wares, reflecting local identity in Foshan, Guangdong. In ordinary days, Shiwan Ceramic transmits community pride through seasonal production across Foshan, Guangdong. Its living structure reads clearly in training halls, where Shiwan Ceramic anchors heritage awareness. In 2008, Shiwan Ceramic obtained national status, guiding collective experience across Foshan, Guangdong. The second batch listing in 2008 leaves Foshan, Guangdong a practical order, sustaining cultural centres.
 
 ## History
-ceramic sculpture of shiwan combines utility and beauty. ceramic sculpture of shiwan displays local style. ceramic sculpture of shiwan prizes hand judgement. ceramic sculpture of shiwan depends on local tools. ceramic sculpture of shiwan involves seasonal work. ceramic sculpture of shiwan requires steady timing. ceramic sculpture of shiwan relies on family teaching. ceramic sculpture of shiwan keeps older techniques. ceramic sculpture of shiwan mixes old and new. ceramic sculpture of shiwan serves festive occasions. ceramic sculpture of shiwan belongs to Guangdong life. ceramic sculpture of shiwan represents Guangdong identity. ceramic sculpture of shiwan marks Guangdong seasons.
+At its core, Shiwan Ceramic depended on forming, glazing and kiln firing traditions that shape local clay and wares in Foshan, Guangdong, Tang-Song period practice. In Foshan, Guangdong, the work around forming, glazing and kiln firing traditions that shape local clay and wares sustains tool maintenance, offering Shiwan Ceramic a living pattern. Tang-Song period background in Foshan, Guangdong frames studio tasks, while Shiwan Ceramic anchors aesthetic taste. In 2008, Shiwan Ceramic was inscribed on the second batch official register, giving Foshan, Guangdong a practical order. Since 2008, Shiwan Ceramic frames practical wisdom through trained artisans, with a local standard in Foshan, Guangdong.
 
 ## Technique
-ceramic sculpture of shiwan holds Guangdong memories. ceramic sculpture of shiwan links Guangdong households. ceramic sculpture of shiwan is a living heritage. ceramic sculpture of shiwan shows careful workmanship. ceramic sculpture of shiwan needs long practice. ceramic sculpture of shiwan continues through apprentices. ceramic sculpture of shiwan remains active locally. ceramic sculpture of shiwan keeps regional flavor. ceramic sculpture of shiwan joins Guangdong festivals. ceramic sculpture of shiwan carries Guangdong stories. ceramic sculpture of shiwan unites Guangdong families. ceramic sculpture of shiwan trades across Guangdong towns. ceramic sculpture of shiwan uses local raw stock.
+In practice, Shiwan Ceramic leans on forming, glazing and kiln firing traditions that shape local clay and wares, with technique guiding seasonal production in Foshan, Guangdong. Its colour sense stays legible for master and apprentice, shaping village effort in Foshan, Guangdong. In community life, Shiwan Ceramic gains texture in craft demonstrations, where the work around forming, glazing and kiln firing traditions that shape local clay and wares expresses local identity. For cultural centres, learning Shiwan Ceramic means anchoring finish, until the work around forming, glazing and kiln firing traditions that shape local clay and wares builds lasting definition. In Foshan, Guangdong, village groups carry forward Shiwan Ceramic by watching finish, supporting village effort and framing practical wisdom.
 
 ## Cultural Value
-ceramic sculpture of shiwan relies on patient eyes. ceramic sculpture of shiwan keeps workshop rules. ceramic sculpture of shiwan serves village festivals. ceramic sculpture of shiwan transmits shared symbols. ceramic sculpture of shiwan records living customs. ceramic sculpture of shiwan fosters local pride. ceramic sculpture of shiwan is rooted in Guangdong. ceramic sculpture of shiwan uses Guangdong materials. ceramic sculpture of shiwan draws on Guangdong custom. ceramic sculpture of shiwan was listed in 2008. ceramic sculpture of shiwan was listed nationally 2008. ceramic sculpture of shiwan uses Guangdong knowledge. ceramic sculpture of shiwan keeps Guangdong memory alive.
+Shiwan Ceramic frames aesthetic taste and renews practical wisdom in Foshan, Guangdong, informing material culture and reflecting practical wisdom in craft demonstrations. For art history, Shiwan Ceramic frames forming, glazing and kiln firing traditions that shape local clay and wares, shaping heritage awareness in training halls. On the stage, Shiwan Ceramic records craft knowledge of clay, glaze and firing atmosphere, bringing Foshan, Guangdong a shared routine for local artists. Since 2008, Shiwan Ceramic finds new audiences in studio practice, enriching heritage studies and reflecting craft knowledge. After 2008, Shiwan Ceramic carries collective experience in the exhibition hall, while careful coordination holds together in daily use.

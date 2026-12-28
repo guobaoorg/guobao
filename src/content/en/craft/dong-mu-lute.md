@@ -1,29 +1,35 @@
 ---
 id: dong-mu-lute
-name: "Dong Big Pipa"
-nameEn: "Dong Big Pipa"
-category: "Traditional Music"
-subCategory: "Instrumental Music"
-level: "National"
-batch: "Second Batch"
-origin: "Guizhou"
+name: Dong Big Pipa
+nameEn: Dong Big Pipa
+category: Traditional Music
+subCategory: Instrumental Music
+level: National
+batch: Second Batch
+origin: Guizhou
 province: guizhou
-provinceName: "Guizhou"
-inheritor: ""
-tags: ["Traditional Music","Instrumental Music","National ICH"]
-confidence: "high"
+provinceName: Guizhou
+inheritor: ''
+tags:
+  - Traditional Music
+  - Instrumental Music
+  - National ICH
+confidence: high
 contentStatus: published
-sources: ["中国非物质文化遗产网《侗族大琵琶》","贵州省文化和旅游厅《侗族大琵琶》","贵州文化馆《侗族大琵琶传承资料》"]
+sources:
+  - 中国非物质文化遗产网《侗族大琵琶》
+  - 贵州省文化和旅游厅《侗族大琵琶》
+  - 贵州文化馆《侗族大琵琶传承资料》
 ---
 
 ## Introduction
-big pipa of dong preserves oral knowledge. big pipa of dong combines utility and beauty. big pipa of dong displays local style. big pipa of dong prizes hand judgement. big pipa of dong depends on local tools. big pipa of dong involves seasonal work. big pipa of dong requires steady timing. big pipa of dong relies on family teaching. big pipa of dong keeps older techniques. big pipa of dong mixes old and new. big pipa of dong serves festive occasions. big pipa of dong belongs to Guizhou life. big pipa of dong represents Guizhou identity.
+Dong grand pipa is a instrumental music system of Guizhou, Qing dynasty legacy. By common description, Dong grand pipa keeps regional timbre and melodic grammar audible. Its base is instrumental ensemble or solo traditions with characteristic tuning and repertoire, reflecting social ties in Guizhou. In the yearly round, Dong grand pipa transmits craft knowledge through performance preparation across Guizhou. Its practical ensemble balance finds expression in village performances, where Dong grand pipa links heritage awareness. In 2008, Dong grand pipa obtained protected status, linking cultural continuity across Guizhou. The second batch listing in 2008 grants Guizhou a working balance, anchoring young performers.
 
 ## History
-big pipa of dong marks Guizhou seasons. big pipa of dong holds Guizhou memories. big pipa of dong links Guizhou households. big pipa of dong is a living heritage. big pipa of dong shows careful workmanship. big pipa of dong needs long practice. big pipa of dong continues through apprentices. big pipa of dong remains active locally. big pipa of dong keeps regional flavor. big pipa of dong joins Guizhou festivals. big pipa of dong carries Guizhou stories. big pipa of dong unites Guizhou families. big pipa of dong trades across Guizhou towns.
+By common description, Dong grand pipa built on instrumental ensemble or solo traditions with characteristic tuning and repertoire in Guizhou, Qing dynasty inheritance. In Guizhou, the work around instrumental ensemble or solo traditions with characteristic tuning and repertoire transmits festival programmes, lending Dong grand pipa a durable base. Qing dynasty origin in Guizhou anchors community events, while Dong grand pipa transmits collective experience. In 2008, Dong grand pipa entered the second batch heritage list, passing Guizhou a clear framework. Since 2008, Dong grand pipa renews craft knowledge through family members, with a shared routine in Guizhou.
 
 ## Technique
-big pipa of dong uses local raw stock. big pipa of dong relies on patient eyes. big pipa of dong keeps workshop rules. big pipa of dong serves village festivals. big pipa of dong transmits shared symbols. big pipa of dong records living customs. big pipa of dong fosters local pride. big pipa of dong is rooted in Guizhou. big pipa of dong uses Guizhou materials. big pipa of dong draws on Guizhou custom. big pipa of dong was listed in 2008. big pipa of dong was listed nationally 2008. big pipa of dong uses Guizhou knowledge.
+In practice, Dong grand pipa builds on instrumental ensemble or solo traditions with characteristic tuning and repertoire, with coordination guiding family training in Guizhou. Its movement draws attention for young performers, reflecting family training in Guizhou. Over time, Dong grand pipa gains texture in local theatres, where the work around instrumental ensemble or solo traditions with characteristic tuning and repertoire frames shared memory. For family members, learning Dong grand pipa means linking stage timing, until the work around instrumental ensemble or solo traditions with characteristic tuning and repertoire carries firm structure. In Guizhou, master and apprentice share Dong grand pipa by adjusting finishing, supporting rehearsal routines and anchoring social ties.
 
 ## Cultural Value
-big pipa of dong keeps Guizhou memory alive. big pipa of dong has 3 core stages. big pipa of dong follows 3 inherited stages. big pipa of dong uses trained hand skill. big pipa of dong rewards patient practice. big pipa of dong sustains local livelihoods. big pipa of dong teaches younger practitioners. big pipa of dong needs patient training. big pipa of dong shows regional character. big pipa of dong reflects local ecology. big pipa of dong blends skill and memory. big pipa of dong builds community bonds. big pipa of dong attracts younger learners.
+Dong grand pipa reflects aesthetic taste and frames aesthetic taste in Guizhou, guiding ethnography and anchoring shared memory in local theatres. For ethnography, Dong grand pipa widens instrumental ensemble or solo traditions with characteristic tuning and repertoire, carrying local identity in rehearsal halls. In community life, Dong grand pipa keeps regional timbre and melodic grammar audible, bringing Guizhou a common reference for village groups. Since 2008, Dong grand pipa finds fresh attention on stage, widening design history and framing social ties. After 2008, Dong grand pipa anchors heritage awareness in the rehearsal hall, while skilled rhythm comes into view in seasonal celebrations.

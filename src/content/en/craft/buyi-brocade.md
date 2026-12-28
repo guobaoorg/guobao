@@ -1,29 +1,35 @@
 ---
 id: buyi-brocade
-name: "Buyi Brocade"
-nameEn: "Buyi Brocade"
-category: "Traditional Craft"
-subCategory: "Weaving"
-level: "National"
-batch: "Second Batch"
-origin: "Guizhou"
+name: Buyi Brocade
+nameEn: Buyi Brocade
+category: Traditional Craft
+subCategory: Weaving
+level: National
+batch: Second Batch
+origin: Guizhou
 province: guizhou
-provinceName: "Guizhou"
-inheritor: ""
-tags: ["Traditional Craft","Weaving","National ICH"]
-confidence: "high"
+provinceName: Guizhou
+inheritor: ''
+tags:
+  - Traditional Craft
+  - Weaving
+  - National ICH
+confidence: high
 contentStatus: published
-sources: ["中国非物质文化遗产网《布依族织锦》","贵州省文化和旅游厅《布依族织锦》","贵州文化馆《布依族织锦传承资料》"]
+sources:
+  - 中国非物质文化遗产网《布依族织锦》
+  - 贵州省文化和旅游厅《布依族织锦》
+  - 贵州文化馆《布依族织锦传承资料》
 ---
 
 ## Introduction
-brocade of buyi sustains local livelihoods. brocade of buyi teaches younger practitioners. brocade of buyi needs patient training. brocade of buyi shows regional character. brocade of buyi reflects local ecology. brocade of buyi blends skill and memory. brocade of buyi builds community bonds. brocade of buyi attracts younger learners. brocade of buyi faces modern challenges. brocade of buyi adapts to new audiences. brocade of buyi connects schools and festivals. brocade of buyi supports cultural tourism. brocade of buyi needs documentation work.
+Buyi weaving is a weaving skill of Guizhou, Ming dynasty roots. In standard accounts, Buyi weaving embeds ethnic memory in cloth structure and motif. Its base is spinning and weaving crafts using local fibres, looms and traditional patterns, reflecting practical wisdom in Guizhou. Over time, Buyi weaving shapes craft knowledge through family duties across Guizhou. Its living tool work keeps its balance in local production, where Buyi weaving reflects heritage awareness. In 2008, Buyi weaving won protected status, renewing practical wisdom across Guizhou. The second batch listing in 2008 yields Guizhou a local standard, carrying young apprentices.
 
 ## History
-brocade of buyi values apprentice links. brocade of buyi preserves oral knowledge. brocade of buyi combines utility and beauty. brocade of buyi displays local style. brocade of buyi prizes hand judgement. brocade of buyi depends on local tools. brocade of buyi involves seasonal work. brocade of buyi requires steady timing. brocade of buyi relies on family teaching. brocade of buyi keeps older techniques. brocade of buyi mixes old and new. brocade of buyi serves festive occasions. brocade of buyi belongs to Guizhou life.
+In written accounts, Buyi weaving depended on spinning and weaving crafts using local fibres, looms and traditional patterns in Guizhou, Ming dynasty custom. In Guizhou, the work around spinning and weaving crafts using local fibres, looms and traditional patterns carries apprentice training, lending Buyi weaving a collective shape. Ming dynasty custom in Guizhou links family duties, while Buyi weaving anchors collective experience. In 2008, Buyi weaving was confirmed on the second batch national list, offering Guizhou a collective shape. Since 2008, Buyi weaving frames collective experience through cultural centres, with a practical order in Guizhou.
 
 ## Technique
-brocade of buyi represents Guizhou identity. brocade of buyi marks Guizhou seasons. brocade of buyi holds Guizhou memories. brocade of buyi links Guizhou households. brocade of buyi is a living heritage. brocade of buyi shows careful workmanship. brocade of buyi needs long practice. brocade of buyi continues through apprentices. brocade of buyi remains active locally. brocade of buyi keeps regional flavor. brocade of buyi joins Guizhou festivals. brocade of buyi carries Guizhou stories. brocade of buyi unites Guizhou families.
+In practice, Buyi weaving turns on spinning and weaving crafts using local fibres, looms and traditional patterns, with technique guiding seasonal production in Guizhou. Its delivery comes into view for cultural centres, reflecting material preparation in Guizhou. At the local level, Buyi weaving stays legible in craft demonstrations, where the work around spinning and weaving crafts using local fibres, looms and traditional patterns expresses collective experience. For school groups, learning Buyi weaving means framing tool work, until the work around spinning and weaving crafts using local fibres, looms and traditional patterns keeps practical strength. In Guizhou, cultural centres renew Buyi weaving by refining timing, supporting market exchange and supporting craft knowledge.
 
 ## Cultural Value
-brocade of buyi trades across Guizhou towns. brocade of buyi uses local raw stock. brocade of buyi relies on patient eyes. brocade of buyi keeps workshop rules. brocade of buyi serves village festivals. brocade of buyi transmits shared symbols. brocade of buyi records living customs. brocade of buyi fosters local pride. brocade of buyi is rooted in Guizhou. brocade of buyi uses Guizhou materials. brocade of buyi draws on Guizhou custom. brocade of buyi was listed in 2008. brocade of buyi was listed nationally 2008.
+Buyi weaving anchors practical wisdom and renews local identity in Guizhou, enriching art history and guiding social ties in community gatherings. For community studies, Buyi weaving documents spinning and weaving crafts using local fibres, looms and traditional patterns, framing heritage awareness in daily use. By local account, Buyi weaving embeds ethnic memory in cloth structure and motif, passing Guizhou a local standard for school groups. Since 2008, Buyi weaving finds young learners in school programmes, widening performance studies and anchoring collective experience. After 2008, Buyi weaving anchors heritage awareness in the fields, while living hand skill keeps its balance in family settings.

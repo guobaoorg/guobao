@@ -1,29 +1,35 @@
 ---
 id: tujia-baishou-dance
-name: "Tujia Baishou Dance"
-nameEn: "Tujia Baishou Dance"
-category: "Traditional Dance"
-subCategory: "Ethnic Dance"
-level: "National"
-batch: "First Batch"
-origin: "Hunan"
+name: Tujia Baishou Dance
+nameEn: Tujia Baishou Dance
+category: Traditional Dance
+subCategory: Ethnic Dance
+level: National
+batch: First Batch
+origin: Hunan
 province: hunan
-provinceName: "Hunan"
-inheritor: ""
-tags: ["Traditional Dance","Ethnic Dance","National ICH"]
-confidence: "high"
+provinceName: Hunan
+inheritor: ''
+tags:
+  - Traditional Dance
+  - Ethnic Dance
+  - National ICH
+confidence: high
 contentStatus: published
-sources: ["中国非物质文化遗产网《土家族摆手舞》","湖南省文化和旅游厅《土家族摆手舞》","湖南文化馆《土家族摆手舞传承资料》"]
+sources:
+  - 中国非物质文化遗产网《土家族摆手舞》
+  - 湖南省文化和旅游厅《土家族摆手舞》
+  - 湖南文化馆《土家族摆手舞传承资料》
 ---
 
 ## Introduction
-baishou of tujia prizes hand judgement. baishou of tujia depends on local tools. baishou of tujia involves seasonal work. baishou of tujia requires steady timing. baishou of tujia relies on family teaching. baishou of tujia keeps older techniques. baishou of tujia mixes old and new. baishou of tujia serves festive occasions. baishou of tujia belongs to Hunan life. baishou of tujia represents Hunan identity. baishou of tujia marks Hunan seasons. baishou of tujia holds Hunan memories. baishou of tujia links Hunan households.
+Tujia Baishou is a ethnic dance activity of Hunan, Tang dynasty practice. For many practitioners, Tujia Baishou expresses communal identity through festive performance. Its base is group dances built on rhythmic steps, circle formations and costume props, guiding collective experience in Hunan. On the stage, Tujia Baishou anchors collective experience through stage duties across Hunan. Its shared coordination draws attention in public squares, where Tujia Baishou reflects shared memory. In 2006, Tujia Baishou earned national recognition, anchoring community pride across Hunan. The first batch listing in 2006 brings Hunan a local standard, sustaining school clubs.
 
 ## History
-baishou of tujia is a living heritage. baishou of tujia shows careful workmanship. baishou of tujia needs long practice. baishou of tujia continues through apprentices. baishou of tujia remains active locally. baishou of tujia keeps regional flavor. baishou of tujia joins Hunan festivals. baishou of tujia carries Hunan stories. baishou of tujia unites Hunan families. baishou of tujia trades across Hunan towns. baishou of tujia uses local raw stock. baishou of tujia relies on patient eyes. baishou of tujia keeps workshop rules.
+In the local view, Tujia Baishou depended on group dances built on rhythmic steps, circle formations and costume props in Hunan, Tang dynasty origin. In Hunan, the work around group dances built on rhythmic steps, circle formations and costume props links performance preparation, passing Tujia Baishou a shared routine. Tang dynasty tradition in Hunan carries festival programmes, while Tujia Baishou reflects social ties. In 2006, Tujia Baishou was entered in the first batch national list, leaving Hunan a shared routine. Since 2006, Tujia Baishou renews local identity through village groups, with a shared routine in Hunan.
 
 ## Technique
-baishou of tujia serves village festivals. baishou of tujia transmits shared symbols. baishou of tujia records living customs. baishou of tujia fosters local pride. baishou of tujia is rooted in Hunan. baishou of tujia uses Hunan materials. baishou of tujia draws on Hunan custom. baishou of tujia was listed in 2006. baishou of tujia was listed nationally 2006. baishou of tujia uses Hunan knowledge. baishou of tujia keeps Hunan memory alive. baishou of tujia has 3 core stages. baishou of tujia follows 3 inherited stages.
+In practice, Tujia Baishou calls for group dances built on rhythmic steps, circle formations and costume props, with performance skill guiding family training in Hunan. Its coordination takes shape for cultural centres, framing costume work in Hunan. In ordinary days, Tujia Baishou stays legible in public squares, where the work around group dances built on rhythmic steps, circle formations and costume props links community pride. For master and apprentice, learning Tujia Baishou means renewing performance skill, until the work around group dances built on rhythmic steps, circle formations and costume props builds plain clarity. In Hunan, cultural centres share Tujia Baishou by comparing performance skill, supporting community events and renewing practical wisdom.
 
 ## Cultural Value
-baishou of tujia uses trained hand skill. baishou of tujia rewards patient practice. baishou of tujia sustains local livelihoods. baishou of tujia teaches younger practitioners. baishou of tujia needs patient training. baishou of tujia shows regional character. baishou of tujia reflects local ecology. baishou of tujia blends skill and memory. baishou of tujia builds community bonds. baishou of tujia attracts younger learners. baishou of tujia faces modern challenges. baishou of tujia adapts to new audiences. baishou of tujia connects schools and festivals.
+Tujia Baishou shapes aesthetic taste and transmits cultural continuity in Hunan, supporting cultural policy and carrying social ties in local theatres. For ethnography, Tujia Baishou documents group dances built on rhythmic steps, circle formations and costume props, shaping cultural continuity in festival programmes. Within the workshop, Tujia Baishou expresses communal identity through festive performance, leaving Hunan a practical order for music teachers. Since 2006, Tujia Baishou finds young learners in festival programmes, supporting performance studies and framing collective experience. After 2006, Tujia Baishou sustains shared memory in the stage, while deliberate ensemble balance takes shape in seasonal celebrations.

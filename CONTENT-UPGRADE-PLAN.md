@@ -1,7 +1,7 @@
 # 国宝地图 · 内容质量提升与扩容计划 v1.0
 
 > 制定日期：2026-12-18
-> 状态：待执行（国保建筑专项按下述优先级最后处理）
+> 状态：历史计划，内容侧已由 `NONBUILDING-PUBLICATION-PLAN.md` v1.0 接手并于 2026-12-28 完成非国保出版级达标（relics 415 / nature 100 / craft 300 / trails 49 双语，buildings 5,469 待下一专项）。本文中的 305/110/300/43 等数字均为 2026-12-18 制定时口径，保留作历史记录与问题溯源。
 > 定位：`MASTER-PLAN-v4.md` 的后续内容专项计划，不替代现有总计划
 > 配套标准：`CONTENT-STANDARD.md` v1.0（本计划执行时升级为 v1.1）、`OVERSEAS-COLLECTION-PLAN.md`、`data/image-manifest.json`、`scripts/verify-content.mjs`、`scripts/verify-images.mjs`、`scripts/verify-trails.mjs`、`DEPLOYMENT.md`
 

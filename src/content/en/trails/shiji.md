@@ -7,7 +7,7 @@ icon: "📜"
 color: "#3E2723"
 description: "\"Records of the Grand Historian\" (Shiji), written by Sima Qian of the Western Han dynasty, is China's first comprehensive biographical history. The entire work comprises 130 chapters and over 526,000 "
 stopCount: 8
-sources: ["Sima Qian, Records of the Grand Historian (Zhonghua Book Company, 1959)","Takigawa Kametaro, Critical Notes on the Records of the Grand Historian, Shanghai Classics Publishing House, 1986"]
+sources: ["Sima Qian, Records of the Grand Historian (Zhonghua Book Company, 1959)","Takigawa Kametaro, Critical Notes on the Records of the Grand Historian, Shanghai Classics Publishing House, 1986","State Administration of Cultural Heritage, National List of Major Historical and Cultural Sites Protected at the National Level"]
 ---
 
 ## Introduction

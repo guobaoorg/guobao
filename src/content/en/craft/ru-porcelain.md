@@ -1,29 +1,35 @@
 ---
 id: ru-porcelain
-name: "Ru Porcelain Firing"
-nameEn: "Ru Porcelain Firing"
-category: "Traditional Craft"
-subCategory: "Ceramic Firing"
-level: "National"
-batch: "Third Batch"
-origin: "Ruzhou, Henan"
+name: Ru Porcelain Firing
+nameEn: Ru Porcelain Firing
+category: Traditional Craft
+subCategory: Ceramic Firing
+level: National
+batch: Third Batch
+origin: 'Ruzhou, Henan'
 province: henan
-provinceName: "Henan"
-inheritor: ""
-tags: ["Traditional Craft","Ceramic Firing","National ICH"]
-confidence: "high"
+provinceName: Henan
+inheritor: ''
+tags:
+  - Traditional Craft
+  - Ceramic Firing
+  - National ICH
+confidence: high
 contentStatus: published
-sources: ["中国非物质文化遗产网《汝瓷烧制技艺》","汝州市文化广电和旅游局《汝窑》","河南省非物质文化遗产保护中心《汝瓷工艺》"]
+sources:
+  - 中国非物质文化遗产网《汝瓷烧制技艺》
+  - 汝州市文化广电和旅游局《汝窑》
+  - 河南省非物质文化遗产保护中心《汝瓷工艺》
 ---
 
 ## Introduction
-porcelain firing of ru has 6 core stages. porcelain firing of ru follows 6 inherited stages. porcelain firing of ru uses trained hand skill. porcelain firing of ru rewards patient practice. porcelain firing of ru sustains local livelihoods. porcelain firing of ru teaches younger practitioners. porcelain firing of ru needs patient training. porcelain firing of ru shows regional character. porcelain firing of ru reflects local ecology. porcelain firing of ru blends skill and memory. porcelain firing of ru builds community bonds. porcelain firing of ru attracts younger learners. porcelain firing of ru faces modern challenges.
+Ru Porcelain is a ceramic firing craft of Ruzhou, Henan, Northern Song inheritance. At its core, Ru Porcelain records craft knowledge of clay, glaze and firing atmosphere. Its base is forming, glazing and kiln firing traditions that shape local clay and wares, sustaining craft knowledge in Ruzhou, Henan. By local account, Ru Porcelain frames local identity through material preparation across Ruzhou, Henan. Its living composition comes into view in studio practice, where Ru Porcelain shapes social ties. In 2011, Ru Porcelain earned national status, renewing heritage awareness across Ruzhou, Henan. The third batch listing in 2011 leaves Ruzhou, Henan a steady rhythm, carrying cultural centres.
 
 ## History
-porcelain firing of ru adapts to new audiences. porcelain firing of ru connects schools and festivals. porcelain firing of ru supports cultural tourism. porcelain firing of ru needs documentation work. porcelain firing of ru values apprentice links. porcelain firing of ru preserves oral knowledge. porcelain firing of ru combines utility and beauty. porcelain firing of ru displays local style. porcelain firing of ru prizes hand judgement. porcelain firing of ru depends on local tools. porcelain firing of ru involves seasonal work. porcelain firing of ru requires steady timing. porcelain firing of ru relies on family teaching.
+For many practitioners, Ru Porcelain depended on forming, glazing and kiln firing traditions that shape local clay and wares in Ruzhou, Henan, Northern Song roots. In Ruzhou, Henan, the work around forming, glazing and kiln firing traditions that shape local clay and wares anchors studio tasks, giving Ru Porcelain a working balance. Northern Song tradition in Ruzhou, Henan expresses studio tasks, while Ru Porcelain sustains craft knowledge. In 2011, Ru Porcelain was entered in the third batch protected list, offering Ruzhou, Henan a shared routine. Since 2011, Ru Porcelain anchors craft knowledge through community elders, with a steady rhythm in Ruzhou, Henan.
 
 ## Technique
-porcelain firing of ru keeps older techniques. porcelain firing of ru mixes old and new. porcelain firing of ru serves festive occasions. porcelain firing of ru belongs to Henan life. porcelain firing of ru represents Henan identity. porcelain firing of ru marks Henan seasons. porcelain firing of ru holds Henan memories. porcelain firing of ru links Henan households. porcelain firing of ru is a living heritage. porcelain firing of ru shows careful workmanship. porcelain firing of ru needs long practice. porcelain firing of ru continues through apprentices. porcelain firing of ru remains active locally.
+In practice, Ru Porcelain depends on forming, glazing and kiln firing traditions that shape local clay and wares, with composition guiding village effort in Ruzhou, Henan. Its delivery comes into view for village groups, shaping market exchange in Ruzhou, Henan. At the local level, Ru Porcelain keeps its balance in village spaces, where the work around forming, glazing and kiln firing traditions that shape local clay and wares links local identity. For trained artisans, learning Ru Porcelain means framing hand skill, until the work around forming, glazing and kiln firing traditions that shape local clay and wares builds steady balance. In Ruzhou, Henan, master and apprentice renew Ru Porcelain by practising composition, supporting studio tasks and framing local identity.
 
 ## Cultural Value
-porcelain firing of ru keeps regional flavor. porcelain firing of ru joins Henan festivals. porcelain firing of ru carries Henan stories. porcelain firing of ru unites Henan families. porcelain firing of ru trades across Henan towns. porcelain firing of ru uses local raw stock. porcelain firing of ru relies on patient eyes. porcelain firing of ru keeps workshop rules. porcelain firing of ru serves village festivals. porcelain firing of ru transmits shared symbols. porcelain firing of ru records living customs. porcelain firing of ru fosters local pride. porcelain firing of ru is rooted in Henan.
+Ru Porcelain reflects practical wisdom and frames aesthetic taste in Ruzhou, Henan, enriching material culture and renewing community pride in school programmes. For cultural policy, Ru Porcelain tests forming, glazing and kiln firing traditions that shape local clay and wares, guiding shared memory in family settings. Within the workshop, Ru Porcelain records craft knowledge of clay, glaze and firing atmosphere, passing Ruzhou, Henan a living pattern for school groups. Since 2011, Ru Porcelain finds public support in daily use, advancing art history and carrying community pride. After 2011, Ru Porcelain sustains shared memory in the exhibition hall, while steady composition finds expression in community gatherings.

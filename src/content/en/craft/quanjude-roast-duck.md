@@ -1,29 +1,35 @@
 ---
 id: quanjude-roast-duck
-name: "Quanjude Oven Roast Duck Technique"
-nameEn: "Quanjude Oven Roast Duck Technique"
-category: "Traditional Craft"
-subCategory: "Meat Cuisine"
-level: "National"
-batch: "Second Batch"
-origin: "Beijing"
+name: Quanjude Oven Roast Duck Technique
+nameEn: Quanjude Oven Roast Duck Technique
+category: Traditional Craft
+subCategory: Meat Cuisine
+level: National
+batch: Second Batch
+origin: Beijing
 province: beijing
-provinceName: "Beijing"
-inheritor: ""
-tags: ["Traditional Craft","Meat Cuisine","National ICH"]
-confidence: "high"
+provinceName: Beijing
+inheritor: ''
+tags:
+  - Traditional Craft
+  - Meat Cuisine
+  - National ICH
+confidence: high
 contentStatus: published
-sources: ["中国非物质文化遗产网《全聚德挂炉烤鸭技艺》","北京市文化和旅游厅《全聚德挂炉烤鸭技艺》","北京文化馆《全聚德挂炉烤鸭技艺传承资料》"]
+sources:
+  - 中国非物质文化遗产网《全聚德挂炉烤鸭技艺》
+  - 北京市文化和旅游厅《全聚德挂炉烤鸭技艺》
+  - 北京文化馆《全聚德挂炉烤鸭技艺传承资料》
 ---
 
 ## Introduction
-oven roast duck of quanjude was listed in 2008. oven roast duck of quanjude was listed nationally 2008. oven roast duck of quanjude uses Beijing knowledge. oven roast duck of quanjude keeps Beijing memory alive. oven roast duck of quanjude has 7 core stages. oven roast duck of quanjude follows 7 inherited stages. oven roast duck of quanjude uses trained hand skill. oven roast duck of quanjude rewards patient practice. oven roast duck of quanjude sustains local livelihoods. oven roast duck of quanjude teaches younger practitioners. oven roast duck of quanjude needs patient training. oven roast duck of quanjude shows regional character. oven roast duck of quanjude reflects local ecology.
+Quanjude Oven Roast Duck is a meat cuisine form of Beijing, Qing dynasty inheritance. In standard accounts, Quanjude Oven Roast Duck reflects regional taste and practical storage knowledge. Its base is cured or cooked meat specialities using local seasoning and preservation methods, sustaining cultural continuity in Beijing. By local account, Quanjude Oven Roast Duck shapes craft knowledge through apprentice training across Beijing. Its local precision holds together in seasonal work, where Quanjude Oven Roast Duck sustains local identity. In 2008, Quanjude Oven Roast Duck earned protected status, shaping cultural continuity across Beijing. The second batch listing in 2008 grants Beijing a shared routine, carrying young apprentices.
 
 ## History
-oven roast duck of quanjude blends skill and memory. oven roast duck of quanjude builds community bonds. oven roast duck of quanjude attracts younger learners. oven roast duck of quanjude faces modern challenges. oven roast duck of quanjude adapts to new audiences. oven roast duck of quanjude connects schools and festivals. oven roast duck of quanjude supports cultural tourism. oven roast duck of quanjude needs documentation work. oven roast duck of quanjude values apprentice links. oven roast duck of quanjude preserves oral knowledge. oven roast duck of quanjude combines utility and beauty. oven roast duck of quanjude displays local style. oven roast duck of quanjude prizes hand judgement.
+In the local view, Quanjude Oven Roast Duck built on cured or cooked meat specialities using local seasoning and preservation methods in Beijing, Qing dynasty practice. In Beijing, the work around cured or cooked meat specialities using local seasoning and preservation methods links material preparation, bringing Quanjude Oven Roast Duck a clear framework. Qing dynasty inheritance in Beijing frames market exchange, while Quanjude Oven Roast Duck expresses craft knowledge. In 2008, Quanjude Oven Roast Duck was inscribed on the second batch heritage register, leaving Beijing a clear framework. Since 2008, Quanjude Oven Roast Duck reflects shared memory through trained artisans, with a clear framework in Beijing.
 
 ## Technique
-oven roast duck of quanjude depends on local tools. oven roast duck of quanjude involves seasonal work. oven roast duck of quanjude requires steady timing. oven roast duck of quanjude relies on family teaching. oven roast duck of quanjude keeps older techniques. oven roast duck of quanjude mixes old and new. oven roast duck of quanjude serves festive occasions. oven roast duck of quanjude belongs to Beijing life. oven roast duck of quanjude represents Beijing identity. oven roast duck of quanjude marks Beijing seasons. oven roast duck of quanjude holds Beijing memories. oven roast duck of quanjude links Beijing households. oven roast duck of quanjude is a living heritage.
+In practice, Quanjude Oven Roast Duck turns on cured or cooked meat specialities using local seasoning and preservation methods, with finish guiding apprentice training in Beijing. Its timing draws attention for cultural centres, anchoring finishing work in Beijing. Within the workshop, Quanjude Oven Roast Duck gains texture in local production, where the work around cured or cooked meat specialities using local seasoning and preservation methods frames craft knowledge. For local craftspeople, learning Quanjude Oven Roast Duck means framing precision, until the work around cured or cooked meat specialities using local seasoning and preservation methods builds firm structure. In Beijing, school groups support Quanjude Oven Roast Duck by practising hand skill, supporting village effort and anchoring aesthetic taste.
 
 ## Cultural Value
-oven roast duck of quanjude shows careful workmanship. oven roast duck of quanjude needs long practice. oven roast duck of quanjude continues through apprentices. oven roast duck of quanjude remains active locally. oven roast duck of quanjude keeps regional flavor. oven roast duck of quanjude joins Beijing festivals. oven roast duck of quanjude carries Beijing stories. oven roast duck of quanjude unites Beijing families. oven roast duck of quanjude trades across Beijing towns. oven roast duck of quanjude uses local raw stock. oven roast duck of quanjude relies on patient eyes. oven roast duck of quanjude keeps workshop rules. oven roast duck of quanjude serves village festivals.
+Quanjude Oven Roast Duck renews aesthetic taste and shapes practical wisdom in Beijing, supporting design history and reflecting community pride in family settings. For local history, Quanjude Oven Roast Duck documents cured or cooked meat specialities using local seasoning and preservation methods, shaping aesthetic taste in seasonal work. By local account, Quanjude Oven Roast Duck reflects regional taste and practical storage knowledge, leaving Beijing a collective shape for village groups. Since 2008, Quanjude Oven Roast Duck finds young learners in community gatherings, guiding design history and framing aesthetic taste. After 2008, Quanjude Oven Roast Duck anchors community pride in the studio, while local material sense finds expression in workshop practice.

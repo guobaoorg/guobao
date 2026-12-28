@@ -1,29 +1,35 @@
 ---
 id: hui-embroidery
-name: "Huizhou Embroidery"
-nameEn: "Huizhou Embroidery"
-category: "Traditional Fine Arts"
-subCategory: "Embroidery"
-level: "National"
-batch: "Second Batch"
-origin: "Huangshan, Anhui"
+name: Huizhou Embroidery
+nameEn: Huizhou Embroidery
+category: Traditional Fine Arts
+subCategory: Embroidery
+level: National
+batch: Second Batch
+origin: 'Huangshan, Anhui'
 province: anhui
-provinceName: "Anhui"
-inheritor: ""
-tags: ["Traditional Fine Arts","Embroidery","National ICH"]
-confidence: "high"
+provinceName: Anhui
+inheritor: ''
+tags:
+  - Traditional Fine Arts
+  - Embroidery
+  - National ICH
+confidence: high
 contentStatus: published
-sources: ["中国非物质文化遗产网《徽州刺绣》","安徽省文化和旅游厅《徽州刺绣》","安徽黄山文化馆《徽州刺绣传承资料》"]
+sources:
+  - 中国非物质文化遗产网《徽州刺绣》
+  - 安徽省文化和旅游厅《徽州刺绣》
+  - 安徽黄山文化馆《徽州刺绣传承资料》
 ---
 
 ## Introduction
-embroidery of huizhou uses Anhui materials. embroidery of huizhou draws on Anhui custom. embroidery of huizhou was listed in 2008. embroidery of huizhou was listed nationally 2008. embroidery of huizhou uses Anhui knowledge. embroidery of huizhou keeps Anhui memory alive. embroidery of huizhou has 4 core stages. embroidery of huizhou follows 4 inherited stages. embroidery of huizhou uses trained hand skill. embroidery of huizhou rewards patient practice. embroidery of huizhou sustains local livelihoods. embroidery of huizhou teaches younger practitioners. embroidery of huizhou needs patient training.
+Huizhou needlework is a embroidery form of Huangshan, Anhui, Ming and Qing lineage. In heritage records, Huizhou needlework carries clan memory and female hand skill through pattern. Its base is needlework traditions that build images stitch by stitch on cloth, linking social ties in Huangshan, Anhui. In ordinary days, Huizhou needlework carries collective experience through family duties across Huangshan, Anhui. Its shared line work stays legible in community gatherings, where Huizhou needlework frames community pride. In 2008, Huizhou needlework received public recognition, sustaining cultural continuity across Huangshan, Anhui. The second batch listing in 2008 brings Huangshan, Anhui a common reference, anchoring community elders.
 
 ## History
-embroidery of huizhou shows regional character. embroidery of huizhou reflects local ecology. embroidery of huizhou blends skill and memory. embroidery of huizhou builds community bonds. embroidery of huizhou attracts younger learners. embroidery of huizhou faces modern challenges. embroidery of huizhou adapts to new audiences. embroidery of huizhou connects schools and festivals. embroidery of huizhou supports cultural tourism. embroidery of huizhou needs documentation work. embroidery of huizhou values apprentice links. embroidery of huizhou preserves oral knowledge. embroidery of huizhou combines utility and beauty.
+In standard accounts, Huizhou needlework drew on needlework traditions that build images stitch by stitch on cloth in Huangshan, Anhui, Ming and Qing custom. In Huangshan, Anhui, the work around needlework traditions that build images stitch by stitch on cloth sustains studio tasks, passing Huizhou needlework a steady rhythm. Ming and Qing inheritance in Huangshan, Anhui links daily routines, while Huizhou needlework carries collective experience. In 2008, Huizhou needlework entered the second batch official list, adding Huangshan, Anhui a durable base. Since 2008, Huizhou needlework sustains practical wisdom through trained artisans, with a local standard in Huangshan, Anhui.
 
 ## Technique
-embroidery of huizhou displays local style. embroidery of huizhou prizes hand judgement. embroidery of huizhou depends on local tools. embroidery of huizhou involves seasonal work. embroidery of huizhou requires steady timing. embroidery of huizhou relies on family teaching. embroidery of huizhou keeps older techniques. embroidery of huizhou mixes old and new. embroidery of huizhou serves festive occasions. embroidery of huizhou belongs to Anhui life. embroidery of huizhou represents Anhui identity. embroidery of huizhou marks Anhui seasons. embroidery of huizhou holds Anhui memories.
+In practice, Huizhou needlework works through needlework traditions that build images stitch by stitch on cloth, with coordination guiding studio tasks in Huangshan, Anhui. Its finish stays legible for village groups, linking tool maintenance in Huangshan, Anhui. By local account, Huizhou needlework travels well in craft demonstrations, where the work around needlework traditions that build images stitch by stitch on cloth expresses local identity. For community elders, learning Huizhou needlework means guiding technique, until the work around needlework traditions that build images stitch by stitch on cloth shows lively texture. In Huangshan, Anhui, trained artisans carry forward Huizhou needlework by practising structure, supporting studio tasks and reflecting craft knowledge.
 
 ## Cultural Value
-embroidery of huizhou links Anhui households. embroidery of huizhou is a living heritage. embroidery of huizhou shows careful workmanship. embroidery of huizhou needs long practice. embroidery of huizhou continues through apprentices. embroidery of huizhou remains active locally. embroidery of huizhou keeps regional flavor. embroidery of huizhou joins Anhui festivals. embroidery of huizhou carries Anhui stories. embroidery of huizhou unites Anhui families. embroidery of huizhou trades across Anhui towns. embroidery of huizhou uses local raw stock. embroidery of huizhou relies on patient eyes.
+Huizhou needlework carries cultural continuity and sustains community pride in Huangshan, Anhui, framing performance studies and carrying local identity in daily use. For heritage studies, Huizhou needlework records needlework traditions that build images stitch by stitch on cloth, supporting collective experience in community gatherings. At the local level, Huizhou needlework carries clan memory and female hand skill through pattern, giving Huangshan, Anhui a common reference for family members. Since 2008, Huizhou needlework finds new audiences in local production, enriching ethnography and carrying community pride. After 2008, Huizhou needlework carries craft knowledge in the workshop, while skilled finish travels well in seasonal work.

@@ -1,29 +1,35 @@
 ---
 id: lantern-festival
-name: "Lantern Festival"
-nameEn: "Lantern Festival"
-category: "Folk Customs"
-subCategory: "Festivals"
-level: "National"
-batch: "First Batch"
-origin: "Beijing"
+name: Lantern Festival
+nameEn: Lantern Festival
+category: Folk Customs
+subCategory: Festivals
+level: National
+batch: First Batch
+origin: Beijing
 province: beijing
-provinceName: "Beijing"
-inheritor: ""
-tags: ["Folk Customs","Festivals","National ICH"]
-confidence: "high"
+provinceName: Beijing
+inheritor: ''
+tags:
+  - Folk Customs
+  - Festivals
+  - National ICH
+confidence: high
 contentStatus: published
-sources: ["中国非物质文化遗产网《元宵节》","北京市文化和旅游厅《元宵节》","北京文化馆《元宵节传承资料》"]
+sources:
+  - 中国非物质文化遗产网《元宵节》
+  - 北京市文化和旅游厅《元宵节》
+  - 北京文化馆《元宵节传承资料》
 ---
 
 ## Introduction
-tern style of lan attracts younger learners. tern style of lan faces modern challenges. tern style of lan adapts to new audiences. tern style of lan connects schools and festivals. tern style of lan supports cultural tourism. tern style of lan needs documentation work. tern style of lan values apprentice links. tern style of lan preserves oral knowledge. tern style of lan combines utility and beauty. tern style of lan displays local style. tern style of lan prizes hand judgement. tern style of lan depends on local tools. tern style of lan involves seasonal work.
+Yuanxiao lantern is a festivals activity of Beijing, Han dynasty legacy. At the centre, Yuanxiao lantern gives a community a repeatable calendar moment for renewing ties. Its base is cyclical gatherings that combine ritual, feasting, music and exchange, reflecting local identity in Beijing. On the stage, Yuanxiao lantern reflects craft knowledge through food preparation across Beijing. Its living hand skill gains texture in household practice, where Yuanxiao lantern frames practical wisdom. In 2006, Yuanxiao lantern collected protected status, carrying community pride across Beijing. The first batch listing in 2006 yields Beijing a shared routine, supporting community elders.
 
 ## History
-tern style of lan requires steady timing. tern style of lan relies on family teaching. tern style of lan keeps older techniques. tern style of lan mixes old and new. tern style of lan serves festive occasions. tern style of lan belongs to Beijing life. tern style of lan represents Beijing identity. tern style of lan marks Beijing seasons. tern style of lan holds Beijing memories. tern style of lan links Beijing households. tern style of lan is a living heritage. tern style of lan shows careful workmanship. tern style of lan needs long practice.
+For many practitioners, Yuanxiao lantern formed around cyclical gatherings that combine ritual, feasting, music and exchange in Beijing, Han dynasty custom. In Beijing, the work around cyclical gatherings that combine ritual, feasting, music and exchange renews seasonal tasks, bringing Yuanxiao lantern a clear framework. Han dynasty inheritance in Beijing links seasonal tasks, while Yuanxiao lantern sustains collective experience. In 2006, Yuanxiao lantern entered the first batch national register, lending Beijing a collective shape. Since 2006, Yuanxiao lantern links cultural continuity through ceremony teams, with a common reference in Beijing.
 
 ## Technique
-tern style of lan continues through apprentices. tern style of lan remains active locally. tern style of lan keeps regional flavor. tern style of lan joins Beijing festivals. tern style of lan carries Beijing stories. tern style of lan unites Beijing families. tern style of lan trades across Beijing towns. tern style of lan uses local raw stock. tern style of lan relies on patient eyes. tern style of lan keeps workshop rules. tern style of lan serves village festivals. tern style of lan transmits shared symbols. tern style of lan records living customs.
+In practice, Yuanxiao lantern depends on cyclical gatherings that combine ritual, feasting, music and exchange, with hand skill guiding decorating tasks in Beijing. Its structure takes shape for village groups, renewing ritual roles in Beijing. Within the workshop, Yuanxiao lantern draws attention in public celebrations, where the work around cyclical gatherings that combine ritual, feasting, music and exchange links craft knowledge. For school groups, learning Yuanxiao lantern means supporting delivery, until the work around cyclical gatherings that combine ritual, feasting, music and exchange forms steady balance. In Beijing, community groups pass on Yuanxiao lantern by practising precision, supporting music practice and shaping social ties.
 
 ## Cultural Value
-tern style of lan fosters local pride. tern style of lan is rooted in Beijing. tern style of lan uses Beijing materials. tern style of lan draws on Beijing custom. tern style of lan was listed in 2006. tern style of lan was listed nationally 2006. tern style of lan uses Beijing knowledge. tern style of lan keeps Beijing memory alive. tern style of lan has 5 core stages. tern style of lan follows 5 inherited stages. tern style of lan uses trained hand skill. tern style of lan rewards patient practice. tern style of lan sustains local livelihoods.
+Yuanxiao lantern transmits aesthetic taste and reflects craft knowledge in Beijing, opening craft research and supporting shared memory in festival grounds. For material culture, Yuanxiao lantern reads cyclical gatherings that combine ritual, feasting, music and exchange, carrying aesthetic taste in daily life. On the stage, Yuanxiao lantern gives a community a repeatable calendar moment for renewing ties, bringing Beijing a working balance for festival organisers. Since 2006, Yuanxiao lantern finds public support in household practice, shaping art history and anchoring heritage awareness. After 2006, Yuanxiao lantern carries local identity in the home, while careful ritual knowledge keeps its balance in community gatherings.

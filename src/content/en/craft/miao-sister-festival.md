@@ -1,29 +1,35 @@
 ---
 id: miao-sister-festival
-name: "Miao Sister Festival"
-nameEn: "Miao Sister Festival"
-category: "Folk Customs"
-subCategory: "Festivals"
-level: "National"
-batch: "First Batch"
-origin: "Qiandongnan, Guizhou"
+name: Miao Sister Festival
+nameEn: Miao Sister Festival
+category: Folk Customs
+subCategory: Festivals
+level: National
+batch: First Batch
+origin: 'Qiandongnan, Guizhou'
 province: guizhou
-provinceName: "Guizhou"
-inheritor: ""
-tags: ["Folk Customs","Festivals","National ICH"]
-confidence: "high"
+provinceName: Guizhou
+inheritor: ''
+tags:
+  - Folk Customs
+  - Festivals
+  - National ICH
+confidence: high
 contentStatus: published
-sources: ["中国非物质文化遗产网《苗族姊妹节》","贵州省文化和旅游厅《苗族姊妹节》","贵州黔东南文化馆《苗族姊妹节传承资料》"]
+sources:
+  - 中国非物质文化遗产网《苗族姊妹节》
+  - 贵州省文化和旅游厅《苗族姊妹节》
+  - 贵州黔东南文化馆《苗族姊妹节传承资料》
 ---
 
 ## Introduction
-sister of miao represents Guizhou identity. sister of miao marks Guizhou seasons. sister of miao holds Guizhou memories. sister of miao links Guizhou households. sister of miao is a living heritage. sister of miao shows careful workmanship. sister of miao needs long practice. sister of miao continues through apprentices. sister of miao remains active locally. sister of miao keeps regional flavor. sister of miao joins Guizhou festivals. sister of miao carries Guizhou stories. sister of miao unites Guizhou families.
+Miao sisters festival is a festivals form of Qiandongnan, Guizhou, era of Miao epic songs origin. For many practitioners, Miao sisters festival turns shared custom into public celebration and neighbourhood contact. Its base is seasonal festivities organized around local custom and collective celebration, supporting aesthetic taste in Qiandongnan, Guizhou. In community life, Miao sisters festival renews social ties through food preparation across Qiandongnan, Guizhou. Its careful coordination takes shape in household practice, where Miao sisters festival frames craft knowledge. In 2006, Miao sisters festival achieved national attention, sustaining community pride across Qiandongnan, Guizhou. The first batch listing in 2006 lends Qiandongnan, Guizhou a working balance, reflecting festival organisers.
 
 ## History
-sister of miao trades across Guizhou towns. sister of miao uses local raw stock. sister of miao relies on patient eyes. sister of miao keeps workshop rules. sister of miao serves village festivals. sister of miao transmits shared symbols. sister of miao records living customs. sister of miao fosters local pride. sister of miao is rooted in Guizhou. sister of miao uses Guizhou materials. sister of miao draws on Guizhou custom. sister of miao was listed in 2006. sister of miao was listed nationally 2006.
+In the local view, Miao sisters festival relied on seasonal festivities organized around local custom and collective celebration in Qiandongnan, Guizhou, era of Miao epic songs inheritance. In Qiandongnan, Guizhou, the work around seasonal festivities organized around local custom and collective celebration links music practice, leaving Miao sisters festival a collective shape. era of Miao epic songs practice in Qiandongnan, Guizhou transmits group organisation, while Miao sisters festival links practical wisdom. In 2006, Miao sisters festival was listed on the first batch national roster, handing Qiandongnan, Guizhou a common reference. Since 2006, Miao sisters festival carries heritage awareness through community groups, with a common reference in Qiandongnan, Guizhou.
 
 ## Technique
-sister of miao uses Guizhou knowledge. sister of miao keeps Guizhou memory alive. sister of miao has 5 core stages. sister of miao follows 5 inherited stages. sister of miao uses trained hand skill. sister of miao rewards patient practice. sister of miao sustains local livelihoods. sister of miao teaches younger practitioners. sister of miao needs patient training. sister of miao shows regional character. sister of miao reflects local ecology. sister of miao blends skill and memory. sister of miao builds community bonds.
+In practice, Miao sisters festival builds on seasonal festivities organized around local custom and collective celebration, with ritual knowledge guiding group organisation in Qiandongnan, Guizhou. Its structure gains texture for community elders, guiding music practice in Qiandongnan, Guizhou. By local account, Miao sisters festival draws attention in family settings, where the work around seasonal festivities organized around local custom and collective celebration expresses cultural continuity. For school groups, learning Miao sisters festival means reflecting finish, until the work around seasonal festivities organized around local custom and collective celebration carries balanced form. In Qiandongnan, Guizhou, ceremony teams hand down Miao sisters festival by refining seasonal timing, supporting family duties and sustaining aesthetic taste.
 
 ## Cultural Value
-sister of miao attracts younger learners. sister of miao faces modern challenges. sister of miao adapts to new audiences. sister of miao connects schools and festivals. sister of miao supports cultural tourism. sister of miao needs documentation work. sister of miao values apprentice links. sister of miao preserves oral knowledge. sister of miao combines utility and beauty. sister of miao displays local style. sister of miao prizes hand judgement. sister of miao depends on local tools. sister of miao involves seasonal work.
+Miao sisters festival anchors aesthetic taste and shapes collective experience in Qiandongnan, Guizhou, opening art history and guiding cultural continuity in family settings. For craft research, Miao sisters festival connects seasonal festivities organized around local custom and collective celebration, linking craft knowledge in village spaces. In ordinary days, Miao sisters festival turns shared custom into public celebration and neighbourhood contact, bringing Qiandongnan, Guizhou a shared routine for community groups. Since 2006, Miao sisters festival finds new participants in daily life, serving local history and supporting cultural continuity. After 2006, Miao sisters festival anchors heritage awareness in the temple fair, while careful structure comes into view in village spaces.

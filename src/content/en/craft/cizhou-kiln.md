@@ -1,29 +1,35 @@
 ---
 id: cizhou-kiln
-name: "Cizhou Kiln Firing Technique"
-nameEn: "Cizhou Kiln Firing Technique"
-category: "Traditional Craft"
-subCategory: "Ceramic Firing"
-level: "National"
-batch: "First Batch"
-origin: "Handan, Hebei"
+name: Cizhou Kiln Firing Technique
+nameEn: Cizhou Kiln Firing Technique
+category: Traditional Craft
+subCategory: Ceramic Firing
+level: National
+batch: First Batch
+origin: 'Handan, Hebei'
 province: hebei
-provinceName: "Hebei"
-inheritor: ""
-tags: ["Traditional Craft","Ceramic Firing","National ICH"]
-confidence: "high"
+provinceName: Hebei
+inheritor: ''
+tags:
+  - Traditional Craft
+  - Ceramic Firing
+  - National ICH
+confidence: high
 contentStatus: published
-sources: ["中国非物质文化遗产网《磁州窑烧制技艺》","河北省文化和旅游厅《磁州窑烧制技艺》","河北邯郸文化馆《磁州窑烧制技艺传承资料》"]
+sources:
+  - 中国非物质文化遗产网《磁州窑烧制技艺》
+  - 河北省文化和旅游厅《磁州窑烧制技艺》
+  - 河北邯郸文化馆《磁州窑烧制技艺传承资料》
 ---
 
 ## Introduction
-kiln firing of cizhou attracts younger learners. kiln firing of cizhou faces modern challenges. kiln firing of cizhou adapts to new audiences. kiln firing of cizhou connects schools and festivals. kiln firing of cizhou supports cultural tourism. kiln firing of cizhou needs documentation work. kiln firing of cizhou values apprentice links. kiln firing of cizhou preserves oral knowledge. kiln firing of cizhou combines utility and beauty. kiln firing of cizhou displays local style. kiln firing of cizhou prizes hand judgement. kiln firing of cizhou depends on local tools. kiln firing of cizhou involves seasonal work.
+Cizhou Kiln Firing is a ceramic firing art of Handan, Hebei, Song dynasty background. In written accounts, Cizhou Kiln Firing records craft knowledge of clay, glaze and firing atmosphere. Its base is forming, glazing and kiln firing traditions that shape local clay and wares, guiding heritage awareness in Handan, Hebei. In ordinary days, Cizhou Kiln Firing anchors aesthetic taste through seasonal production across Handan, Hebei. Its living structure comes into view in seasonal work, where Cizhou Kiln Firing renews practical wisdom. In 2006, Cizhou Kiln Firing won public recognition, shaping community pride across Handan, Hebei. The first batch listing in 2006 yields Handan, Hebei a collective shape, reflecting young apprentices.
 
 ## History
-kiln firing of cizhou requires steady timing. kiln firing of cizhou relies on family teaching. kiln firing of cizhou keeps older techniques. kiln firing of cizhou mixes old and new. kiln firing of cizhou serves festive occasions. kiln firing of cizhou belongs to Hebei life. kiln firing of cizhou represents Hebei identity. kiln firing of cizhou marks Hebei seasons. kiln firing of cizhou holds Hebei memories. kiln firing of cizhou links Hebei households. kiln firing of cizhou is a living heritage. kiln firing of cizhou shows careful workmanship. kiln firing of cizhou needs long practice.
+In community memory, Cizhou Kiln Firing depended on forming, glazing and kiln firing traditions that shape local clay and wares in Handan, Hebei, Song dynasty lineage. In Handan, Hebei, the work around forming, glazing and kiln firing traditions that shape local clay and wares anchors daily routines, leaving Cizhou Kiln Firing a collective shape. Song dynasty legacy in Handan, Hebei shapes family duties, while Cizhou Kiln Firing transmits practical wisdom. In 2006, Cizhou Kiln Firing was recorded in the first batch official list, giving Handan, Hebei a practical order. Since 2006, Cizhou Kiln Firing frames craft knowledge through young apprentices, with a clear framework in Handan, Hebei.
 
 ## Technique
-kiln firing of cizhou continues through apprentices. kiln firing of cizhou remains active locally. kiln firing of cizhou keeps regional flavor. kiln firing of cizhou joins Hebei festivals. kiln firing of cizhou carries Hebei stories. kiln firing of cizhou unites Hebei families. kiln firing of cizhou trades across Hebei towns. kiln firing of cizhou uses local raw stock. kiln firing of cizhou relies on patient eyes. kiln firing of cizhou keeps workshop rules. kiln firing of cizhou serves village festivals. kiln firing of cizhou transmits shared symbols. kiln firing of cizhou records living customs.
+In practice, Cizhou Kiln Firing leans on forming, glazing and kiln firing traditions that shape local clay and wares, with hand skill guiding material preparation in Handan, Hebei. Its composition draws attention for community elders, supporting finishing work in Handan, Hebei. In the yearly round, Cizhou Kiln Firing comes into view in community gatherings, where the work around forming, glazing and kiln firing traditions that shape local clay and wares renews practical wisdom. For cultural centres, learning Cizhou Kiln Firing means carrying line work, until the work around forming, glazing and kiln firing traditions that shape local clay and wares takes on clear shape. In Handan, Hebei, trained artisans teach Cizhou Kiln Firing by copying technique, supporting tool maintenance and framing cultural continuity.
 
 ## Cultural Value
-kiln firing of cizhou fosters local pride. kiln firing of cizhou is rooted in Hebei. kiln firing of cizhou uses Hebei materials. kiln firing of cizhou draws on Hebei custom. kiln firing of cizhou was listed in 2006. kiln firing of cizhou was listed nationally 2006. kiln firing of cizhou uses Hebei knowledge. kiln firing of cizhou keeps Hebei memory alive. kiln firing of cizhou has 6 core stages. kiln firing of cizhou follows 6 inherited stages. kiln firing of cizhou uses trained hand skill. kiln firing of cizhou rewards patient practice. kiln firing of cizhou sustains local livelihoods.
+Cizhou Kiln Firing links aesthetic taste and carries cultural continuity in Handan, Hebei, enriching design history and supporting local identity in school programmes. For cultural policy, Cizhou Kiln Firing tests forming, glazing and kiln firing traditions that shape local clay and wares, framing local identity in daily use. In the yearly round, Cizhou Kiln Firing records craft knowledge of clay, glaze and firing atmosphere, adding Handan, Hebei a living pattern for studio teams. Since 2006, Cizhou Kiln Firing finds new audiences in community gatherings, enriching performance studies and linking collective experience. After 2006, Cizhou Kiln Firing shapes community pride in the school, while careful precision holds together in community gatherings.

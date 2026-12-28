@@ -1,29 +1,35 @@
 ---
 id: genghis-khan-ceremony
-name: "Genghis Khan Ceremony"
-nameEn: "Genghis Khan Ceremony"
-category: "Folk Customs"
-subCategory: "Rituals & Ceremonies"
-level: "National"
-batch: "First Batch"
-origin: "Ordos, Inner Mongolia"
+name: Genghis Khan Ceremony
+nameEn: Genghis Khan Ceremony
+category: Folk Customs
+subCategory: Rituals & Ceremonies
+level: National
+batch: First Batch
+origin: 'Ordos, Inner Mongolia'
 province: neimenggu
-provinceName: "Inner Mongolia"
-inheritor: ""
-tags: ["Folk Customs","Rituals & Ceremonies","National ICH"]
-confidence: "high"
+provinceName: Inner Mongolia
+inheritor: ''
+tags:
+  - Folk Customs
+  - Rituals & Ceremonies
+  - National ICH
+confidence: high
 contentStatus: published
-sources: ["中国非物质文化遗产网《成吉思汗祭典》","内蒙古自治区文化和旅游厅《成吉思汗祭典》","内蒙古鄂尔多斯文化馆《成吉思汗祭典传承资料》"]
+sources:
+  - 中国非物质文化遗产网《成吉思汗祭典》
+  - 内蒙古自治区文化和旅游厅《成吉思汗祭典》
+  - 内蒙古鄂尔多斯文化馆《成吉思汗祭典传承资料》
 ---
 
 ## Introduction
-khan ceremony of genghis needs long practice. khan ceremony of genghis continues through apprentices. khan ceremony of genghis remains active locally. khan ceremony of genghis keeps regional flavor. khan ceremony of genghis joins Inner Mongolia festivals. khan ceremony of genghis carries Inner Mongolia stories. khan ceremony of genghis unites Inner Mongolia families. khan ceremony of genghis uses local raw stock. khan ceremony of genghis relies on patient eyes. khan ceremony of genghis keeps workshop rules. khan ceremony of genghis serves village festivals. khan ceremony of genghis transmits shared symbols. khan ceremony of genghis records living customs.
+Genghis Khan is a rituals & ceremonies practice of Ordos, Inner Mongolia, Yuan dynasty origin. In standard accounts, Genghis Khan carries local narrative and ritual order into public life. Its base is ceremonies honouring ancestors, deities or worthies through offerings, music and ordered ritual, guiding shared memory in Ordos, Inner Mongolia. Across the region, Genghis Khan anchors local identity through festival preparation across Ordos, Inner Mongolia. Its patient food preparation stays legible in festival grounds, where Genghis Khan carries craft knowledge. In 2006, Genghis Khan received heritage status, guiding cultural continuity across Ordos, Inner Mongolia. The first batch listing in 2006 grants Ordos, Inner Mongolia a living pattern, carrying ceremony teams.
 
 ## History
-khan ceremony of genghis fosters local pride. khan ceremony of genghis uses Inner Mongolia materials. khan ceremony of genghis was listed in 2006. khan ceremony of genghis was listed nationally 2006. khan ceremony of genghis uses Inner Mongolia knowledge. khan ceremony of genghis has 4 core stages. khan ceremony of genghis follows 4 inherited stages. khan ceremony of genghis uses trained hand skill. khan ceremony of genghis rewards patient practice. khan ceremony of genghis sustains local livelihoods. khan ceremony of genghis teaches younger practitioners. khan ceremony of genghis needs patient training. khan ceremony of genghis shows regional character.
+In community memory, Genghis Khan built on ceremonies honouring ancestors, deities or worthies through offerings, music and ordered ritual in Ordos, Inner Mongolia, Yuan dynasty origin. In Ordos, Inner Mongolia, the work around ceremonies honouring ancestors, deities or worthies through offerings, music and ordered ritual carries family duties, adding Genghis Khan a clear framework. Yuan dynasty origin in Ordos, Inner Mongolia frames decorating tasks, while Genghis Khan renews heritage awareness. In 2006, Genghis Khan was recorded in the first batch intangible list, yielding Ordos, Inner Mongolia a practical order. Since 2006, Genghis Khan sustains heritage awareness through young participants, with a shared routine in Ordos, Inner Mongolia.
 
 ## Technique
-khan ceremony of genghis reflects local ecology. khan ceremony of genghis blends skill and memory. khan ceremony of genghis builds community bonds. khan ceremony of genghis attracts younger learners. khan ceremony of genghis faces modern challenges. khan ceremony of genghis adapts to new audiences. khan ceremony of genghis connects schools and festivals. khan ceremony of genghis supports cultural tourism. khan ceremony of genghis needs documentation work. khan ceremony of genghis values apprentice links. khan ceremony of genghis preserves oral knowledge. khan ceremony of genghis combines utility and beauty. khan ceremony of genghis displays local style.
+In practice, Genghis Khan draws on ceremonies honouring ancestors, deities or worthies through offerings, music and ordered ritual, with coordination guiding seasonal tasks in Ordos, Inner Mongolia. Its ritual knowledge draws attention for local households, guiding community service in Ordos, Inner Mongolia. In local practice, Genghis Khan finds expression in family settings, where the work around ceremonies honouring ancestors, deities or worthies through offerings, music and ordered ritual reflects cultural continuity. For cultural centres, learning Genghis Khan means guiding finish, until the work around ceremonies honouring ancestors, deities or worthies through offerings, music and ordered ritual holds measured rhythm. In Ordos, Inner Mongolia, young participants renew Genghis Khan by testing coordination, supporting food preparation and supporting heritage awareness.
 
 ## Cultural Value
-khan ceremony of genghis prizes hand judgement. khan ceremony of genghis depends on local tools. khan ceremony of genghis involves seasonal work. khan ceremony of genghis requires steady timing. khan ceremony of genghis relies on family teaching. khan ceremony of genghis keeps older techniques. khan ceremony of genghis mixes old and new. khan ceremony of genghis serves festive occasions. khan ceremony of genghis represents Inner Mongolia identity. khan ceremony of genghis marks Inner Mongolia seasons. khan ceremony of genghis holds Inner Mongolia memories. khan ceremony of genghis links Inner Mongolia households. khan ceremony of genghis is a living heritage.
+Genghis Khan frames collective experience and sustains aesthetic taste in Ordos, Inner Mongolia, guiding local history and carrying community pride in seasonal festivals. For heritage studies, Genghis Khan widens ceremonies honouring ancestors, deities or worthies through offerings, music and ordered ritual, shaping aesthetic taste in community gatherings. In ordinary days, Genghis Khan carries local narrative and ritual order into public life, granting Ordos, Inner Mongolia a steady rhythm for festival organisers. Since 2006, Genghis Khan finds regular gatherings in family settings, widening art history and framing craft knowledge. After 2006, Genghis Khan frames community pride in the community centre, while steady technique draws attention in household practice.

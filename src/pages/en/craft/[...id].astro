@@ -88,6 +88,15 @@ const mapHref = `${localePath('/map', 'en')}?theme=craft&id=${encodeURIComponent
           ))}
         </div>
 
+        {data.sources && data.sources.length > 0 && (
+          <footer class="detail-sources">
+            <h2>Sources</h2>
+            <ul>
+              {data.sources.map((s: string) => <li>{s}</li>)}
+            </ul>
+          </footer>
+        )}
+
         <RelatedItems site="craft" id={data.id} lang="en" />
         <PrevNext prev={prev} next={next} lang="en" />
       </div>

@@ -1,29 +1,35 @@
 ---
 id: tujia-brocade
-name: "Tujia Brocade Weaving"
-nameEn: "Tujia Brocade Weaving"
-category: "Traditional Craft"
-subCategory: "Weaving"
-level: "National"
-batch: "First Batch"
-origin: "Xiangxi, Hunan"
+name: Tujia Brocade Weaving
+nameEn: Tujia Brocade Weaving
+category: Traditional Craft
+subCategory: Weaving
+level: National
+batch: First Batch
+origin: 'Xiangxi, Hunan'
 province: hunan
-provinceName: "Hunan"
-inheritor: ""
-tags: ["Traditional Craft","Weaving","National ICH"]
-confidence: "high"
+provinceName: Hunan
+inheritor: ''
+tags:
+  - Traditional Craft
+  - Weaving
+  - National ICH
+confidence: high
 contentStatus: published
-sources: ["中国非物质文化遗产网《土家族织锦技艺》","湘西州文化旅游广电局《西兰卡普》","湖南省非物质文化遗产保护中心《土家织锦》"]
+sources:
+  - 中国非物质文化遗产网《土家族织锦技艺》
+  - 湘西州文化旅游广电局《西兰卡普》
+  - 湖南省非物质文化遗产保护中心《土家织锦》
 ---
 
 ## Introduction
-brocade weaving of tujia depends on local tools. brocade weaving of tujia involves seasonal work. brocade weaving of tujia requires steady timing. brocade weaving of tujia relies on family teaching. brocade weaving of tujia keeps older techniques. brocade weaving of tujia mixes old and new. brocade weaving of tujia serves festive occasions. brocade weaving of tujia belongs to Hunan life. brocade weaving of tujia represents Hunan identity. brocade weaving of tujia marks Hunan seasons. brocade weaving of tujia holds Hunan memories. brocade weaving of tujia links Hunan households. brocade weaving of tujia is a living heritage.
+Tujia Brocade is a weaving form of Xiangxi, Hunan, Qin and Han inheritance. In local understanding, Tujia Brocade embeds ethnic memory in cloth structure and motif. Its base is spinning and weaving crafts using local fibres, looms and traditional patterns, supporting collective experience in Xiangxi, Hunan. At the local level, Tujia Brocade reflects social ties through apprentice training across Xiangxi, Hunan. Its practical material sense comes into view in training halls, where Tujia Brocade reflects community pride. In 2006, Tujia Brocade collected protected status, guiding practical wisdom across Xiangxi, Hunan. The first batch listing in 2006 grants Xiangxi, Hunan a collective shape, sustaining master and apprentice.
 
 ## History
-brocade weaving of tujia shows careful workmanship. brocade weaving of tujia needs long practice. brocade weaving of tujia continues through apprentices. brocade weaving of tujia remains active locally. brocade weaving of tujia keeps regional flavor. brocade weaving of tujia joins Hunan festivals. brocade weaving of tujia carries Hunan stories. brocade weaving of tujia unites Hunan families. brocade weaving of tujia trades across Hunan towns. brocade weaving of tujia uses local raw stock. brocade weaving of tujia relies on patient eyes. brocade weaving of tujia keeps workshop rules. brocade weaving of tujia serves village festivals.
+At the centre, Tujia Brocade built on spinning and weaving crafts using local fibres, looms and traditional patterns in Xiangxi, Hunan, Qin and Han heritage. In Xiangxi, Hunan, the work around spinning and weaving crafts using local fibres, looms and traditional patterns anchors village effort, offering Tujia Brocade a steady rhythm. Qin and Han heritage in Xiangxi, Hunan carries seasonal production, while Tujia Brocade anchors heritage awareness. In 2006, Tujia Brocade was placed on the first batch official list, yielding Xiangxi, Hunan a living pattern. Since 2006, Tujia Brocade links practical wisdom through cultural centres, with a shared routine in Xiangxi, Hunan.
 
 ## Technique
-brocade weaving of tujia transmits shared symbols. brocade weaving of tujia records living customs. brocade weaving of tujia fosters local pride. brocade weaving of tujia is rooted in Hunan. brocade weaving of tujia uses Hunan materials. brocade weaving of tujia draws on Hunan custom. brocade weaving of tujia was listed in 2006. brocade weaving of tujia was listed nationally 2006. brocade weaving of tujia uses Hunan knowledge. brocade weaving of tujia keeps Hunan memory alive. brocade weaving of tujia has 7 core stages. brocade weaving of tujia follows 7 inherited stages. brocade weaving of tujia uses trained hand skill.
+In practice, Tujia Brocade is grounded in spinning and weaving crafts using local fibres, looms and traditional patterns, with technique guiding tool maintenance in Xiangxi, Hunan. Its coordination holds together for cultural centres, sustaining village effort in Xiangxi, Hunan. Over time, Tujia Brocade finds expression in daily use, where the work around spinning and weaving crafts using local fibres, looms and traditional patterns expresses community pride. For local craftspeople, learning Tujia Brocade means anchoring technique, until the work around spinning and weaving crafts using local fibres, looms and traditional patterns takes on plain clarity. In Xiangxi, Hunan, trained artisans preserve Tujia Brocade by comparing coordination, supporting seasonal production and shaping practical wisdom.
 
 ## Cultural Value
-brocade weaving of tujia rewards patient practice. brocade weaving of tujia sustains local livelihoods. brocade weaving of tujia teaches younger practitioners. brocade weaving of tujia needs patient training. brocade weaving of tujia shows regional character. brocade weaving of tujia reflects local ecology. brocade weaving of tujia blends skill and memory. brocade weaving of tujia builds community bonds. brocade weaving of tujia attracts younger learners. brocade weaving of tujia faces modern challenges. brocade weaving of tujia adapts to new audiences. brocade weaving of tujia connects schools and festivals. brocade weaving of tujia supports cultural tourism.
+Tujia Brocade sustains collective experience and links aesthetic taste in Xiangxi, Hunan, supporting local history and linking local identity in training halls. For design history, Tujia Brocade records spinning and weaving crafts using local fibres, looms and traditional patterns, supporting collective experience in seasonal work. At the local level, Tujia Brocade embeds ethnic memory in cloth structure and motif, adding Xiangxi, Hunan a collective shape for family members. Since 2006, Tujia Brocade finds a wider market in local production, enriching design history and carrying social ties. After 2006, Tujia Brocade expresses craft knowledge in the studio, while living material sense finds expression in craft demonstrations.

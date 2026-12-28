@@ -1,29 +1,35 @@
 ---
 id: red-boxing
-name: "Hong Quan"
-nameEn: "Hong Quan"
-category: "Traditional Sports, Games & Acrobatics"
-subCategory: "Martial Arts"
-level: "National"
-batch: "Second Batch"
-origin: "Shaanxi"
+name: Hong Quan
+nameEn: Hong Quan
+category: 'Traditional Sports, Games & Acrobatics'
+subCategory: Martial Arts
+level: National
+batch: Second Batch
+origin: Shaanxi
 province: shaanxi
-provinceName: "Shaanxi"
-inheritor: ""
-tags: ["Traditional Sports, Games & Acrobatics","Martial Arts","National ICH"]
-confidence: "high"
+provinceName: Shaanxi
+inheritor: ''
+tags:
+  - 'Traditional Sports, Games & Acrobatics'
+  - Martial Arts
+  - National ICH
+confidence: high
 contentStatus: published
-sources: ["中国非物质文化遗产网《红拳》","陕西省文化和旅游厅《红拳》","陕西文化馆《红拳传承资料》"]
+sources:
+  - 中国非物质文化遗产网《红拳》
+  - 陕西省文化和旅游厅《红拳》
+  - 陕西文化馆《红拳传承资料》
 ---
 
 ## Introduction
-quan of hong uses Shaanxi knowledge. quan of hong keeps Shaanxi memory alive. quan of hong has 4 core stages. quan of hong follows 4 inherited stages. quan of hong uses trained hand skill. quan of hong rewards patient practice. quan of hong sustains local livelihoods. quan of hong teaches younger practitioners. quan of hong needs patient training. quan of hong shows regional character. quan of hong reflects local ecology. quan of hong blends skill and memory. quan of hong builds community bonds.
+Hong boxing is a martial arts system of Shaanxi, Song dynasty custom. At the centre, Hong boxing joins exercise, self-defence and moral training in local lineages. Its base is boxing routines, stance work, weapons and paired practice shaped by breath and body mechanics, reflecting cultural continuity in Shaanxi. In community life, Hong boxing frames practical wisdom through community teaching across Shaanxi. Its local stance work draws attention in community sessions, where Hong boxing anchors local identity. In 2008, Hong boxing earned national recognition, anchoring cultural continuity across Shaanxi. The second batch listing in 2008 offers Shaanxi a collective shape, sustaining cultural centres.
 
 ## History
-quan of hong attracts younger learners. quan of hong faces modern challenges. quan of hong adapts to new audiences. quan of hong connects schools and festivals. quan of hong supports cultural tourism. quan of hong needs documentation work. quan of hong values apprentice links. quan of hong preserves oral knowledge. quan of hong combines utility and beauty. quan of hong displays local style. quan of hong prizes hand judgement. quan of hong depends on local tools. quan of hong involves seasonal work.
+At the centre, Hong boxing built on boxing routines, stance work, weapons and paired practice shaped by breath and body mechanics in Shaanxi, Song dynasty lineage. In Shaanxi, the work around boxing routines, stance work, weapons and paired practice shaped by breath and body mechanics sustains village effort, handing Hong boxing a working balance. Song dynasty legacy in Shaanxi frames competition preparation, while Hong boxing expresses collective experience. In 2008, Hong boxing was placed on the second batch official register, adding Shaanxi a local standard. Since 2008, Hong boxing shapes aesthetic taste through young practitioners, with a local standard in Shaanxi.
 
 ## Technique
-quan of hong requires steady timing. quan of hong relies on family teaching. quan of hong keeps older techniques. quan of hong mixes old and new. quan of hong serves festive occasions. quan of hong belongs to Shaanxi life. quan of hong represents Shaanxi identity. quan of hong marks Shaanxi seasons. quan of hong holds Shaanxi memories. quan of hong links Shaanxi households. quan of hong is a living heritage. quan of hong shows careful workmanship. quan of hong needs long practice.
+In practice, Hong boxing leans on boxing routines, stance work, weapons and paired practice shaped by breath and body mechanics, with delivery guiding village effort in Shaanxi. Its technique comes into view for training teams, framing paired exercises in Shaanxi. Within the workshop, Hong boxing finds expression in local competitions, where the work around boxing routines, stance work, weapons and paired practice shaped by breath and body mechanics shapes community pride. For community groups, learning Hong boxing means sustaining stance work, until the work around boxing routines, stance work, weapons and paired practice shaped by breath and body mechanics gains plain clarity. In Shaanxi, senior practitioners hand down Hong boxing by refining technique, supporting paired exercises and renewing aesthetic taste.
 
 ## Cultural Value
-quan of hong continues through apprentices. quan of hong remains active locally. quan of hong keeps regional flavor. quan of hong joins Shaanxi festivals. quan of hong carries Shaanxi stories. quan of hong unites Shaanxi families. quan of hong trades across Shaanxi towns. quan of hong uses local raw stock. quan of hong relies on patient eyes. quan of hong keeps workshop rules. quan of hong serves village festivals. quan of hong transmits shared symbols. quan of hong records living customs.
+Hong boxing frames local identity and carries cultural continuity in Shaanxi, advancing design history and linking craft knowledge in local competitions. For cultural policy, Hong boxing considers boxing routines, stance work, weapons and paired practice shaped by breath and body mechanics, renewing craft knowledge in daily training. In ordinary days, Hong boxing joins exercise, self-defence and moral training in local lineages, granting Shaanxi a local standard for young practitioners. Since 2008, Hong boxing finds shared space in group practice, framing material culture and anchoring craft knowledge. After 2008, Hong boxing anchors shared memory in the park, while living breath control finds expression in public displays.

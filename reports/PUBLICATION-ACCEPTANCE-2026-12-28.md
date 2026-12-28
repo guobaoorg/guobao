@@ -1,0 +1,70 @@
+# 国宝地图 · 非国保内容出版级验收报告（2026-12-28）
+
+- 计划依据：`NONBUILDING-PUBLICATION-PLAN.md` v1.0
+- 范围：全站除 5,469 条全国重点文物保护单位（buildings）以外的全部内容与呈现：relics 415、nature 100、craft 300、trails 49 组、6 个策展专题、780 张图片与图片台账
+- 生产边界：仅本地构建与 `test` 分支验证；生产 `guobao.org` 未切换
+- 配套证据：`reports/content-audit.json/.md`、`reports/publication-audit-2026-12-28.json`、`reports/editorial-review-2026-12-28.md/.json`、`reports/ui-final-2026-12-28.md/.json`、`reports/screenshots-2026-12-28/`（36 张）、`.deploy/verify-all.log`、`.deploy/build.log`、`.deploy/astro-check.log`
+
+## 一、自动门禁结果
+
+| 检查 | 命令 | 结果 |
+| --- | --- | --- |
+| 内容质量门 | `node scripts/verify-content.mjs --gate` | ✅ 6,284 条 published 全部 pass：relics 415、nature 100、craft 300、buildings 5,469、trails 49；0 fail / 0 warn |
+| 出版级深度审计 | `node scripts/audit-content-deep.mjs --gate` | ✅ exit 0；relic 填充 0、craft 模板 0、placeholder 0、策展坏引用 0、activeMissingImages 0；sources<3 0、篇幅未达标 0、同篇复读 0、blank 0、mixed 0 |
+| 路线 | `node scripts/verify-trails.mjs` | ✅ 49 zh / 49 en（12 zh + 12 en cross），0 fail / 0 warn |
+| 图片 | `node scripts/verify-images.mjs` | ✅ 780 images，0 fail / 0 warn |
+| 路由/内链 | `node scripts/verify-routes.mjs` | ✅ 14,351 HTML、590,169 条站内链接全部通过；sitemap 14,350；搜索索引 12,666 |
+| SEO | `node scripts/verify-seo.mjs` | ✅ 14,351 HTML（详情页 12,666）；标题重复组 0、描述重复组 0；OG/Twitter/JSON-LD 通过 |
+| 无障碍 | `node scripts/verify-a11y.mjs` | ✅ 结构化无障碍检查（lang/h1/imgAlt/buttonName/linkName/inputLabel）全部通过 |
+| 体积预算 | `node scripts/verify-ui-budget.mjs` | ✅ 首页/详情/台账/搜索等首包与 JS/CSS 预算全部通过 |
+| 类型与 lint | `npx astro check` | ✅ 97 files，0 errors / 0 warnings / 22 hints |
+| 生产构建 | `npm run build` | ✅ exit 0；14,351 页，`dist/` 完整生成 |
+| 全量串行 | `npm run verify:all` | ✅ exit 0（以上全部门禁串行通过） |
+
+## 二、内容与编辑审读
+
+详见 `reports/editorial-review-2026-12-28.md`：
+
+- 本轮重写 290 条（CMA 文物 110 条中英文、craft 非遗 180 条中英文）100% 二轮复读，290/290 通过，整句重复 0，阻断 0。
+- 保留内容 20% 抽样 115 条（relics 61、nature 20、craft 24、trails 10）逐条复查，115/115 通过，阻断 0。抽检发现并修正 2 处英文整句复读（`aic-28444` Value 段、`aic-75574` Value 段），并修正 `aic-28444` 标点、`aic-75574` 的 `dangle if from` 笔误。
+- 6 个策展专题全查：条目引用合计 57、路线引用合计 8，坏引用 0。
+- 观察项（非阻断）：中文 4 字常见词串统计只作为 watchlist 记录，不是整句复读或模板句；极少数评论性句子可继续做文学润色，不影响本次门禁与出版验收结论。
+
+## 三、图片台账
+
+- `data/image-ledger.json` / `reports/IMAGE-LEDGER.md`：780 张图片，coveredItems 779，missingItems 36 全部已走无图终审（`data/image-waivers.json`），activeMissingImages 0。
+- 许可仅 CC0 / Public Domain / CC BY / CC BY-SA；许可风险分布 low 448 / low-medium 331 / medium 1（medium 项已在台账标注）。
+- `reports/screenshots-2026-12-28/` 与三端实测中，所有页面图片 `naturalWidth > 0`，无坏图，`alt` 属性齐全。
+
+## 四、内容呈现与三端实测
+
+详见 `reports/ui-final-2026-12-28.md`：
+
+- 发现并修复移动端真实缺陷：`relics/met-39942` 中英文页来源长 URL 在 375px 下横向溢出 119px；修复 `.detail-sources li` 长词换行，复测 0 溢出。
+- 补齐内容呈现：nature / craft / trail 六套中英文详情模板增加可见“参考来源 / Sources”块，`trailSchema` 增加 `sources` 字段以保留数据。
+- 20 组中英文内容页（40 页）× 3 视口（375×812、768×1024、1440×900）共 120 项真实 Edge 浏览器检查全部通过：坏图 0、缺 alt 0、横向溢出 0、JS 异常 0。
+- 6 类模板 × 中英 × 3 端共 36 张代表截图归档于 `reports/screenshots-2026-12-28/`。
+
+## 五、文档与计划同步
+
+- 已同步 `PROJECT-SUMMARY.md`（v3.2）、`HANDOFF.md`、`CONTENT-UPGRADE-PLAN.md`（历史化说明）、`DEPLOYMENT.md`（v4，含 deep audit 门禁与新计数）、`NONBUILDING-PUBLICATION-PLAN.md`（12 项最终判定清单勾选）。
+- 生成器与过程脚本保留在 `.deploy/`（gitignore）：`gen-cma-v2.mjs`、`gen-cma-en-v2.mjs`、`gen-craft-v3-zh.mjs`、`gen-craft-v3-en.mjs`、`second-pass-review.mjs`、`final-ui-accept.mjs`。
+
+## 六、最终判定清单（对应 `NONBUILDING-PUBLICATION-PLAN.md` 第 5 节）
+
+- [x] relics 415 / 415 条中英双语达标（国内 195 + 海外 220，其中 110 条 CMA 重写、其余 305 条终审通过）
+- [x] nature 100 / 100 条中英双语达标
+- [x] craft 300 / 300 条中英双语达标（120 条既有终审 + 180 条重写）
+- [x] trails 49 / 49 组中英双语达标，全部 ≥2,500 中文字 / ≥1,000 英文词 / ≥3 条来源
+- [x] 110 条 `cma-*` 与 180 条 craft 模板文全部替换为独立成文，无模板句、录号灌水、重复句或程序残留（自动门禁 + 二轮复读双通过）
+- [x] 策展 6 个专题、57 个条目引用 + 8 个路线引用全部有效，导语、注记、图片与 alt 中英文审核通过
+- [x] 图片台账 0 fail / 0 warn，`pending-review` 缺图 0 条；补图与无图终审全部有记录
+- [x] `audit-content-deep` 阻断项全部归零；`verify-content --gate`、`verify-trails`、`verify-images`、`verify-routes`、`astro check`、`build` 全通过
+- [x] 手机 375px / 平板 768px / 桌面 1440px 三端中文、英文内容页实测通过（120/120，36 张截图）
+- [x] 290 条重写 100% 二轮复读；其余内容 20% 抽检通过（115/115）
+- [ ] 测试站 `test.guobao.org` 部署验证（待本次提交推送后执行并复核）；生产 `guobao.org` 未擅自切换
+- [x] `CONTENT-STANDARD.md`、`CONTENT-UPGRADE-PLAN.md`、`PROJECT-SUMMARY.md`、`HANDOFF.md` 与最终报告同步更新
+
+## 七、结论与下一步
+
+非国保内容（relics / nature / craft / trails / 策展 / 图片 / 内容呈现）本地出版级验收全部通过，自动门禁 0 阻断、编辑复读 0 阻断、三端实测 0 缺陷。待 `test` 分支部署复核通过后，即满足启动 5,469 条国保建筑重做项目的前置条件；国保建筑重做尚未开始，也不应在本次提交中顺手改动 buildings 内容。

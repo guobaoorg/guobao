@@ -1,10 +1,19 @@
 # HANDOFF.md · 国宝地图（guobao.org）项目 · AI 交接文档
 
-> 最后更新：2026-12-24  
-> 当前代码基线：`907f5226`（`main` 与远端 `test` 均已推送；GitHub Actions `main` 构建校验与 `test` 构建部署均成功）  
-> 测试主站：`https://test.guobao.org/`（14,347 页，已上线）；8 个三级域名分站均 200。  
+> 最后更新：2026-12-28  
+> 当前代码基线：`c85707a4` + 2026-12-28 非国保出版级达标提交（`main`；测试站 `test` 由 `git push ssh-origin main:test` 触发 GitHub Actions 部署验证）  
+> 测试主站：`https://test.guobao.org/`（14,351 页，已上线）；8 个三级域名分站均 200。  
 > 生产 `guobao.org`：仍由旧仓库 `guobaoorg/www` 提供，**未切换，勿在未获用户明确确认前改动**。  
-> 最新完整报告：`PROJECT-SUMMARY.md`（2026-12-24，v3.0）；内容标准：`CONTENT-STANDARD.md` v1.1；部署细节：`DEPLOYMENT.md`（部分计数以本文和 `PROJECT-SUMMARY.md` 为准）。
+> 最新完整报告：`reports/PUBLICATION-ACCEPTANCE-2026-12-28.md`（2026-12-28 出版级验收）；项目总结：`PROJECT-SUMMARY.md`（2026-12-28，v3.2）；内容标准：`CONTENT-STANDARD.md` v1.2；部署细节：`DEPLOYMENT.md` v4。
+
+**2026-12-28 非国保出版级达标完成态（取代下方旧进度口径）**
+
+- `NONBUILDING-PUBLICATION-PLAN.md` v1.0 的 12 项最终判定清单已全部完成并勾选；**5,469 条国保建筑重做尚未启动**。
+- 内容：relics 415、nature 100、craft 300、trails 49 组中英双语全部达标；CMA 110 条与 craft 180 条中英文重写；290 条 100% 二轮复读、115 条 20% 抽检全部通过（整句复读 0）；6 策展专题 57 引用 + 8 路线引用无坏引用。
+- 图片：780 张，`verify-images` 0 fail / 0 warn；`activeMissingImages` 0；36 条走无图终审（`data/image-waivers.json`）。
+- 内容呈现：nature / craft / trail 六套中英文模板补齐可见“参考来源”块；修复来源长 URL 移动端溢出；手机 375 / 平板 768 / 桌面 1440 共 40 页 × 3 = 120 项实测通过，36 张代表截图存 `.deploy/ui-final/`。
+- 门禁：`npx astro check` 0 error / 0 warning / 22 hints；`npm run build` 14,351 页 exit 0；`npm run verify:all` 全绿（590,169 条站内链接、SEO 0 冲突、a11y、预算、深度审计阻断全 0）。
+- 生成器与过程脚本在 `.deploy/`（gitignore）：`gen-cma-v2.mjs`、`gen-cma-en-v2.mjs`、`gen-craft-v3-zh.mjs`、`gen-craft-v3-en.mjs`、`second-pass-review.mjs`、`final-ui-accept.mjs`；备份在 `.deploy/backup-*`。
 > 全站体验提升（`SITE-OPTIMIZATION-PLAN.md` v1.0，M0–M4）：WP-01..WP-11 全部完成并收口。M0 基线已冻结（`reports/ui-baseline-2026-12-24.md`、`.deploy/ui-baseline/` 25 张截图、`reports/lighthouse-baseline-2026-12-24-*.json`，均基于 `907f5226`）。最终验收：`npm run build` **14,351 页** EXIT=0；`npm run verify:all` 全绿（590,169 条站内链接、SEO 14,351 HTML、`verify:a11y`、`verify:ui-budget`）；`npx astro check` 0 error / 0 warning / 22 hints；axe 52 次扫描 0 serious/critical（`reports/ui-audit-m4.md`、`reports/a11y-audit.md`）。Lighthouse 复测（`reports/lighthouse-2026-12-24.md`）：移动端 8 页 Performance 全部 **100**、Accessibility 全部 100、SEO 全部 100、Best Practices 除 `/map/` 96（唯一失败项为第三方 Esri 瓦片 `image-size-responsive`，桌面端同页 100）外全部 100；LCP 最大 1.9s（`/map/` 1.7s）、CLS 最大 0.017；桌面端 8 页 Performance 98–100。改动已提交并推送 `ssh-origin main:test`，GitHub Actions 构建校验与 `test` 部署成功，`test.guobao.org` 与 8 分站线上抽查均 200。
 
 ---
@@ -53,9 +62,9 @@ npm run verify:all     # 迁移 + 内容质量门 + trails + images + routes + S
 
 | 项目 | 数值 / 事实 |
 |---|---|
-| 当前分支 / HEAD | `main` @ `907f5226`；远端 `test` 也已指向 `907f5226` |
-| 本地 `test` 分支 | 旧引用（behind 111），**别直接推本地 test**；用 `git push ssh-origin main:test` |
-| 页面总数 | 14,347 HTML |
+| 当前分支 / HEAD | `main` @ `c85707a4` + 2026-12-28 非国保出版级达标提交；推送 `ssh-origin main:test` 后远端 `test` 同步 |
+| 本地 `test` 分支 | 旧引用（behind），**别直接推本地 test**；用 `git push ssh-origin main:test` |
+| 页面总数 | 14,351 HTML |
 | 内容条目 | buildings 5,469 / trails 49 / relics 415 / nature 100 / craft 300（均 zh+en） |
 | published 质量门 | 6,284 条全部 pass；trails 49 zh / 49 en（12 zh + 12 en cross）0 fail 0 warn |
 | 图片 | manifest 780 张；`bySite`：relics 381、craft 299、nature 100；coveredItems 779 / missingItems 36 |

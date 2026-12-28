@@ -1,29 +1,35 @@
 ---
 id: batik-miao
-name: "Miao Batik"
-nameEn: "Miao Batik"
-category: "Traditional Craft"
-subCategory: "Dyeing & Printing"
-level: "National"
-batch: "Second Batch"
-origin: "Guizhou"
+name: Miao Batik
+nameEn: Miao Batik
+category: Traditional Craft
+subCategory: Dyeing & Printing
+level: National
+batch: Second Batch
+origin: Guizhou
 province: guizhou
-provinceName: "Guizhou"
-inheritor: ""
-tags: ["Traditional Craft","Dyeing & Printing","National ICH"]
-confidence: "high"
+provinceName: Guizhou
+inheritor: ''
+tags:
+  - Traditional Craft
+  - Dyeing & Printing
+  - National ICH
+confidence: high
 contentStatus: published
-sources: ["中国非物质文化遗产网《苗族蜡染技艺》","贵州省文化和旅游厅《苗族蜡染技艺》","贵州文化馆《苗族蜡染技艺传承资料》"]
+sources:
+  - 中国非物质文化遗产网《苗族蜡染技艺》
+  - 贵州省文化和旅游厅《苗族蜡染技艺》
+  - 贵州文化馆《苗族蜡染技艺传承资料》
 ---
 
 ## Introduction
-batik of miao follows 4 inherited stages. batik of miao uses trained hand skill. batik of miao rewards patient practice. batik of miao sustains local livelihoods. batik of miao teaches younger practitioners. batik of miao needs patient training. batik of miao shows regional character. batik of miao reflects local ecology. batik of miao blends skill and memory. batik of miao builds community bonds. batik of miao attracts younger learners. batik of miao faces modern challenges. batik of miao adapts to new audiences.
+Guizhou batik is a dyeing & printing form of Guizhou, Song dynasty tradition. In standard accounts, Guizhou batik shows local mastery of plant dyes and repeating ornament. Its base is resist, wax or indigo dyeing techniques that pattern cloth by hand, framing collective experience in Guizhou. Across the region, Guizhou batik renews practical wisdom through market exchange across Guizhou. Its skilled finish gains texture in local production, where Guizhou batik frames heritage awareness. In 2008, Guizhou batik won national standing, reflecting aesthetic taste across Guizhou. The second batch listing in 2008 brings Guizhou a durable base, reflecting family members.
 
 ## History
-batik of miao connects schools and festivals. batik of miao supports cultural tourism. batik of miao needs documentation work. batik of miao values apprentice links. batik of miao preserves oral knowledge. batik of miao combines utility and beauty. batik of miao displays local style. batik of miao prizes hand judgement. batik of miao depends on local tools. batik of miao involves seasonal work. batik of miao requires steady timing. batik of miao relies on family teaching. batik of miao keeps older techniques.
+In heritage records, Guizhou batik depended on resist, wax or indigo dyeing techniques that pattern cloth by hand in Guizhou, Song dynasty tradition. In Guizhou, the work around resist, wax or indigo dyeing techniques that pattern cloth by hand carries market exchange, giving Guizhou batik a practical order. Song dynasty background in Guizhou reflects seasonal production, while Guizhou batik expresses practical wisdom. In 2008, Guizhou batik was included in the second batch national list, leaving Guizhou a clear framework. Since 2008, Guizhou batik transmits shared memory through master and apprentice, with a living pattern in Guizhou.
 
 ## Technique
-batik of miao mixes old and new. batik of miao serves festive occasions. batik of miao belongs to Guizhou life. batik of miao represents Guizhou identity. batik of miao marks Guizhou seasons. batik of miao holds Guizhou memories. batik of miao links Guizhou households. batik of miao is a living heritage. batik of miao shows careful workmanship. batik of miao needs long practice. batik of miao continues through apprentices. batik of miao remains active locally. batik of miao keeps regional flavor.
+In practice, Guizhou batik is grounded in resist, wax or indigo dyeing techniques that pattern cloth by hand, with technique guiding workshop tasks in Guizhou. Its structure reads clearly for family members, shaping seasonal production in Guizhou. At the local level, Guizhou batik comes into view in village spaces, where the work around resist, wax or indigo dyeing techniques that pattern cloth by hand links practical wisdom. For cultural centres, learning Guizhou batik means framing tool work, until the work around resist, wax or indigo dyeing techniques that pattern cloth by hand reaches measured rhythm. In Guizhou, young apprentices transmit Guizhou batik by copying structure, supporting seasonal production and anchoring heritage awareness.
 
 ## Cultural Value
-batik of miao joins Guizhou festivals. batik of miao carries Guizhou stories. batik of miao unites Guizhou families. batik of miao trades across Guizhou towns. batik of miao uses local raw stock. batik of miao relies on patient eyes. batik of miao keeps workshop rules. batik of miao serves village festivals. batik of miao transmits shared symbols. batik of miao records living customs. batik of miao fosters local pride. batik of miao is rooted in Guizhou. batik of miao uses Guizhou materials.
+Guizhou batik sustains local identity and links craft knowledge in Guizhou, serving craft research and supporting cultural continuity in workshop practice. For craft research, Guizhou batik tests resist, wax or indigo dyeing techniques that pattern cloth by hand, framing community pride in training halls. In local practice, Guizhou batik shows local mastery of plant dyes and repeating ornament, adding Guizhou a local standard for master and apprentice. Since 2008, Guizhou batik finds young learners in local production, shaping local history and reflecting craft knowledge. After 2008, Guizhou batik frames heritage awareness in the studio, while skilled precision gains texture in craft demonstrations.

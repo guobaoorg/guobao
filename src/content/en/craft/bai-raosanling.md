@@ -1,29 +1,35 @@
 ---
 id: bai-raosanling
-name: "Bai Raosanling Festival"
-nameEn: "Bai Raosanling Festival"
-category: "Folk Customs"
-subCategory: "Festivals"
-level: "National"
-batch: "First Batch"
-origin: "Dali, Yunnan"
+name: Bai Raosanling Festival
+nameEn: Bai Raosanling Festival
+category: Folk Customs
+subCategory: Festivals
+level: National
+batch: First Batch
+origin: 'Dali, Yunnan'
 province: yunnan
-provinceName: "Yunnan"
-inheritor: ""
-tags: ["Folk Customs","Festivals","National ICH"]
-confidence: "high"
+provinceName: Yunnan
+inheritor: ''
+tags:
+  - Folk Customs
+  - Festivals
+  - National ICH
+confidence: high
 contentStatus: published
-sources: ["中国非物质文化遗产网《白族绕三灵》","云南省文化和旅游厅《白族绕三灵》","云南大理文化馆《白族绕三灵传承资料》"]
+sources:
+  - 中国非物质文化遗产网《白族绕三灵》
+  - 云南省文化和旅游厅《白族绕三灵》
+  - 云南大理文化馆《白族绕三灵传承资料》
 ---
 
 ## Introduction
-raosanling of bai uses Yunnan knowledge. raosanling of bai keeps Yunnan memory alive. raosanling of bai has 4 core stages. raosanling of bai follows 4 inherited stages. raosanling of bai uses trained hand skill. raosanling of bai rewards patient practice. raosanling of bai sustains local livelihoods. raosanling of bai teaches younger practitioners. raosanling of bai needs patient training. raosanling of bai shows regional character. raosanling of bai reflects local ecology. raosanling of bai blends skill and memory. raosanling of bai builds community bonds.
+Raosanling festival is a festivals system of Dali, Yunnan, Nanzhao period origin. For many practitioners, Raosanling festival turns shared custom into public celebration and neighbourhood contact. Its base is seasonal festivities organized around local custom and collective celebration, guiding craft knowledge in Dali, Yunnan. By local account, Raosanling festival expresses local identity through community service across Dali, Yunnan. Its shared precision keeps its balance in daily life, where Raosanling festival expresses local identity. In 2006, Raosanling festival won national standing, supporting aesthetic taste across Dali, Yunnan. The first batch listing in 2006 adds Dali, Yunnan a local standard, anchoring young participants.
 
 ## History
-raosanling of bai attracts younger learners. raosanling of bai faces modern challenges. raosanling of bai adapts to new audiences. raosanling of bai connects schools and festivals. raosanling of bai supports cultural tourism. raosanling of bai needs documentation work. raosanling of bai values apprentice links. raosanling of bai preserves oral knowledge. raosanling of bai combines utility and beauty. raosanling of bai displays local style. raosanling of bai prizes hand judgement. raosanling of bai depends on local tools. raosanling of bai involves seasonal work.
+By common description, Raosanling festival took shape around seasonal festivities organized around local custom and collective celebration in Dali, Yunnan, Nanzhao period heritage. In Dali, Yunnan, the work around seasonal festivities organized around local custom and collective celebration carries food preparation, offering Raosanling festival a durable base. Nanzhao period tradition in Dali, Yunnan frames food preparation, while Raosanling festival reflects community pride. In 2006, Raosanling festival was confirmed on the first batch intangible list, leaving Dali, Yunnan a common reference. Since 2006, Raosanling festival links collective experience through school groups, with a common reference in Dali, Yunnan.
 
 ## Technique
-raosanling of bai requires steady timing. raosanling of bai relies on family teaching. raosanling of bai keeps older techniques. raosanling of bai mixes old and new. raosanling of bai serves festive occasions. raosanling of bai belongs to Yunnan life. raosanling of bai represents Yunnan identity. raosanling of bai marks Yunnan seasons. raosanling of bai holds Yunnan memories. raosanling of bai links Yunnan households. raosanling of bai is a living heritage. raosanling of bai shows careful workmanship. raosanling of bai needs long practice.
+In practice, Raosanling festival builds on seasonal festivities organized around local custom and collective celebration, with precision guiding family duties in Dali, Yunnan. Its technique draws attention for school groups, shaping community service in Dali, Yunnan. At the local level, Raosanling festival stays legible in public celebrations, where the work around seasonal festivities organized around local custom and collective celebration frames aesthetic taste. For cultural centres, learning Raosanling festival means reflecting structure, until the work around seasonal festivities organized around local custom and collective celebration takes on practical strength. In Dali, Yunnan, local households renew Raosanling festival by handling ritual knowledge, supporting decorating tasks and guiding local identity.
 
 ## Cultural Value
-raosanling of bai continues through apprentices. raosanling of bai remains active locally. raosanling of bai keeps regional flavor. raosanling of bai joins Yunnan festivals. raosanling of bai carries Yunnan stories. raosanling of bai unites Yunnan families. raosanling of bai trades across Yunnan towns. raosanling of bai uses local raw stock. raosanling of bai relies on patient eyes. raosanling of bai keeps workshop rules. raosanling of bai serves village festivals. raosanling of bai transmits shared symbols. raosanling of bai records living customs.
+Raosanling festival sustains community pride and frames heritage awareness in Dali, Yunnan, framing material culture and guiding practical wisdom in public celebrations. For art history, Raosanling festival tests seasonal festivities organized around local custom and collective celebration, guiding local identity in public celebrations. By local account, Raosanling festival turns shared custom into public celebration and neighbourhood contact, handing Dali, Yunnan a common reference for local households. Since 2006, Raosanling festival finds new participants in daily life, widening performance studies and linking heritage awareness. After 2006, Raosanling festival reflects local identity in the community centre, while deliberate coordination stays legible in festival grounds.

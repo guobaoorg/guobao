@@ -1,7 +1,7 @@
-# 国宝地图 · 内容标准（CONTENT-STANDARD）v1.1
+# 国宝地图 · 内容标准（CONTENT-STANDARD）v1.2
 
-> 制定日期：2026-12-16 · 修订：2026-12-18（v1.1 增补编辑质量维度与审计模式）
-> 配套：`MASTER-PLAN.md` v3.0 阶段 1 · 质量门脚本 `scripts/verify-content.mjs`
+> 制定日期：2026-12-16 · 修订：2026-12-18（v1.1）；2026-12-28（v1.2 出版级收口口径）
+> 配套：`MASTER-PLAN.md` v3.0 阶段 1 · `NONBUILDING-PUBLICATION-PLAN.md` · 质量门脚本 `scripts/verify-content.mjs`、`scripts/audit-content-deep.mjs`
 > 定位：所有内容（relics / nature / craft / buildings 重写）必须按本标准撰写，并通过 `verify-content.mjs` 才可标记 `contentStatus: published`。
 
 ---
@@ -153,3 +153,28 @@ published（必须 pass；warn/fail 均不放行）
 - `node scripts/verify-content.mjs --site=<craft|nature|relics|trails> --audit-only`：只输出审计报告，不修改内容状态；`--gate` 时任何 warn/fail 均阻断发布。
 - `node scripts/verify-trails.mjs`：按语言识别 `## 简介/## 路线` 与 `## Introduction/## Route`，独立校验站点链接、站数、来源与双语一致性。
 - 每张图片必须进入 `data/image-manifest.json` 并由 `scripts/build-image-ledger.mjs` 生成可检索台账（字段含来源、许可、作者、获取日期、原图页、许可链接与风险等级），新增图片需通过 `verify-images.mjs`（0 fail / 0 warn）。
+
+---
+
+## 12. v1.2 出版级收口口径（2026-12-28，非国保内容专项）
+
+> 适用：relics / nature / craft / trails、策展专题与图片台账；buildings 5,469 条不属本轮，完成本口径全部验收后另行重做。
+
+### 12.1 出版级 = 七项全部达标
+
+1. **事实可核验**：每个年代、尺寸、人物、地点、流程、传承谱系、收藏与展览经历均能在 `sources` 或公开馆藏档案找依据；`sources` ≥3 条，其中至少 1 条官方名录、博物馆官网、考古报告、正式出版专著/图录或学术论文；查不到不编造。
+2. **内容具体**：按分站四段结构写，至少 2 段含硬事实；禁止空泛评价和凑字数。
+3. **零模板零复读**：同篇整句重复 = 0；禁止固定句式批量造句与模板来源；禁止正文反复插入录号/藏号/accession/acc 灌水；`undefined` / `NaN` / `[object Object]` / 原始省 id 等程序残留 = 0。
+4. **中英双语各自成文**：同 id、同事实口径；英文为独立重写而非逐句直译；英文正文不得出现中文字符（frontmatter `museum` 字段除外）。
+5. **篇幅硬门槛**：
+   - relics / nature：中文 ≥800 汉字、英文 ≥250 词、硬事实 ≥5、来源 ≥3；
+   - craft：中文 ≥1,000 汉字、英文 ≥300 词、硬事实 ≥6、来源 ≥3；
+   - trails：中文 ≥2,500 汉字、英文 ≥1,000 词、来源 ≥3，每站有可核验事实与实用信息。
+6. **图文与链接完整**：图片许可限 CC0 / Public Domain / CC BY / CC BY-SA（拒绝 NC/ND）；作者、来源、许可、获取日期、署名齐全；alt 中英文准确且无外文/乱码污染；内部链接、路线站点、策展引用全部有效；缺图必须补合规图或完成「无图终审」并关闭 `pending-review`，不得用 AI 或无关图片凑数。
+7. **内容呈现**：中文与英文内容页在 375px / 768px / 1440px 三端实测正常，无溢出、破图、空白占位或不可读。
+
+### 12.2 发布门禁与状态流转
+
+- `draft`（草稿/重写中/隔离）不得进入列表、搜索、地图、策展与对外路由；
+- `published` 必须同时通过 `scripts/verify-content.mjs --gate` 与 `scripts/audit-content-deep.mjs --gate`（0 warn / 0 fail）；深度审计覆盖：单篇整句重复、模板/填充文本、占位与程序残留、来源数量、路线字数、策展坏引用、缺图与格式异常；
+- 任何阻断项未归零，不得宣布「非国保内容出版级达标」，不得启动国保建筑重做专项。

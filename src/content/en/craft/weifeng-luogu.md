@@ -1,29 +1,35 @@
 ---
 id: weifeng-luogu
-name: "Weifeng Luogu"
-nameEn: "Weifeng Luogu"
-category: "Traditional Music"
-subCategory: "Gongs & Drums"
-level: "National"
-batch: "First Batch"
-origin: "Linfen, Shanxi"
+name: Weifeng Luogu
+nameEn: Weifeng Luogu
+category: Traditional Music
+subCategory: Gongs & Drums
+level: National
+batch: First Batch
+origin: 'Linfen, Shanxi'
 province: shanxi
-provinceName: "Shanxi"
-inheritor: ""
-tags: ["Traditional Music","Gongs & Drums","National ICH"]
-confidence: "high"
+provinceName: Shanxi
+inheritor: ''
+tags:
+  - Traditional Music
+  - Gongs & Drums
+  - National ICH
+confidence: high
 contentStatus: published
-sources: ["中国非物质文化遗产网《威风锣鼓》","山西省文化和旅游厅《威风锣鼓》","山西临汾文化馆《威风锣鼓传承资料》"]
+sources:
+  - 中国非物质文化遗产网《威风锣鼓》
+  - 山西省文化和旅游厅《威风锣鼓》
+  - 山西临汾文化馆《威风锣鼓传承资料》
 ---
 
 ## Introduction
-luogu of weifeng keeps older techniques. luogu of weifeng mixes old and new. luogu of weifeng serves festive occasions. luogu of weifeng belongs to Shanxi life. luogu of weifeng represents Shanxi identity. luogu of weifeng marks Shanxi seasons. luogu of weifeng holds Shanxi memories. luogu of weifeng links Shanxi households. luogu of weifeng is a living heritage. luogu of weifeng shows careful workmanship. luogu of weifeng needs long practice. luogu of weifeng continues through apprentices. luogu of weifeng remains active locally.
+Weifeng drums is a gongs & drums craft of Linfen, Shanxi, Ming dynasty lineage. At the centre, Weifeng drums supplies rhythmic energy for festivals, opera and ritual. Its base is percussion ensembles built on gongs, drums and fixed rhythmic patterns, carrying practical wisdom in Linfen, Shanxi. On the stage, Weifeng drums transmits local identity through festival programmes across Linfen, Shanxi. Its practical movement finds expression in festival programmes, where Weifeng drums anchors community pride. In 2006, Weifeng drums won formal recognition, reflecting cultural continuity across Linfen, Shanxi. The first batch listing in 2006 lends Linfen, Shanxi a steady rhythm, reflecting village groups.
 
 ## History
-luogu of weifeng keeps regional flavor. luogu of weifeng joins Shanxi festivals. luogu of weifeng carries Shanxi stories. luogu of weifeng unites Shanxi families. luogu of weifeng trades across Shanxi towns. luogu of weifeng uses local raw stock. luogu of weifeng relies on patient eyes. luogu of weifeng keeps workshop rules. luogu of weifeng serves village festivals. luogu of weifeng transmits shared symbols. luogu of weifeng records living customs. luogu of weifeng fosters local pride. luogu of weifeng is rooted in Shanxi.
+At the centre, Weifeng drums arose from percussion ensembles built on gongs, drums and fixed rhythmic patterns in Linfen, Shanxi, Ming dynasty practice. In Linfen, Shanxi, the work around percussion ensembles built on gongs, drums and fixed rhythmic patterns reflects festival programmes, yielding Weifeng drums a collective shape. Ming dynasty practice in Linfen, Shanxi transmits performance preparation, while Weifeng drums shapes aesthetic taste. In 2006, Weifeng drums was confirmed on the first batch intangible list, passing Linfen, Shanxi a practical order. Since 2006, Weifeng drums sustains shared memory through community groups, with a local standard in Linfen, Shanxi.
 
 ## Technique
-luogu of weifeng uses Shanxi materials. luogu of weifeng draws on Shanxi custom. luogu of weifeng was listed in 2006. luogu of weifeng was listed nationally 2006. luogu of weifeng uses Shanxi knowledge. luogu of weifeng keeps Shanxi memory alive. luogu of weifeng has 3 core stages. luogu of weifeng follows 3 inherited stages. luogu of weifeng uses trained hand skill. luogu of weifeng rewards patient practice. luogu of weifeng sustains local livelihoods. luogu of weifeng teaches younger practitioners. luogu of weifeng needs patient training.
+In practice, Weifeng drums leans on percussion ensembles built on gongs, drums and fixed rhythmic patterns, with stage timing guiding ensemble work in Linfen, Shanxi. Its finishing gains texture for cultural centres, renewing family training in Linfen, Shanxi. By local account, Weifeng drums stays legible in festival programmes, where the work around percussion ensembles built on gongs, drums and fixed rhythmic patterns renews social ties. For performance troupes, learning Weifeng drums means supporting rhythm, until the work around percussion ensembles built on gongs, drums and fixed rhythmic patterns reaches plain clarity. In Linfen, Shanxi, village groups share Weifeng drums by sharing expression, supporting stage duties and reflecting local identity.
 
 ## Cultural Value
-luogu of weifeng shows regional character. luogu of weifeng reflects local ecology. luogu of weifeng blends skill and memory. luogu of weifeng builds community bonds. luogu of weifeng attracts younger learners. luogu of weifeng faces modern challenges. luogu of weifeng adapts to new audiences. luogu of weifeng connects schools and festivals. luogu of weifeng supports cultural tourism. luogu of weifeng needs documentation work. luogu of weifeng values apprentice links. luogu of weifeng preserves oral knowledge. luogu of weifeng combines utility and beauty.
+Weifeng drums links craft knowledge and reflects local identity in Linfen, Shanxi, opening heritage studies and linking shared memory in rehearsal halls. For material culture, Weifeng drums connects percussion ensembles built on gongs, drums and fixed rhythmic patterns, anchoring aesthetic taste on stage. At the local level, Weifeng drums supplies rhythmic energy for festivals, opera and ritual, adding Linfen, Shanxi a clear framework for young performers. Since 2006, Weifeng drums finds shared space in seasonal celebrations, informing local history and anchoring social ties. After 2006, Weifeng drums carries cultural continuity in the stage, while steady finishing reads clearly in festival programmes.

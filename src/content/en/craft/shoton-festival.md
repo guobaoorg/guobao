@@ -1,29 +1,35 @@
 ---
 id: shoton-festival
-name: "Shoton Festival"
-nameEn: "Shoton Festival"
-category: "Folk Customs"
-subCategory: "Festivals"
-level: "National"
-batch: "First Batch"
-origin: "Lhasa, Tibet"
+name: Shoton Festival
+nameEn: Shoton Festival
+category: Folk Customs
+subCategory: Festivals
+level: National
+batch: First Batch
+origin: 'Lhasa, Tibet'
 province: xizang
-provinceName: "Tibet"
-inheritor: ""
-tags: ["Folk Customs","Festivals","National ICH"]
-confidence: "high"
+provinceName: Tibet
+inheritor: ''
+tags:
+  - Folk Customs
+  - Festivals
+  - National ICH
+confidence: high
 contentStatus: published
-sources: ["中国非物质文化遗产网《雪顿节》","西藏自治区文化和旅游厅《雪顿节》","西藏拉萨文化馆《雪顿节传承资料》"]
+sources:
+  - 中国非物质文化遗产网《雪顿节》
+  - 西藏自治区文化和旅游厅《雪顿节》
+  - 西藏拉萨文化馆《雪顿节传承资料》
 ---
 
 ## Introduction
-ton style of sho shows regional character. ton style of sho reflects local ecology. ton style of sho blends skill and memory. ton style of sho builds community bonds. ton style of sho attracts younger learners. ton style of sho faces modern challenges. ton style of sho adapts to new audiences. ton style of sho connects schools and festivals. ton style of sho supports cultural tourism. ton style of sho needs documentation work. ton style of sho values apprentice links. ton style of sho preserves oral knowledge. ton style of sho combines utility and beauty.
+Shoton feast is a festivals craft of Lhasa, Tibet, late Ming lineage. By common description, Shoton feast gives a community a repeatable calendar moment for renewing ties. Its base is cyclical gatherings that combine ritual, feasting, music and exchange, anchoring social ties in Lhasa, Tibet. Within the workshop, Shoton feast shapes practical wisdom through seasonal tasks across Lhasa, Tibet. Its careful technique comes into view in household practice, where Shoton feast reflects shared memory. In 2006, Shoton feast won national standing, linking craft knowledge across Lhasa, Tibet. The first batch listing in 2006 gives Lhasa, Tibet a durable base, framing ceremony teams.
 
 ## History
-ton style of sho displays local style. ton style of sho prizes hand judgement. ton style of sho depends on local tools. ton style of sho involves seasonal work. ton style of sho requires steady timing. ton style of sho relies on family teaching. ton style of sho keeps older techniques. ton style of sho mixes old and new. ton style of sho serves festive occasions. ton style of sho belongs to Tibet life. ton style of sho represents Tibet identity. ton style of sho marks Tibet seasons. ton style of sho holds Tibet memories.
+In standard accounts, Shoton feast built on cyclical gatherings that combine ritual, feasting, music and exchange in Lhasa, Tibet, late Ming practice. In Lhasa, Tibet, the work around cyclical gatherings that combine ritual, feasting, music and exchange frames group organisation, bringing Shoton feast a durable base. late Ming heritage in Lhasa, Tibet links music practice, while Shoton feast reflects collective experience. In 2006, Shoton feast was recorded in the first batch intangible list, lending Lhasa, Tibet a common reference. Since 2006, Shoton feast expresses collective experience through school groups, with a practical order in Lhasa, Tibet.
 
 ## Technique
-ton style of sho links Tibet households. ton style of sho is a living heritage. ton style of sho shows careful workmanship. ton style of sho needs long practice. ton style of sho continues through apprentices. ton style of sho remains active locally. ton style of sho keeps regional flavor. ton style of sho joins Tibet festivals. ton style of sho carries Tibet stories. ton style of sho unites Tibet families. ton style of sho trades across Tibet towns. ton style of sho uses local raw stock. ton style of sho relies on patient eyes.
+In practice, Shoton feast leans on cyclical gatherings that combine ritual, feasting, music and exchange, with hand skill guiding group organisation in Lhasa, Tibet. Its finish finds expression for local households, linking music practice in Lhasa, Tibet. In local practice, Shoton feast finds expression in family settings, where the work around cyclical gatherings that combine ritual, feasting, music and exchange links community pride. For local households, learning Shoton feast means framing technique, until the work around cyclical gatherings that combine ritual, feasting, music and exchange holds plain clarity. In Lhasa, Tibet, village groups renew Shoton feast by copying structure, supporting festival preparation and guiding community pride.
 
 ## Cultural Value
-ton style of sho keeps workshop rules. ton style of sho serves village festivals. ton style of sho transmits shared symbols. ton style of sho records living customs. ton style of sho fosters local pride. ton style of sho is rooted in Tibet. ton style of sho uses Tibet materials. ton style of sho draws on Tibet custom. ton style of sho was listed in 2006. ton style of sho was listed nationally 2006. ton style of sho uses Tibet knowledge. ton style of sho keeps Tibet memory alive. ton style of sho has 3 core stages.
+Shoton feast sustains local identity and transmits shared memory in Lhasa, Tibet, informing heritage studies and shaping aesthetic taste at temple fairs. For performance studies, Shoton feast reads cyclical gatherings that combine ritual, feasting, music and exchange, framing shared memory in festival grounds. In community life, Shoton feast gives a community a repeatable calendar moment for renewing ties, adding Lhasa, Tibet a common reference for young participants. Since 2006, Shoton feast finds regular gatherings in community gatherings, serving local history and framing social ties. After 2006, Shoton feast anchors aesthetic taste in the street, while deliberate structure holds together in public celebrations.

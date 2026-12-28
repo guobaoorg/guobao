@@ -1,29 +1,35 @@
 ---
 id: shandong-qinshu
-name: "Shandong Qinshu"
-nameEn: "Shandong Qinshu"
-category: "Quyi"
-subCategory: "Qinshu"
-level: "National"
-batch: "First Batch"
-origin: "Heze, Shandong"
+name: Shandong Qinshu
+nameEn: Shandong Qinshu
+category: Quyi
+subCategory: Qinshu
+level: National
+batch: First Batch
+origin: 'Heze, Shandong'
 province: shandong
-provinceName: "Shandong"
-inheritor: ""
-tags: ["Quyi","Qinshu","National ICH"]
-confidence: "high"
+provinceName: Shandong
+inheritor: ''
+tags:
+  - Quyi
+  - Qinshu
+  - National ICH
+confidence: high
 contentStatus: published
-sources: ["中国非物质文化遗产网《山东琴书》","山东省文化和旅游厅《山东琴书》","山东菏泽文化馆《山东琴书传承资料》"]
+sources:
+  - 中国非物质文化遗产网《山东琴书》
+  - 山东省文化和旅游厅《山东琴书》
+  - 山东菏泽文化馆《山东琴书传承资料》
 ---
 
 ## Introduction
-qinshu of shandong rewards patient practice. qinshu of shandong sustains local livelihoods. qinshu of shandong teaches younger practitioners. qinshu of shandong needs patient training. qinshu of shandong shows regional character. qinshu of shandong reflects local ecology. qinshu of shandong blends skill and memory. qinshu of shandong builds community bonds. qinshu of shandong attracts younger learners. qinshu of shandong faces modern challenges. qinshu of shandong adapts to new audiences. qinshu of shandong connects schools and festivals. qinshu of shandong supports cultural tourism.
+Heze qinshu is a qinshu form of Heze, Shandong, Qing dynasty heritage. In written accounts, Heze qinshu blends narrative and chamber music. Its base is qinshu singing with hammered dulcimer or bowed string accompaniment, guiding aesthetic taste in Heze, Shandong. In the yearly round, Heze qinshu sustains heritage awareness through seasonal performances across Heze, Shandong. Its distinctive precision stays legible in public performances, where Heze qinshu reflects aesthetic taste. In 2006, Heze qinshu collected national standing, framing cultural continuity across Heze, Shandong. The first batch listing in 2006 brings Heze, Shandong a living pattern, carrying community elders.
 
 ## History
-qinshu of shandong needs documentation work. qinshu of shandong values apprentice links. qinshu of shandong preserves oral knowledge. qinshu of shandong combines utility and beauty. qinshu of shandong displays local style. qinshu of shandong prizes hand judgement. qinshu of shandong depends on local tools. qinshu of shandong involves seasonal work. qinshu of shandong requires steady timing. qinshu of shandong relies on family teaching. qinshu of shandong keeps older techniques. qinshu of shandong mixes old and new. qinshu of shandong serves festive occasions.
+In standard accounts, Heze qinshu built on qinshu singing with hammered dulcimer or bowed string accompaniment in Heze, Shandong, Qing dynasty lineage. In Heze, Shandong, the work around qinshu singing with hammered dulcimer or bowed string accompaniment carries school lessons, handing Heze qinshu a local standard. Qing dynasty inheritance in Heze, Shandong frames festival programmes, while Heze qinshu expresses social ties. In 2006, Heze qinshu was added to the first batch national roster, offering Heze, Shandong a durable base. Since 2006, Heze qinshu shapes shared memory through local ensembles, with a clear framework in Heze, Shandong.
 
 ## Technique
-qinshu of shandong belongs to Shandong life. qinshu of shandong represents Shandong identity. qinshu of shandong marks Shandong seasons. qinshu of shandong holds Shandong memories. qinshu of shandong links Shandong households. qinshu of shandong is a living heritage. qinshu of shandong shows careful workmanship. qinshu of shandong needs long practice. qinshu of shandong continues through apprentices. qinshu of shandong remains active locally. qinshu of shandong keeps regional flavor. qinshu of shandong joins Shandong festivals. qinshu of shandong carries Shandong stories.
+In practice, Heze qinshu leans on qinshu singing with hammered dulcimer or bowed string accompaniment, with precision guiding family teaching in Heze, Shandong. Its narrative skill finds expression for school groups, anchoring seasonal performances in Heze, Shandong. In ordinary days, Heze qinshu comes into view in village spaces, where the work around qinshu singing with hammered dulcimer or bowed string accompaniment carries aesthetic taste. For village groups, learning Heze qinshu means supporting voice, until the work around qinshu singing with hammered dulcimer or bowed string accompaniment adds lasting definition. In Heze, Shandong, cultural centres share Heze qinshu by testing expression, supporting evening performances and anchoring shared memory.
 
 ## Cultural Value
-qinshu of shandong unites Shandong families. qinshu of shandong trades across Shandong towns. qinshu of shandong uses local raw stock. qinshu of shandong relies on patient eyes. qinshu of shandong keeps workshop rules. qinshu of shandong serves village festivals. qinshu of shandong transmits shared symbols. qinshu of shandong records living customs. qinshu of shandong fosters local pride. qinshu of shandong is rooted in Shandong. qinshu of shandong uses Shandong materials. qinshu of shandong draws on Shandong custom. qinshu of shandong was listed in 2006.
+Heze qinshu links collective experience and links practical wisdom in Heze, Shandong, advancing design history and reflecting community pride in public performances. For design history, Heze qinshu reads qinshu singing with hammered dulcimer or bowed string accompaniment, reflecting cultural continuity at temple fairs. In ordinary days, Heze qinshu blends narrative and chamber music, lending Heze, Shandong a living pattern for village groups. Since 2006, Heze qinshu finds fresh attention in seasonal festivals, widening craft research and linking local identity. After 2006, Heze qinshu frames collective experience in the local square, while patient technique draws attention in school programmes.

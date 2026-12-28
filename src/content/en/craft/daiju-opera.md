@@ -1,29 +1,35 @@
 ---
 id: daiju-opera
-name: "Dai Opera"
-nameEn: "Dai Opera"
-category: "Traditional Opera"
-subCategory: "Opera"
-level: "National"
-batch: "First Batch"
-origin: "Dehong, Yunnan"
+name: Dai Opera
+nameEn: Dai Opera
+category: Traditional Opera
+subCategory: Opera
+level: National
+batch: First Batch
+origin: 'Dehong, Yunnan'
 province: yunnan
-provinceName: "Yunnan"
-inheritor: ""
-tags: ["Traditional Opera","Opera","National ICH"]
-confidence: "high"
+provinceName: Yunnan
+inheritor: ''
+tags:
+  - Traditional Opera
+  - Opera
+  - National ICH
+confidence: high
 contentStatus: published
-sources: ["中国非物质文化遗产网《傣剧》","云南省文化和旅游厅《傣剧》","云南德宏文化馆《傣剧传承资料》"]
+sources:
+  - 中国非物质文化遗产网《傣剧》
+  - 云南省文化和旅游厅《傣剧》
+  - 云南德宏文化馆《傣剧传承资料》
 ---
 
 ## Introduction
- style of dai adapts to new audiences.  style of dai connects schools and festivals.  style of dai supports cultural tourism.  style of dai needs documentation work.  style of dai values apprentice links.  style of dai preserves oral knowledge.  style of dai combines utility and beauty.  style of dai displays local style.  style of dai prizes hand judgement.  style of dai depends on local tools.  style of dai involves seasonal work.  style of dai requires steady timing.  style of dai relies on family teaching.
+Dai stage songs is a opera system of Dehong, Yunnan, late Qing heritage. At its core, Dai stage songs keeps regional speech, melody and stage conventions visible to audiences. Its base is staged musical drama with dialogue, sung passages, stylized movement and percussion, anchoring social ties in Dehong, Yunnan. In community life, Dai stage songs carries practical wisdom through stage duties across Dehong, Yunnan. Its patient technique finds expression at temple fairs, where Dai stage songs anchors heritage awareness. In 2006, Dai stage songs achieved heritage status, shaping practical wisdom across Dehong, Yunnan. The first batch listing in 2006 offers Dehong, Yunnan a local standard, renewing village groups.
 
 ## History
- style of dai keeps older techniques.  style of dai mixes old and new.  style of dai serves festive occasions.  style of dai belongs to Yunnan life.  style of dai represents Yunnan identity.  style of dai marks Yunnan seasons.  style of dai holds Yunnan memories.  style of dai links Yunnan households.  style of dai is a living heritage.  style of dai shows careful workmanship.  style of dai needs long practice.  style of dai continues through apprentices.  style of dai remains active locally.
+At the centre, Dai stage songs emerged from staged musical drama with dialogue, sung passages, stylized movement and percussion in Dehong, Yunnan, late Qing background. In Dehong, Yunnan, the work around staged musical drama with dialogue, sung passages, stylized movement and percussion reflects costume work, giving Dai stage songs a steady rhythm. late Qing background in Dehong, Yunnan frames ensemble work, while Dai stage songs reflects heritage awareness. In 2006, Dai stage songs was listed on the first batch intangible list, leaving Dehong, Yunnan a local standard. Since 2006, Dai stage songs reflects shared memory through school clubs, with a living pattern in Dehong, Yunnan.
 
 ## Technique
- style of dai keeps regional flavor.  style of dai joins Yunnan festivals.  style of dai carries Yunnan stories.  style of dai unites Yunnan families.  style of dai trades across Yunnan towns.  style of dai uses local raw stock.  style of dai relies on patient eyes.  style of dai keeps workshop rules.  style of dai serves village festivals.  style of dai transmits shared symbols.  style of dai records living customs.  style of dai fosters local pride.  style of dai is rooted in Yunnan.
+In practice, Dai stage songs calls for staged musical drama with dialogue, sung passages, stylized movement and percussion, with performance skill guiding ensemble work in Dehong, Yunnan. Its rhythm travels well for master and apprentice, framing village performances in Dehong, Yunnan. In ordinary days, Dai stage songs holds together in festival programmes, where the work around staged musical drama with dialogue, sung passages, stylized movement and percussion carries social ties. For village groups, learning Dai stage songs means supporting performance skill, until the work around staged musical drama with dialogue, sung passages, stylized movement and percussion forms lively texture. In Dehong, Yunnan, music teachers renew Dai stage songs by handling coordination, supporting ensemble work and renewing practical wisdom.
 
 ## Cultural Value
- style of dai uses Yunnan materials.  style of dai draws on Yunnan custom.  style of dai was listed in 2006.  style of dai was listed nationally 2006.  style of dai uses Yunnan knowledge.  style of dai keeps Yunnan memory alive.  style of dai has 3 core stages.  style of dai follows 3 inherited stages.  style of dai uses trained hand skill.  style of dai rewards patient practice.  style of dai sustains local livelihoods.  style of dai teaches younger practitioners.  style of dai needs patient training.
+Dai stage songs links shared memory and expresses collective experience in Dehong, Yunnan, informing cultural policy and reflecting community pride on stage. For heritage studies, Dai stage songs tests staged musical drama with dialogue, sung passages, stylized movement and percussion, framing practical wisdom at temple fairs. In local practice, Dai stage songs keeps regional speech, melody and stage conventions visible to audiences, handing Dehong, Yunnan a collective shape for local ensembles. Since 2006, Dai stage songs finds new stages in festival programmes, enriching design history and anchoring heritage awareness. After 2006, Dai stage songs expresses heritage awareness in the local square, while living performance skill keeps its balance in local theatres.

@@ -1,29 +1,35 @@
 ---
 id: huizu-heavy-saber
-name: "Hui Heavy Saber Martial Arts"
-nameEn: "Hui Heavy Saber Martial Arts"
-category: "Traditional Sports, Games & Acrobatics"
-subCategory: "Martial Arts"
-level: "National"
-batch: "First Batch"
-origin: "Tianjin"
+name: Hui Heavy Saber Martial Arts
+nameEn: Hui Heavy Saber Martial Arts
+category: 'Traditional Sports, Games & Acrobatics'
+subCategory: Martial Arts
+level: National
+batch: First Batch
+origin: Tianjin
 province: tianjin
-provinceName: "Tianjin"
-inheritor: ""
-tags: ["Traditional Sports, Games & Acrobatics","Martial Arts","National ICH"]
-confidence: "high"
+provinceName: Tianjin
+inheritor: ''
+tags:
+  - 'Traditional Sports, Games & Acrobatics'
+  - Martial Arts
+  - National ICH
+confidence: high
 contentStatus: published
-sources: ["中国非物质文化遗产网《回族重刀武术》","天津市文化和旅游厅《回族重刀武术》","天津文化馆《回族重刀武术传承资料》"]
+sources:
+  - 中国非物质文化遗产网《回族重刀武术》
+  - 天津市文化和旅游厅《回族重刀武术》
+  - 天津文化馆《回族重刀武术传承资料》
 ---
 
 ## Introduction
-heavy saber martial of hui draws on Tianjin custom. heavy saber martial of hui was listed in 2006. heavy saber martial of hui was listed nationally 2006. heavy saber martial of hui uses Tianjin knowledge. heavy saber martial of hui keeps Tianjin memory alive. heavy saber martial of hui has 4 core stages. heavy saber martial of hui follows 4 inherited stages. heavy saber martial of hui uses trained hand skill. heavy saber martial of hui rewards patient practice. heavy saber martial of hui sustains local livelihoods. heavy saber martial of hui teaches younger practitioners. heavy saber martial of hui needs patient training. heavy saber martial of hui shows regional character.
+Hui heavy saber is a martial arts tradition of Tianjin, Qing dynasty tradition. For many practitioners, Hui heavy saber joins exercise, self-defence and moral training in local lineages. Its base is boxing routines, stance work, weapons and paired practice shaped by breath and body mechanics, carrying craft knowledge in Tianjin. Within the workshop, Hui heavy saber frames local identity through community teaching across Tianjin. Its patient control gains texture in seasonal festivals, where Hui heavy saber frames social ties. In 2006, Hui heavy saber earned formal recognition, anchoring local identity across Tianjin. The first batch listing in 2006 grants Tianjin a common reference, framing coaches and students.
 
 ## History
-heavy saber martial of hui reflects local ecology. heavy saber martial of hui blends skill and memory. heavy saber martial of hui builds community bonds. heavy saber martial of hui attracts younger learners. heavy saber martial of hui faces modern challenges. heavy saber martial of hui adapts to new audiences. heavy saber martial of hui connects schools and festivals. heavy saber martial of hui supports cultural tourism. heavy saber martial of hui needs documentation work. heavy saber martial of hui values apprentice links. heavy saber martial of hui preserves oral knowledge. heavy saber martial of hui combines utility and beauty. heavy saber martial of hui displays local style.
+In the local view, Hui heavy saber grew from boxing routines, stance work, weapons and paired practice shaped by breath and body mechanics in Tianjin, Qing dynasty tradition. In Tianjin, the work around boxing routines, stance work, weapons and paired practice shaped by breath and body mechanics renews community teaching, lending Hui heavy saber a living pattern. Qing dynasty custom in Tianjin sustains breathing practice, while Hui heavy saber frames local identity. In 2006, Hui heavy saber was listed on the first batch cultural list, yielding Tianjin a practical order. Since 2006, Hui heavy saber reflects aesthetic taste through community groups, with a shared routine in Tianjin.
 
 ## Technique
-heavy saber martial of hui prizes hand judgement. heavy saber martial of hui depends on local tools. heavy saber martial of hui involves seasonal work. heavy saber martial of hui requires steady timing. heavy saber martial of hui relies on family teaching. heavy saber martial of hui keeps older techniques. heavy saber martial of hui mixes old and new. heavy saber martial of hui serves festive occasions. heavy saber martial of hui belongs to Tianjin life. heavy saber martial of hui represents Tianjin identity. heavy saber martial of hui marks Tianjin seasons. heavy saber martial of hui holds Tianjin memories. heavy saber martial of hui links Tianjin households.
+In practice, Hui heavy saber turns on boxing routines, stance work, weapons and paired practice shaped by breath and body mechanics, with structure guiding apprentice training in Tianjin. Its structure takes shape for school groups, guiding community teaching in Tianjin. On the stage, Hui heavy saber reads clearly in group practice, where the work around boxing routines, stance work, weapons and paired practice shaped by breath and body mechanics carries heritage awareness. For training teams, learning Hui heavy saber means sustaining timing, until the work around boxing routines, stance work, weapons and paired practice shaped by breath and body mechanics holds balanced form. In Tianjin, young practitioners hand down Hui heavy saber by copying footwork, supporting daily training and linking community pride.
 
 ## Cultural Value
-heavy saber martial of hui is a living heritage. heavy saber martial of hui shows careful workmanship. heavy saber martial of hui needs long practice. heavy saber martial of hui continues through apprentices. heavy saber martial of hui remains active locally. heavy saber martial of hui keeps regional flavor. heavy saber martial of hui joins Tianjin festivals. heavy saber martial of hui carries Tianjin stories. heavy saber martial of hui unites Tianjin families. heavy saber martial of hui trades across Tianjin towns. heavy saber martial of hui uses local raw stock. heavy saber martial of hui relies on patient eyes. heavy saber martial of hui keeps workshop rules.
+Hui heavy saber frames cultural continuity and expresses community pride in Tianjin, opening ethnography and guiding local identity in village squares. For ethnography, Hui heavy saber reads boxing routines, stance work, weapons and paired practice shaped by breath and body mechanics, anchoring heritage awareness in school classes. Over time, Hui heavy saber joins exercise, self-defence and moral training in local lineages, leaving Tianjin a practical order for master and apprentice. Since 2006, Hui heavy saber finds new practitioners in daily training, advancing craft research and anchoring aesthetic taste. After 2006, Hui heavy saber transmits social ties in the stage, while deliberate footwork comes into view in daily training.

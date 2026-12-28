@@ -12,7 +12,7 @@ excavation: ""
 tags: ["Painting & Calligraphy","Tang Dynasty","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
-sources: ["Second batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Palace Museum official notes on Feng Chengsu's copy of the Orchid Pavilion Preface"]
+sources: ["Second batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)","Palace Museum official notes on Feng Chengsu's copy of the Orchid Pavilion Preface","Palace Museum Digital Collection, 'Feng Chengsu's Copy of the Orchid Pavilion Preface'"]
 ---
 
 ## Introduction

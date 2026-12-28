@@ -7,7 +7,7 @@ icon: "🐎"
 color: "#2E7D32"
 description: "The Tea Horse Ancient Road was a folk international trade route in southwestern China using horse caravans."
 stopCount: 3
-sources: ["Mu Jihong et al., Cultural Exploration of the Yunnan-Sichuan-Tibet Triangle, Yunnan University Press, 1992","National Cultural Heritage Administration, Atlas of Chinese Cultural Relics: Yunnan Volume"]
+sources: ["Mu Jihong et al., Cultural Exploration of the Yunnan-Sichuan-Tibet Triangle, Yunnan University Press, 1992","National Cultural Heritage Administration, Atlas of Chinese Cultural Relics: Yunnan Volume","State Administration of Cultural Heritage, National List of Major Historical and Cultural Sites Protected at the National Level"]
 ---
 
 ## Introduction
@@ -48,3 +48,9 @@ The main branches ran from Ya'an through Kangding, Litang, Batang and Chamdo to 
 Many sections are now protected as cultural heritage, alongside historic towns, tea plantations and intangible heritage associated with tea making. Visitors should travel responsibly, respect local customs and religious sites, and avoid fragile trails, pastureland and unopened monasteries. Reading local histories, archaeological reports and oral accounts helps reveal the human labour and ecological knowledge behind the romantic image of the caravan road.
 
 Protecting the Tea Horse Road calls for cooperation across provinces and communities. Its routes stretch through remote mountains, valleys and villages, making regular monitoring by heritage officers alone difficult. Joint surveys, local guardians and shared inventories are helping to document and safeguard the trails, bridges, staging posts and trading towns. Equally important are the living traditions of tea cultivation, pressing and caravan culture. Visitors should hire local guides, stay on established paths, respect farming and religious life, and leave no trace in this sensitive mountain landscape.
+
+
+The caravan routes also supported the exchange of horses, salt, medicinal plants and craft goods between farming lowlands and highland communities. Tea was compressed into bricks or cakes for packing on mule and horse back, and the trade shaped markets, inns, bridges and settlements from Yunnan through Sichuan into Tibet. Travellers following the old road today can still trace sections where stone paving, suspension bridges and horse inns survive, while the broader network continues to link living villages and tea gardens rather than standing as a museum fossil.
+
+
+Old horse paths, tea gardens and market towns remain part of a living landscape rather than a closed heritage corridor.

@@ -1,29 +1,35 @@
 ---
 id: anhua-qianliang-tea
-name: "Anhua Qianliang Tea Making"
-nameEn: "Anhua Qianliang Tea Making"
-category: "Traditional Craft"
-subCategory: "Tea Making"
-level: "National"
-batch: "Second Batch"
-origin: "Yiyang, Hunan"
+name: Anhua Qianliang Tea Making
+nameEn: Anhua Qianliang Tea Making
+category: Traditional Craft
+subCategory: Tea Making
+level: National
+batch: Second Batch
+origin: 'Yiyang, Hunan'
 province: hunan
-provinceName: "Hunan"
-inheritor: ""
-tags: ["Traditional Craft","Tea Making","National ICH"]
-confidence: "high"
+provinceName: Hunan
+inheritor: ''
+tags:
+  - Traditional Craft
+  - Tea Making
+  - National ICH
+confidence: high
 contentStatus: published
-sources: ["中国非物质文化遗产网《安化千两茶制作技艺》","湖南省文化和旅游厅《安化千两茶制作技艺》","湖南益阳文化馆《安化千两茶制作技艺传承资料》"]
+sources:
+  - 中国非物质文化遗产网《安化千两茶制作技艺》
+  - 湖南省文化和旅游厅《安化千两茶制作技艺》
+  - 湖南益阳文化馆《安化千两茶制作技艺传承资料》
 ---
 
 ## Introduction
-qianliang of anhua is rooted in Hunan. qianliang of anhua uses Hunan materials. qianliang of anhua draws on Hunan custom. qianliang of anhua was listed in 2008. qianliang of anhua was listed nationally 2008. qianliang of anhua uses Hunan knowledge. qianliang of anhua keeps Hunan memory alive. qianliang of anhua has 6 core stages. qianliang of anhua follows 6 inherited stages. qianliang of anhua uses trained hand skill. qianliang of anhua rewards patient practice. qianliang of anhua sustains local livelihoods. qianliang of anhua teaches younger practitioners.
+Anhua Qianliang Tea is a tea making activity of Yiyang, Hunan, Qing dynasty heritage. In the local view, Anhua Qianliang Tea links mountain ecology, craft skill and household economy. Its base is processing methods that turn picked leaves into tea through firing, rolling, fermentation or drying, reflecting craft knowledge in Yiyang, Hunan. By local account, Anhua Qianliang Tea expresses social ties through material preparation across Yiyang, Hunan. Its local technique reads clearly in daily use, where Anhua Qianliang Tea renews heritage awareness. In 2008, Anhua Qianliang Tea received formal listing, supporting practical wisdom across Yiyang, Hunan. The second batch listing in 2008 leaves Yiyang, Hunan a durable base, anchoring trained artisans.
 
 ## History
-qianliang of anhua needs patient training. qianliang of anhua shows regional character. qianliang of anhua reflects local ecology. qianliang of anhua blends skill and memory. qianliang of anhua builds community bonds. qianliang of anhua attracts younger learners. qianliang of anhua faces modern challenges. qianliang of anhua adapts to new audiences. qianliang of anhua connects schools and festivals. qianliang of anhua supports cultural tourism. qianliang of anhua needs documentation work. qianliang of anhua values apprentice links. qianliang of anhua preserves oral knowledge.
+In the local view, Anhua Qianliang Tea depended on processing methods that turn picked leaves into tea through firing, rolling, fermentation or drying in Yiyang, Hunan, Qing dynasty practice. In Yiyang, Hunan, the work around processing methods that turn picked leaves into tea through firing, rolling, fermentation or drying links family duties, bringing Anhua Qianliang Tea a practical order. Qing dynasty inheritance in Yiyang, Hunan reflects material preparation, while Anhua Qianliang Tea anchors heritage awareness. In 2008, Anhua Qianliang Tea was added to the second batch heritage register, lending Yiyang, Hunan a collective shape. Since 2008, Anhua Qianliang Tea shapes shared memory through trained artisans, with a living pattern in Yiyang, Hunan.
 
 ## Technique
-qianliang of anhua combines utility and beauty. qianliang of anhua displays local style. qianliang of anhua prizes hand judgement. qianliang of anhua depends on local tools. qianliang of anhua involves seasonal work. qianliang of anhua requires steady timing. qianliang of anhua relies on family teaching. qianliang of anhua keeps older techniques. qianliang of anhua mixes old and new. qianliang of anhua serves festive occasions. qianliang of anhua belongs to Hunan life. qianliang of anhua represents Hunan identity. qianliang of anhua marks Hunan seasons.
+In practice, Anhua Qianliang Tea works through processing methods that turn picked leaves into tea through firing, rolling, fermentation or drying, with technique guiding market exchange in Yiyang, Hunan. Its delivery holds together for village groups, renewing seasonal production in Yiyang, Hunan. At the local level, Anhua Qianliang Tea stays legible in daily use, where the work around processing methods that turn picked leaves into tea through firing, rolling, fermentation or drying expresses community pride. For village groups, learning Anhua Qianliang Tea means sustaining structure, until the work around processing methods that turn picked leaves into tea through firing, rolling, fermentation or drying reaches steady balance. In Yiyang, Hunan, community elders preserve Anhua Qianliang Tea by adjusting technique, supporting village effort and linking local identity.
 
 ## Cultural Value
-qianliang of anhua holds Hunan memories. qianliang of anhua links Hunan households. qianliang of anhua is a living heritage. qianliang of anhua shows careful workmanship. qianliang of anhua needs long practice. qianliang of anhua continues through apprentices. qianliang of anhua remains active locally. qianliang of anhua keeps regional flavor. qianliang of anhua joins Hunan festivals. qianliang of anhua carries Hunan stories. qianliang of anhua unites Hunan families. qianliang of anhua trades across Hunan towns. qianliang of anhua uses local raw stock.
+Anhua Qianliang Tea sustains community pride and anchors social ties in Yiyang, Hunan, advancing art history and anchoring craft knowledge in seasonal work. For material culture, Anhua Qianliang Tea traces processing methods that turn picked leaves into tea through firing, rolling, fermentation or drying, reflecting craft knowledge in seasonal work. In community life, Anhua Qianliang Tea links mountain ecology, craft skill and household economy, handing Yiyang, Hunan a steady rhythm for family members. Since 2008, Anhua Qianliang Tea finds public support in village spaces, serving ethnography and sustaining community pride. After 2008, Anhua Qianliang Tea links social ties in the village, while patient technique takes shape in seasonal work.

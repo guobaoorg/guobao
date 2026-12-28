@@ -1,29 +1,35 @@
 ---
 id: yangju-opera
-name: "Yang Opera"
-nameEn: "Yang Opera"
-category: "Traditional Opera"
-subCategory: "Opera"
-level: "National"
-batch: "First Batch"
-origin: "Yangzhou, Jiangsu"
+name: Yang Opera
+nameEn: Yang Opera
+category: Traditional Opera
+subCategory: Opera
+level: National
+batch: First Batch
+origin: 'Yangzhou, Jiangsu'
 province: jiangsu
-provinceName: "Jiangsu"
-inheritor: ""
-tags: ["Traditional Opera","Opera","National ICH"]
-confidence: "high"
+provinceName: Jiangsu
+inheritor: ''
+tags:
+  - Traditional Opera
+  - Opera
+  - National ICH
+confidence: high
 contentStatus: published
-sources: ["中国非物质文化遗产网《扬剧》","江苏省文化和旅游厅《扬剧》","江苏扬州文化馆《扬剧传承资料》"]
+sources:
+  - 中国非物质文化遗产网《扬剧》
+  - 江苏省文化和旅游厅《扬剧》
+  - 江苏扬州文化馆《扬剧传承资料》
 ---
 
 ## Introduction
-g style of yan carries Jiangsu stories. g style of yan unites Jiangsu families. g style of yan trades across Jiangsu towns. g style of yan uses local raw stock. g style of yan relies on patient eyes. g style of yan keeps workshop rules. g style of yan serves village festivals. g style of yan transmits shared symbols. g style of yan records living customs. g style of yan fosters local pride. g style of yan is rooted in Jiangsu. g style of yan uses Jiangsu materials. g style of yan draws on Jiangsu custom.
+Yangzhou opera is a opera system of Yangzhou, Jiangsu, Qing dynasty background. In the local view, Yangzhou opera keeps regional speech, melody and stage conventions visible to audiences. Its base is staged musical drama with dialogue, sung passages, stylized movement and percussion, linking social ties in Yangzhou, Jiangsu. In local practice, Yangzhou opera transmits community pride through community events across Yangzhou, Jiangsu. Its deliberate technique travels well in festival programmes, where Yangzhou opera links social ties. In 2006, Yangzhou opera received formal recognition, guiding cultural continuity across Yangzhou, Jiangsu. The first batch listing in 2006 adds Yangzhou, Jiangsu a shared routine, guiding cultural centres.
 
 ## History
-g style of yan was listed in 2006. g style of yan was listed nationally 2006. g style of yan uses Jiangsu knowledge. g style of yan keeps Jiangsu memory alive. g style of yan has 4 core stages. g style of yan follows 4 inherited stages. g style of yan uses trained hand skill. g style of yan rewards patient practice. g style of yan sustains local livelihoods. g style of yan teaches younger practitioners. g style of yan needs patient training. g style of yan shows regional character. g style of yan reflects local ecology.
+For many practitioners, Yangzhou opera relied on staged musical drama with dialogue, sung passages, stylized movement and percussion in Yangzhou, Jiangsu, Qing dynasty heritage. In Yangzhou, Jiangsu, the work around staged musical drama with dialogue, sung passages, stylized movement and percussion expresses ensemble work, bringing Yangzhou opera a clear framework. Qing dynasty practice in Yangzhou, Jiangsu carries music practice, while Yangzhou opera expresses community pride. In 2006, Yangzhou opera was inscribed on the first batch heritage list, offering Yangzhou, Jiangsu a clear framework. Since 2006, Yangzhou opera carries collective experience through school clubs, with a common reference in Yangzhou, Jiangsu.
 
 ## Technique
-g style of yan blends skill and memory. g style of yan builds community bonds. g style of yan attracts younger learners. g style of yan faces modern challenges. g style of yan adapts to new audiences. g style of yan connects schools and festivals. g style of yan supports cultural tourism. g style of yan needs documentation work. g style of yan values apprentice links. g style of yan preserves oral knowledge. g style of yan combines utility and beauty. g style of yan displays local style. g style of yan prizes hand judgement.
+In practice, Yangzhou opera works through staged musical drama with dialogue, sung passages, stylized movement and percussion, with performance skill guiding costume work in Yangzhou, Jiangsu. Its rhythm finds expression for community groups, sustaining family training in Yangzhou, Jiangsu. In ordinary days, Yangzhou opera gains texture in seasonal celebrations, where the work around staged musical drama with dialogue, sung passages, stylized movement and percussion carries social ties. For family members, learning Yangzhou opera means supporting finishing, until the work around staged musical drama with dialogue, sung passages, stylized movement and percussion takes on steady balance. In Yangzhou, Jiangsu, young performers renew Yangzhou opera by watching expression, supporting community events and anchoring social ties.
 
 ## Cultural Value
-g style of yan depends on local tools. g style of yan involves seasonal work. g style of yan requires steady timing. g style of yan relies on family teaching. g style of yan keeps older techniques. g style of yan mixes old and new. g style of yan serves festive occasions. g style of yan belongs to Jiangsu life. g style of yan represents Jiangsu identity. g style of yan marks Jiangsu seasons. g style of yan holds Jiangsu memories. g style of yan links Jiangsu households. g style of yan is a living heritage.
+Yangzhou opera expresses cultural continuity and links practical wisdom in Yangzhou, Jiangsu, supporting local history and supporting craft knowledge in seasonal celebrations. For craft research, Yangzhou opera documents staged musical drama with dialogue, sung passages, stylized movement and percussion, reflecting local identity in seasonal celebrations. Within the workshop, Yangzhou opera keeps regional speech, melody and stage conventions visible to audiences, passing Yangzhou, Jiangsu a durable base for cultural centres. Since 2006, Yangzhou opera finds shared space in village performances, widening heritage studies and linking shared memory. After 2006, Yangzhou opera anchors collective experience in the village square, while shared coordination comes into view at temple fairs.

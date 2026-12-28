@@ -7,7 +7,7 @@ icon: "📘"
 color: "#37474F"
 description: "\"Records of the Three Kingdoms\" (Sanguozhi), written by Chen Shou of the Western Jin dynasty, comprises 65 chapters covering the history of the three kingdoms of Wei, Shu, and Wu. It is one of the \"Fi"
 stopCount: 6
-sources: ["Chen Shou, Records of the Three Kingdoms (Zhonghua Book Company, 1959)","Lu Bi, Collected Annotations on the Records of the Three Kingdoms, Zhonghua Book Company, 1982"]
+sources: ["Chen Shou, Records of the Three Kingdoms (Zhonghua Book Company, 1959)","Lu Bi, Collected Annotations on the Records of the Three Kingdoms, Zhonghua Book Company, 1982","State Administration of Cultural Heritage, National List of Major Historical and Cultural Sites Protected at the National Level"]
 ---
 
 ## Introduction

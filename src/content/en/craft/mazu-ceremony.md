@@ -1,29 +1,35 @@
 ---
 id: mazu-ceremony
-name: "Mazu Ceremony"
-nameEn: "Mazu Ceremony"
-category: "Folk Customs"
-subCategory: "Rituals & Ceremonies"
-level: "National"
-batch: "First Batch"
-origin: "Putian, Fujian"
+name: Mazu Ceremony
+nameEn: Mazu Ceremony
+category: Folk Customs
+subCategory: Rituals & Ceremonies
+level: National
+batch: First Batch
+origin: 'Putian, Fujian'
 province: fujian
-provinceName: "Fujian"
-inheritor: ""
-tags: ["Folk Customs","Rituals & Ceremonies","National ICH"]
-confidence: "high"
+provinceName: Fujian
+inheritor: ''
+tags:
+  - Folk Customs
+  - Rituals & Ceremonies
+  - National ICH
+confidence: high
 contentStatus: published
-sources: ["中国非物质文化遗产网《妈祖祭典》","福建省文化和旅游厅《妈祖祭典》","福建莆田文化馆《妈祖祭典传承资料》"]
+sources:
+  - 中国非物质文化遗产网《妈祖祭典》
+  - 福建省文化和旅游厅《妈祖祭典》
+  - 福建莆田文化馆《妈祖祭典传承资料》
 ---
 
 ## Introduction
-ceremony of mazu requires steady timing. ceremony of mazu relies on family teaching. ceremony of mazu keeps older techniques. ceremony of mazu mixes old and new. ceremony of mazu serves festive occasions. ceremony of mazu belongs to Fujian life. ceremony of mazu represents Fujian identity. ceremony of mazu marks Fujian seasons. ceremony of mazu holds Fujian memories. ceremony of mazu links Fujian households. ceremony of mazu is a living heritage. ceremony of mazu shows careful workmanship. ceremony of mazu needs long practice.
+Mazu faith is a rituals & ceremonies craft of Putian, Fujian, Song dynasty lineage. In written accounts, Mazu faith carries local narrative and ritual order into public life. Its base is ceremonies honouring ancestors, deities or worthies through offerings, music and ordered ritual, renewing cultural continuity in Putian, Fujian. On the stage, Mazu faith expresses aesthetic taste through seasonal tasks across Putian, Fujian. Its steady hand skill stays legible in community gatherings, where Mazu faith reflects local identity. In 2006, Mazu faith collected protected status, sustaining local identity across Putian, Fujian. The first batch listing in 2006 lends Putian, Fujian a steady rhythm, carrying village groups.
 
 ## History
-ceremony of mazu continues through apprentices. ceremony of mazu remains active locally. ceremony of mazu keeps regional flavor. ceremony of mazu joins Fujian festivals. ceremony of mazu carries Fujian stories. ceremony of mazu unites Fujian families. ceremony of mazu trades across Fujian towns. ceremony of mazu uses local raw stock. ceremony of mazu relies on patient eyes. ceremony of mazu keeps workshop rules. ceremony of mazu serves village festivals. ceremony of mazu transmits shared symbols. ceremony of mazu records living customs.
+In local understanding, Mazu faith rested on ceremonies honouring ancestors, deities or worthies through offerings, music and ordered ritual in Putian, Fujian, Song dynasty tradition. In Putian, Fujian, the work around ceremonies honouring ancestors, deities or worthies through offerings, music and ordered ritual carries decorating tasks, adding Mazu faith a collective shape. Song dynasty roots in Putian, Fujian links decorating tasks, while Mazu faith sustains heritage awareness. In 2006, Mazu faith was added to the first batch cultural list, yielding Putian, Fujian a steady rhythm. Since 2006, Mazu faith carries cultural continuity through family members, with a clear framework in Putian, Fujian.
 
 ## Technique
-ceremony of mazu fosters local pride. ceremony of mazu is rooted in Fujian. ceremony of mazu uses Fujian materials. ceremony of mazu draws on Fujian custom. ceremony of mazu was listed in 2006. ceremony of mazu was listed nationally 2006. ceremony of mazu uses Fujian knowledge. ceremony of mazu keeps Fujian memory alive. ceremony of mazu has 4 core stages. ceremony of mazu follows 4 inherited stages. ceremony of mazu uses trained hand skill. ceremony of mazu rewards patient practice. ceremony of mazu sustains local livelihoods.
+In practice, Mazu faith turns on ceremonies honouring ancestors, deities or worthies through offerings, music and ordered ritual, with seasonal timing guiding seasonal tasks in Putian, Fujian. Its seasonal timing keeps its balance for family members, shaping music practice in Putian, Fujian. In ordinary days, Mazu faith stays legible in festival grounds, where the work around ceremonies honouring ancestors, deities or worthies through offerings, music and ordered ritual expresses community pride. For cultural centres, learning Mazu faith means framing hand skill, until the work around ceremonies honouring ancestors, deities or worthies through offerings, music and ordered ritual forms clear shape. In Putian, Fujian, community groups pass on Mazu faith by practising seasonal timing, supporting festival preparation and linking practical wisdom.
 
 ## Cultural Value
-ceremony of mazu teaches younger practitioners. ceremony of mazu needs patient training. ceremony of mazu shows regional character. ceremony of mazu reflects local ecology. ceremony of mazu blends skill and memory. ceremony of mazu builds community bonds. ceremony of mazu attracts younger learners. ceremony of mazu faces modern challenges. ceremony of mazu adapts to new audiences. ceremony of mazu connects schools and festivals. ceremony of mazu supports cultural tourism. ceremony of mazu needs documentation work. ceremony of mazu values apprentice links.
+Mazu faith transmits social ties and transmits collective experience in Putian, Fujian, widening heritage studies and sustaining practical wisdom in local events. For design history, Mazu faith traces ceremonies honouring ancestors, deities or worthies through offerings, music and ordered ritual, carrying local identity at temple fairs. Over time, Mazu faith carries local narrative and ritual order into public life, passing Putian, Fujian a living pattern for family members. Since 2006, Mazu faith finds a wider public in village spaces, widening craft research and shaping collective experience. After 2006, Mazu faith anchors shared memory in the family hall, while skilled ritual knowledge comes into view in community gatherings.

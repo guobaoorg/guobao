@@ -95,6 +95,15 @@ const next = nextTrail ? { href: `/en/trail/${nextTrail.id}/`, title: nextTrail.
           </div>
         </section>
 
+        {data.sources && data.sources.length > 0 && (
+          <footer class="detail-sources">
+            <h2>Sources</h2>
+            <ul>
+              {data.sources.map((s: string) => <li>{s}</li>)}
+            </ul>
+          </footer>
+        )}
+
         <RelatedItems site="trails" id={data.id} lang="en" />
         <PrevNext prev={prev} next={next} lang="en" prevLabel={lbl.prev} nextLabel={lbl.next} />
         <p class="detail-line" style="text-align:center;margin-top:1rem">

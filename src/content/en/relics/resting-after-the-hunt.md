@@ -12,7 +12,7 @@ excavation: ""
 tags: ["Painting & Calligraphy","Five Dynasties","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
-sources: ["Second batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Palace Museum official collection notes on Hu Gui's Resting after the Hunt"]
+sources: ["Second batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)","Palace Museum official collection notes on Hu Gui's Resting after the Hunt","Palace Museum Digital Collection, 'Hu Gui, Resting after the Hunt'"]
 ---
 
 ## Introduction

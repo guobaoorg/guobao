@@ -7,7 +7,7 @@ icon: "🗡️"
 color: "#7B1FA2"
 description: "The Legend of Sword and Fairy series, produced by Softstar Entertainment, has walked a legendary path of thirty years since its first installment in 1995. As a foundational work of Chinese role-playin"
 stopCount: 6
-sources: ["Softstar Entertainment, The Legend of Sword and Fairy official website","National Cultural Heritage Administration, Atlas of Chinese Cultural Relics: Sichuan Volume"]
+sources: ["Softstar Entertainment, The Legend of Sword and Fairy official website","National Cultural Heritage Administration, Atlas of Chinese Cultural Relics: Sichuan Volume","State Administration of Cultural Heritage, National List of Major Historical and Cultural Sites Protected at the National Level"]
 ---
 
 ## Introduction

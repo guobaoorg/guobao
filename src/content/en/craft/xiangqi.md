@@ -1,29 +1,35 @@
 ---
 id: xiangqi
-name: "Chinese Chess"
-nameEn: "Chinese Chess"
-category: "Traditional Sports, Games & Acrobatics"
-subCategory: "Chess & Board Games"
-level: "National"
-batch: "Second Batch"
-origin: "Nationwide"
+name: Chinese Chess
+nameEn: Chinese Chess
+category: 'Traditional Sports, Games & Acrobatics'
+subCategory: Chess & Board Games
+level: National
+batch: Second Batch
+origin: Nationwide
 province: beijing
-provinceName: "Beijing"
-inheritor: ""
-tags: ["Traditional Sports, Games & Acrobatics","Chess & Board Games","National ICH"]
-confidence: "high"
+provinceName: Beijing
+inheritor: ''
+tags:
+  - 'Traditional Sports, Games & Acrobatics'
+  - Chess & Board Games
+  - National ICH
+confidence: high
 contentStatus: published
-sources: ["中国非物质文化遗产网《中国象棋》","北京市文化和旅游厅《中国象棋》","全国文化馆《中国象棋传承资料》"]
+sources:
+  - 中国非物质文化遗产网《中国象棋》
+  - 北京市文化和旅游厅《中国象棋》
+  - 全国文化馆《中国象棋传承资料》
 ---
 
 ## Introduction
-chess of chinese holds Beijing memories. chess of chinese links Beijing households. chess of chinese is a living heritage. chess of chinese shows careful workmanship. chess of chinese needs long practice. chess of chinese continues through apprentices. chess of chinese remains active locally. chess of chinese keeps regional flavor. chess of chinese joins Beijing festivals. chess of chinese carries Beijing stories. chess of chinese unites Beijing families. chess of chinese trades across Beijing towns. chess of chinese uses local raw stock.
+Xiangqi board is a chess & board games activity of Nationwide, pre-Qin era legacy. At its core, Xiangqi board trains calculation and sociability in daily life. Its base is board games with strategic rules, local variants and community play, sustaining local identity in Nationwide. In ordinary days, Xiangqi board expresses shared memory through routine practice across Nationwide. Its careful technique holds together in community events, where Xiangqi board reflects craft knowledge. In 2008, Xiangqi board gained national status, reflecting craft knowledge across Nationwide. The second batch listing in 2008 gives Nationwide a living pattern, reflecting master and apprentice.
 
 ## History
-chess of chinese relies on patient eyes. chess of chinese keeps workshop rules. chess of chinese serves village festivals. chess of chinese transmits shared symbols. chess of chinese records living customs. chess of chinese fosters local pride. chess of chinese is rooted in Beijing. chess of chinese uses Beijing materials. chess of chinese draws on Beijing custom. chess of chinese was listed in 2008. chess of chinese was listed nationally 2008. chess of chinese uses Beijing knowledge. chess of chinese keeps Beijing memory alive.
+At the centre, Xiangqi board depended on board games with strategic rules, local variants and community play in Nationwide, pre-Qin era custom. In Nationwide, the work around board games with strategic rules, local variants and community play anchors paired exercises, offering Xiangqi board a common reference. pre-Qin era origin in Nationwide anchors school classes, while Xiangqi board reflects heritage awareness. In 2008, Xiangqi board was added to the second batch official register, offering Nationwide a working balance. Since 2008, Xiangqi board transmits social ties through coaches and students, with a durable base in Nationwide.
 
 ## Technique
-chess of chinese has 4 core stages. chess of chinese follows 4 inherited stages. chess of chinese uses trained hand skill. chess of chinese rewards patient practice. chess of chinese sustains local livelihoods. chess of chinese teaches younger practitioners. chess of chinese needs patient training. chess of chinese shows regional character. chess of chinese reflects local ecology. chess of chinese blends skill and memory. chess of chinese builds community bonds. chess of chinese attracts younger learners. chess of chinese faces modern challenges.
+In practice, Xiangqi board works through board games with strategic rules, local variants and community play, with precision guiding routine practice in Nationwide. Its breath control keeps its balance for cultural centres, sustaining group drills in Nationwide. On the stage, Xiangqi board travels well in community events, where the work around board games with strategic rules, local variants and community play anchors community pride. For coaches and students, learning Xiangqi board means sustaining control, until the work around board games with strategic rules, local variants and community play forms plain clarity. In Nationwide, local clubs transmit Xiangqi board by practising control, supporting competition preparation and supporting craft knowledge.
 
 ## Cultural Value
-chess of chinese adapts to new audiences. chess of chinese connects schools and festivals. chess of chinese supports cultural tourism. chess of chinese needs documentation work. chess of chinese values apprentice links. chess of chinese preserves oral knowledge. chess of chinese combines utility and beauty. chess of chinese displays local style. chess of chinese prizes hand judgement. chess of chinese depends on local tools. chess of chinese involves seasonal work. chess of chinese requires steady timing. chess of chinese relies on family teaching.
+Xiangqi board reflects local identity and reflects practical wisdom in Nationwide, opening art history and linking cultural continuity in village squares. For ethnography, Xiangqi board traces board games with strategic rules, local variants and community play, anchoring collective experience in daily training. By local account, Xiangqi board trains calculation and sociability in daily life, passing Nationwide a living pattern for school groups. Since 2008, Xiangqi board finds public support in village squares, shaping craft research and framing social ties. After 2008, Xiangqi board shapes heritage awareness in the temple courtyard, while shared structure comes into view in school classes.

@@ -7,7 +7,7 @@ icon: "🐎"
 color: "#BF360C"
 description: "Romance of the Sui and Tang Dynasties is a full-length historical novel by the Qing-dynasty writer Chu Renhuo, comprising one hundred chapters. It narrates the rise and fall of dynasties over more tha"
 stopCount: 6
-sources: ["Chu Renhuo, Romance of the Sui and Tang Dynasties (Shanghai Classics Publishing House, 1981)","Liu Xu et al., Old Book of Tang (Zhonghua Book Company, 1975)"]
+sources: ["Chu Renhuo, Romance of the Sui and Tang Dynasties (Shanghai Classics Publishing House, 1981)","Liu Xu et al., Old Book of Tang (Zhonghua Book Company, 1975)","State Administration of Cultural Heritage, National List of Major Historical and Cultural Sites Protected at the National Level"]
 ---
 
 ## Introduction

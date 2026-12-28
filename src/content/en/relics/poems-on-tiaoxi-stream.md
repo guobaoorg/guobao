@@ -12,7 +12,7 @@ excavation: ""
 tags: ["Painting & Calligraphy","Northern Song","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
-sources: ["Second batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Palace Museum official notes on Mi Fu's Poems on Tiaoxi Stream"]
+sources: ["Second batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)","Palace Museum official notes on Mi Fu's Poems on Tiaoxi Stream","Palace Museum Digital Collection, 'Mi Fu, Poems on Tiaoxi Stream'"]
 ---
 
 ## Introduction

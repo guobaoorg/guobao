@@ -1,29 +1,35 @@
 ---
 id: jianchuan-wood-carving
-name: "Jianchuan Woodcarving"
-nameEn: "Jianchuan Woodcarving"
-category: "Traditional Craft"
-subCategory: "Wood Carving"
-level: "National"
-batch: "Second Batch"
-origin: "Dali, Yunnan"
+name: Jianchuan Woodcarving
+nameEn: Jianchuan Woodcarving
+category: Traditional Craft
+subCategory: Wood Carving
+level: National
+batch: Second Batch
+origin: 'Dali, Yunnan'
 province: yunnan
-provinceName: "Yunnan"
-inheritor: ""
-tags: ["Traditional Craft","Wood Carving","National ICH"]
-confidence: "high"
+provinceName: Yunnan
+inheritor: ''
+tags:
+  - Traditional Craft
+  - Wood Carving
+  - National ICH
+confidence: high
 contentStatus: published
-sources: ["中国非物质文化遗产网《剑川木雕》","云南省文化和旅游厅《剑川木雕》","云南大理文化馆《剑川木雕传承资料》"]
+sources:
+  - 中国非物质文化遗产网《剑川木雕》
+  - 云南省文化和旅游厅《剑川木雕》
+  - 云南大理文化馆《剑川木雕传承资料》
 ---
 
 ## Introduction
-woodcarving of jianchuan keeps Yunnan memory alive. woodcarving of jianchuan has 6 core stages. woodcarving of jianchuan follows 6 inherited stages. woodcarving of jianchuan uses trained hand skill. woodcarving of jianchuan rewards patient practice. woodcarving of jianchuan sustains local livelihoods. woodcarving of jianchuan teaches younger practitioners. woodcarving of jianchuan needs patient training. woodcarving of jianchuan shows regional character. woodcarving of jianchuan reflects local ecology. woodcarving of jianchuan blends skill and memory. woodcarving of jianchuan builds community bonds. woodcarving of jianchuan attracts younger learners.
+Jianchuan woodwork is a wood carving form of Dali, Yunnan, Tang dynasty legacy. At the centre, Jianchuan woodwork shows regional carving styles and joinery knowledge. Its base is wood carving applied to architecture, furniture or religious figures, sustaining social ties in Dali, Yunnan. In local practice, Jianchuan woodwork reflects local identity through family duties across Dali, Yunnan. Its patient finish keeps its balance in local production, where Jianchuan woodwork carries practical wisdom. In 2008, Jianchuan woodwork gained formal listing, framing collective experience across Dali, Yunnan. The second batch listing in 2008 adds Dali, Yunnan a working balance, sustaining community elders.
 
 ## History
-woodcarving of jianchuan faces modern challenges. woodcarving of jianchuan adapts to new audiences. woodcarving of jianchuan connects schools and festivals. woodcarving of jianchuan supports cultural tourism. woodcarving of jianchuan needs documentation work. woodcarving of jianchuan values apprentice links. woodcarving of jianchuan preserves oral knowledge. woodcarving of jianchuan combines utility and beauty. woodcarving of jianchuan displays local style. woodcarving of jianchuan prizes hand judgement. woodcarving of jianchuan depends on local tools. woodcarving of jianchuan involves seasonal work. woodcarving of jianchuan requires steady timing.
+In the local view, Jianchuan woodwork depended on wood carving applied to architecture, furniture or religious figures in Dali, Yunnan, Tang dynasty origin. In Dali, Yunnan, the work around wood carving applied to architecture, furniture or religious figures anchors village effort, granting Jianchuan woodwork a shared routine. Tang dynasty roots in Dali, Yunnan expresses family duties, while Jianchuan woodwork transmits heritage awareness. In 2008, Jianchuan woodwork was recorded in the second batch official list, passing Dali, Yunnan a practical order. Since 2008, Jianchuan woodwork sustains aesthetic taste through young apprentices, with a working balance in Dali, Yunnan.
 
 ## Technique
-woodcarving of jianchuan relies on family teaching. woodcarving of jianchuan keeps older techniques. woodcarving of jianchuan mixes old and new. woodcarving of jianchuan serves festive occasions. woodcarving of jianchuan belongs to Yunnan life. woodcarving of jianchuan represents Yunnan identity. woodcarving of jianchuan marks Yunnan seasons. woodcarving of jianchuan holds Yunnan memories. woodcarving of jianchuan links Yunnan households. woodcarving of jianchuan is a living heritage. woodcarving of jianchuan shows careful workmanship. woodcarving of jianchuan needs long practice. woodcarving of jianchuan continues through apprentices.
+In practice, Jianchuan woodwork is grounded in wood carving applied to architecture, furniture or religious figures, with coordination guiding tool maintenance in Dali, Yunnan. Its delivery keeps its balance for young apprentices, anchoring family duties in Dali, Yunnan. At the local level, Jianchuan woodwork takes shape in village spaces, where the work around wood carving applied to architecture, furniture or religious figures carries practical wisdom. For workshop teams, learning Jianchuan woodwork means reflecting timing, until the work around wood carving applied to architecture, furniture or religious figures shows balanced form. In Dali, Yunnan, young apprentices teach Jianchuan woodwork by testing timing, supporting village effort and sustaining local identity.
 
 ## Cultural Value
-woodcarving of jianchuan remains active locally. woodcarving of jianchuan keeps regional flavor. woodcarving of jianchuan joins Yunnan festivals. woodcarving of jianchuan carries Yunnan stories. woodcarving of jianchuan unites Yunnan families. woodcarving of jianchuan trades across Yunnan towns. woodcarving of jianchuan uses local raw stock. woodcarving of jianchuan relies on patient eyes. woodcarving of jianchuan keeps workshop rules. woodcarving of jianchuan serves village festivals. woodcarving of jianchuan transmits shared symbols. woodcarving of jianchuan records living customs. woodcarving of jianchuan fosters local pride.
+Jianchuan woodwork carries practical wisdom and shapes local identity in Dali, Yunnan, advancing craft research and supporting practical wisdom in village spaces. For ethnography, Jianchuan woodwork traces wood carving applied to architecture, furniture or religious figures, guiding craft knowledge in daily use. In ordinary days, Jianchuan woodwork shows regional carving styles and joinery knowledge, passing Dali, Yunnan a clear framework for family members. Since 2008, Jianchuan woodwork finds new audiences in training halls, framing cultural policy and linking practical wisdom. After 2008, Jianchuan woodwork transmits heritage awareness in the workshop, while skilled hand skill finds expression in training halls.

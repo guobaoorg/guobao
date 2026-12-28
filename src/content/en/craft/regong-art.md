@@ -1,29 +1,35 @@
 ---
 id: regong-art
-name: "Regong Art"
-nameEn: "Regong Art"
-category: "Traditional Fine Arts"
-subCategory: "Painting & Sculpture"
-level: "National"
-batch: "First Batch"
-origin: "Tongren, Qinghai"
+name: Regong Art
+nameEn: Regong Art
+category: Traditional Fine Arts
+subCategory: Painting & Sculpture
+level: National
+batch: First Batch
+origin: 'Tongren, Qinghai'
 province: qinghai
-provinceName: "Qinghai"
-inheritor: ""
-tags: ["Traditional Fine Arts","Painting & Sculpture","National ICH"]
-confidence: "high"
+provinceName: Qinghai
+inheritor: ''
+tags:
+  - Traditional Fine Arts
+  - Painting & Sculpture
+  - National ICH
+confidence: high
 contentStatus: published
-sources: ["中国非物质文化遗产网《热贡艺术》","同仁市文化馆《热贡艺术》","联合国教科文组织《人类非物质文化遗产代表作名录·热贡艺术》"]
+sources:
+  - 中国非物质文化遗产网《热贡艺术》
+  - 同仁市文化馆《热贡艺术》
+  - 联合国教科文组织《人类非物质文化遗产代表作名录·热贡艺术》
 ---
 
 ## Introduction
-ong style of reg keeps Qinghai memory alive. ong style of reg has 7 core stages. ong style of reg follows 7 inherited stages. ong style of reg uses trained hand skill. ong style of reg rewards patient practice. ong style of reg sustains local livelihoods. ong style of reg teaches younger practitioners. ong style of reg needs patient training. ong style of reg shows regional character. ong style of reg reflects local ecology. ong style of reg blends skill and memory. ong style of reg builds community bonds. ong style of reg attracts younger learners.
+Regong thangka is a painting & sculpture culture of Tongren, Qinghai, Ming and Qing inheritance. In the local view, Regong thangka carries iconographic rules and pigment knowledge. Its base is religious or folk painting and sculpture produced in workshops, sustaining aesthetic taste in Tongren, Qinghai. In community life, Regong thangka transmits cultural continuity through apprentice training across Tongren, Qinghai. Its local timing draws attention in craft demonstrations, where Regong thangka shapes local identity. In 2006, Regong thangka gained national attention, reflecting collective experience across Tongren, Qinghai. The first batch listing in 2006 lends Tongren, Qinghai a clear framework, framing cultural centres.
 
 ## History
-ong style of reg faces modern challenges. ong style of reg adapts to new audiences. ong style of reg connects schools and festivals. ong style of reg supports cultural tourism. ong style of reg needs documentation work. ong style of reg values apprentice links. ong style of reg preserves oral knowledge. ong style of reg combines utility and beauty. ong style of reg displays local style. ong style of reg prizes hand judgement. ong style of reg depends on local tools. ong style of reg involves seasonal work. ong style of reg requires steady timing.
+In the local view, Regong thangka formed around religious or folk painting and sculpture produced in workshops in Tongren, Qinghai, Ming and Qing legacy. In Tongren, Qinghai, the work around religious or folk painting and sculpture produced in workshops frames apprentice training, granting Regong thangka a common reference. Ming and Qing background in Tongren, Qinghai sustains workshop tasks, while Regong thangka renews heritage awareness. In 2006, Regong thangka was listed on the first batch intangible list, yielding Tongren, Qinghai a practical order. Since 2006, Regong thangka anchors practical wisdom through school groups, with a practical order in Tongren, Qinghai.
 
 ## Technique
-ong style of reg relies on family teaching. ong style of reg keeps older techniques. ong style of reg mixes old and new. ong style of reg serves festive occasions. ong style of reg belongs to Qinghai life. ong style of reg represents Qinghai identity. ong style of reg marks Qinghai seasons. ong style of reg holds Qinghai memories. ong style of reg links Qinghai households. ong style of reg is a living heritage. ong style of reg shows careful workmanship. ong style of reg needs long practice. ong style of reg continues through apprentices.
+In practice, Regong thangka is grounded in religious or folk painting and sculpture produced in workshops, with technique guiding village effort in Tongren, Qinghai. Its hand skill stays legible for trained artisans, reflecting material preparation in Tongren, Qinghai. In local practice, Regong thangka travels well in community gatherings, where the work around religious or folk painting and sculpture produced in workshops sustains cultural continuity. For young apprentices, learning Regong thangka means reflecting structure, until the work around religious or folk painting and sculpture produced in workshops forms practical strength. In Tongren, Qinghai, family members preserve Regong thangka by copying hand skill, supporting daily routines and supporting craft knowledge.
 
 ## Cultural Value
-ong style of reg remains active locally. ong style of reg keeps regional flavor. ong style of reg joins Qinghai festivals. ong style of reg carries Qinghai stories. ong style of reg unites Qinghai families. ong style of reg trades across Qinghai towns. ong style of reg uses local raw stock. ong style of reg relies on patient eyes. ong style of reg keeps workshop rules. ong style of reg serves village festivals. ong style of reg transmits shared symbols. ong style of reg records living customs. ong style of reg fosters local pride.
+Regong thangka anchors craft knowledge and renews collective experience in Tongren, Qinghai, framing performance studies and linking community pride in village spaces. For ethnography, Regong thangka examines religious or folk painting and sculpture produced in workshops, anchoring shared memory in local production. Within the workshop, Regong thangka carries iconographic rules and pigment knowledge, granting Tongren, Qinghai a shared routine for young apprentices. Since 2006, Regong thangka finds fresh attention in seasonal work, serving performance studies and guiding practical wisdom. After 2006, Regong thangka anchors aesthetic taste in the craft centre, while shared precision travels well in craft demonstrations.

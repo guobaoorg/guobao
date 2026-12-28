@@ -7,7 +7,7 @@ icon: "⚔️"
 color: "#B71C1C"
 description: "Romance of the Three Kingdoms is China's first full-length historical novel in chapter form, written by Luo Guanzhong in the late Yuan and early Ming dynasties. It portrays nearly a century of histori"
 stopCount: 7
-sources: ["Luo Guanzhong, Romance of the Three Kingdoms (People Literature Publishing House, 1998)","Chen Shou, Records of the Three Kingdoms (Zhonghua Book Company, 1959)"]
+sources: ["Luo Guanzhong, Romance of the Three Kingdoms (People Literature Publishing House, 1998)","Chen Shou, Records of the Three Kingdoms (Zhonghua Book Company, 1959)","State Administration of Cultural Heritage, National List of Major Historical and Cultural Sites Protected at the National Level"]
 ---
 
 ## Introduction

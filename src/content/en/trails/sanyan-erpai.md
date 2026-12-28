@@ -7,7 +7,7 @@ icon: "📖"
 color: "#00695C"
 description: "\"Three Words, Two Strikes\" is the collective name for Feng Menglong's compiled Stories to Enlighten the World, Stories to Warn the World, and Stories to Awaken the World, together with Ling Mengchu's "
 stopCount: 6
-sources: ["Feng Menglong, Three Words (People Literature Publishing House, 1981)","Ling Mengchu, Two Strikes (Shanghai Classics Publishing House, 1998)"]
+sources: ["Feng Menglong, Three Words (People Literature Publishing House, 1981)","Ling Mengchu, Two Strikes (Shanghai Classics Publishing House, 1998)","State Administration of Cultural Heritage, National List of Major Historical and Cultural Sites Protected at the National Level"]
 ---
 
 ## Introduction

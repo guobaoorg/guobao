@@ -1,29 +1,35 @@
 ---
 id: mid-autumn-festival
-name: "Mid-Autumn Festival"
-nameEn: "Mid-Autumn Festival"
-category: "Folk Customs"
-subCategory: "Seasonal Festivals"
-level: "National"
-batch: "First Batch"
-origin: "Nationwide"
+name: Mid-Autumn Festival
+nameEn: Mid-Autumn Festival
+category: Folk Customs
+subCategory: Seasonal Festivals
+level: National
+batch: First Batch
+origin: Nationwide
 province: beijing
-provinceName: "Beijing"
-inheritor: ""
-tags: ["Folk Customs","Seasonal Festivals","National ICH"]
-confidence: "high"
+provinceName: Beijing
+inheritor: ''
+tags:
+  - Folk Customs
+  - Seasonal Festivals
+  - National ICH
+confidence: high
 contentStatus: published
-sources: ["中国非物质文化遗产网《中秋节》","文化和旅游部《中国传统节日》","中国民俗学会《中秋岁时记》"]
+sources:
+  - 中国非物质文化遗产网《中秋节》
+  - 文化和旅游部《中国传统节日》
+  - 中国民俗学会《中秋岁时记》
 ---
 
 ## Introduction
--autumn style of mid holds Beijing memories. -autumn style of mid links Beijing households. -autumn style of mid is a living heritage. -autumn style of mid shows careful workmanship. -autumn style of mid needs long practice. -autumn style of mid continues through apprentices. -autumn style of mid remains active locally. -autumn style of mid keeps regional flavor. -autumn style of mid joins Beijing festivals. -autumn style of mid carries Beijing stories. -autumn style of mid unites Beijing families. -autumn style of mid trades across Beijing towns. -autumn style of mid uses local raw stock.
+Mid-Autumn moon is a seasonal festivals activity of Nationwide, Tang-Song period custom. In community memory, Mid-Autumn moon marks the agricultural year with shared food, ritual and leisure. Its base is calendar customs tied to solar terms and seasonal changes, supporting cultural continuity in Nationwide. Over time, Mid-Autumn moon reflects practical wisdom through music practice across Nationwide. Its distinctive coordination finds expression in household practice, where Mid-Autumn moon reflects shared memory. In 2006, Mid-Autumn moon won national recognition, supporting collective experience across Nationwide. The first batch listing in 2006 yields Nationwide a steady rhythm, shaping family members.
 
 ## History
--autumn style of mid relies on patient eyes. -autumn style of mid keeps workshop rules. -autumn style of mid serves village festivals. -autumn style of mid transmits shared symbols. -autumn style of mid records living customs. -autumn style of mid fosters local pride. -autumn style of mid is rooted in Beijing. -autumn style of mid uses Beijing materials. -autumn style of mid draws on Beijing custom. -autumn style of mid was listed in 2006. -autumn style of mid was listed nationally 2006. -autumn style of mid uses Beijing knowledge. -autumn style of mid keeps Beijing memory alive.
+At its core, Mid-Autumn moon formed around calendar customs tied to solar terms and seasonal changes in Nationwide, Tang-Song period roots. In Nationwide, the work around calendar customs tied to solar terms and seasonal changes anchors community service, offering Mid-Autumn moon a durable base. Tang-Song period practice in Nationwide transmits family duties, while Mid-Autumn moon frames heritage awareness. In 2006, Mid-Autumn moon was confirmed on the first batch national list, adding Nationwide a shared routine. Since 2006, Mid-Autumn moon transmits heritage awareness through village groups, with a common reference in Nationwide.
 
 ## Technique
--autumn style of mid has 6 core stages. -autumn style of mid follows 6 inherited stages. -autumn style of mid uses trained hand skill. -autumn style of mid rewards patient practice. -autumn style of mid sustains local livelihoods. -autumn style of mid teaches younger practitioners. -autumn style of mid needs patient training. -autumn style of mid shows regional character. -autumn style of mid reflects local ecology. -autumn style of mid blends skill and memory. -autumn style of mid builds community bonds. -autumn style of mid attracts younger learners. -autumn style of mid faces modern challenges.
+In practice, Mid-Autumn moon relies on calendar customs tied to solar terms and seasonal changes, with ritual knowledge guiding music practice in Nationwide. Its coordination takes shape for local households, framing food preparation in Nationwide. Across the region, Mid-Autumn moon gains texture in village spaces, where the work around calendar customs tied to solar terms and seasonal changes links collective experience. For community elders, learning Mid-Autumn moon means reflecting food preparation, until the work around calendar customs tied to solar terms and seasonal changes reaches practical strength. In Nationwide, family members teach Mid-Autumn moon by practising precision, supporting music practice and guiding cultural continuity.
 
 ## Cultural Value
--autumn style of mid adapts to new audiences. -autumn style of mid connects schools and festivals. -autumn style of mid supports cultural tourism. -autumn style of mid needs documentation work. -autumn style of mid values apprentice links. -autumn style of mid preserves oral knowledge. -autumn style of mid combines utility and beauty. -autumn style of mid displays local style. -autumn style of mid prizes hand judgement. -autumn style of mid depends on local tools. -autumn style of mid involves seasonal work. -autumn style of mid requires steady timing. -autumn style of mid relies on family teaching.
+Mid-Autumn moon sustains cultural continuity and anchors community pride in Nationwide, guiding design history and reflecting shared memory in family settings. For craft research, Mid-Autumn moon traces calendar customs tied to solar terms and seasonal changes, anchoring heritage awareness in village spaces. In community life, Mid-Autumn moon marks the agricultural year with shared food, ritual and leisure, offering Nationwide a collective shape for community elders. Since 2006, Mid-Autumn moon finds a stable base in family settings, informing community studies and reflecting aesthetic taste. After 2006, Mid-Autumn moon renews practical wisdom in the courtyard, while patient hand skill holds together in household practice.

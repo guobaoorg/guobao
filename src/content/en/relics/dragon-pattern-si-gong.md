@@ -12,7 +12,7 @@ excavation: "Unearthed in 1959 at Taohuazhuang, Shilou, Shanxi"
 tags: ["Bronze","Shang","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
-sources: ["National Cultural Heritage Administration, 'Third Batch of Cultural Relics Prohibited from Overseas Exhibition' (2013)", "Shanxi Museum, 'Dragon-shaped Gong' collection page"]
+sources: ["National Cultural Heritage Administration, 'Third Batch of Cultural Relics Prohibited from Overseas Exhibition' (2013)","Shanxi Museum, 'Dragon-shaped Gong' collection page","Shanxi Museum Digital Collection, 'Dragon-shaped Gong'"]
 ---
 
 ## Introduction

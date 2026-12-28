@@ -7,7 +7,7 @@ icon: "🗡️"
 color: "#5D4037"
 description: "\"Strategies of the Warring States\" (Zhanguoce), compiled by Liu Xiang of the Western Han dynasty, collects the strategies and speeches of the persuaders of the Warring States period, in thirty-three c"
 stopCount: 6
-sources: ["Liu Xiang ed., Strategies of the Warring States (Shanghai Classics Publishing House, 1985)","Yang Kuan, History of the Warring States, Shanghai People's Publishing House, 2003"]
+sources: ["Liu Xiang ed., Strategies of the Warring States (Shanghai Classics Publishing House, 1985)","Yang Kuan, History of the Warring States, Shanghai People's Publishing House, 2003","State Administration of Cultural Heritage, National List of Major Historical and Cultural Sites Protected at the National Level"]
 ---
 
 ## Introduction

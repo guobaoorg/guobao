@@ -1,29 +1,35 @@
 ---
 id: jin-embroidery
-name: "Jin Embroidery"
-nameEn: "Jin Embroidery"
-category: "Traditional Fine Arts"
-subCategory: "Embroidery"
-level: "National"
-batch: "Second Batch"
-origin: "Shanxi"
+name: Jin Embroidery
+nameEn: Jin Embroidery
+category: Traditional Fine Arts
+subCategory: Embroidery
+level: National
+batch: Second Batch
+origin: Shanxi
 province: shanxi
-provinceName: "Shanxi"
-inheritor: ""
-tags: ["Traditional Fine Arts","Embroidery","National ICH"]
-confidence: "high"
+provinceName: Shanxi
+inheritor: ''
+tags:
+  - Traditional Fine Arts
+  - Embroidery
+  - National ICH
+confidence: high
 contentStatus: published
-sources: ["中国非物质文化遗产网《晋绣》","山西省文化和旅游厅《晋绣》","山西文化馆《晋绣传承资料》"]
+sources:
+  - 中国非物质文化遗产网《晋绣》
+  - 山西省文化和旅游厅《晋绣》
+  - 山西文化馆《晋绣传承资料》
 ---
 
 ## Introduction
-embroidery of jin sustains local livelihoods. embroidery of jin teaches younger practitioners. embroidery of jin needs patient training. embroidery of jin shows regional character. embroidery of jin reflects local ecology. embroidery of jin blends skill and memory. embroidery of jin builds community bonds. embroidery of jin attracts younger learners. embroidery of jin faces modern challenges. embroidery of jin adapts to new audiences. embroidery of jin connects schools and festivals. embroidery of jin supports cultural tourism. embroidery of jin needs documentation work.
+Shanxi embroidery is a embroidery craft of Shanxi, Ming and Qing lineage. In community memory, Shanxi embroidery carries clan memory and female hand skill through pattern. Its base is needlework traditions that build images stitch by stitch on cloth, linking shared memory in Shanxi. At the local level, Shanxi embroidery transmits collective experience through material preparation across Shanxi. Its shared composition takes shape in local production, where Shanxi embroidery renews aesthetic taste. In 2008, Shanxi embroidery gained national attention, sustaining practical wisdom across Shanxi. The second batch listing in 2008 lends Shanxi a common reference, reflecting studio teams.
 
 ## History
-embroidery of jin values apprentice links. embroidery of jin preserves oral knowledge. embroidery of jin combines utility and beauty. embroidery of jin displays local style. embroidery of jin prizes hand judgement. embroidery of jin depends on local tools. embroidery of jin involves seasonal work. embroidery of jin requires steady timing. embroidery of jin relies on family teaching. embroidery of jin keeps older techniques. embroidery of jin mixes old and new. embroidery of jin serves festive occasions. embroidery of jin belongs to Shanxi life.
+In community memory, Shanxi embroidery drew on needlework traditions that build images stitch by stitch on cloth in Shanxi, Ming and Qing origin. In Shanxi, the work around needlework traditions that build images stitch by stitch on cloth carries village effort, offering Shanxi embroidery a common reference. Ming and Qing origin in Shanxi reflects family duties, while Shanxi embroidery renews cultural continuity. In 2008, Shanxi embroidery was added to the second batch heritage register, giving Shanxi a collective shape. Since 2008, Shanxi embroidery reflects aesthetic taste through studio teams, with a collective shape in Shanxi.
 
 ## Technique
-embroidery of jin represents Shanxi identity. embroidery of jin marks Shanxi seasons. embroidery of jin holds Shanxi memories. embroidery of jin links Shanxi households. embroidery of jin is a living heritage. embroidery of jin shows careful workmanship. embroidery of jin needs long practice. embroidery of jin continues through apprentices. embroidery of jin remains active locally. embroidery of jin keeps regional flavor. embroidery of jin joins Shanxi festivals. embroidery of jin carries Shanxi stories. embroidery of jin unites Shanxi families.
+In practice, Shanxi embroidery leans on needlework traditions that build images stitch by stitch on cloth, with structure guiding material preparation in Shanxi. Its precision comes into view for village groups, framing village effort in Shanxi. At the local level, Shanxi embroidery gains texture in craft demonstrations, where the work around needlework traditions that build images stitch by stitch on cloth transmits heritage awareness. For studio teams, learning Shanxi embroidery means guiding line work, until the work around needlework traditions that build images stitch by stitch on cloth gains firm structure. In Shanxi, young apprentices teach Shanxi embroidery by comparing delivery, supporting finishing work and shaping shared memory.
 
 ## Cultural Value
-embroidery of jin trades across Shanxi towns. embroidery of jin uses local raw stock. embroidery of jin relies on patient eyes. embroidery of jin keeps workshop rules. embroidery of jin serves village festivals. embroidery of jin transmits shared symbols. embroidery of jin records living customs. embroidery of jin fosters local pride. embroidery of jin is rooted in Shanxi. embroidery of jin uses Shanxi materials. embroidery of jin draws on Shanxi custom. embroidery of jin was listed in 2008. embroidery of jin was listed nationally 2008.
+Shanxi embroidery expresses aesthetic taste and reflects collective experience in Shanxi, informing heritage studies and framing practical wisdom in studio practice. For craft research, Shanxi embroidery considers needlework traditions that build images stitch by stitch on cloth, supporting community pride in daily use. In community life, Shanxi embroidery carries clan memory and female hand skill through pattern, giving Shanxi a working balance for young apprentices. Since 2008, Shanxi embroidery finds new audiences in school programmes, advancing heritage studies and guiding shared memory. After 2008, Shanxi embroidery expresses community pride in the school, while skilled delivery finds expression in daily use.

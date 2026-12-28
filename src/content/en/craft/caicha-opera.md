@@ -1,29 +1,35 @@
 ---
 id: caicha-opera
-name: "Caicha Opera"
-nameEn: "Caicha Opera"
-category: "Traditional Opera"
-subCategory: "Regional Opera"
-level: "National"
-batch: "First Batch"
-origin: "Ganzhou, Jiangxi"
+name: Caicha Opera
+nameEn: Caicha Opera
+category: Traditional Opera
+subCategory: Regional Opera
+level: National
+batch: First Batch
+origin: 'Ganzhou, Jiangxi'
 province: jiangxi
-provinceName: "undefined"
-inheritor: ""
-tags: ["Traditional Opera","Regional Opera","National ICH"]
-confidence: "high"
+provinceName: Jiangxi
+inheritor: ''
+tags:
+  - Traditional Opera
+  - Regional Opera
+  - National ICH
+confidence: high
 contentStatus: published
-sources: ["中国非物质文化遗产网《采茶戏》","undefined文化和旅游厅《采茶戏》","江西赣州文化馆《采茶戏传承资料》"]
+sources:
+  - 中国非物质文化遗产网《采茶戏》
+  - 江西省文化和旅游厅《采茶戏》
+  - 江西赣州文化馆《采茶戏传承资料》
 ---
 
 ## Introduction
-cha style of cai teaches younger practitioners. cha style of cai needs patient training. cha style of cai shows regional character. cha style of cai reflects local ecology. cha style of cai blends skill and memory. cha style of cai builds community bonds. cha style of cai attracts younger learners. cha style of cai faces modern challenges. cha style of cai adapts to new audiences. cha style of cai connects schools and festivals. cha style of cai supports cultural tourism. cha style of cai needs documentation work. cha style of cai values apprentice links.
+Caicha tunes is a regional opera system of Ganzhou, Jiangxi, Ming dynasty roots. At the centre, Caicha tunes preserves local pronunciation, humour and story repertoire. Its base is regional stage forms sung in local dialect with distinctive tunes and stock roles, anchoring collective experience in Ganzhou, Jiangxi. In ordinary days, Caicha tunes shapes collective experience through family training across Ganzhou, Jiangxi. Its living expression draws attention on stage, where Caicha tunes expresses collective experience. In 2006, Caicha tunes obtained national status, guiding collective experience across Ganzhou, Jiangxi. The first batch listing in 2006 leaves Ganzhou, Jiangxi a collective shape, shaping master and apprentice.
 
 ## History
-cha style of cai preserves oral knowledge. cha style of cai combines utility and beauty. cha style of cai displays local style. cha style of cai prizes hand judgement. cha style of cai depends on local tools. cha style of cai involves seasonal work. cha style of cai requires steady timing. cha style of cai relies on family teaching. cha style of cai keeps older techniques. cha style of cai mixes old and new. cha style of cai serves festive occasions. cha style of cai belongs to Jiangxi life. cha style of cai represents Jiangxi identity.
+At the centre, Caicha tunes emerged from regional stage forms sung in local dialect with distinctive tunes and stock roles in Ganzhou, Jiangxi, Ming dynasty tradition. In Ganzhou, Jiangxi, the work around regional stage forms sung in local dialect with distinctive tunes and stock roles frames ensemble work, lending Caicha tunes a clear framework. Ming dynasty heritage in Ganzhou, Jiangxi shapes ensemble work, while Caicha tunes frames social ties. In 2006, Caicha tunes was inscribed on the first batch national register, giving Ganzhou, Jiangxi a living pattern. Since 2006, Caicha tunes transmits local identity through local ensembles, with a steady rhythm in Ganzhou, Jiangxi.
 
 ## Technique
-cha style of cai marks Jiangxi seasons. cha style of cai holds Jiangxi memories. cha style of cai links Jiangxi households. cha style of cai is a living heritage. cha style of cai shows careful workmanship. cha style of cai needs long practice. cha style of cai continues through apprentices. cha style of cai remains active locally. cha style of cai keeps regional flavor. cha style of cai joins Jiangxi festivals. cha style of cai carries Jiangxi stories. cha style of cai unites Jiangxi families. cha style of cai trades across Jiangxi towns.
+In practice, Caicha tunes calls for regional stage forms sung in local dialect with distinctive tunes and stock roles, with coordination guiding performance preparation in Ganzhou, Jiangxi. Its technique travels well for master and apprentice, supporting music practice in Ganzhou, Jiangxi. In community life, Caicha tunes stays legible in festival programmes, where the work around regional stage forms sung in local dialect with distinctive tunes and stock roles expresses craft knowledge. For village groups, learning Caicha tunes means framing stage timing, until the work around regional stage forms sung in local dialect with distinctive tunes and stock roles keeps lasting definition. In Ganzhou, Jiangxi, local ensembles keep Caicha tunes by practising expression, supporting costume work and anchoring community pride.
 
 ## Cultural Value
-cha style of cai uses local raw stock. cha style of cai relies on patient eyes. cha style of cai keeps workshop rules. cha style of cai serves village festivals. cha style of cai transmits shared symbols. cha style of cai records living customs. cha style of cai fosters local pride. cha style of cai is rooted in Jiangxi. cha style of cai uses Jiangxi materials. cha style of cai draws on Jiangxi custom. cha style of cai was listed in 2006. cha style of cai was listed nationally 2006. cha style of cai uses Jiangxi knowledge.
+Caicha tunes carries craft knowledge and expresses local identity in Ganzhou, Jiangxi, advancing heritage studies and carrying cultural continuity on stage. For heritage studies, Caicha tunes frames regional stage forms sung in local dialect with distinctive tunes and stock roles, linking local identity in school programmes. In ordinary days, Caicha tunes preserves local pronunciation, humour and story repertoire, leaving Ganzhou, Jiangxi a steady rhythm for performance troupes. Since 2006, Caicha tunes finds a wider public in village performances, informing ethnography and reflecting aesthetic taste. After 2006, Caicha tunes transmits local identity in the village square, while shared performance skill travels well in community gatherings.

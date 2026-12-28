@@ -12,7 +12,7 @@ excavation: ""
 tags: ["Painting & Calligraphy","Northern Song","Forbidden from Export"]
 confidence: "high"
 contentStatus: published
-sources: ["Second batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Palace Museum official notes on Huang Tingjian's cursive Zhushangzuo scroll"]
+sources: ["Second batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)","Palace Museum official notes on Huang Tingjian's cursive Zhushangzuo scroll","Palace Museum Digital Collection, 'Huang Tingjian, Zhushangzuo in Cursive Script'"]
 ---
 
 ## Introduction

@@ -1,29 +1,35 @@
 ---
 id: minju-opera
-name: "Min Opera"
-nameEn: "Min Opera"
-category: "Traditional Opera"
-subCategory: "Opera"
-level: "National"
-batch: "First Batch"
-origin: "Fuzhou, Fujian"
+name: Min Opera
+nameEn: Min Opera
+category: Traditional Opera
+subCategory: Opera
+level: National
+batch: First Batch
+origin: 'Fuzhou, Fujian'
 province: fujian
-provinceName: "Fujian"
-inheritor: ""
-tags: ["Traditional Opera","Opera","National ICH"]
-confidence: "high"
+provinceName: Fujian
+inheritor: ''
+tags:
+  - Traditional Opera
+  - Opera
+  - National ICH
+confidence: high
 contentStatus: published
-sources: ["中国非物质文化遗产网《闽剧》","福建省文化和旅游厅《闽剧》","福建福州文化馆《闽剧传承资料》"]
+sources:
+  - 中国非物质文化遗产网《闽剧》
+  - 福建省文化和旅游厅《闽剧》
+  - 福建福州文化馆《闽剧传承资料》
 ---
 
 ## Introduction
- style of min links Fujian households.  style of min is a living heritage.  style of min shows careful workmanship.  style of min needs long practice.  style of min continues through apprentices.  style of min remains active locally.  style of min keeps regional flavor.  style of min joins Fujian festivals.  style of min carries Fujian stories.  style of min unites Fujian families.  style of min trades across Fujian towns.  style of min uses local raw stock.  style of min relies on patient eyes.
+Fuzhou Min is a opera tradition of Fuzhou, Fujian, late Ming heritage. In standard accounts, Fuzhou Min keeps regional speech, melody and stage conventions visible to audiences. Its base is staged musical drama with dialogue, sung passages, stylized movement and percussion, framing aesthetic taste in Fuzhou, Fujian. Across the region, Fuzhou Min expresses local identity through stage duties across Fuzhou, Fujian. Its deliberate vocal delivery reads clearly in seasonal celebrations, where Fuzhou Min shapes craft knowledge. In 2006, Fuzhou Min collected public recognition, renewing social ties across Fuzhou, Fujian. The first batch listing in 2006 adds Fuzhou, Fujian a working balance, carrying school clubs.
 
 ## History
- style of min keeps workshop rules.  style of min serves village festivals.  style of min transmits shared symbols.  style of min records living customs.  style of min fosters local pride.  style of min is rooted in Fujian.  style of min uses Fujian materials.  style of min draws on Fujian custom.  style of min was listed in 2006.  style of min was listed nationally 2006.  style of min uses Fujian knowledge.  style of min keeps Fujian memory alive.  style of min has 4 core stages.
+In local understanding, Fuzhou Min formed around staged musical drama with dialogue, sung passages, stylized movement and percussion in Fuzhou, Fujian, late Ming custom. In Fuzhou, Fujian, the work around staged musical drama with dialogue, sung passages, stylized movement and percussion expresses family training, giving Fuzhou Min a clear framework. late Ming roots in Fuzhou, Fujian links performance preparation, while Fuzhou Min expresses heritage awareness. In 2006, Fuzhou Min entered the first batch national list, offering Fuzhou, Fujian a practical order. Since 2006, Fuzhou Min shapes collective experience through local ensembles, with a common reference in Fuzhou, Fujian.
 
 ## Technique
- style of min follows 4 inherited stages.  style of min uses trained hand skill.  style of min rewards patient practice.  style of min sustains local livelihoods.  style of min teaches younger practitioners.  style of min needs patient training.  style of min shows regional character.  style of min reflects local ecology.  style of min blends skill and memory.  style of min builds community bonds.  style of min attracts younger learners.  style of min faces modern challenges.  style of min adapts to new audiences.
+In practice, Fuzhou Min depends on staged musical drama with dialogue, sung passages, stylized movement and percussion, with coordination guiding ensemble work in Fuzhou, Fujian. Its ensemble balance finds expression for village groups, anchoring festival programmes in Fuzhou, Fujian. On the stage, Fuzhou Min travels well at temple fairs, where the work around staged musical drama with dialogue, sung passages, stylized movement and percussion shapes cultural continuity. For local ensembles, learning Fuzhou Min means shaping stage timing, until the work around staged musical drama with dialogue, sung passages, stylized movement and percussion takes on balanced form. In Fuzhou, Fujian, school clubs preserve Fuzhou Min by watching technique, supporting rehearsal routines and supporting cultural continuity.
 
 ## Cultural Value
- style of min connects schools and festivals.  style of min supports cultural tourism.  style of min needs documentation work.  style of min values apprentice links.  style of min preserves oral knowledge.  style of min combines utility and beauty.  style of min displays local style.  style of min prizes hand judgement.  style of min depends on local tools.  style of min involves seasonal work.  style of min requires steady timing.  style of min relies on family teaching.  style of min keeps older techniques.
+Fuzhou Min carries craft knowledge and reflects cultural continuity in Fuzhou, Fujian, shaping ethnography and supporting community pride in public squares. For design history, Fuzhou Min tests staged musical drama with dialogue, sung passages, stylized movement and percussion, reflecting shared memory at temple fairs. In ordinary days, Fuzhou Min keeps regional speech, melody and stage conventions visible to audiences, giving Fuzhou, Fujian a common reference for school clubs. Since 2006, Fuzhou Min finds a wider public in rehearsal halls, informing community studies and sustaining collective experience. After 2006, Fuzhou Min renews social ties in the community centre, while deliberate ensemble balance travels well in school programmes.

@@ -7,7 +7,7 @@ icon: "🐵"
 color: "#1A1A2E"
 description: "Black Myth: Wukong is an action role-playing game by Game Science, based on Journey to the West. Over several years, the game team traversed hundreds of ancient temples and monasteries across China, m"
 stopCount: 7
-sources: ["Game Science, Black Myth: Wukong official website","National Cultural Heritage Administration, Atlas of Chinese Cultural Relics: Shanxi Volume"]
+sources: ["Game Science, Black Myth: Wukong official website","National Cultural Heritage Administration, Atlas of Chinese Cultural Relics: Shanxi Volume","State Administration of Cultural Heritage, National List of Major Historical and Cultural Sites Protected at the National Level"]
 ---
 
 ## Introduction

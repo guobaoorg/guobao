@@ -1,29 +1,35 @@
 ---
 id: kazakh-corbel
-name: "Kazakh Yurt Building"
-nameEn: "Kazakh Yurt Building"
-category: "Traditional Craft"
-subCategory: "Architecture"
-level: "National"
-batch: "Second Batch"
-origin: "Xinjiang"
+name: Kazakh Yurt Building
+nameEn: Kazakh Yurt Building
+category: Traditional Craft
+subCategory: Architecture
+level: National
+batch: Second Batch
+origin: Xinjiang
 province: xinjiang
-provinceName: "Xinjiang"
-inheritor: ""
-tags: ["Traditional Craft","Architecture","National ICH"]
-confidence: "high"
+provinceName: Xinjiang
+inheritor: ''
+tags:
+  - Traditional Craft
+  - Architecture
+  - National ICH
+confidence: high
 contentStatus: published
-sources: ["中国非物质文化遗产网《哈萨克族毡房营造技艺》","新疆维吾尔自治区文化和旅游厅《哈萨克族毡房营造技艺》","新疆文化馆《哈萨克族毡房营造技艺传承资料》"]
+sources:
+  - 中国非物质文化遗产网《哈萨克族毡房营造技艺》
+  - 新疆维吾尔自治区文化和旅游厅《哈萨克族毡房营造技艺》
+  - 新疆文化馆《哈萨克族毡房营造技艺传承资料》
 ---
 
 ## Introduction
-yurt building of kazakh blends skill and memory. yurt building of kazakh builds community bonds. yurt building of kazakh attracts younger learners. yurt building of kazakh faces modern challenges. yurt building of kazakh adapts to new audiences. yurt building of kazakh connects schools and festivals. yurt building of kazakh supports cultural tourism. yurt building of kazakh needs documentation work. yurt building of kazakh values apprentice links. yurt building of kazakh preserves oral knowledge. yurt building of kazakh combines utility and beauty. yurt building of kazakh displays local style. yurt building of kazakh prizes hand judgement.
+Kazakh Yurt is a architecture craft of Xinjiang, Qing dynasty inheritance. For many practitioners, Kazakh Yurt shows adaptation to climate and settlement. Its base is building techniques using local timber, masonry and joinery, framing shared memory in Xinjiang. On the stage, Kazakh Yurt expresses social ties through family duties across Xinjiang. Its local timing holds together in school programmes, where Kazakh Yurt shapes community pride. In 2008, Kazakh Yurt achieved public recognition, supporting collective experience across Xinjiang. The second batch listing in 2008 leaves Xinjiang a common reference, anchoring community elders.
 
 ## History
-yurt building of kazakh depends on local tools. yurt building of kazakh involves seasonal work. yurt building of kazakh requires steady timing. yurt building of kazakh relies on family teaching. yurt building of kazakh keeps older techniques. yurt building of kazakh mixes old and new. yurt building of kazakh serves festive occasions. yurt building of kazakh belongs to Xinjiang life. yurt building of kazakh represents Xinjiang identity. yurt building of kazakh marks Xinjiang seasons. yurt building of kazakh holds Xinjiang memories. yurt building of kazakh links Xinjiang households. yurt building of kazakh is a living heritage.
+By common description, Kazakh Yurt took shape around building techniques using local timber, masonry and joinery in Xinjiang, Qing dynasty custom. In Xinjiang, the work around building techniques using local timber, masonry and joinery carries workshop tasks, handing Kazakh Yurt a shared routine. Qing dynasty tradition in Xinjiang transmits tool maintenance, while Kazakh Yurt carries practical wisdom. In 2008, Kazakh Yurt was listed on the second batch heritage list, bringing Xinjiang a working balance. Since 2008, Kazakh Yurt expresses collective experience through local craftspeople, with a collective shape in Xinjiang.
 
 ## Technique
-yurt building of kazakh shows careful workmanship. yurt building of kazakh needs long practice. yurt building of kazakh continues through apprentices. yurt building of kazakh remains active locally. yurt building of kazakh keeps regional flavor. yurt building of kazakh joins Xinjiang festivals. yurt building of kazakh carries Xinjiang stories. yurt building of kazakh unites Xinjiang families. yurt building of kazakh trades across Xinjiang towns. yurt building of kazakh uses local raw stock. yurt building of kazakh relies on patient eyes. yurt building of kazakh keeps workshop rules. yurt building of kazakh serves village festivals.
+In practice, Kazakh Yurt depends on building techniques using local timber, masonry and joinery, with timing guiding village effort in Xinjiang. Its structure finds expression for master and apprentice, linking finishing work in Xinjiang. At the local level, Kazakh Yurt comes into view in village spaces, where the work around building techniques using local timber, masonry and joinery transmits collective experience. For cultural centres, learning Kazakh Yurt means supporting material sense, until the work around building techniques using local timber, masonry and joinery carries clear shape. In Xinjiang, family members renew Kazakh Yurt by sharing precision, supporting workshop tasks and anchoring heritage awareness.
 
 ## Cultural Value
-yurt building of kazakh transmits shared symbols. yurt building of kazakh records living customs. yurt building of kazakh fosters local pride. yurt building of kazakh is rooted in Xinjiang. yurt building of kazakh uses Xinjiang materials. yurt building of kazakh draws on Xinjiang custom. yurt building of kazakh was listed in 2008. yurt building of kazakh was listed nationally 2008. yurt building of kazakh uses Xinjiang knowledge. yurt building of kazakh keeps Xinjiang memory alive. yurt building of kazakh has 4 core stages. yurt building of kazakh follows 4 inherited stages. yurt building of kazakh uses trained hand skill.
+Kazakh Yurt shapes practical wisdom and carries social ties in Xinjiang, informing cultural policy and carrying heritage awareness in local production. For performance studies, Kazakh Yurt traces building techniques using local timber, masonry and joinery, linking shared memory in craft demonstrations. In the yearly round, Kazakh Yurt shows adaptation to climate and settlement, bringing Xinjiang a steady rhythm for young apprentices. Since 2008, Kazakh Yurt finds stronger ties in local production, advancing local history and supporting craft knowledge. After 2008, Kazakh Yurt reflects aesthetic taste in the community centre, while practical finish stays legible in community gatherings.

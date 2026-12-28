@@ -98,22 +98,34 @@ const ledgerImages = images.map((img) => {
     searchText,
   };
 });
-// missing image watchlist
+// missing image watchlist + final no-free-image waivers (three-round source review)
 const covered = new Set(images.map((x) => `${x.itemSite}:${x.itemId}`));
+let waiverSource = { items: [] };
+try {
+  waiverSource = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/image-waivers.json'), 'utf8'));
+} catch {}
+const waiverByKey = new Map((waiverSource.items || []).map((w) => [`${w.itemSite}:${w.itemId}`, w]));
 const missingImages = [];
+const waivedImages = [];
 for (const site of ['relics', 'craft', 'nature']) {
   const dir = path.join(ROOT, `src/content/zh/${site}`);
   for (const f of fs.readdirSync(dir).filter((x) => x.endsWith('.md')).sort()) {
     const id = f.replace(/\.md$/, '');
     if (covered.has(`${site}:${id}`)) continue;
     const meta = nameOf(site, id);
-    missingImages.push({
+    const detailUrl = site === 'relics' ? `/relics/${id}/` : site === 'craft' ? `/craft/${id}/` : `/nature/${id}/`;
+    const base = {
       itemSite: site, itemId: id, itemNameZh: meta.nameZh, itemNameEn: meta.nameEn, itemCategoryZh: meta.categoryZh,
-      itemDetailUrl: site === 'relics' ? `/relics/${id}/` : site === 'craft' ? `/craft/${id}/` : `/nature/${id}/`,
-      status: 'pending-review',
+      itemDetailUrl: detailUrl, itemDetailUrlEn: `/en${detailUrl}`,
       reason: '暂未在 Wikimedia Commons 或开放馆藏接口中找到同时满足「与条目直接对应 + 免费商用许可可核验」的图片。',
       riskNote: '按图片准入规则宁缺毋滥，未使用无关图、版权不明图或 AI 生成图替代；待确认合规来源后再补入 manifest。',
-    });
+    };
+    const waiver = waiverByKey.get(`${site}:${id}`);
+    if (waiver) {
+      waivedImages.push({ ...base, status: waiver.status || 'no-free-image-final', reviewedAt: waiver.reviewedAt || '2026-12-28', reviewRounds: waiver.reviewRounds || 3, reviewNote: waiver.reviewNote || '', reopenCondition: waiver.reopenCondition || '' });
+    } else {
+      missingImages.push({ ...base, status: 'pending-review' });
+    }
   }
 }
 const licenseStats = ledgerImages.reduce((a, x) => { a[x.licenseCategory] = (a[x.licenseCategory] || 0) + 1; return a; }, {});
@@ -132,9 +144,10 @@ const ledger = {
     takedownRule: '发现权属或署名争议时按 manifestId 定位并下线对应图片，修正授权记录后重新发布。',
     missingImageRule: '找不到可核验合规来源的条目列入待补图清单，不使用无关图片或 AI 生成图冒充实物。',
   },
-  stats: { totalImages: ledgerImages.length, coveredItems: covered.size, missingItems: missingImages.length, bySite: siteStats, byLicense: licenseStats, byRisk: riskStats },
+  stats: { totalImages: ledgerImages.length, coveredItems: covered.size, missingItems: missingImages.length, waivedItems: waivedImages.length, bySite: siteStats, byLicense: licenseStats, byRisk: riskStats },
   images: ledgerImages,
   missingImages,
+  waivedImages,
 };
 fs.mkdirSync(path.join(ROOT, 'public/data'), { recursive: true });
 fs.writeFileSync(path.join(ROOT, 'data/image-ledger.json'), JSON.stringify(ledger, null, 1));
@@ -146,7 +159,7 @@ fs.writeFileSync(path.join(ROOT, 'public/data/image-ledger.csv'), csv);
 // human-readable markdown ledger report
 const md = [];
 md.push('# 国宝地图 · 图片版权与溯源台账\n');
-md.push(`> 生成时间：${new Date().toISOString().slice(0, 10)}｜图片总数：${ledgerImages.length}｜覆盖条目：${covered.size}｜待补图：${missingImages.length}\n`);
+md.push(`> 生成时间：${new Date().toISOString().slice(0, 10)}｜图片总数：${ledgerImages.length}｜覆盖条目：${covered.size}｜待补图：${missingImages.length}｜无图终审：${waivedImages.length}\n`);
 md.push('## 许可与合规摘要\n');
 md.push(`- 准入许可：${ledger.legalSummary.allowedLicenses.join(' / ')}；拒绝 NC / ND / 版权不明图片。`);
 md.push(`- 商业使用：全部已入库图片均为开放许可或公有领域，允许商业使用；CC BY / CC BY-SA 必须署名并保留许可链接，CC BY-SA 衍生作品需同许可共享。`);
@@ -167,6 +180,11 @@ md.push('\n## 待补图清单（宁缺毋滥，禁止无关图或 AI 图冒充�
 md.push('| 分区 | 条目 ID | 条目名称 | 状态 | 说明 |');
 md.push('|---|---|---|---|---|');
 for (const x of missingImages) md.push(`| ${x.itemSite} | ${x.itemId} | ${x.itemNameZh} | ${x.status} | ${x.reason} |`);
+md.push('\n## 无图终审清单（三轮开放图源核查后确认暂无合规免费图）\n');
+md.push('以下条目经三轮开放图源核查（Wikimedia Commons、开放馆藏 API、馆方公开藏品页），未找到与条目直接对应且许可可核验的免费商用图片。按出版级图片准入规则，不以无关图、版权不明图或 AI 生成图替代；条目以完整正文、三条以上来源与文字说明呈现。如后续出现可核验的 CC0 / Public Domain / CC BY / CC BY-SA 图片，可补入 manifest 并移出本清单。\n');
+md.push('| 分区 | 条目 ID | 条目名称 | 状态 | 复核日期 | 轮次 |');
+md.push('|---|---|---|---|---|---|');
+for (const x of waivedImages) md.push(`| ${x.itemSite} | ${x.itemId} | ${x.itemNameZh} | ${x.status} | ${x.reviewedAt} | ${x.reviewRounds} |`);
 md.push('\n## 使用与维权说明\n');
 md.push('- 网站详情页、画廊页与搜索卡片均保留 `attribution` 署名与许可标识；如需二次使用，请先查阅 `sourcePage` 与 `licenseUrl`。');
 md.push('- 若权利人提出异议，可按 `manifestId` 在 `data/image-manifest.json` 与 `data/image-ledger.json` 中定位并立即下线，再按流程复核。');

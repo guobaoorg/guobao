@@ -7,7 +7,7 @@ icon: "🚢"
 color: "#0277BD"
 description: "The Grand Canal is the longest and earliest canal in the world, spanning 2,700 km across 8 provinces. Construction began in 486 BCE."
 stopCount: 4
-sources: ["State Administration of Cultural Heritage and Ministry of Water Resources, Grand Canal Heritage Conservation and Management Master Plan (2012-2025)","National Cultural Heritage Administration, Atlas of Chinese Cultural Relics: Jiangsu Volume"]
+sources: ["State Administration of Cultural Heritage and Ministry of Water Resources, Grand Canal Heritage Conservation and Management Master Plan (2012-2025)","National Cultural Heritage Administration, Atlas of Chinese Cultural Relics: Jiangsu Volume","State Administration of Cultural Heritage, National List of Major Historical and Cultural Sites Protected at the National Level"]
 ---
 
 ## Introduction
@@ -49,3 +49,6 @@ The <a href="/en/building/henan/henan-the-ruins-of-nanguan-wharf-in-shangqiu-gra
 The this canal is not a single channel but a connected waterway system combining artificial canals, natural lakes and major rivers. In the late Spring and Autumn period, the states of Wu and later Chu opened channels linking the Yangtze and Huai river systems; during the Sui dynasty these earlier works were expanded into a network centred on Luoyang that reached north to Zhuo Commandery and south to Yuhang. After the Yuan dynasty established its capital at Dadu, the Huifeng and Tonghui canals shortened the route for grain shipments from the south, completing the Beijing-Hangzhou this canal. Lock complexes, embankments, diversion works and granaries such as Hanjia and Huiluo storehouses formed an integrated system of transport, storage and taxation.
 
 In 2014 the this canal was inscribed on the UNESCO World Heritage List for the extensive exchange of goods and ideas it enabled over more than two millennia. Today, sections of the canal still carry irrigation water, freight and passenger boats, while the South-to-North Water Diversion Project uses parts of its channel. Cities along the route have restored waterfronts, opened canal museums and created greenways for cycling and walking. Visitors should use designated routes, respect local communities and help protect fragile embankments, historic bridges and warehouse sites.
+
+
+The surviving locks, granaries, towpaths and quays, together with inscriptions recording river works, are protected as components of the Grand Canal heritage property.

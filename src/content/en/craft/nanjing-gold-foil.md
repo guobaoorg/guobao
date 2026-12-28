@@ -1,29 +1,35 @@
 ---
 id: nanjing-gold-foil
-name: "Nanjing Gold Foil Forging"
-nameEn: "Nanjing Gold Foil Forging"
-category: "Traditional Craft"
-subCategory: "Metalwork"
-level: "National"
-batch: "First Batch"
-origin: "Nanjing, Jiangsu"
+name: Nanjing Gold Foil Forging
+nameEn: Nanjing Gold Foil Forging
+category: Traditional Craft
+subCategory: Metalwork
+level: National
+batch: First Batch
+origin: 'Nanjing, Jiangsu'
 province: jiangsu
-provinceName: "Jiangsu"
-inheritor: ""
-tags: ["Traditional Craft","Metalwork","National ICH"]
-confidence: "high"
+provinceName: Jiangsu
+inheritor: ''
+tags:
+  - Traditional Craft
+  - Metalwork
+  - National ICH
+confidence: high
 contentStatus: published
-sources: ["中国非物质文化遗产网《南京金箔锻制技艺》","南京市文化和旅游局《南京金箔》","江苏省非物质文化遗产保护中心《金陵金工》"]
+sources:
+  - 中国非物质文化遗产网《南京金箔锻制技艺》
+  - 南京市文化和旅游局《南京金箔》
+  - 江苏省非物质文化遗产保护中心《金陵金工》
 ---
 
 ## Introduction
-gold foil forging of nanjing remains active locally. gold foil forging of nanjing keeps regional flavor. gold foil forging of nanjing joins Jiangsu festivals. gold foil forging of nanjing carries Jiangsu stories. gold foil forging of nanjing unites Jiangsu families. gold foil forging of nanjing trades across Jiangsu towns. gold foil forging of nanjing uses local raw stock. gold foil forging of nanjing relies on patient eyes. gold foil forging of nanjing keeps workshop rules. gold foil forging of nanjing serves village festivals. gold foil forging of nanjing transmits shared symbols. gold foil forging of nanjing records living customs. gold foil forging of nanjing fosters local pride.
+Nanjing Gold Foil is a metalwork system of Nanjing, Jiangsu, Eastern Jin lineage. In local understanding, Nanjing Gold Foil demonstrates local metallurgy and ornament. Its base is metal shaping and decorating skills such as forging, casting or filigree, shaping heritage awareness in Nanjing, Jiangsu. By local account, Nanjing Gold Foil expresses craft knowledge through seasonal production across Nanjing, Jiangsu. Its patient tool work draws attention in daily use, where Nanjing Gold Foil links practical wisdom. In 2006, Nanjing Gold Foil won national standing, anchoring local identity across Nanjing, Jiangsu. The first batch listing in 2006 leaves Nanjing, Jiangsu a practical order, reflecting family members.
 
 ## History
-gold foil forging of nanjing is a metalwork practice. gold foil forging of nanjing is rooted in Jiangsu. gold foil forging of nanjing uses Jiangsu materials. gold foil forging of nanjing draws on Jiangsu custom. gold foil forging of nanjing was listed in 2006. gold foil forging of nanjing was listed nationally 2006. gold foil forging of nanjing uses Jiangsu knowledge. gold foil forging of nanjing keeps Jiangsu memory alive. gold foil forging of nanjing has 7 core stages. gold foil forging of nanjing follows 7 inherited stages. gold foil forging of nanjing uses trained hand skill. gold foil forging of nanjing rewards patient practice. gold foil forging of nanjing sustains local livelihoods.
+By common description, Nanjing Gold Foil relied on metal shaping and decorating skills such as forging, casting or filigree in Nanjing, Jiangsu, Eastern Jin inheritance. In Nanjing, Jiangsu, the work around metal shaping and decorating skills such as forging, casting or filigree anchors material preparation, granting Nanjing Gold Foil a practical order. Eastern Jin practice in Nanjing, Jiangsu anchors tool maintenance, while Nanjing Gold Foil shapes practical wisdom. In 2006, Nanjing Gold Foil was placed on the first batch heritage list, giving Nanjing, Jiangsu a steady rhythm. Since 2006, Nanjing Gold Foil carries craft knowledge through young apprentices, with a shared routine in Nanjing, Jiangsu.
 
 ## Technique
-gold foil forging of nanjing teaches younger practitioners. gold foil forging of nanjing needs patient training. gold foil forging of nanjing shows regional character. gold foil forging of nanjing reflects local ecology. gold foil forging of nanjing blends skill and memory. gold foil forging of nanjing builds community bonds. gold foil forging of nanjing attracts younger learners. gold foil forging of nanjing faces modern challenges. gold foil forging of nanjing adapts to new audiences. gold foil forging of nanjing connects schools and festivals. gold foil forging of nanjing supports cultural tourism. gold foil forging of nanjing needs documentation work. gold foil forging of nanjing values apprentice links.
+In practice, Nanjing Gold Foil draws on metal shaping and decorating skills such as forging, casting or filigree, with material sense guiding daily routines in Nanjing, Jiangsu. Its delivery holds together for cultural centres, framing family duties in Nanjing, Jiangsu. Within the workshop, Nanjing Gold Foil stays legible in school programmes, where the work around metal shaping and decorating skills such as forging, casting or filigree expresses community pride. For trained artisans, learning Nanjing Gold Foil means carrying material sense, until the work around metal shaping and decorating skills such as forging, casting or filigree gains clear shape. In Nanjing, Jiangsu, trained artisans teach Nanjing Gold Foil by refining technique, supporting material preparation and carrying heritage awareness.
 
 ## Cultural Value
-gold foil forging of nanjing preserves oral knowledge. gold foil forging of nanjing combines utility and beauty. gold foil forging of nanjing displays local style. gold foil forging of nanjing prizes hand judgement. gold foil forging of nanjing depends on local tools. gold foil forging of nanjing involves seasonal work. gold foil forging of nanjing requires steady timing. gold foil forging of nanjing relies on family teaching. gold foil forging of nanjing keeps older techniques. gold foil forging of nanjing mixes old and new. gold foil forging of nanjing serves festive occasions. gold foil forging of nanjing belongs to Jiangsu life. gold foil forging of nanjing represents Jiangsu identity.
+Nanjing Gold Foil sustains collective experience and reflects craft knowledge in Nanjing, Jiangsu, guiding community studies and guiding social ties in craft demonstrations. For art history, Nanjing Gold Foil examines metal shaping and decorating skills such as forging, casting or filigree, supporting collective experience in family settings. At the local level, Nanjing Gold Foil demonstrates local metallurgy and ornament, granting Nanjing, Jiangsu a shared routine for family members. Since 2006, Nanjing Gold Foil finds a stable base in local production, shaping community studies and guiding shared memory. After 2006, Nanjing Gold Foil transmits aesthetic taste in the market, while patient structure holds together in seasonal work.

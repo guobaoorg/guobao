@@ -1,29 +1,35 @@
 ---
 id: gaomi-puhui-woodblock
-name: "Gaomi Puhui New Year Picture"
-nameEn: "Gaomi Puhui New Year Picture"
-category: "Traditional Fine Arts"
-subCategory: "New Year Prints"
-level: "National"
-batch: "First Batch"
-origin: "Gaomi, Shandong"
+name: Gaomi Puhui New Year Picture
+nameEn: Gaomi Puhui New Year Picture
+category: Traditional Fine Arts
+subCategory: New Year Prints
+level: National
+batch: First Batch
+origin: 'Gaomi, Shandong'
 province: shandong
-provinceName: "Shandong"
-inheritor: ""
-tags: ["Traditional Fine Arts","New Year Prints","National ICH"]
-confidence: "high"
+provinceName: Shandong
+inheritor: ''
+tags:
+  - Traditional Fine Arts
+  - New Year Prints
+  - National ICH
+confidence: high
 contentStatus: published
-sources: ["中国非物质文化遗产网《高密扑灰年画》","山东省文化和旅游厅《高密扑灰年画》","山东高密文化馆《高密扑灰年画传承资料》"]
+sources:
+  - 中国非物质文化遗产网《高密扑灰年画》
+  - 山东省文化和旅游厅《高密扑灰年画》
+  - 山东高密文化馆《高密扑灰年画传承资料》
 ---
 
 ## Introduction
-puhui new year picture of gaomi marks Shandong seasons. puhui new year picture of gaomi holds Shandong memories. puhui new year picture of gaomi links Shandong households. puhui new year picture of gaomi is a living heritage. puhui new year picture of gaomi shows careful workmanship. puhui new year picture of gaomi needs long practice. puhui new year picture of gaomi continues through apprentices. puhui new year picture of gaomi remains active locally. puhui new year picture of gaomi keeps regional flavor. puhui new year picture of gaomi joins Shandong festivals. puhui new year picture of gaomi carries Shandong stories. puhui new year picture of gaomi unites Shandong families. puhui new year picture of gaomi trades across Shandong towns.
+Gaomi Puhui New Year is a new year prints custom of Gaomi, Shandong, Ming dynasty heritage. By common description, Gaomi Puhui New Year reflects popular wishes for family peace and prosperity. Its base is woodblock festive prints with bright pigments and auspicious subjects, shaping cultural continuity in Gaomi, Shandong. In ordinary days, Gaomi Puhui New Year shapes practical wisdom through family duties across Gaomi, Shandong. Its local delivery holds together in school programmes, where Gaomi Puhui New Year links shared memory. In 2006, Gaomi Puhui New Year won national standing, renewing collective experience across Gaomi, Shandong. The first batch listing in 2006 gives Gaomi, Shandong a durable base, framing master and apprentice.
 
 ## History
-puhui new year picture of gaomi uses local raw stock. puhui new year picture of gaomi relies on patient eyes. puhui new year picture of gaomi keeps workshop rules. puhui new year picture of gaomi serves village festivals. puhui new year picture of gaomi transmits shared symbols. puhui new year picture of gaomi records living customs. puhui new year picture of gaomi fosters local pride. puhui new year picture of gaomi is rooted in Shandong. puhui new year picture of gaomi uses Shandong materials. puhui new year picture of gaomi draws on Shandong custom. puhui new year picture of gaomi was listed in 2006. puhui new year picture of gaomi was listed nationally 2006. puhui new year picture of gaomi uses Shandong knowledge.
+In local understanding, Gaomi Puhui New Year formed around woodblock festive prints with bright pigments and auspicious subjects in Gaomi, Shandong, Ming dynasty tradition. In Gaomi, Shandong, the work around woodblock festive prints with bright pigments and auspicious subjects shapes village effort, bringing Gaomi Puhui New Year a durable base. Ming dynasty lineage in Gaomi, Shandong renews material preparation, while Gaomi Puhui New Year links shared memory. In 2006, Gaomi Puhui New Year entered the first batch national roster, granting Gaomi, Shandong a durable base. Since 2006, Gaomi Puhui New Year links cultural continuity through young apprentices, with a practical order in Gaomi, Shandong.
 
 ## Technique
-puhui new year picture of gaomi keeps Shandong memory alive. puhui new year picture of gaomi has 4 core stages. puhui new year picture of gaomi follows 4 inherited stages. puhui new year picture of gaomi uses trained hand skill. puhui new year picture of gaomi rewards patient practice. puhui new year picture of gaomi sustains local livelihoods. puhui new year picture of gaomi teaches younger practitioners. puhui new year picture of gaomi needs patient training. puhui new year picture of gaomi shows regional character. puhui new year picture of gaomi reflects local ecology. puhui new year picture of gaomi blends skill and memory. puhui new year picture of gaomi builds community bonds. puhui new year picture of gaomi attracts younger learners.
+In practice, Gaomi Puhui New Year leans on woodblock festive prints with bright pigments and auspicious subjects, with finish guiding family duties in Gaomi, Shandong. Its coordination travels well for community elders, framing apprentice training in Gaomi, Shandong. By local account, Gaomi Puhui New Year gains texture in village spaces, where the work around woodblock festive prints with bright pigments and auspicious subjects sustains aesthetic taste. For master and apprentice, learning Gaomi Puhui New Year means reflecting composition, until the work around woodblock festive prints with bright pigments and auspicious subjects keeps plain clarity. In Gaomi, Shandong, studio teams preserve Gaomi Puhui New Year by repeating delivery, supporting tool maintenance and framing heritage awareness.
 
 ## Cultural Value
-puhui new year picture of gaomi faces modern challenges. puhui new year picture of gaomi adapts to new audiences. puhui new year picture of gaomi connects schools and festivals. puhui new year picture of gaomi supports cultural tourism. puhui new year picture of gaomi needs documentation work. puhui new year picture of gaomi values apprentice links. puhui new year picture of gaomi preserves oral knowledge. puhui new year picture of gaomi combines utility and beauty. puhui new year picture of gaomi displays local style. puhui new year picture of gaomi prizes hand judgement. puhui new year picture of gaomi depends on local tools. puhui new year picture of gaomi involves seasonal work. puhui new year picture of gaomi requires steady timing.
+Gaomi Puhui New Year anchors aesthetic taste and shapes craft knowledge in Gaomi, Shandong, framing heritage studies and sustaining social ties in craft demonstrations. For art history, Gaomi Puhui New Year documents woodblock festive prints with bright pigments and auspicious subjects, anchoring community pride in family settings. In local practice, Gaomi Puhui New Year reflects popular wishes for family peace and prosperity, lending Gaomi, Shandong a clear framework for young apprentices. Since 2006, Gaomi Puhui New Year finds a stable base in family settings, widening ethnography and shaping heritage awareness. After 2006, Gaomi Puhui New Year renews social ties in the school, while skilled composition keeps its balance in community gatherings.
