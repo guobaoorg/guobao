@@ -14,6 +14,7 @@ confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Anhui Institute of Cultural Relics and Archaeology notes on the Wu leather-bodied rhino-skin ear cups with gilt bronze mounts", "CCTV feature on the earliest rhino-skin lacquerware", "China Archaeology Network article on the rhino-skin lacquer ear cups"]
 ---
+
 ## Introduction
 The pair of leather-bodied ear cups in rhino-skin lacquer with gilt bronze mounts is a Three Kingdoms period Wu object excavated in 1984 from the tomb of Zhu Ran at Ma'anshan, Anhui. It belongs to the third batch of relics forbidden from exhibition abroad and is kept in the Anhui Institute of Cultural Relics and Archaeology. Each cup is 2.4 cm high, 9.6 cm long and 5.6 cm wide, oval in mouth with crescent-shaped ears and a flat base, made on a leather core. The front is lacquered black while the back combines black, red and yellow, its surface smooth and its patterns flowing freely like drifting clouds. Rim and ears are mounted in gilt bronze, strengthening the vessel and adding splendour. Experts identify the technique as black face, red middle and yellow ground with cloud-flake markings, the earliest surviving example of rhino-skin lacquer, pushing the technique back to the Three Kingdoms period and more than six centuries before the earliest related written record.
 

@@ -9,6 +9,7 @@ description: "\"The Story of the Western Wing,\" full title \"Cui Yingying Waits
 stopCount: 6
 sources: ["Wang Shifu, Romance of the Western Chamber (People Literature Publishing House, 1994)","National Cultural Heritage Administration, Atlas of Chinese Cultural Relics: Shanxi Volume","State Administration of Cultural Heritage, National List of Major Historical and Cultural Sites Protected at the National Level"]
 ---
+
 ## Introduction
 "The Story of the Western Wing," full title "Cui Yingying Waits for the Moon in the Western Wing," is a Yuan dynasty drama by Wang Shifu, hailed as "the finest play under heaven." It tells the story of scholar Zhang Gong and the prime minister's daughter Cui Yingying, who meet and fall in love at Pujiu Temple, breaking free from the constraints of feudal propriety to be united. The play spans five acts and twenty-one scenes, with florid language and lingering emotion, standing as the pinnacle of classical Chinese drama.
 

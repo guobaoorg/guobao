@@ -14,6 +14,7 @@ confidence: "high"
 contentStatus: published
 sources: ["Third batch of relics forbidden from exhibition abroad (State Administration of Cultural Heritage)", "Sanxingdui Museum collection notes on the Shang gold scepter", "Sichuan Provincial Bureau of Cultural Heritage feature on Sanxingdui Museum", "Sichuan Institute of Cultural Relics and Archaeology memoir of the No. 1 pit excavation"]
 ---
+
 ## Introduction
 The gold scepter is a late Shang gold object of the ancient Shu culture, excavated in July 1986 from No. 1 sacrificial pit at the Sanxingdui site in Guanghan, Sichuan. It belongs to the third batch of relics forbidden from exhibition abroad and is kept in the Sanxingdui Museum. The scepter is 143 cm long and 2.3 cm in diameter and weighs 463 grams, making it the largest gold object of the Shang period found in China. It was made by hammering a gold bar into a thin sheet and rolling that sheet around a wooden staff; by the time of excavation the wood had carbonised, and charred wood dust still remained inside the gold. Near one end a band about 46 cm long carries three groups of motifs in flat relief: nearest the end, two symmetrical human heads in profile wearing five-toothed tall crowns and triangular ear pendants, with smiling faces; the other two groups are identical, showing two birds set back to back above and two fish back to back below, with an arrow-like form laid across the bird's neck and the fish's head. Brilliant in gold and mysterious in design, the scepter is one of the defining treasures of ancient Shu civilisation.
 

@@ -85,7 +85,7 @@ for (const lang of LANGS) for (const site of SITES) {
     if (srcN < THRESHOLDS[site].sources) lists.sourceShort[`${lang}/${site}`].push(`${id}(${srcN})`);
     const len = lang === 'zh' ? zhMetric(e) : enMetric(e);
     if (len < THRESHOLDS[site][lang]) lists.belowThreshold[`${lang}/${site}`].push(`${id}(${len})`);
-    const lead = (e.content.match(/^(?:[ \t]*\n)+/) || [''])[0].split('\n').length - 1;
+    const lead = ((e.content.replace(/\r\n/g, '\n').match(/^(?:[ \t]*\n)+/) || [''])[0].split('\n').length - 1);
     if (lead >= 3) lists.blankAfterFrontmatter.push(`${lang}/${site}/${id} (${lead})`);
   }
 }
