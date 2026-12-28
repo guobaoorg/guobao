@@ -1,7 +1,7 @@
 # 部署手册（DEPLOYMENT.md）v4
 
 > 更新日期：2026-12-28
-> 状态：主站 `test.guobao.org` + 8 个三级域名分站（4 内容分站 + 4 图片分站）已全部上线；本轮非国保出版级内容已通过 `test` 分支部署验证，生产 `guobao.org` 未切换
+> 状态：主站 `test.guobao.org` + 8 个三级域名分站（4 内容分站 + 4 图片分站）已全部上线；本轮非国保出版级内容已通过 `test` 分支部署验证（`be1e400d` → Actions run `52221626367`，build 与 deploy-test 均 success；主站关键页、sitemap 14,350 条与 8 个分站线上复核 200），生产 `guobao.org` 未切换
  
 ---
 

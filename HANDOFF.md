@@ -1,8 +1,8 @@
 # HANDOFF.md · 国宝地图（guobao.org）项目 · AI 交接文档
 
 > 最后更新：2026-12-28  
-> 当前代码基线：`c85707a4` + 2026-12-28 非国保出版级达标提交（`main`；测试站 `test` 由 `git push ssh-origin main:test` 触发 GitHub Actions 部署验证）  
-> 测试主站：`https://test.guobao.org/`（14,351 页，已上线）；8 个三级域名分站均 200。  
+> 当前代码基线：`c85707a4` + 出版级提交 `6f565d3e` + CI 修复提交 `be1e400d`（`be1e400d` 已推 `main:test`，Actions run `52221626367` build 与 deploy-test 均 success）  
+> 测试主站：`https://test.guobao.org/`（14,351 页，已上线并完成出版级部署复核；首页、8 个关键内容页、sitemap 14,350 条均 200）；8 个三级域名分站均 200。  
 > 生产 `guobao.org`：仍由旧仓库 `guobaoorg/www` 提供，**未切换，勿在未获用户明确确认前改动**。  
 > 最新完整报告：`reports/PUBLICATION-ACCEPTANCE-2026-12-28.md`（2026-12-28 出版级验收）；项目总结：`PROJECT-SUMMARY.md`（2026-12-28，v3.2）；内容标准：`CONTENT-STANDARD.md` v1.2；部署细节：`DEPLOYMENT.md` v4。
 
@@ -13,6 +13,7 @@
 - 图片：780 张，`verify-images` 0 fail / 0 warn；`activeMissingImages` 0；36 条走无图终审（`data/image-waivers.json`）。
 - 内容呈现：nature / craft / trail 六套中英文模板补齐可见“参考来源”块；修复来源长 URL 移动端溢出；手机 375 / 平板 768 / 桌面 1440 共 40 页 × 3 = 120 项实测通过，36 张代表截图存 `.deploy/ui-final/`。
 - 门禁：`npx astro check` 0 error / 0 warning / 22 hints；`npm run build` 14,351 页 exit 0；`npm run verify:all` 全绿（590,169 条站内链接、SEO 0 冲突、a11y、预算、深度审计阻断全 0）。
+- 部署验证：`be1e400d` → `main:test`，Actions run `52221626367` build 与 deploy-test 均 success；`test.guobao.org` 首页与 8 个关键内容页、sitemap 14,350 条及 8 个三级域名分站线上复核 200；详见 `reports/PUBLICATION-ACCEPTANCE-2026-12-28.md` 第五节之二。
 - 生成器与过程脚本在 `.deploy/`（gitignore）：`gen-cma-v2.mjs`、`gen-cma-en-v2.mjs`、`gen-craft-v3-zh.mjs`、`gen-craft-v3-en.mjs`、`second-pass-review.mjs`、`final-ui-accept.mjs`；备份在 `.deploy/backup-*`。
 > 全站体验提升（`SITE-OPTIMIZATION-PLAN.md` v1.0，M0–M4）：WP-01..WP-11 全部完成并收口。M0 基线已冻结（`reports/ui-baseline-2026-12-24.md`、`.deploy/ui-baseline/` 25 张截图、`reports/lighthouse-baseline-2026-12-24-*.json`，均基于 `907f5226`）。最终验收：`npm run build` **14,351 页** EXIT=0；`npm run verify:all` 全绿（590,169 条站内链接、SEO 14,351 HTML、`verify:a11y`、`verify:ui-budget`）；`npx astro check` 0 error / 0 warning / 22 hints；axe 52 次扫描 0 serious/critical（`reports/ui-audit-m4.md`、`reports/a11y-audit.md`）。Lighthouse 复测（`reports/lighthouse-2026-12-24.md`）：移动端 8 页 Performance 全部 **100**、Accessibility 全部 100、SEO 全部 100、Best Practices 除 `/map/` 96（唯一失败项为第三方 Esri 瓦片 `image-size-responsive`，桌面端同页 100）外全部 100；LCP 最大 1.9s（`/map/` 1.7s）、CLS 最大 0.017；桌面端 8 页 Performance 98–100。改动已提交并推送 `ssh-origin main:test`，GitHub Actions 构建校验与 `test` 部署成功，`test.guobao.org` 与 8 分站线上抽查均 200。
 

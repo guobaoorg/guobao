@@ -342,7 +342,7 @@
 - [x] `audit-content-deep` 阻断项全部归零；`verify-content --gate`、`verify-trails`、`verify-images`、`verify-routes`、`astro check`、`build` 全通过
 - [x] 手机 375px / 平板 768px / 桌面 1440px 三端中文、英文内容页实测通过（120/120，36 张截图）
 - [x] 290 条重写 100% 二轮复读；其余内容 20% 抽检通过（115/115）
-- [ ] 测试站 `test.guobao.org` 部署验证通过；生产 `guobao.org` 未擅自切换（待本次 `main:test` 推送后复核）
+- [x] 测试站 `test.guobao.org` 部署验证通过；生产 `guobao.org` 未擅自切换（`be1e400d` 已 push `main:test`，GitHub Actions run `52221626367` 的 build 与 deploy-test 均 success；主站关键页、sitemap 14,350 条与 8 个三级域名分站线上复核 200）
 - [x] `CONTENT-STANDARD.md`、`CONTENT-UPGRADE-PLAN.md`、`PROJECT-SUMMARY.md`、`HANDOFF.md` 与最终报告同步更新
 
 > 验收证据：`reports/PUBLICATION-ACCEPTANCE-2026-12-28.md`、`reports/editorial-review-2026-12-28.md`、`reports/ui-final-2026-12-28.md`、`reports/screenshots-2026-12-28/`、`reports/content-audit.json`、`reports/publication-audit-2026-12-28.json`。本地验收日期：2026-12-28。

@@ -1,7 +1,7 @@
 # 国宝地图（guobao.org）项目总结报告
 
 > 文档日期：2026-12-28  
-> 版本：v3.2（2026-12-28 非国保内容出版级达标收口；基线 `c85707a4` + 本次出版级内容与呈现提交）  
+> 版本：v3.2（2026-12-28 非国保内容出版级达标收口；基线 `c85707a4` + 出版级提交 `6f565d3e` + CI 前导空行修复 `be1e400d`）  
 > 适用读者：项目负责人、后续开发者、接手 AI  
 > 配套文档：`HANDOFF.md`（AI 交接文档）、`CONTENT-STANDARD.md`（内容标准 v1.2）、`DEPLOYMENT.md`（部署手册）、`NONBUILDING-PUBLICATION-PLAN.md`（非国保出版级达标计划 v1.0）、`CONTENT-UPGRADE-PLAN.md`（历史内容升级计划）、`OVERSEAS-COLLECTION-PLAN.md`（海外馆藏计划）
 
@@ -17,7 +17,7 @@
 - **策展专题**：6 个专题、57 条条目引用 + 8 条路线引用全部有效（坏引用 0），中英文导语/注记/图片 alt 已校对。
 - **内容呈现**：给 nature / craft / trail 六套中英文详情模板补齐可见“参考来源”块；修复移动端来源长 URL 导致的横向溢出（`met-39942`）；手机 375 / 平板 768 / 桌面 1440 三端对 20 组中英文内容页（40 页 × 3 = 120 项）做真实浏览器检查并留存 36 张代表截图，详见 `reports/PUBLICATION-ACCEPTANCE-2026-12-28.md`。
 - **构建与门禁**：`npx astro check` 0 error / 0 warning / 22 hints；`npm run build` 成功，14,351 页；`npm run verify:all` 全绿（590,169 条站内链接、SEO 重复标题/描述 0、a11y 扫描、体积预算、深度审计全通过）。
-- **发布边界**：仅推 `test` 验证；生产 `guobao.org` 仍保持旧站，未切换。下一阶段才启动 5,469 条国保建筑重做。
+- **发布与验证**：`be1e400d` 已推 `ssh-origin main:test`；GitHub Actions run `52221626367` 的 `build` 与 `deploy-test` 均 success；线上复核 `test.guobao.org` 首页与 8 个关键内容页（含 `/trail/beijing-axis/` 中英文“参考来源”块、`/relics/met-39942/` 中英文）、sitemap 14,350 条及 8 个三级域名分站全部 200。首次推送的 run `52220622869` 在 Linux CI 失败，原因是 24 个文件 frontmatter 后有多余空行、Windows CRLF 掩盖差异；`be1e400d` 清理空行并修正 `audit-content-deep.mjs` 的 CRLF 兼容后通过。生产 `guobao.org` 仍保持旧站，未切换。下一阶段可启动 5,469 条国保建筑重做。
 
 ---
 
@@ -31,19 +31,19 @@
 
 | 指标 | 当前数值 | 说明 |
 |---|---|---:|
-| 当前代码基线 | `c85707a4` + 2026-12-28 非国保出版级达标提交 | 本地已提交；测试站由 `main:test` 推送触发 Actions 构建部署 |
+| 当前代码基线 | `be1e400d` | 2026-12-28 非国保出版级提交 `6f565d3e` + CI 前导空行修复；已推 `main:test`，Actions run `52221626367` 成功 |
 | 已发布内容条目 | **6,284** | relics 415 + nature 100 + craft 300 + buildings 5,469；trails 49 单独校验 |
 | 中英双语 Markdown | **12,666** 个文件 | 6,333 组条目，中英同 id 对称 |
 | 静态构建页面 | **14,351** 页 | `npm run build` 全量输出 `dist/`（+4 个新页面：探索/离线/中英） |
 | 图片总量 | **780** 张 | 全部为可免费商用许可并带署名与来源 |
-| 三站图片覆盖 | **779 / 815 = 95.6%** | relics/nature/craft 共 815 条；36 条缺图列入 `pending-review` |
+| 三站图片覆盖 | **779 / 815 = 95.6%** | relics/nature/craft 共 815 条；36 条缺图已走无图终审（`data/image-waivers.json`） |
 | 图片许可风险分布 | low 448 / low-medium 331 / medium 1 | 依据 `data/image-ledger.json` 自动统计 |
 | 策展专题 | **6** 个中英专题 | 共收录 57 个条目引用、8 个路线引用 |
 | 主题路线 | **49** 条（中英各 49） | 含 6 条新增主题路线；12 zh + 12 en cross，0 fail 0 warn |
 | 密码学坐标数据 | 建筑 **5,469** 条 / 三站 **815** 条 | AES-256-GCM 加密，Markdown 中不出现经纬度 |
 | 站内链接校验 | **590,169** 条全部通过 | `verify-routes`（含 `/explore/`、`/offline/` 等新页） |
 | SEO 重复标题/描述组 | **0 / 0** | 14,351 个 HTML，详情页 12,666 个 |
-| 已上线站点 | **9** 个域名 | 1 个测试主站 + 8 个三级域名分站，2026-12-24 复查全部 200 |
+| 已上线站点 | **9** 个域名 | 1 个测试主站 + 8 个三级域名分站，2026-12-28 出版级部署后复核全部 200 |
 | Lighthouse 复测 | **已完成** | 移动端 8 页 Performance 100、A11y 100、SEO 100、BP 除 `/map/` 96（第三方 Esri 瓦片）外 100；桌面 98–100；详见 `reports/lighthouse-2026-12-24.md` 与 M0 基线 `reports/ui-baseline-2026-12-24.md` |
 
 ### 1.2 里程碑时间线

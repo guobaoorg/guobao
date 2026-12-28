@@ -50,6 +50,14 @@
 - 已同步 `PROJECT-SUMMARY.md`（v3.2）、`HANDOFF.md`、`CONTENT-UPGRADE-PLAN.md`（历史化说明）、`DEPLOYMENT.md`（v4，含 deep audit 门禁与新计数）、`NONBUILDING-PUBLICATION-PLAN.md`（12 项最终判定清单勾选）。
 - 生成器与过程脚本保留在 `.deploy/`（gitignore）：`gen-cma-v2.mjs`、`gen-cma-en-v2.mjs`、`gen-craft-v3-zh.mjs`、`gen-craft-v3-en.mjs`、`second-pass-review.mjs`、`final-ui-accept.mjs`。
 
+## 五之二、测试站部署与线上复核（2026-12-28）
+
+- 本地提交：`6f565d3e`（非国保出版级内容与呈现收口）→ 首次 Actions run `52220622869` 在 Linux CI 的 “Verify publication deep audit” 暴露 24 个 Markdown 文件 frontmatter 后多余空行（Windows 工作区 CRLF 掩盖了该差异）；修复提交 `be1e400d` 清理前导空行并让 `scripts/audit-content-deep.mjs` 兼容 CRLF 后，本地 `audit-content-deep --gate` 复测 `blankAfterFrontmatter: 0` 通过。
+- `git push ssh-origin main:test` 推送 `be1e400d`，GitHub Actions run [`52221626367`](https://github.com/guobaoorg/guobao/actions/runs/52221626367) 的 job `build`（`161488661646`）与 `deploy-test`（`161490054257`）均为 **completed success**（2026-12-28 12:11 CST）。
+- 线上 HTTP 复核：`test.guobao.org` 首页、`/relics/cma-103701/`、`/en/relics/cma-103701/`、`/craft/guzi-yangge/`、`/en/craft/guzi-yangge/`、`/trail/beijing-axis/`、`/en/trail/beijing-axis/`、`/curation/overseas-museums/`、`/relics/met-39942/`、`/en/relics/met-39942/` 均 200；`/trail/beijing-axis/` 中英文页可见 `detail-sources` / “参考来源” 块；`/relics/met-39942/` 中英文页标题与语言正确；`https://test.guobao.org/sitemap-0.xml` 返回 14,350 条 `<loc>`。
+- 8 个三级域名分站（`sites` / `relics` / `nature` / `craft` / `sitesimg` / `relicsimg` / `natureimg` / `craftimg`.guobao.org）首页均 200；图片数据 `/data/images.json` 可用：relicsimg 381、natureimg 100、craftimg 299、sitesimg 0（建筑影像占位说明页，符合当前未启动国保重做的状态）。
+- 生产 `guobao.org` 未切换，仍由旧仓库 `guobaoorg/www` 提供。
+
 ## 六、最终判定清单（对应 `NONBUILDING-PUBLICATION-PLAN.md` 第 5 节）
 
 - [x] relics 415 / 415 条中英双语达标（国内 195 + 海外 220，其中 110 条 CMA 重写、其余 305 条终审通过）
@@ -62,9 +70,9 @@
 - [x] `audit-content-deep` 阻断项全部归零；`verify-content --gate`、`verify-trails`、`verify-images`、`verify-routes`、`astro check`、`build` 全通过
 - [x] 手机 375px / 平板 768px / 桌面 1440px 三端中文、英文内容页实测通过（120/120，36 张截图）
 - [x] 290 条重写 100% 二轮复读；其余内容 20% 抽检通过（115/115）
-- [ ] 测试站 `test.guobao.org` 部署验证（待本次提交推送后执行并复核）；生产 `guobao.org` 未擅自切换
+- [x] 测试站 `test.guobao.org` 部署验证通过；生产 `guobao.org` 未擅自切换（`be1e400d` → Actions run `52221626367` build + deploy-test success；主站关键页、sitemap 14,350 条与 8 个三级域名分站线上复核 200）
 - [x] `CONTENT-STANDARD.md`、`CONTENT-UPGRADE-PLAN.md`、`PROJECT-SUMMARY.md`、`HANDOFF.md` 与最终报告同步更新
 
 ## 七、结论与下一步
 
-非国保内容（relics / nature / craft / trails / 策展 / 图片 / 内容呈现）本地出版级验收全部通过，自动门禁 0 阻断、编辑复读 0 阻断、三端实测 0 缺陷。待 `test` 分支部署复核通过后，即满足启动 5,469 条国保建筑重做项目的前置条件；国保建筑重做尚未开始，也不应在本次提交中顺手改动 buildings 内容。
+非国保内容（relics / nature / craft / trails / 策展 / 图片 / 内容呈现）本地出版级验收全部通过，自动门禁 0 阻断、编辑复读 0 阻断、三端实测 0 缺陷；`be1e400d` 已推送 `test` 并由 GitHub Actions 成功构建部署，`test.guobao.org` 关键页面与 8 个三级域名分站线上复核通过。**《非国保内容出版级达标计划 v1.0》12 项最终判定清单已全部满足，所有前置条件完成。** 下一步可按计划启动 5,469 条国保建筑重做项目；国保建筑重做尚未开始，本次也未改动 buildings 内容，生产 `guobao.org` 仍保持旧站未切换。
