@@ -8,6 +8,7 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import matter from 'gray-matter';
+import { NATURE_COORDS, CRAFT_ORIGIN_COORDS, CRAFT_ID_COORDS } from './site-coordinate-overrides.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const MUSEUM_DATA = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/museum-coordinates.json'), 'utf-8'));
@@ -101,35 +102,45 @@ function main() {
   }
   console.log(`  relics: ${relicsOk}/${relics.length} 条有博物馆坐标`);
 
-  // nature：分布区中心坐标（用省份中心 approximate）
+  // nature：逐条登记坐标（古树/遗产/国家公园为实际地点，物种为核心栖息地代表点）
   const nature = readSite('nature', 'zh');
   let natureOk = 0;
+  let natureExact = 0;
   for (const n of nature) {
-    const center = PROVINCE_CENTER[n.province];
-    if (center && n.id) {
-      allCoords.push({ site: 'nature', id: n.id, lng: center[0], lat: center[1] });
+    const exact = NATURE_COORDS[n.id];
+    const coord = exact || PROVINCE_CENTER[n.province];
+    if (coord && n.id) {
+      allCoords.push({ site: 'nature', id: n.id, lng: coord[0], lat: coord[1] });
       natureOk++;
+      if (exact) natureExact++;
+      else console.warn(`  nature 退回省会中心：${n.id} (${n.province})`);
+    } else if (n.id) {
+      console.warn(`  nature 缺坐标：${n.id} (${n.province || '未填写省份'})`);
     }
   }
-  console.log(`  nature: ${natureOk}/${nature.length} 条有分布区坐标`);
+  console.log(`  nature: ${natureOk}/${nature.length} 条有坐标（逐条登记 ${natureExact} 条）`);
 
-  // craft：发源地坐标
+  // craft：逐条发源地坐标（origin 精确表 + 全国性 id 覆盖，省份中心仅作最后兜底）
   const craft = readSite('craft', 'zh');
   let craftOk = 0;
+  let craftExact = 0;
   for (const c of craft) {
-    let coord = null;
-    // 先尝试精确匹配 origin
-    for (const [hint, xy] of Object.entries(CRAFT_ORIGIN_HINT)) {
-      if (c.origin && c.origin.includes(hint)) { coord = xy; break; }
+    const exact = CRAFT_ID_COORDS[c.id] || CRAFT_ORIGIN_COORDS[String(c.origin || '').trim()];
+    let coord = exact || PROVINCE_CENTER[c.province];
+    if (!coord) {
+      // 兼容旧行为：origin 包含表内关键词时回退匹配（仅为容错）
+      for (const [hint, xy] of Object.entries(CRAFT_ORIGIN_COORDS)) {
+        if (c.origin && c.origin.includes(hint)) { coord = xy; break; }
+      }
     }
-    // 兜底用省份中心
-    if (!coord) coord = PROVINCE_CENTER[c.province];
     if (coord && c.id) {
       allCoords.push({ site: 'craft', id: c.id, lng: coord[0], lat: coord[1] });
       craftOk++;
+      if (exact) craftExact++;
+      else console.warn(`  craft 退回省会中心：${c.id} (${c.origin || '未填写 origin'})`);
     }
   }
-  console.log(`  craft: ${craftOk}/${craft.length} 条有发源地坐标`);
+  console.log(`  craft: ${craftOk}/${craft.length} 条有坐标（逐项登记 ${craftExact} 条）`);
 
   // 加密输出
   const plaintext = JSON.stringify(allCoords);

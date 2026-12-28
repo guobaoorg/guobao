@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T06:33:37.306Z",
+ "generatedAt": "2026-12-28T23:41:10.505Z",
  "gate": true,
  "summary": {
   "relics": {
@@ -2499,16 +2499,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.034482758620689655,
+     "titleRep": 0.03571428571428571,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 29
+     "sentences": 28
     },
     "en": {
-     "titleRep": 0.15,
+     "titleRep": 0.13333333333333333,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 20
+     "sentences": 15
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -2524,16 +2524,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.03225806451612903,
+     "titleRep": 0.034482758620689655,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 31
+     "sentences": 29
     },
     "en": {
-     "titleRep": 0.21052631578947367,
+     "titleRep": 0.11764705882352941,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 19
+     "sentences": 17
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -2549,16 +2549,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.03333333333333333,
+     "titleRep": 0.034482758620689655,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 30
+     "sentences": 29
     },
     "en": {
-     "titleRep": 0.15789473684210525,
+     "titleRep": 0.06666666666666667,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 19
+     "sentences": 15
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -2574,16 +2574,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.03225806451612903,
+     "titleRep": 0.03333333333333333,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 31
+     "sentences": 30
     },
     "en": {
-     "titleRep": 0.15,
+     "titleRep": 0.05555555555555555,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 20
+     "sentences": 18
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -2599,16 +2599,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.03333333333333333,
+     "titleRep": 0.03225806451612903,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 30
+     "sentences": 31
     },
     "en": {
-     "titleRep": 0.21052631578947367,
+     "titleRep": 0.0625,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 19
+     "sentences": 16
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -2624,16 +2624,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.03125,
+     "titleRep": 0.034482758620689655,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 32
+     "sentences": 29
     },
     "en": {
-     "titleRep": 0.15789473684210525,
+     "titleRep": 0.0625,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 19
+     "sentences": 16
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -2649,16 +2649,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.03225806451612903,
+     "titleRep": 0.03333333333333333,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 31
+     "sentences": 30
     },
     "en": {
-     "titleRep": 0.2,
+     "titleRep": 0.05555555555555555,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 20
+     "sentences": 18
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -2674,16 +2674,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.030303030303030304,
+     "titleRep": 0.03333333333333333,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 33
+     "sentences": 30
     },
     "en": {
-     "titleRep": 0.15,
+     "titleRep": 0.0625,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 20
+     "sentences": 16
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -2699,16 +2699,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.07142857142857142,
+     "titleRep": 0.034482758620689655,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 28
+     "sentences": 29
     },
     "en": {
-     "titleRep": 0.15789473684210525,
+     "titleRep": 0.125,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 19
+     "sentences": 16
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -2724,16 +2724,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.030303030303030304,
+     "titleRep": 0.03225806451612903,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 33
+     "sentences": 31
     },
     "en": {
-     "titleRep": 0.19047619047619047,
+     "titleRep": 0.11764705882352941,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 21
+     "sentences": 17
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -2749,16 +2749,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.034482758620689655,
+     "titleRep": 0.03333333333333333,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 29
+     "sentences": 30
     },
     "en": {
-     "titleRep": 0.21052631578947367,
+     "titleRep": 0.11764705882352941,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 19
+     "sentences": 17
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -2774,16 +2774,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.03225806451612903,
+     "titleRep": 0.03571428571428571,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 31
+     "sentences": 28
     },
     "en": {
-     "titleRep": 0.15,
+     "titleRep": 0.1111111111111111,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 20
+     "sentences": 18
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -2799,16 +2799,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.029411764705882353,
+     "titleRep": 0.03333333333333333,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 34
+     "sentences": 30
     },
     "en": {
-     "titleRep": 0.2,
+     "titleRep": 0.05263157894736842,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 20
+     "sentences": 19
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -2824,16 +2824,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.03225806451612903,
+     "titleRep": 0.03571428571428571,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 31
+     "sentences": 28
     },
     "en": {
-     "titleRep": 0.21052631578947367,
+     "titleRep": 0.06666666666666667,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 19
+     "sentences": 15
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -2849,13 +2849,13 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.05,
+     "titleRep": 0.03333333333333333,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 40
+     "sentences": 30
     },
     "en": {
-     "titleRep": 0.18181818181818182,
+     "titleRep": 0.045454545454545456,
      "templateRep": 0,
      "nearDup": 0,
      "sentences": 22
@@ -2874,16 +2874,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.034482758620689655,
+     "titleRep": 0.03571428571428571,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 29
+     "sentences": 28
     },
     "en": {
-     "titleRep": 0.15,
+     "titleRep": 0.058823529411764705,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 20
+     "sentences": 17
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -2899,16 +2899,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.06060606060606061,
+     "titleRep": 0.03125,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 33
+     "sentences": 32
     },
     "en": {
-     "titleRep": 0.14285714285714285,
+     "titleRep": 0.058823529411764705,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 21
+     "sentences": 17
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -2924,16 +2924,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.03125,
+     "titleRep": 0.03333333333333333,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 32
+     "sentences": 30
     },
     "en": {
-     "titleRep": 0.21052631578947367,
+     "titleRep": 0.058823529411764705,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 19
+     "sentences": 17
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -2949,16 +2949,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.0625,
+     "titleRep": 0.03333333333333333,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 32
+     "sentences": 30
     },
     "en": {
-     "titleRep": 0.2,
+     "titleRep": 0.13333333333333333,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 20
+     "sentences": 15
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -2974,16 +2974,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.03125,
+     "titleRep": 0.03225806451612903,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 32
+     "sentences": 31
     },
     "en": {
-     "titleRep": 0.15,
+     "titleRep": 0.125,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 20
+     "sentences": 16
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -3005,10 +3005,10 @@
      "sentences": 30
     },
     "en": {
-     "titleRep": 0.2,
+     "titleRep": 0.125,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 20
+     "sentences": 16
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -3024,16 +3024,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.02857142857142857,
+     "titleRep": 0.034482758620689655,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 35
+     "sentences": 29
     },
     "en": {
-     "titleRep": 0.18181818181818182,
+     "titleRep": 0.1111111111111111,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 18
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -3049,16 +3049,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.03125,
+     "titleRep": 0.03225806451612903,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 32
+     "sentences": 31
     },
     "en": {
-     "titleRep": 0.21052631578947367,
+     "titleRep": 0.0625,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 19
+     "sentences": 16
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -3074,16 +3074,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.02564102564102564,
+     "titleRep": 0.034482758620689655,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 39
+     "sentences": 29
     },
     "en": {
-     "titleRep": 0.13636363636363635,
+     "titleRep": 0.05,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 20
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -3099,16 +3099,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.025,
+     "titleRep": 0.034482758620689655,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 40
+     "sentences": 29
     },
     "en": {
-     "titleRep": 0.14285714285714285,
+     "titleRep": 0.05,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 21
+     "sentences": 20
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -3124,16 +3124,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.024390243902439025,
+     "titleRep": 0.034482758620689655,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 41
+     "sentences": 29
     },
     "en": {
-     "titleRep": 0.18181818181818182,
+     "titleRep": 0.058823529411764705,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 17
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -3149,16 +3149,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.029411764705882353,
+     "titleRep": 0.03571428571428571,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 34
+     "sentences": 28
     },
     "en": {
-     "titleRep": 0.2,
+     "titleRep": 0.05263157894736842,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 20
+     "sentences": 19
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -3174,13 +3174,13 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.02564102564102564,
+     "titleRep": 0.038461538461538464,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 39
+     "sentences": 26
     },
     "en": {
-     "titleRep": 0.13636363636363635,
+     "titleRep": 0.045454545454545456,
      "templateRep": 0,
      "nearDup": 0,
      "sentences": 22
@@ -3199,16 +3199,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.03333333333333333,
+     "titleRep": 0.03225806451612903,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 30
+     "sentences": 31
     },
     "en": {
-     "titleRep": 0.21052631578947367,
+     "titleRep": 0.05555555555555555,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 19
+     "sentences": 18
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -3224,13 +3224,13 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.02857142857142857,
+     "titleRep": 0.03225806451612903,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 35
+     "sentences": 31
     },
     "en": {
-     "titleRep": 0.2,
+     "titleRep": 0.15,
      "templateRep": 0,
      "nearDup": 0,
      "sentences": 20
@@ -3249,16 +3249,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.025,
+     "titleRep": 0.03333333333333333,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 40
+     "sentences": 30
     },
     "en": {
-     "titleRep": 0.18181818181818182,
+     "titleRep": 0.1111111111111111,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 18
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -3274,16 +3274,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.023809523809523808,
+     "titleRep": 0.034482758620689655,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 42
+     "sentences": 29
     },
     "en": {
-     "titleRep": 0.13636363636363635,
+     "titleRep": 0.1,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 20
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -3299,16 +3299,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.058823529411764705,
+     "titleRep": 0.03225806451612903,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 34
+     "sentences": 31
     },
     "en": {
-     "titleRep": 0.15,
+     "titleRep": 0.0625,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 20
+     "sentences": 16
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -3324,16 +3324,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.029411764705882353,
+     "titleRep": 0.034482758620689655,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 34
+     "sentences": 29
     },
     "en": {
-     "titleRep": 0.2,
+     "titleRep": 0.058823529411764705,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 20
+     "sentences": 17
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -3349,16 +3349,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.022727272727272728,
+     "titleRep": 0.03225806451612903,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 44
+     "sentences": 31
     },
     "en": {
-     "titleRep": 0.18181818181818182,
+     "titleRep": 0.05555555555555555,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 18
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -3374,16 +3374,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.02702702702702703,
+     "titleRep": 0.03225806451612903,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 37
+     "sentences": 31
     },
     "en": {
-     "titleRep": 0.13636363636363635,
+     "titleRep": 0.05263157894736842,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 19
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -3399,16 +3399,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.027777777777777776,
+     "titleRep": 0.03225806451612903,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 36
+     "sentences": 31
     },
     "en": {
-     "titleRep": 0.2,
+     "titleRep": 0.05263157894736842,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 20
+     "sentences": 19
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -3424,16 +3424,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.06060606060606061,
-     "templateRep": 0.030303030303030304,
-     "nearDup": 0,
-     "sentences": 33
-    },
-    "en": {
-     "titleRep": 0.2,
+     "titleRep": 0.03225806451612903,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 20
+     "sentences": 31
+    },
+    "en": {
+     "titleRep": 0.058823529411764705,
+     "templateRep": 0,
+     "nearDup": 0,
+     "sentences": 17
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -3449,16 +3449,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.06060606060606061,
-     "templateRep": 0.030303030303030304,
-     "nearDup": 0,
-     "sentences": 33
-    },
-    "en": {
-     "titleRep": 0.21052631578947367,
+     "titleRep": 0.03225806451612903,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 19
+     "sentences": 31
+    },
+    "en": {
+     "titleRep": 0.058823529411764705,
+     "templateRep": 0,
+     "nearDup": 0,
+     "sentences": 17
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -3474,16 +3474,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.029411764705882353,
-     "templateRep": 0.029411764705882353,
-     "nearDup": 0,
-     "sentences": 34
-    },
-    "en": {
-     "titleRep": 0.15789473684210525,
+     "titleRep": 0.03571428571428571,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 19
+     "sentences": 28
+    },
+    "en": {
+     "titleRep": 0.1111111111111111,
+     "templateRep": 0,
+     "nearDup": 0,
+     "sentences": 18
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -3499,16 +3499,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.029411764705882353,
+     "titleRep": 0.034482758620689655,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 34
+     "sentences": 29
     },
     "en": {
-     "titleRep": 0.15,
+     "titleRep": 0.11764705882352941,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 20
+     "sentences": 17
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -3524,16 +3524,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.02857142857142857,
+     "titleRep": 0.034482758620689655,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 35
+     "sentences": 29
     },
     "en": {
-     "titleRep": 0.2,
+     "titleRep": 0.125,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 20
+     "sentences": 16
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -3549,16 +3549,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.02857142857142857,
+     "titleRep": 0.034482758620689655,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 35
+     "sentences": 29
     },
     "en": {
-     "titleRep": 0.2,
+     "titleRep": 0.058823529411764705,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 20
+     "sentences": 17
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -3574,13 +3574,13 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.023809523809523808,
+     "titleRep": 0.03225806451612903,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 42
+     "sentences": 31
     },
     "en": {
-     "titleRep": 0.15,
+     "titleRep": 0.05,
      "templateRep": 0,
      "nearDup": 0,
      "sentences": 20
@@ -3599,16 +3599,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.058823529411764705,
+     "titleRep": 0.03333333333333333,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 34
+     "sentences": 30
     },
     "en": {
-     "titleRep": 0.2,
+     "titleRep": 0.05263157894736842,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 20
+     "sentences": 19
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -3624,10 +3624,10 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.027777777777777776,
+     "titleRep": 0.03333333333333333,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 36
+     "sentences": 30
     },
     "en": {
      "titleRep": 0,
@@ -3649,16 +3649,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.07692307692307693,
+     "titleRep": 0.03333333333333333,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 39
+     "sentences": 30
     },
     "en": {
-     "titleRep": 0.19047619047619047,
+     "titleRep": 0.13636363636363635,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 21
+     "sentences": 22
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -3674,13 +3674,13 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.02631578947368421,
+     "titleRep": 0.038461538461538464,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 38
+     "sentences": 26
     },
     "en": {
-     "titleRep": 0.15,
+     "titleRep": 0.05,
      "templateRep": 0,
      "nearDup": 0,
      "sentences": 20
@@ -3699,16 +3699,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.027777777777777776,
+     "titleRep": 0.037037037037037035,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 36
+     "sentences": 27
     },
     "en": {
-     "titleRep": 0.14285714285714285,
+     "titleRep": 0.06666666666666667,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 21
+     "sentences": 15
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -3724,16 +3724,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.029411764705882353,
+     "titleRep": 0.037037037037037035,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 34
+     "sentences": 27
     },
     "en": {
-     "titleRep": 0.21052631578947367,
+     "titleRep": 0.1111111111111111,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 19
+     "sentences": 18
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -3749,16 +3749,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.025,
+     "titleRep": 0.034482758620689655,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 40
+     "sentences": 29
     },
     "en": {
-     "titleRep": 0.21739130434782608,
+     "titleRep": 0.10526315789473684,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 23
+     "sentences": 19
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -3774,16 +3774,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.058823529411764705,
+     "titleRep": 0.034482758620689655,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 34
+     "sentences": 29
     },
     "en": {
-     "titleRep": 0.18181818181818182,
+     "titleRep": 0.15789473684210525,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 19
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -3799,16 +3799,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.027777777777777776,
+     "titleRep": 0.03225806451612903,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 36
+     "sentences": 31
     },
     "en": {
-     "titleRep": 0.18181818181818182,
+     "titleRep": 0.058823529411764705,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 17
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -3824,16 +3824,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.029411764705882353,
+     "titleRep": 0.034482758620689655,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 34
+     "sentences": 29
     },
     "en": {
-     "titleRep": 0.2,
+     "titleRep": 0.058823529411764705,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 20
+     "sentences": 17
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -3849,16 +3849,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.029411764705882353,
+     "titleRep": 0.03571428571428571,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 34
+     "sentences": 28
     },
     "en": {
-     "titleRep": 0.22727272727272727,
+     "titleRep": 0.1111111111111111,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 18
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -3874,16 +3874,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.02857142857142857,
+     "titleRep": 0.03571428571428571,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 35
+     "sentences": 28
     },
     "en": {
-     "titleRep": 0.13636363636363635,
+     "titleRep": 0.05263157894736842,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 19
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -3899,16 +3899,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.02702702702702703,
+     "titleRep": 0.037037037037037035,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 37
+     "sentences": 27
     },
     "en": {
-     "titleRep": 0.13636363636363635,
+     "titleRep": 0.058823529411764705,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 17
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -3924,16 +3924,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.030303030303030304,
+     "titleRep": 0.03571428571428571,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 33
+     "sentences": 28
     },
     "en": {
-     "titleRep": 0.18181818181818182,
+     "titleRep": 0.05555555555555555,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 18
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -3949,16 +3949,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.029411764705882353,
+     "titleRep": 0.03225806451612903,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 34
+     "sentences": 31
     },
     "en": {
-     "titleRep": 0.2,
+     "titleRep": 0.05555555555555555,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 20
+     "sentences": 18
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -3974,16 +3974,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.03333333333333333,
+     "titleRep": 0.037037037037037035,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 30
+     "sentences": 27
     },
     "en": {
-     "titleRep": 0.15,
+     "titleRep": 0.11764705882352941,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 20
+     "sentences": 17
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -3999,16 +3999,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.030303030303030304,
+     "titleRep": 0.038461538461538464,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 33
+     "sentences": 26
     },
     "en": {
-     "titleRep": 0.2,
+     "titleRep": 0.125,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 20
+     "sentences": 16
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -4024,16 +4024,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.029411764705882353,
+     "titleRep": 0.034482758620689655,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 34
+     "sentences": 29
     },
     "en": {
-     "titleRep": 0.19047619047619047,
+     "titleRep": 0,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 21
+     "sentences": 18
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -4049,16 +4049,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.03225806451612903,
+     "titleRep": 0.03571428571428571,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 31
+     "sentences": 28
     },
     "en": {
-     "titleRep": 0.2,
+     "titleRep": 0.0625,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 20
+     "sentences": 16
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -4074,16 +4074,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.03125,
+     "titleRep": 0.03225806451612903,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 32
+     "sentences": 31
     },
     "en": {
-     "titleRep": 0.15789473684210525,
+     "titleRep": 0.11764705882352941,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 19
+     "sentences": 17
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -4099,16 +4099,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.03225806451612903,
+     "titleRep": 0.03333333333333333,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 31
+     "sentences": 30
     },
     "en": {
-     "titleRep": 0.15,
+     "titleRep": 0.058823529411764705,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 20
+     "sentences": 17
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -4124,16 +4124,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.029411764705882353,
+     "titleRep": 0.034482758620689655,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 34
+     "sentences": 29
     },
     "en": {
-     "titleRep": 0.2,
+     "titleRep": 0.058823529411764705,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 20
+     "sentences": 17
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -4149,16 +4149,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.029411764705882353,
+     "titleRep": 0.034482758620689655,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 34
+     "sentences": 29
     },
     "en": {
-     "titleRep": 0.21052631578947367,
+     "titleRep": 0.058823529411764705,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 19
+     "sentences": 17
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -4174,16 +4174,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.03225806451612903,
+     "titleRep": 0.034482758620689655,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 31
+     "sentences": 29
     },
     "en": {
-     "titleRep": 0.15789473684210525,
+     "titleRep": 0.0625,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 19
+     "sentences": 16
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -4199,16 +4199,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.029411764705882353,
+     "titleRep": 0.03571428571428571,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 34
+     "sentences": 28
     },
     "en": {
-     "titleRep": 0.2,
+     "titleRep": 0.05555555555555555,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 20
+     "sentences": 18
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -4224,16 +4224,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.03225806451612903,
+     "titleRep": 0.034482758620689655,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 31
+     "sentences": 29
     },
     "en": {
-     "titleRep": 0.21052631578947367,
+     "titleRep": 0.1111111111111111,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 19
+     "sentences": 18
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -4249,16 +4249,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.06896551724137931,
+     "titleRep": 0.03333333333333333,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 29
+     "sentences": 30
     },
     "en": {
-     "titleRep": 0.2,
+     "titleRep": 0.11764705882352941,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 20
+     "sentences": 17
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -4274,16 +4274,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.02857142857142857,
+     "titleRep": 0.03571428571428571,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 35
+     "sentences": 28
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.10526315789473684,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 20
+     "sentences": 19
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -4299,16 +4299,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.02702702702702703,
+     "titleRep": 0.034482758620689655,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 37
+     "sentences": 29
     },
     "en": {
-     "titleRep": 0.045454545454545456,
+     "titleRep": 0.047619047619047616,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 21
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -4324,16 +4324,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.03225806451612903,
+     "titleRep": 0.03571428571428571,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 31
+     "sentences": 28
     },
     "en": {
-     "titleRep": 0.2,
+     "titleRep": 0.058823529411764705,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 20
+     "sentences": 17
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -4349,16 +4349,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.030303030303030304,
+     "titleRep": 0.03571428571428571,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 33
+     "sentences": 28
     },
     "en": {
-     "titleRep": 0.2,
+     "titleRep": 0.058823529411764705,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 20
+     "sentences": 17
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -4374,16 +4374,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.03225806451612903,
+     "titleRep": 0.03571428571428571,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 31
+     "sentences": 28
     },
     "en": {
-     "titleRep": 0.15,
+     "titleRep": 0.0625,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 20
+     "sentences": 16
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -4399,16 +4399,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.02631578947368421,
+     "titleRep": 0.037037037037037035,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 38
+     "sentences": 27
     },
     "en": {
-     "titleRep": 0.2,
+     "titleRep": 0.045454545454545456,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 20
+     "sentences": 22
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -4424,13 +4424,13 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.027777777777777776,
+     "titleRep": 0.03571428571428571,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 36
+     "sentences": 28
     },
     "en": {
-     "titleRep": 0.15,
+     "titleRep": 0.05,
      "templateRep": 0,
      "nearDup": 0,
      "sentences": 20
@@ -4449,13 +4449,13 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.027777777777777776,
+     "titleRep": 0.03571428571428571,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 36
+     "sentences": 28
     },
     "en": {
-     "titleRep": 0.19047619047619047,
+     "titleRep": 0.047619047619047616,
      "templateRep": 0,
      "nearDup": 0,
      "sentences": 21
@@ -4474,16 +4474,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.030303030303030304,
+     "titleRep": 0.03571428571428571,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 33
+     "sentences": 28
     },
     "en": {
-     "titleRep": 0.14285714285714285,
+     "titleRep": 0.11764705882352941,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 21
+     "sentences": 17
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -4499,16 +4499,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.03125,
+     "titleRep": 0.034482758620689655,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 32
+     "sentences": 29
     },
     "en": {
-     "titleRep": 0.15,
+     "titleRep": 0.11764705882352941,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 20
+     "sentences": 17
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -4524,16 +4524,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.030303030303030304,
+     "titleRep": 0.037037037037037035,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 33
+     "sentences": 27
     },
     "en": {
-     "titleRep": 0.21052631578947367,
-     "templateRep": 0,
+     "titleRep": 0.1,
+     "templateRep": 0.05,
      "nearDup": 0,
-     "sentences": 19
+     "sentences": 20
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -4549,16 +4549,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.030303030303030304,
+     "titleRep": 0.034482758620689655,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 33
+     "sentences": 29
     },
     "en": {
-     "titleRep": 0.15,
+     "titleRep": 0.05555555555555555,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 20
+     "sentences": 18
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -4574,16 +4574,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.030303030303030304,
+     "titleRep": 0.03571428571428571,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 33
+     "sentences": 28
     },
     "en": {
-     "titleRep": 0.15,
+     "titleRep": 0.05555555555555555,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 20
+     "sentences": 18
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -4599,16 +4599,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.030303030303030304,
+     "titleRep": 0.037037037037037035,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 33
+     "sentences": 27
     },
     "en": {
-     "titleRep": 0.19047619047619047,
+     "titleRep": 0.05555555555555555,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 21
+     "sentences": 18
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -4624,16 +4624,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.030303030303030304,
+     "titleRep": 0.034482758620689655,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 33
+     "sentences": 29
     },
     "en": {
-     "titleRep": 0.13636363636363635,
+     "titleRep": 0,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 19
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -4649,16 +4649,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.02631578947368421,
+     "titleRep": 0.03333333333333333,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 38
+     "sentences": 30
     },
     "en": {
-     "titleRep": 0.20833333333333334,
+     "titleRep": 0.09523809523809523,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 24
+     "sentences": 21
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -4674,16 +4674,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.030303030303030304,
+     "titleRep": 0.034482758620689655,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 33
+     "sentences": 29
     },
     "en": {
-     "titleRep": 0.15,
+     "titleRep": 0.058823529411764705,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 20
+     "sentences": 17
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -4699,16 +4699,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.029411764705882353,
+     "titleRep": 0.034482758620689655,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 34
+     "sentences": 29
     },
     "en": {
-     "titleRep": 0.15,
+     "titleRep": 0.05555555555555555,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 20
+     "sentences": 18
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -4724,16 +4724,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.030303030303030304,
+     "titleRep": 0.034482758620689655,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 33
+     "sentences": 29
     },
     "en": {
-     "titleRep": 0.2,
+     "titleRep": 0.10526315789473684,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 20
+     "sentences": 19
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -4749,16 +4749,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.022727272727272728,
+     "titleRep": 0.03571428571428571,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 44
+     "sentences": 28
     },
     "en": {
-     "titleRep": 0.13636363636363635,
+     "titleRep": 0.09523809523809523,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 21
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -4774,16 +4774,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.03225806451612903,
+     "titleRep": 0.037037037037037035,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 31
+     "sentences": 27
     },
     "en": {
-     "titleRep": 0.15789473684210525,
+     "titleRep": 0.11764705882352941,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 19
+     "sentences": 17
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -4799,16 +4799,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.02702702702702703,
+     "titleRep": 0.038461538461538464,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 37
+     "sentences": 26
     },
     "en": {
-     "titleRep": 0.19047619047619047,
+     "titleRep": 0.05263157894736842,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 21
+     "sentences": 19
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -4824,16 +4824,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.029411764705882353,
+     "titleRep": 0.034482758620689655,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 34
+     "sentences": 29
     },
     "en": {
-     "titleRep": 0.2,
+     "titleRep": 0.05555555555555555,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 20
+     "sentences": 18
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -4849,16 +4849,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.03225806451612903,
+     "titleRep": 0.037037037037037035,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 31
+     "sentences": 27
     },
     "en": {
-     "titleRep": 0.2,
+     "titleRep": 0.058823529411764705,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 20
+     "sentences": 17
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -4874,16 +4874,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.030303030303030304,
+     "titleRep": 0.034482758620689655,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 33
+     "sentences": 29
     },
     "en": {
-     "titleRep": 0.15,
+     "titleRep": 0.058823529411764705,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 20
+     "sentences": 17
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -4899,16 +4899,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.03125,
+     "titleRep": 0.037037037037037035,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 32
+     "sentences": 27
     },
     "en": {
-     "titleRep": 0.15789473684210525,
+     "titleRep": 0.17647058823529413,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 19
+     "sentences": 17
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -5856,7 +5856,7 @@
     },
     "en": {
      "titleRep": 0.15,
-     "templateRep": 0,
+     "templateRep": 0.05,
      "nearDup": 0,
      "sentences": 20
     },
@@ -5881,7 +5881,7 @@
     },
     "en": {
      "titleRep": 0.125,
-     "templateRep": 0,
+     "templateRep": 0.041666666666666664,
      "nearDup": 0,
      "sentences": 24
     },
@@ -6174,16 +6174,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.02631578947368421,
+     "titleRep": 0.034482758620689655,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 38
+     "sentences": 29
     },
     "en": {
-     "titleRep": 0.21052631578947367,
+     "titleRep": 0.05,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 19
+     "sentences": 20
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -6199,16 +6199,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.02702702702702703,
+     "titleRep": 0.034482758620689655,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 37
+     "sentences": 29
     },
     "en": {
-     "titleRep": 0.19047619047619047,
+     "titleRep": 0.15,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 21
+     "sentences": 20
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -6224,16 +6224,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.029411764705882353,
+     "titleRep": 0.03333333333333333,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 34
+     "sentences": 30
     },
     "en": {
-     "titleRep": 0.13636363636363635,
+     "titleRep": 0.11764705882352941,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 17
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -6249,16 +6249,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.029411764705882353,
+     "titleRep": 0.034482758620689655,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 34
+     "sentences": 29
     },
     "en": {
-     "titleRep": 0.2,
+     "titleRep": 0.1111111111111111,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 20
+     "sentences": 18
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -6274,13 +6274,13 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.02564102564102564,
+     "titleRep": 0.03225806451612903,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 39
+     "sentences": 31
     },
     "en": {
-     "titleRep": 0.2,
+     "titleRep": 0.1,
      "templateRep": 0,
      "nearDup": 0,
      "sentences": 20
@@ -6299,16 +6299,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.03125,
+     "titleRep": 0.03571428571428571,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 32
+     "sentences": 28
     },
     "en": {
-     "titleRep": 0.2,
+     "titleRep": 0.058823529411764705,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 20
+     "sentences": 17
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -6324,13 +6324,13 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.02857142857142857,
+     "titleRep": 0.03333333333333333,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 35
+     "sentences": 30
     },
     "en": {
-     "titleRep": 0.15,
+     "titleRep": 0.05,
      "templateRep": 0,
      "nearDup": 0,
      "sentences": 20
@@ -6349,16 +6349,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.03225806451612903,
+     "titleRep": 0.037037037037037035,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 31
+     "sentences": 27
     },
     "en": {
-     "titleRep": 0.15789473684210525,
+     "titleRep": 0.05555555555555555,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 19
+     "sentences": 18
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -6380,10 +6380,10 @@
      "sentences": 31
     },
     "en": {
-     "titleRep": 0.2,
+     "titleRep": 0.05555555555555555,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 20
+     "sentences": 18
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -6399,16 +6399,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.030303030303030304,
+     "titleRep": 0.034482758620689655,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 33
+     "sentences": 29
     },
     "en": {
-     "titleRep": 0.2,
+     "titleRep": 0.058823529411764705,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 20
+     "sentences": 17
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -6424,16 +6424,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.030303030303030304,
+     "titleRep": 0.034482758620689655,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 33
+     "sentences": 29
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.058823529411764705,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 20
+     "sentences": 17
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -6449,16 +6449,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.029411764705882353,
+     "titleRep": 0.03333333333333333,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 34
+     "sentences": 30
     },
     "en": {
-     "titleRep": 0.2,
+     "titleRep": 0.15789473684210525,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 20
+     "sentences": 19
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -6474,16 +6474,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.03225806451612903,
+     "titleRep": 0.034482758620689655,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 31
+     "sentences": 29
     },
     "en": {
-     "titleRep": 0.21052631578947367,
+     "titleRep": 0.11764705882352941,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 19
+     "sentences": 17
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -10474,7 +10474,7 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.16666666666666666,
+     "titleRep": 0.20833333333333334,
      "templateRep": 0,
      "nearDup": 0,
      "sentences": 24
@@ -10499,7 +10499,7 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.3076923076923077,
+     "titleRep": 0.34615384615384615,
      "templateRep": 0,
      "nearDup": 0,
      "sentences": 26
@@ -10524,7 +10524,7 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.28,
+     "titleRep": 0.12,
      "templateRep": 0,
      "nearDup": 0,
      "sentences": 25
@@ -10549,7 +10549,7 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.08,
+     "titleRep": 0.12,
      "templateRep": 0,
      "nearDup": 0,
      "sentences": 25
@@ -10649,7 +10649,7 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.2608695652173913,
+     "titleRep": 0.30434782608695654,
      "templateRep": 0,
      "nearDup": 0,
      "sentences": 23
@@ -10699,7 +10699,7 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.07407407407407407,
+     "titleRep": 0.1111111111111111,
      "templateRep": 0,
      "nearDup": 0,
      "sentences": 27
@@ -10724,7 +10724,7 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.25,
+     "titleRep": 0.2916666666666667,
      "templateRep": 0,
      "nearDup": 0,
      "sentences": 24
@@ -10774,16 +10774,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.29411764705882354,
+     "titleRep": 0.19047619047619047,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 34
+     "sentences": 21
     },
     "en": {
-     "titleRep": 0.15384615384615385,
+     "titleRep": 0.16666666666666666,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 26
+     "sentences": 18
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -10849,16 +10849,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.28125,
+     "titleRep": 0.19047619047619047,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 32
+     "sentences": 21
     },
     "en": {
-     "titleRep": 0.16,
+     "titleRep": 0.16666666666666666,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 25
+     "sentences": 18
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -10874,16 +10874,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.2647058823529412,
+     "titleRep": 0.14285714285714285,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 34
+     "sentences": 21
     },
     "en": {
-     "titleRep": 0.15384615384615385,
+     "titleRep": 0.16666666666666666,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 26
+     "sentences": 18
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -10924,16 +10924,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.2727272727272727,
+     "titleRep": 0.15,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 33
+     "sentences": 20
     },
     "en": {
-     "titleRep": 0.14814814814814814,
+     "titleRep": 0.16666666666666666,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 27
+     "sentences": 18
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -10974,16 +10974,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.2727272727272727,
+     "titleRep": 0.14285714285714285,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 33
+     "sentences": 21
     },
     "en": {
-     "titleRep": 0.18181818181818182,
+     "titleRep": 0.16666666666666666,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 18
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -11024,7 +11024,7 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.2608695652173913,
+     "titleRep": 0.21739130434782608,
      "templateRep": 0,
      "nearDup": 0,
      "sentences": 23
@@ -11124,7 +11124,7 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.25,
+     "titleRep": 0.08333333333333333,
      "templateRep": 0,
      "nearDup": 0,
      "sentences": 24
@@ -11149,16 +11149,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.2857142857142857,
+     "titleRep": 0.14285714285714285,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 28
+     "sentences": 21
     },
     "en": {
-     "titleRep": 0.13043478260869565,
+     "titleRep": 0.16666666666666666,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 23
+     "sentences": 18
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -11274,16 +11274,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.2702702702702703,
+     "titleRep": 0.15789473684210525,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 37
+     "sentences": 19
     },
     "en": {
-     "titleRep": 0.16,
+     "titleRep": 0.16666666666666666,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 25
+     "sentences": 18
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -11324,16 +11324,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.2702702702702703,
+     "titleRep": 0.18181818181818182,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 37
+     "sentences": 22
     },
     "en": {
-     "titleRep": 0.16,
+     "titleRep": 0.16666666666666666,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 25
+     "sentences": 18
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -11349,16 +11349,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.2857142857142857,
+     "titleRep": 0.14285714285714285,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 35
+     "sentences": 21
     },
     "en": {
-     "titleRep": 0.13793103448275862,
+     "titleRep": 0.16666666666666666,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 29
+     "sentences": 18
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -11374,16 +11374,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.275,
+     "titleRep": 0.18181818181818182,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 40
+     "sentences": 22
     },
     "en": {
-     "titleRep": 0.14814814814814814,
+     "titleRep": 0.16666666666666666,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 27
+     "sentences": 18
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -11424,16 +11424,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.2777777777777778,
+     "titleRep": 0.14285714285714285,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 36
+     "sentences": 21
     },
     "en": {
-     "titleRep": 0.16,
+     "titleRep": 0.16666666666666666,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 25
+     "sentences": 18
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -11474,16 +11474,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.2702702702702703,
+     "titleRep": 0.13636363636363635,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 37
+     "sentences": 22
     },
     "en": {
-     "titleRep": 0.14814814814814814,
-     "templateRep": 0.037037037037037035,
+     "titleRep": 0.16666666666666666,
+     "templateRep": 0,
      "nearDup": 0,
-     "sentences": 27
+     "sentences": 18
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -11499,16 +11499,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.2571428571428571,
+     "titleRep": 0.14285714285714285,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 35
+     "sentences": 21
     },
     "en": {
-     "titleRep": 0.15384615384615385,
+     "titleRep": 0.16666666666666666,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 26
+     "sentences": 18
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -11524,16 +11524,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.2903225806451613,
+     "titleRep": 0.18181818181818182,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 31
+     "sentences": 22
     },
     "en": {
-     "titleRep": 0.13793103448275862,
+     "titleRep": 0.16666666666666666,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 29
+     "sentences": 18
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -11549,16 +11549,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.2727272727272727,
+     "titleRep": 0.15789473684210525,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 33
+     "sentences": 19
     },
     "en": {
-     "titleRep": 0.17391304347826086,
+     "titleRep": 0.16666666666666666,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 23
+     "sentences": 18
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -11574,16 +11574,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.28125,
+     "titleRep": 0.14285714285714285,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 32
+     "sentences": 21
     },
     "en": {
-     "titleRep": 0.17391304347826086,
+     "titleRep": 0.16666666666666666,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 23
+     "sentences": 18
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -11599,16 +11599,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.2702702702702703,
+     "titleRep": 0.13043478260869565,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 37
+     "sentences": 23
     },
     "en": {
-     "titleRep": 0.15384615384615385,
+     "titleRep": 0.16666666666666666,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 26
+     "sentences": 18
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -11624,16 +11624,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.2727272727272727,
+     "titleRep": 0.15,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 33
+     "sentences": 20
     },
     "en": {
-     "titleRep": 0.15384615384615385,
+     "titleRep": 0.16666666666666666,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 26
+     "sentences": 18
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -11649,16 +11649,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.2777777777777778,
+     "titleRep": 0.15789473684210525,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 36
+     "sentences": 19
     },
     "en": {
-     "titleRep": 0.14814814814814814,
+     "titleRep": 0.16666666666666666,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 27
+     "sentences": 18
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -11774,16 +11774,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.2903225806451613,
+     "titleRep": 0.14285714285714285,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 31
+     "sentences": 21
     },
     "en": {
-     "titleRep": 0.16,
+     "titleRep": 0.16666666666666666,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 25
+     "sentences": 18
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -11824,16 +11824,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.28125,
+     "titleRep": 0.18181818181818182,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 32
+     "sentences": 22
     },
     "en": {
-     "titleRep": 0.16,
+     "titleRep": 0.16666666666666666,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 25
+     "sentences": 18
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -11899,16 +11899,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.2571428571428571,
+     "titleRep": 0.14285714285714285,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 35
+     "sentences": 21
     },
     "en": {
-     "titleRep": 0.1724137931034483,
+     "titleRep": 0.16666666666666666,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 29
+     "sentences": 18
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -11924,16 +11924,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.2857142857142857,
+     "titleRep": 0.14285714285714285,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 35
+     "sentences": 21
     },
     "en": {
-     "titleRep": 0.14814814814814814,
+     "titleRep": 0.16666666666666666,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 27
+     "sentences": 18
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -11949,16 +11949,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.28125,
+     "titleRep": 0.18181818181818182,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 32
+     "sentences": 22
     },
     "en": {
-     "titleRep": 0.14285714285714285,
+     "titleRep": 0.16666666666666666,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 28
+     "sentences": 18
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -11974,16 +11974,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.2647058823529412,
+     "titleRep": 0.14285714285714285,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 34
+     "sentences": 21
     },
     "en": {
-     "titleRep": 0.13636363636363635,
+     "titleRep": 0.16666666666666666,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 18
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -12074,16 +12074,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.2857142857142857,
+     "titleRep": 0.18181818181818182,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 35
+     "sentences": 22
     },
     "en": {
-     "titleRep": 0.13333333333333333,
+     "titleRep": 0.16666666666666666,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 30
+     "sentences": 18
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -12199,16 +12199,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.3125,
+     "titleRep": 0.15,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 32
+     "sentences": 20
     },
     "en": {
-     "titleRep": 0.15384615384615385,
+     "titleRep": 0.16666666666666666,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 26
+     "sentences": 18
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -12299,16 +12299,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.2894736842105263,
+     "titleRep": 0.13636363636363635,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 38
+     "sentences": 22
     },
     "en": {
-     "titleRep": 0.15384615384615385,
-     "templateRep": 0.038461538461538464,
+     "titleRep": 0.16666666666666666,
+     "templateRep": 0,
      "nearDup": 0,
-     "sentences": 26
+     "sentences": 18
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -12324,16 +12324,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.2857142857142857,
+     "titleRep": 0.13043478260869565,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 35
+     "sentences": 23
     },
     "en": {
-     "titleRep": 0.15384615384615385,
+     "titleRep": 0.16666666666666666,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 26
+     "sentences": 18
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -12374,16 +12374,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.2727272727272727,
+     "titleRep": 0.19047619047619047,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 33
+     "sentences": 21
     },
     "en": {
-     "titleRep": 0.125,
+     "titleRep": 0.16666666666666666,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 24
+     "sentences": 18
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -12399,16 +12399,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.2647058823529412,
+     "titleRep": 0.14285714285714285,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 34
+     "sentences": 21
     },
     "en": {
      "titleRep": 0.16666666666666666,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 24
+     "sentences": 18
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -12574,16 +12574,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.2857142857142857,
+     "titleRep": 0.22727272727272727,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 35
+     "sentences": 22
     },
     "en": {
-     "titleRep": 0.14285714285714285,
+     "titleRep": 0.16666666666666666,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 28
+     "sentences": 18
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -12624,16 +12624,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.2647058823529412,
+     "titleRep": 0.14285714285714285,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 34
+     "sentences": 21
     },
     "en": {
-     "titleRep": 0.14285714285714285,
-     "templateRep": 0.03571428571428571,
+     "titleRep": 0.16666666666666666,
+     "templateRep": 0,
      "nearDup": 0,
-     "sentences": 28
+     "sentences": 18
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -12674,16 +12674,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.27586206896551724,
+     "titleRep": 0.14285714285714285,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 29
+     "sentences": 21
     },
     "en": {
-     "titleRep": 0.16,
+     "titleRep": 0.16666666666666666,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 25
+     "sentences": 18
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -12699,16 +12699,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.2647058823529412,
+     "titleRep": 0.15789473684210525,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 34
+     "sentences": 19
     },
     "en": {
-     "titleRep": 0.125,
+     "titleRep": 0.16666666666666666,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 24
+     "sentences": 18
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -12724,16 +12724,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.2777777777777778,
+     "titleRep": 0.13636363636363635,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 36
+     "sentences": 22
     },
     "en": {
-     "titleRep": 0.16,
+     "titleRep": 0.16666666666666666,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 25
+     "sentences": 18
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -12799,16 +12799,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.2903225806451613,
+     "titleRep": 0.19047619047619047,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 31
+     "sentences": 21
     },
     "en": {
-     "titleRep": 0.15384615384615385,
+     "titleRep": 0.16666666666666666,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 26
+     "sentences": 18
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -12824,16 +12824,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.2894736842105263,
+     "titleRep": 0.18181818181818182,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 38
+     "sentences": 22
     },
     "en": {
      "titleRep": 0.16666666666666666,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 24
+     "sentences": 18
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -12849,7 +12849,7 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.2727272727272727,
+     "titleRep": 0.3181818181818182,
      "templateRep": 0,
      "nearDup": 0,
      "sentences": 22
@@ -12899,16 +12899,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.2894736842105263,
+     "titleRep": 0.14285714285714285,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 38
+     "sentences": 21
     },
     "en": {
-     "titleRep": 0.15384615384615385,
+     "titleRep": 0.16666666666666666,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 26
+     "sentences": 18
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -12924,16 +12924,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.29411764705882354,
+     "titleRep": 0.18181818181818182,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 34
+     "sentences": 22
     },
     "en": {
-     "titleRep": 0.14814814814814814,
+     "titleRep": 0.16666666666666666,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 27
+     "sentences": 18
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -12949,16 +12949,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0,
+     "titleRep": 0.038461538461538464,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 38
+     "sentences": 26
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.07142857142857142,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 17
+     "sentences": 28
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -12974,16 +12974,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.19047619047619047,
+     "titleRep": 0.10344827586206896,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 42
+     "sentences": 29
     },
     "en": {
-     "titleRep": 0.16666666666666666,
+     "titleRep": 0.06896551724137931,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 24
+     "sentences": 29
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -12999,16 +12999,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.041666666666666664,
+     "titleRep": 0.16666666666666666,
      "templateRep": 0.041666666666666664,
      "nearDup": 0,
      "sentences": 24
     },
     "en": {
-     "titleRep": 0.17391304347826086,
-     "templateRep": 0.043478260869565216,
+     "titleRep": 0.18181818181818182,
+     "templateRep": 0,
      "nearDup": 0,
-     "sentences": 23
+     "sentences": 22
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -13024,16 +13024,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.16666666666666666,
+     "titleRep": 0.2413793103448276,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 42
+     "sentences": 29
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.06060606060606061,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 21
+     "sentences": 33
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -13052,13 +13052,13 @@
      "titleRep": 0,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 39
+     "sentences": 32
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.041666666666666664,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 23
+     "sentences": 24
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -13074,16 +13074,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.17777777777777778,
+     "titleRep": 0.07692307692307693,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 45
+     "sentences": 26
     },
     "en": {
-     "titleRep": 0.16666666666666666,
+     "titleRep": 0,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 18
+     "sentences": 29
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -13099,16 +13099,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.16216216216216217,
+     "titleRep": 0.041666666666666664,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 37
+     "sentences": 24
     },
     "en": {
-     "titleRep": 0.07142857142857142,
+     "titleRep": 0,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 14
+     "sentences": 22
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -13124,13 +13124,13 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.024390243902439025,
+     "titleRep": 0.08333333333333333,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 41
+     "sentences": 24
     },
     "en": {
-     "titleRep": 0.08,
+     "titleRep": 0.12,
      "templateRep": 0,
      "nearDup": 0,
      "sentences": 25
@@ -13149,16 +13149,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.1875,
+     "titleRep": 0.06896551724137931,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 48
+     "sentences": 29
     },
     "en": {
-     "titleRep": 0.35,
+     "titleRep": 0.17857142857142858,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 20
+     "sentences": 28
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -13174,16 +13174,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.023255813953488372,
+     "titleRep": 0.03571428571428571,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 43
+     "sentences": 28
     },
     "en": {
-     "titleRep": 0.16,
+     "titleRep": 0.13793103448275862,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 25
+     "sentences": 29
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -13200,7 +13200,7 @@
    "scores": {
     "zh": {
      "titleRep": 0.037037037037037035,
-     "templateRep": 0.037037037037037035,
+     "templateRep": 0,
      "nearDup": 0,
      "sentences": 27
     },
@@ -13224,16 +13224,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.1951219512195122,
+     "titleRep": 0.07142857142857142,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 41
+     "sentences": 28
     },
     "en": {
      "titleRep": 0.14285714285714285,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 14
+     "sentences": 28
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -13249,16 +13249,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.08333333333333333,
+     "titleRep": 0.10344827586206896,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 36
+     "sentences": 29
     },
     "en": {
-     "titleRep": 0.043478260869565216,
+     "titleRep": 0.037037037037037035,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 23
+     "sentences": 27
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -13274,16 +13274,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.11538461538461539,
-     "templateRep": 0,
-     "nearDup": 0,
-     "sentences": 26
-    },
-    "en": {
-     "titleRep": 0,
+     "titleRep": 0.13636363636363635,
      "templateRep": 0,
      "nearDup": 0,
      "sentences": 22
+    },
+    "en": {
+     "titleRep": 0.13043478260869565,
+     "templateRep": 0,
+     "nearDup": 0,
+     "sentences": 23
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -13299,16 +13299,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.19047619047619047,
+     "titleRep": 0.3333333333333333,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 42
+     "sentences": 30
     },
     "en": {
-     "titleRep": 0.047619047619047616,
+     "titleRep": 0.1,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 21
+     "sentences": 30
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -13324,16 +13324,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.2,
+     "titleRep": 0.18518518518518517,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 40
+     "sentences": 27
     },
     "en": {
-     "titleRep": 0.3157894736842105,
+     "titleRep": 0.06666666666666667,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 19
+     "sentences": 30
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -13349,8 +13349,8 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.037037037037037035,
-     "templateRep": 0.037037037037037035,
+     "titleRep": 0.1111111111111111,
+     "templateRep": 0.07407407407407407,
      "nearDup": 0,
      "sentences": 27
     },
@@ -13380,10 +13380,10 @@
      "sentences": 25
     },
     "en": {
-     "titleRep": 0.25,
-     "templateRep": 0.041666666666666664,
+     "titleRep": 0.2608695652173913,
+     "templateRep": 0,
      "nearDup": 0,
-     "sentences": 24
+     "sentences": 23
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -13399,16 +13399,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.024390243902439025,
+     "titleRep": 0.3333333333333333,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 41
+     "sentences": 27
     },
     "en": {
-     "titleRep": 0.15,
+     "titleRep": 0.12,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 20
+     "sentences": 25
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -13424,16 +13424,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.14285714285714285,
+     "titleRep": 0.06896551724137931,
+     "templateRep": 0,
+     "nearDup": 0,
+     "sentences": 29
+    },
+    "en": {
+     "titleRep": 0.07142857142857142,
      "templateRep": 0,
      "nearDup": 0,
      "sentences": 28
-    },
-    "en": {
-     "titleRep": 0,
-     "templateRep": 0,
-     "nearDup": 0,
-     "sentences": 19
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -13449,16 +13449,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.1794871794871795,
+     "titleRep": 0.06451612903225806,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 39
+     "sentences": 31
     },
     "en": {
-     "titleRep": 0.2857142857142857,
+     "titleRep": 0.10344827586206896,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 14
+     "sentences": 29
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -13474,7 +13474,7 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.038461538461538464,
+     "titleRep": 0.15384615384615385,
      "templateRep": 0,
      "nearDup": 0,
      "sentences": 26
@@ -13524,16 +13524,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.18181818181818182,
+     "titleRep": 0.25806451612903225,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 55
+     "sentences": 31
     },
     "en": {
-     "titleRep": 0.1,
+     "titleRep": 0.034482758620689655,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 20
+     "sentences": 29
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -13549,16 +13549,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.021739130434782608,
+     "titleRep": 0.06896551724137931,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 46
+     "sentences": 29
     },
     "en": {
-     "titleRep": 0.045454545454545456,
+     "titleRep": 0,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 26
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -13599,16 +13599,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.13043478260869565,
-     "templateRep": 0.043478260869565216,
-     "nearDup": 0,
-     "sentences": 23
-    },
-    "en": {
-     "titleRep": 0.08695652173913043,
+     "titleRep": 0.08,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 23
+     "sentences": 25
+    },
+    "en": {
+     "titleRep": 0,
+     "templateRep": 0,
+     "nearDup": 0,
+     "sentences": 25
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -13624,16 +13624,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.023255813953488372,
+     "titleRep": 0.04,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 43
+     "sentences": 25
     },
     "en": {
-     "titleRep": 0.041666666666666664,
+     "titleRep": 0.04,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 24
+     "sentences": 25
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -13674,16 +13674,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.19444444444444445,
+     "titleRep": 0.11538461538461539,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 36
+     "sentences": 26
     },
     "en": {
-     "titleRep": 0.2631578947368421,
+     "titleRep": 0,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 19
+     "sentences": 25
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -13699,16 +13699,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.1891891891891892,
+     "titleRep": 0.1935483870967742,
+     "templateRep": 0,
+     "nearDup": 0,
+     "sentences": 31
+    },
+    "en": {
+     "titleRep": 0.05405405405405406,
      "templateRep": 0,
      "nearDup": 0,
      "sentences": 37
-    },
-    "en": {
-     "titleRep": 0,
-     "templateRep": 0,
-     "nearDup": 0,
-     "sentences": 17
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -13730,10 +13730,10 @@
      "sentences": 20
     },
     "en": {
-     "titleRep": 0.1,
+     "titleRep": 0.08,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 20
+     "sentences": 25
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -13749,16 +13749,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.20454545454545456,
+     "titleRep": 0.10714285714285714,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 44
+     "sentences": 28
     },
     "en": {
      "titleRep": 0,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 26
+     "sentences": 24
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -13774,16 +13774,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.19047619047619047,
+     "titleRep": 0.08571428571428572,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 42
+     "sentences": 35
     },
     "en": {
-     "titleRep": 0.09090909090909091,
+     "titleRep": 0.0967741935483871,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 31
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -13799,16 +13799,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.03333333333333333,
+     "titleRep": 0.03125,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 30
+     "sentences": 32
     },
     "en": {
      "titleRep": 0,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 21
+     "sentences": 28
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -13824,16 +13824,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.041666666666666664,
+     "titleRep": 0.3333333333333333,
      "templateRep": 0.041666666666666664,
      "nearDup": 0,
      "sentences": 24
     },
     "en": {
      "titleRep": 0,
-     "templateRep": 0.043478260869565216,
+     "templateRep": 0,
      "nearDup": 0,
-     "sentences": 23
+     "sentences": 22
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -13849,16 +13849,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0,
+     "titleRep": 0.12903225806451613,
+     "templateRep": 0,
+     "nearDup": 0,
+     "sentences": 31
+    },
+    "en": {
+     "titleRep": 0.06666666666666667,
      "templateRep": 0,
      "nearDup": 0,
      "sentences": 30
-    },
-    "en": {
-     "titleRep": 0.08695652173913043,
-     "templateRep": 0,
-     "nearDup": 0,
-     "sentences": 23
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -13874,16 +13874,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.06976744186046512,
+     "titleRep": 0.1724137931034483,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 43
+     "sentences": 29
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.10344827586206896,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 15
+     "sentences": 29
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -13899,16 +13899,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.07692307692307693,
+     "titleRep": 0.2692307692307692,
      "templateRep": 0.038461538461538464,
      "nearDup": 0,
      "sentences": 26
     },
     "en": {
-     "titleRep": 0.17391304347826086,
-     "templateRep": 0.043478260869565216,
+     "titleRep": 0.18181818181818182,
+     "templateRep": 0,
      "nearDup": 0,
-     "sentences": 23
+     "sentences": 22
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -13949,16 +13949,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.125,
+     "titleRep": 0.06666666666666667,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 48
+     "sentences": 30
     },
     "en": {
      "titleRep": 0,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 15
+     "sentences": 23
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -13974,16 +13974,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.17142857142857143,
+     "titleRep": 0.07142857142857142,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 35
+     "sentences": 28
     },
     "en": {
-     "titleRep": 0.16666666666666666,
+     "titleRep": 0.06451612903225806,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 12
+     "sentences": 31
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -13999,7 +13999,7 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.047619047619047616,
+     "titleRep": 0.3333333333333333,
      "templateRep": 0,
      "nearDup": 0,
      "sentences": 21
@@ -14024,7 +14024,7 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.041666666666666664,
+     "titleRep": 0.16666666666666666,
      "templateRep": 0.041666666666666664,
      "nearDup": 0,
      "sentences": 24
@@ -14049,7 +14049,7 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.041666666666666664,
+     "titleRep": 0.25,
      "templateRep": 0.041666666666666664,
      "nearDup": 0,
      "sentences": 24
@@ -14080,10 +14080,10 @@
      "sentences": 26
     },
     "en": {
-     "titleRep": 0.08333333333333333,
-     "templateRep": 0.041666666666666664,
+     "titleRep": 0.08695652173913043,
+     "templateRep": 0,
      "nearDup": 0,
-     "sentences": 24
+     "sentences": 23
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -14099,16 +14099,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.17142857142857143,
+     "titleRep": 0,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 35
+     "sentences": 28
     },
     "en": {
      "titleRep": 0,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 27
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -14124,16 +14124,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.08571428571428572,
+     "titleRep": 0.07692307692307693,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 35
+     "sentences": 26
     },
     "en": {
-     "titleRep": 0.047619047619047616,
+     "titleRep": 0,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 21
+     "sentences": 26
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -14150,7 +14150,7 @@
    "scores": {
     "zh": {
      "titleRep": 0.11538461538461539,
-     "templateRep": 0.038461538461538464,
+     "templateRep": 0,
      "nearDup": 0,
      "sentences": 26
     },
@@ -14174,16 +14174,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.08333333333333333,
+     "titleRep": 0.20833333333333334,
      "templateRep": 0.041666666666666664,
      "nearDup": 0,
      "sentences": 24
     },
     "en": {
      "titleRep": 0,
-     "templateRep": 0.043478260869565216,
+     "templateRep": 0,
      "nearDup": 0,
-     "sentences": 23
+     "sentences": 22
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -14199,7 +14199,7 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.037037037037037035,
+     "titleRep": 0.14814814814814814,
      "templateRep": 0,
      "nearDup": 0,
      "sentences": 27
@@ -14230,10 +14230,10 @@
      "sentences": 26
     },
     "en": {
-     "titleRep": 0.12,
-     "templateRep": 0.04,
+     "titleRep": 0.125,
+     "templateRep": 0,
      "nearDup": 0,
-     "sentences": 25
+     "sentences": 24
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -14249,10 +14249,10 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.0967741935483871,
+     "titleRep": 0.14285714285714285,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 31
+     "sentences": 28
     },
     "en": {
      "titleRep": 0.25,
@@ -14274,16 +14274,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.13513513513513514,
+     "titleRep": 0.06451612903225806,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 37
+     "sentences": 31
     },
     "en": {
-     "titleRep": 0.043478260869565216,
+     "titleRep": 0.038461538461538464,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 23
+     "sentences": 26
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -14299,16 +14299,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.03333333333333333,
+     "titleRep": 0.11538461538461539,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 30
+     "sentences": 26
     },
     "en": {
      "titleRep": 0,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 21
+     "sentences": 29
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -14324,16 +14324,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.02631578947368421,
+     "titleRep": 0.07407407407407407,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 38
+     "sentences": 27
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.037037037037037035,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 20
+     "sentences": 27
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -14349,16 +14349,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.11428571428571428,
+     "titleRep": 0.3103448275862069,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 35
+     "sentences": 29
     },
     "en": {
-     "titleRep": 0.14285714285714285,
+     "titleRep": 0.06451612903225806,
      "templateRep": 0,
-     "nearDup": 0.07142857142857142,
-     "sentences": 14
+     "nearDup": 0,
+     "sentences": 31
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -14399,16 +14399,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.18181818181818182,
+     "titleRep": 0,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 33
+     "sentences": 34
     },
     "en": {
-     "titleRep": 0.05263157894736842,
+     "titleRep": 0,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 19
+     "sentences": 29
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -14424,16 +14424,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.17647058823529413,
+     "titleRep": 0.034482758620689655,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 34
+     "sentences": 29
     },
     "en": {
-     "titleRep": 0.09090909090909091,
+     "titleRep": 0.10344827586206896,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 29
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -14449,10 +14449,10 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.10344827586206896,
+     "titleRep": 0.17857142857142858,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 29
+     "sentences": 28
     },
     "en": {
      "titleRep": 0.15,
@@ -14474,16 +14474,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.10714285714285714,
+     "titleRep": 0.037037037037037035,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 28
+     "sentences": 27
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.03225806451612903,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 31
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -14499,16 +14499,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.17857142857142858,
+     "titleRep": 0.08823529411764706,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 28
+     "sentences": 34
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.12,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 25
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -14524,16 +14524,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.11538461538461539,
+     "titleRep": 0.3,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 26
+     "sentences": 30
     },
     "en": {
      "titleRep": 0,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 32
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -14549,16 +14549,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.025,
+     "titleRep": 0.17857142857142858,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 40
+     "sentences": 28
     },
     "en": {
      "titleRep": 0,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 35
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -14574,16 +14574,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.18181818181818182,
+     "titleRep": 0.14285714285714285,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 33
+     "sentences": 28
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.07692307692307693,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 26
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -14599,16 +14599,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.18518518518518517,
+     "titleRep": 0.16,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 27
+     "sentences": 25
     },
     "en": {
      "titleRep": 0,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 25
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -14624,16 +14624,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.1875,
+     "titleRep": 0.10714285714285714,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 32
+     "sentences": 28
     },
     "en": {
      "titleRep": 0,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 38
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -14649,16 +14649,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.17391304347826086,
+     "titleRep": 0.2,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 23
+     "sentences": 25
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.030303030303030304,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 33
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -14674,7 +14674,7 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.038461538461538464,
+     "titleRep": 0.15384615384615385,
      "templateRep": 0,
      "nearDup": 0,
      "sentences": 26
@@ -14699,16 +14699,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.18181818181818182,
+     "titleRep": 0.10344827586206896,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 33
+     "sentences": 29
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.10714285714285714,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 28
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -14724,16 +14724,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.17857142857142858,
+     "titleRep": 0.043478260869565216,
+     "templateRep": 0,
+     "nearDup": 0,
+     "sentences": 23
+    },
+    "en": {
+     "titleRep": 0.07142857142857142,
      "templateRep": 0,
      "nearDup": 0,
      "sentences": 28
-    },
-    "en": {
-     "titleRep": 0,
-     "templateRep": 0,
-     "nearDup": 0,
-     "sentences": 22
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -14749,16 +14749,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.2,
+     "titleRep": 0.3333333333333333,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 30
+     "sentences": 21
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.06896551724137931,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 29
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -14774,16 +14774,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.1935483870967742,
+     "titleRep": 0.23333333333333334,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 31
+     "sentences": 30
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.06896551724137931,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 29
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -14799,16 +14799,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.2,
+     "titleRep": 0.14814814814814814,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 35
+     "sentences": 27
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.07142857142857142,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 28
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -14824,10 +14824,10 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.037037037037037035,
+     "titleRep": 0.17857142857142858,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 27
+     "sentences": 28
     },
     "en": {
      "titleRep": 0.25925925925925924,
@@ -14849,16 +14849,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.04,
+     "titleRep": 0.12,
      "templateRep": 0.04,
      "nearDup": 0,
      "sentences": 25
     },
     "en": {
      "titleRep": 0,
-     "templateRep": 0.04,
+     "templateRep": 0,
      "nearDup": 0,
-     "sentences": 25
+     "sentences": 24
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -14874,7 +14874,7 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.045454545454545456,
+     "titleRep": 0.22727272727272727,
      "templateRep": 0.045454545454545456,
      "nearDup": 0,
      "sentences": 22
@@ -14899,16 +14899,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.1891891891891892,
+     "titleRep": 0.06666666666666667,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 37
+     "sentences": 30
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.1111111111111111,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 27
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -14949,16 +14949,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.17857142857142858,
+     "titleRep": 0.15384615384615385,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 28
+     "sentences": 26
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.03333333333333333,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 30
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -14974,16 +14974,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.038461538461538464,
-     "templateRep": 0.038461538461538464,
+     "titleRep": 0.34615384615384615,
+     "templateRep": 0.07692307692307693,
      "nearDup": 0,
      "sentences": 26
     },
     "en": {
-     "titleRep": 0.08333333333333333,
-     "templateRep": 0.041666666666666664,
+     "titleRep": 0.08695652173913043,
+     "templateRep": 0,
      "nearDup": 0,
-     "sentences": 24
+     "sentences": 23
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -14999,7 +14999,7 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.08695652173913043,
+     "titleRep": 0.2608695652173913,
      "templateRep": 0.043478260869565216,
      "nearDup": 0,
      "sentences": 23
@@ -15024,16 +15024,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.0625,
+     "titleRep": 0.17391304347826086,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 32
+     "sentences": 23
     },
     "en": {
      "titleRep": 0,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 24
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -15049,7 +15049,7 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.037037037037037035,
+     "titleRep": 0.14814814814814814,
      "templateRep": 0,
      "nearDup": 0,
      "sentences": 27
@@ -15074,16 +15074,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0,
+     "titleRep": 0.06666666666666667,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 37
+     "sentences": 30
     },
     "en": {
      "titleRep": 0,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 29
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -15099,16 +15099,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.1875,
+     "titleRep": 0.14814814814814814,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 32
+     "sentences": 27
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.07407407407407407,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 27
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -15124,16 +15124,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.1,
+     "titleRep": 0.18518518518518517,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 30
+     "sentences": 27
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.07142857142857142,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 28
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -15149,16 +15149,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.038461538461538464,
+     "titleRep": 0.07142857142857142,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 26
+     "sentences": 28
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.06896551724137931,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 29
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -15174,16 +15174,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.06451612903225806,
+     "titleRep": 0.07142857142857142,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 31
+     "sentences": 28
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.08,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 25
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -15224,7 +15224,7 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.0967741935483871,
+     "titleRep": 0.2903225806451613,
      "templateRep": 0,
      "nearDup": 0,
      "sentences": 31
@@ -15249,16 +15249,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.037037037037037035,
+     "titleRep": 0.2222222222222222,
      "templateRep": 0.037037037037037035,
      "nearDup": 0,
      "sentences": 27
     },
     "en": {
-     "titleRep": 0.07142857142857142,
-     "templateRep": 0.03571428571428571,
+     "titleRep": 0.07407407407407407,
+     "templateRep": 0,
      "nearDup": 0,
-     "sentences": 28
+     "sentences": 27
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -15274,7 +15274,7 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.045454545454545456,
+     "titleRep": 0.18181818181818182,
      "templateRep": 0.045454545454545456,
      "nearDup": 0,
      "sentences": 22
@@ -15299,16 +15299,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.0625,
+     "titleRep": 0.14814814814814814,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 32
+     "sentences": 27
     },
     "en": {
      "titleRep": 0,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 30
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -15324,16 +15324,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.2,
+     "titleRep": 0.19230769230769232,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 35
+     "sentences": 26
     },
     "en": {
      "titleRep": 0,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 27
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -15349,16 +15349,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.2,
+     "titleRep": 0.20833333333333334,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 35
+     "sentences": 24
     },
     "en": {
      "titleRep": 0,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 26
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -15374,7 +15374,7 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.03571428571428571,
+     "titleRep": 0.14285714285714285,
      "templateRep": 0,
      "nearDup": 0,
      "sentences": 28
@@ -15424,16 +15424,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.041666666666666664,
+     "titleRep": 0.16666666666666666,
      "templateRep": 0.041666666666666664,
      "nearDup": 0,
      "sentences": 24
     },
     "en": {
-     "titleRep": 0.16666666666666666,
-     "templateRep": 0.041666666666666664,
+     "titleRep": 0.17391304347826086,
+     "templateRep": 0,
      "nearDup": 0,
-     "sentences": 24
+     "sentences": 23
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -15449,16 +15449,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.12903225806451613,
+     "titleRep": 0.037037037037037035,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 31
+     "sentences": 27
     },
     "en": {
      "titleRep": 0,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 29
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -15474,16 +15474,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.2,
+     "titleRep": 0.3448275862068966,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 30
+     "sentences": 29
     },
     "en": {
      "titleRep": 0,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 31
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -15499,16 +15499,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.2,
+     "titleRep": 0.18518518518518517,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 25
+     "sentences": 27
     },
     "en": {
      "titleRep": 0,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 35
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -15524,16 +15524,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.17647058823529413,
+     "titleRep": 0.34375,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 34
+     "sentences": 32
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.1111111111111111,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 27
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -15549,16 +15549,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.19444444444444445,
+     "titleRep": 0.20833333333333334,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 36
+     "sentences": 24
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.07692307692307693,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 26
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -15574,16 +15574,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.027777777777777776,
+     "titleRep": 0.08695652173913043,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 36
+     "sentences": 23
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.08,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 25
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -15599,16 +15599,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.08,
+     "titleRep": 0.2,
      "templateRep": 0.04,
      "nearDup": 0,
      "sentences": 25
     },
     "en": {
-     "titleRep": 0.16666666666666666,
-     "templateRep": 0.041666666666666664,
+     "titleRep": 0.17391304347826086,
+     "templateRep": 0,
      "nearDup": 0,
-     "sentences": 24
+     "sentences": 23
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -15624,16 +15624,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.1724137931034483,
+     "titleRep": 0.0967741935483871,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 29
+     "sentences": 31
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.08823529411764706,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 34
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -15649,7 +15649,7 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.08333333333333333,
+     "titleRep": 0.125,
      "templateRep": 0.041666666666666664,
      "nearDup": 0,
      "sentences": 24
@@ -15674,16 +15674,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.19444444444444445,
+     "titleRep": 0.11538461538461539,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 36
+     "sentences": 26
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.08,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 25
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -15724,7 +15724,7 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.041666666666666664,
+     "titleRep": 0.16666666666666666,
      "templateRep": 0,
      "nearDup": 0,
      "sentences": 24
@@ -15749,16 +15749,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.2,
+     "titleRep": 0.26666666666666666,
      "templateRep": 0,
      "nearDup": 0,
      "sentences": 30
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.06896551724137931,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 29
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -15774,16 +15774,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.030303030303030304,
+     "titleRep": 0.08,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 33
+     "sentences": 25
     },
     "en": {
      "titleRep": 0,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 24
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -15849,16 +15849,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.16129032258064516,
+     "titleRep": 0.1111111111111111,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 31
+     "sentences": 27
     },
     "en": {
      "titleRep": 0,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 32
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -15874,16 +15874,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.16216216216216217,
+     "titleRep": 0.06666666666666667,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 37
+     "sentences": 30
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.06896551724137931,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 29
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -15899,16 +15899,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.15151515151515152,
+     "titleRep": 0.08333333333333333,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 33
+     "sentences": 24
     },
     "en": {
      "titleRep": 0,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 24
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -15924,7 +15924,7 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.037037037037037035,
+     "titleRep": 0.14814814814814814,
      "templateRep": 0,
      "nearDup": 0,
      "sentences": 27
@@ -15949,16 +15949,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.1875,
+     "titleRep": 0.0967741935483871,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 32
+     "sentences": 31
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.06060606060606061,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 33
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -15974,16 +15974,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.2,
+     "titleRep": 0.3076923076923077,
+     "templateRep": 0,
+     "nearDup": 0,
+     "sentences": 26
+    },
+    "en": {
+     "titleRep": 0.03333333333333333,
      "templateRep": 0,
      "nearDup": 0,
      "sentences": 30
-    },
-    "en": {
-     "titleRep": 0,
-     "templateRep": 0,
-     "nearDup": 0,
-     "sentences": 22
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -15999,7 +15999,7 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.041666666666666664,
+     "titleRep": 0.125,
      "templateRep": 0.041666666666666664,
      "nearDup": 0,
      "sentences": 24
@@ -16024,16 +16024,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.09090909090909091,
+     "titleRep": 0.08695652173913043,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 33
+     "sentences": 23
     },
     "en": {
      "titleRep": 0,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 24
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -16049,16 +16049,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.1282051282051282,
+     "titleRep": 0.08,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 39
+     "sentences": 25
     },
     "en": {
      "titleRep": 0,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 24
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -16099,16 +16099,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0,
+     "titleRep": 0.13333333333333333,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 41
+     "sentences": 30
     },
     "en": {
      "titleRep": 0,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 33
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -16124,16 +16124,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.1724137931034483,
+     "titleRep": 0.14814814814814814,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 29
+     "sentences": 27
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.030303030303030304,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 33
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -16149,16 +16149,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.2,
+     "titleRep": 0.12,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 35
+     "sentences": 25
     },
     "en": {
      "titleRep": 0,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 32
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -16174,16 +16174,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.2,
+     "titleRep": 0.10714285714285714,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 30
+     "sentences": 28
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.07407407407407407,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 27
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -16199,16 +16199,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.2,
+     "titleRep": 0.10344827586206896,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 30
+     "sentences": 29
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.09375,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 32
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -16299,7 +16299,7 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.08333333333333333,
+     "titleRep": 0.3333333333333333,
      "templateRep": 0.041666666666666664,
      "nearDup": 0,
      "sentences": 24
@@ -16324,16 +16324,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.18518518518518517,
+     "titleRep": 0.2857142857142857,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 27
+     "sentences": 28
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.06896551724137931,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 29
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -16349,16 +16349,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.19444444444444445,
+     "titleRep": 0.038461538461538464,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 36
+     "sentences": 26
     },
     "en": {
      "titleRep": 0,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 26
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -16374,16 +16374,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.06451612903225806,
+     "titleRep": 0.07692307692307693,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 31
+     "sentences": 26
     },
     "en": {
      "titleRep": 0,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 27
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -16399,16 +16399,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.1724137931034483,
+     "titleRep": 0.14814814814814814,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 29
+     "sentences": 27
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.03225806451612903,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 31
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -16424,16 +16424,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.08823529411764706,
+     "titleRep": 0.25925925925925924,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 34
+     "sentences": 27
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.0625,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 32
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -16449,16 +16449,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0,
+     "titleRep": 0.10714285714285714,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 31
+     "sentences": 28
     },
     "en": {
      "titleRep": 0,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 32
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -16499,16 +16499,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.16129032258064516,
+     "titleRep": 0.03225806451612903,
      "templateRep": 0,
      "nearDup": 0,
      "sentences": 31
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.16,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 25
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -16524,16 +16524,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.02702702702702703,
+     "titleRep": 0.06896551724137931,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 37
+     "sentences": 29
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.03225806451612903,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 31
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -16549,16 +16549,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.18518518518518517,
+     "titleRep": 0.1111111111111111,
      "templateRep": 0,
      "nearDup": 0,
      "sentences": 27
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.08333333333333333,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 24
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -16574,16 +16574,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.07407407407407407,
+     "titleRep": 0.10714285714285714,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 27
+     "sentences": 28
     },
     "en": {
      "titleRep": 0,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 30
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -16599,16 +16599,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.09090909090909091,
+     "titleRep": 0.125,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 33
+     "sentences": 24
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.043478260869565216,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 23
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -16624,16 +16624,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.058823529411764705,
+     "titleRep": 0.32,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 34
+     "sentences": 25
     },
     "en": {
      "titleRep": 0,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 32
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -16649,13 +16649,13 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.21212121212121213,
+     "titleRep": 0.19230769230769232,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 33
+     "sentences": 26
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.045454545454545456,
      "templateRep": 0,
      "nearDup": 0,
      "sentences": 22
@@ -16674,16 +16674,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.1724137931034483,
+     "titleRep": 0.11538461538461539,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 29
+     "sentences": 26
     },
     "en": {
      "titleRep": 0,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 26
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -16699,16 +16699,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.02702702702702703,
+     "titleRep": 0.034482758620689655,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 37
+     "sentences": 29
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.03225806451612903,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 31
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -16724,16 +16724,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.030303030303030304,
+     "titleRep": 0.037037037037037035,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 33
+     "sentences": 27
     },
     "en": {
      "titleRep": 0,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 24
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -16749,16 +16749,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.14285714285714285,
+     "titleRep": 0.04,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 28
+     "sentences": 25
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.05555555555555555,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 18
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -16774,16 +16774,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.08571428571428572,
+     "titleRep": 0.3103448275862069,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 35
+     "sentences": 29
     },
     "en": {
      "titleRep": 0,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 31
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -16799,7 +16799,7 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.038461538461538464,
+     "titleRep": 0.15384615384615385,
      "templateRep": 0,
      "nearDup": 0,
      "sentences": 26
@@ -16830,10 +16830,10 @@
      "sentences": 24
     },
     "en": {
-     "titleRep": 0.041666666666666664,
-     "templateRep": 0.041666666666666664,
+     "titleRep": 0.043478260869565216,
+     "templateRep": 0,
      "nearDup": 0,
-     "sentences": 24
+     "sentences": 23
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -16874,16 +16874,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.2,
+     "titleRep": 0.10344827586206896,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 30
+     "sentences": 29
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.08695652173913043,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 23
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -16899,16 +16899,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.19444444444444445,
+     "titleRep": 0.11538461538461539,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 36
+     "sentences": 26
     },
     "en": {
      "titleRep": 0,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 28
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -16924,16 +16924,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.037037037037037035,
+     "titleRep": 0.07692307692307693,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 27
+     "sentences": 26
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.09523809523809523,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 21
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -16980,10 +16980,10 @@
      "sentences": 22
     },
     "en": {
-     "titleRep": 0.045454545454545456,
-     "templateRep": 0.045454545454545456,
+     "titleRep": 0.047619047619047616,
+     "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 21
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -16999,16 +16999,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.04,
+     "titleRep": 0.28,
      "templateRep": 0.04,
      "nearDup": 0,
      "sentences": 25
     },
     "en": {
-     "titleRep": 0.08695652173913043,
-     "templateRep": 0.043478260869565216,
+     "titleRep": 0.09090909090909091,
+     "templateRep": 0,
      "nearDup": 0,
-     "sentences": 23
+     "sentences": 22
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -17024,16 +17024,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.12,
+     "titleRep": 0.037037037037037035,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 25
+     "sentences": 27
     },
     "en": {
      "titleRep": 0,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 23
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -17049,16 +17049,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.08333333333333333,
+     "titleRep": 0.2916666666666667,
      "templateRep": 0.041666666666666664,
      "nearDup": 0,
      "sentences": 24
     },
     "en": {
-     "titleRep": 0.13043478260869565,
-     "templateRep": 0.043478260869565216,
+     "titleRep": 0.13636363636363635,
+     "templateRep": 0,
      "nearDup": 0,
-     "sentences": 23
+     "sentences": 22
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -17074,10 +17074,10 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.08695652173913043,
-     "templateRep": 0.043478260869565216,
+     "titleRep": 0.125,
+     "templateRep": 0.041666666666666664,
      "nearDup": 0,
-     "sentences": 23
+     "sentences": 24
     },
     "en": {
      "titleRep": 0.13636363636363635,
@@ -17105,10 +17105,10 @@
      "sentences": 25
     },
     "en": {
-     "titleRep": 0.1,
-     "templateRep": 0.05,
+     "titleRep": 0.10526315789473684,
+     "templateRep": 0,
      "nearDup": 0,
-     "sentences": 20
+     "sentences": 19
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -17124,16 +17124,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.18421052631578946,
+     "titleRep": 0.2,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 38
+     "sentences": 25
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.041666666666666664,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 24
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -17149,16 +17149,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.06451612903225806,
+     "titleRep": 0.20833333333333334,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 31
+     "sentences": 24
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.038461538461538464,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 26
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -17174,16 +17174,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.17647058823529413,
+     "titleRep": 0.20689655172413793,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 34
+     "sentences": 29
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.13793103448275862,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 29
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -17199,7 +17199,7 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.037037037037037035,
+     "titleRep": 0.2222222222222222,
      "templateRep": 0,
      "nearDup": 0,
      "sentences": 27
@@ -17224,16 +17224,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.041666666666666664,
+     "titleRep": 0.3333333333333333,
      "templateRep": 0.041666666666666664,
      "nearDup": 0,
      "sentences": 24
     },
     "en": {
      "titleRep": 0,
-     "templateRep": 0.041666666666666664,
+     "templateRep": 0,
      "nearDup": 0,
-     "sentences": 24
+     "sentences": 23
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -17249,16 +17249,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.0625,
+     "titleRep": 0.07692307692307693,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 32
+     "sentences": 26
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.04,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 25
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -17274,7 +17274,7 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.07692307692307693,
+     "titleRep": 0.19230769230769232,
      "templateRep": 0,
      "nearDup": 0,
      "sentences": 26
@@ -17302,13 +17302,13 @@
      "titleRep": 0,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 31
+     "sentences": 28
     },
     "en": {
      "titleRep": 0,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 27
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -17349,7 +17349,7 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.08,
+     "titleRep": 0.16,
      "templateRep": 0.04,
      "nearDup": 0,
      "sentences": 25
@@ -17374,7 +17374,7 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.037037037037037035,
+     "titleRep": 0.18518518518518517,
      "templateRep": 0,
      "nearDup": 0,
      "sentences": 27
@@ -17399,16 +17399,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.18181818181818182,
+     "titleRep": 0.22580645161290322,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 33
+     "sentences": 31
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.09375,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 32
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -17424,16 +17424,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.1891891891891892,
+     "titleRep": 0.19230769230769232,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 37
+     "sentences": 26
     },
     "en": {
      "titleRep": 0,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 32
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -17449,16 +17449,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.18181818181818182,
+     "titleRep": 0.2413793103448276,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 33
+     "sentences": 29
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.03333333333333333,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 30
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -17474,7 +17474,7 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.04,
+     "titleRep": 0.32,
      "templateRep": 0,
      "nearDup": 0,
      "sentences": 25
@@ -17505,10 +17505,10 @@
      "sentences": 26
     },
     "en": {
-     "titleRep": 0.04,
-     "templateRep": 0.04,
+     "titleRep": 0.041666666666666664,
+     "templateRep": 0,
      "nearDup": 0,
-     "sentences": 25
+     "sentences": 24
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -17524,16 +17524,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.17647058823529413,
+     "titleRep": 0.2916666666666667,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 34
+     "sentences": 24
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.07692307692307693,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 26
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -17549,16 +17549,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.18518518518518517,
+     "titleRep": 0.2,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 27
+     "sentences": 30
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.07142857142857142,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 28
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -17574,16 +17574,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.04,
+     "titleRep": 0.16,
      "templateRep": 0.04,
      "nearDup": 0,
      "sentences": 25
     },
     "en": {
      "titleRep": 0,
-     "templateRep": 0.038461538461538464,
+     "templateRep": 0,
      "nearDup": 0,
-     "sentences": 26
+     "sentences": 25
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -17599,16 +17599,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.2,
+     "titleRep": 0.15384615384615385,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 35
+     "sentences": 26
     },
     "en": {
      "titleRep": 0,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 32
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -17624,16 +17624,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.17142857142857143,
+     "titleRep": 0.21875,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 35
+     "sentences": 32
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.0967741935483871,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 31
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -17649,16 +17649,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.030303030303030304,
+     "titleRep": 0.12,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 33
+     "sentences": 25
     },
     "en": {
      "titleRep": 0,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 27
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -17674,7 +17674,7 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.04,
+     "titleRep": 0.16,
      "templateRep": 0,
      "nearDup": 0,
      "sentences": 25
@@ -17699,16 +17699,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.12121212121212122,
+     "titleRep": 0.06896551724137931,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 33
+     "sentences": 29
     },
     "en": {
      "titleRep": 0,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 30
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -17724,16 +17724,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.03333333333333333,
+     "titleRep": 0.26666666666666666,
      "templateRep": 0.03333333333333333,
      "nearDup": 0,
      "sentences": 30
     },
     "en": {
-     "titleRep": 0.1111111111111111,
-     "templateRep": 0.037037037037037035,
+     "titleRep": 0.11538461538461539,
+     "templateRep": 0,
      "nearDup": 0,
-     "sentences": 27
+     "sentences": 26
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -17749,16 +17749,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.1875,
+     "titleRep": 0.17391304347826086,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 32
+     "sentences": 23
     },
     "en": {
      "titleRep": 0,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 29
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -17774,16 +17774,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.1875,
+     "titleRep": 0.32,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 32
+     "sentences": 25
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.1111111111111111,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 27
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -17824,7 +17824,7 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.16666666666666666,
+     "titleRep": 0,
      "templateRep": 0,
      "nearDup": 0,
      "sentences": 30
@@ -17833,7 +17833,7 @@
      "titleRep": 0,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 25
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -17849,16 +17849,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.12903225806451613,
+     "titleRep": 0.08695652173913043,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 31
+     "sentences": 23
     },
     "en": {
      "titleRep": 0,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 25
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -17874,16 +17874,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.2,
+     "titleRep": 0.1111111111111111,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 30
+     "sentences": 27
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.08,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 25
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -17899,16 +17899,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.1836734693877551,
+     "titleRep": 0.10714285714285714,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 49
+     "sentences": 28
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.06451612903225806,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 31
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -17949,16 +17949,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0,
+     "titleRep": 0.06896551724137931,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 30
+     "sentences": 29
     },
     "en": {
      "titleRep": 0,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 32
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -17974,16 +17974,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.17857142857142858,
+     "titleRep": 0.2903225806451613,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 28
+     "sentences": 31
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.06451612903225806,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 31
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -18049,16 +18049,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.1724137931034483,
+     "titleRep": 0.09090909090909091,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 29
+     "sentences": 22
     },
     "en": {
      "titleRep": 0,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 26
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -18074,16 +18074,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.16129032258064516,
+     "titleRep": 0.08,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 31
+     "sentences": 25
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.04,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 25
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -18099,7 +18099,7 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.03225806451612903,
+     "titleRep": 0.16129032258064516,
      "templateRep": 0,
      "nearDup": 0,
      "sentences": 31
@@ -18149,16 +18149,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.041666666666666664,
+     "titleRep": 0.20833333333333334,
      "templateRep": 0.041666666666666664,
      "nearDup": 0,
      "sentences": 24
     },
     "en": {
-     "titleRep": 0.2608695652173913,
-     "templateRep": 0.043478260869565216,
+     "titleRep": 0.2727272727272727,
+     "templateRep": 0,
      "nearDup": 0,
-     "sentences": 23
+     "sentences": 22
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -18174,16 +18174,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.04,
+     "titleRep": 0.2,
      "templateRep": 0.04,
      "nearDup": 0,
      "sentences": 25
     },
     "en": {
-     "titleRep": 0.12,
-     "templateRep": 0.04,
+     "titleRep": 0.125,
+     "templateRep": 0,
      "nearDup": 0,
-     "sentences": 25
+     "sentences": 24
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -18199,7 +18199,7 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.034482758620689655,
+     "titleRep": 0.3103448275862069,
      "templateRep": 0,
      "nearDup": 0,
      "sentences": 29
@@ -18249,7 +18249,7 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.038461538461538464,
+     "titleRep": 0.2692307692307692,
      "templateRep": 0,
      "nearDup": 0,
      "sentences": 26
@@ -18274,7 +18274,7 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.03571428571428571,
+     "titleRep": 0.17857142857142858,
      "templateRep": 0,
      "nearDup": 0,
      "sentences": 28
@@ -18299,16 +18299,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0,
+     "titleRep": 0.06896551724137931,
+     "templateRep": 0,
+     "nearDup": 0,
+     "sentences": 29
+    },
+    "en": {
+     "titleRep": 0.03225806451612903,
      "templateRep": 0,
      "nearDup": 0,
      "sentences": 31
-    },
-    "en": {
-     "titleRep": 0,
-     "templateRep": 0,
-     "nearDup": 0,
-     "sentences": 22
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -18349,16 +18349,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.043478260869565216,
-     "templateRep": 0,
+     "titleRep": 0.30434782608695654,
+     "templateRep": 0.043478260869565216,
      "nearDup": 0,
      "sentences": 23
     },
     "en": {
-     "titleRep": 0.21739130434782608,
-     "templateRep": 0.043478260869565216,
+     "titleRep": 0.22727272727272727,
+     "templateRep": 0,
      "nearDup": 0,
-     "sentences": 23
+     "sentences": 22
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -18374,16 +18374,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.2,
+     "titleRep": 0.10714285714285714,
+     "templateRep": 0,
+     "nearDup": 0,
+     "sentences": 28
+    },
+    "en": {
+     "titleRep": 0.1,
      "templateRep": 0,
      "nearDup": 0,
      "sentences": 30
-    },
-    "en": {
-     "titleRep": 0,
-     "templateRep": 0,
-     "nearDup": 0,
-     "sentences": 22
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -18399,16 +18399,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0,
+     "titleRep": 0.13793103448275862,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 39
+     "sentences": 29
     },
     "en": {
      "titleRep": 0,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 29
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -18424,16 +18424,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.06666666666666667,
+     "titleRep": 0.038461538461538464,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 30
+     "sentences": 26
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.038461538461538464,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 26
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -18474,16 +18474,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.19444444444444445,
+     "titleRep": 0.13043478260869565,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 36
+     "sentences": 23
     },
     "en": {
      "titleRep": 0,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 25
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -18499,7 +18499,7 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.04,
+     "titleRep": 0.2,
      "templateRep": 0,
      "nearDup": 0,
      "sentences": 25
@@ -18524,16 +18524,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.1724137931034483,
+     "titleRep": 0.1111111111111111,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 29
+     "sentences": 27
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.037037037037037035,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 27
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -18574,10 +18574,10 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.03225806451612903,
+     "titleRep": 0.3125,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 31
+     "sentences": 32
     },
     "en": {
      "titleRep": 0.1875,
@@ -18599,16 +18599,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.2,
+     "titleRep": 0.13793103448275862,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 35
+     "sentences": 29
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.029411764705882353,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 34
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -18624,10 +18624,10 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.07692307692307693,
+     "titleRep": 0.08333333333333333,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 26
+     "sentences": 24
     },
     "en": {
      "titleRep": 0,
@@ -18655,10 +18655,10 @@
      "sentences": 25
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.12,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 25
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -18674,8 +18674,8 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.038461538461538464,
-     "templateRep": 0.038461538461538464,
+     "titleRep": 0.2692307692307692,
+     "templateRep": 0.07692307692307693,
      "nearDup": 0,
      "sentences": 26
     },
@@ -18699,16 +18699,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.034482758620689655,
+     "titleRep": 0.04,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 29
+     "sentences": 25
     },
     "en": {
      "titleRep": 0,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 25
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -18724,16 +18724,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.1388888888888889,
+     "titleRep": 0.041666666666666664,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 36
+     "sentences": 24
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.125,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 24
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -18756,9 +18756,9 @@
     },
     "en": {
      "titleRep": 0,
-     "templateRep": 0.043478260869565216,
+     "templateRep": 0,
      "nearDup": 0,
-     "sentences": 23
+     "sentences": 22
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -18774,16 +18774,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.2,
+     "titleRep": 0.125,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 40
+     "sentences": 24
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.08,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 25
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -18849,16 +18849,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.04,
+     "titleRep": 0.2,
      "templateRep": 0.04,
      "nearDup": 0,
      "sentences": 25
     },
     "en": {
-     "titleRep": 0.12,
-     "templateRep": 0.04,
+     "titleRep": 0.125,
+     "templateRep": 0,
      "nearDup": 0,
-     "sentences": 25
+     "sentences": 24
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -18874,16 +18874,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.034482758620689655,
+     "titleRep": 0.10714285714285714,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 29
+     "sentences": 28
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.06451612903225806,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 31
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -18899,16 +18899,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.2,
+     "titleRep": 0.037037037037037035,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 30
+     "sentences": 27
     },
     "en": {
      "titleRep": 0,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 26
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -18924,16 +18924,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.1111111111111111,
+     "titleRep": 0,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 27
+     "sentences": 24
     },
     "en": {
      "titleRep": 0,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 26
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -18958,7 +18958,7 @@
      "titleRep": 0,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 25
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -18999,16 +18999,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.1875,
+     "titleRep": 0.12,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 32
+     "sentences": 25
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.034482758620689655,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 29
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -19024,16 +19024,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.18181818181818182,
+     "titleRep": 0.26666666666666666,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 33
+     "sentences": 30
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.03125,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 32
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -19049,7 +19049,7 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.037037037037037035,
+     "titleRep": 0.18518518518518517,
      "templateRep": 0,
      "nearDup": 0,
      "sentences": 27
@@ -19074,16 +19074,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.20588235294117646,
+     "titleRep": 0.1,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 34
+     "sentences": 20
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.07692307692307693,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 26
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -19099,16 +19099,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.2,
+     "titleRep": 0.25806451612903225,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 45
+     "sentences": 31
     },
     "en": {
      "titleRep": 0,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 29
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -19124,7 +19124,7 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.038461538461538464,
+     "titleRep": 0.15384615384615385,
      "templateRep": 0,
      "nearDup": 0,
      "sentences": 26
@@ -19149,16 +19149,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.1724137931034483,
+     "titleRep": 0.08,
+     "templateRep": 0,
+     "nearDup": 0,
+     "sentences": 25
+    },
+    "en": {
+     "titleRep": 0.06896551724137931,
      "templateRep": 0,
      "nearDup": 0,
      "sentences": 29
-    },
-    "en": {
-     "titleRep": 0,
-     "templateRep": 0,
-     "nearDup": 0,
-     "sentences": 22
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -19180,10 +19180,10 @@
      "sentences": 23
     },
     "en": {
-     "titleRep": 0.043478260869565216,
-     "templateRep": 0.043478260869565216,
+     "titleRep": 0.045454545454545456,
+     "templateRep": 0,
      "nearDup": 0,
-     "sentences": 23
+     "sentences": 22
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -19199,16 +19199,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.08333333333333333,
+     "titleRep": 0.28,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 36
+     "sentences": 25
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.07692307692307693,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 26
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -19224,16 +19224,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.07407407407407407,
+     "titleRep": 0,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 27
+     "sentences": 23
     },
     "en": {
      "titleRep": 0,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 27
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -19249,16 +19249,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.1875,
+     "titleRep": 0.1935483870967742,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 32
+     "sentences": 31
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.13333333333333333,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 30
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -19274,7 +19274,7 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.08333333333333333,
+     "titleRep": 0.16666666666666666,
      "templateRep": 0.041666666666666664,
      "nearDup": 0,
      "sentences": 24
@@ -19299,16 +19299,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.041666666666666664,
+     "titleRep": 0.16666666666666666,
      "templateRep": 0.041666666666666664,
      "nearDup": 0,
      "sentences": 24
     },
     "en": {
-     "titleRep": 0.13636363636363635,
-     "templateRep": 0.045454545454545456,
+     "titleRep": 0.14285714285714285,
+     "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 21
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -19324,16 +19324,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.041666666666666664,
+     "titleRep": 0.16666666666666666,
      "templateRep": 0.041666666666666664,
      "nearDup": 0,
      "sentences": 24
     },
     "en": {
-     "titleRep": 0.25,
-     "templateRep": 0.041666666666666664,
+     "titleRep": 0.2608695652173913,
+     "templateRep": 0,
      "nearDup": 0,
-     "sentences": 24
+     "sentences": 23
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -19349,16 +19349,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.07692307692307693,
+     "titleRep": 0.3076923076923077,
      "templateRep": 0.038461538461538464,
      "nearDup": 0,
      "sentences": 26
     },
     "en": {
-     "titleRep": 0.3181818181818182,
-     "templateRep": 0.045454545454545456,
+     "titleRep": 0.3333333333333333,
+     "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 21
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -19374,16 +19374,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.07894736842105263,
+     "titleRep": 0.17857142857142858,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 38
+     "sentences": 28
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.034482758620689655,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 29
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -19399,16 +19399,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.16666666666666666,
+     "titleRep": 0.34615384615384615,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 30
+     "sentences": 26
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.10344827586206896,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 29
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -19424,16 +19424,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.14285714285714285,
+     "titleRep": 0.07692307692307693,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 28
+     "sentences": 26
     },
     "en": {
      "titleRep": 0,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 27
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -19449,16 +19449,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.20588235294117646,
+     "titleRep": 0.2222222222222222,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 34
+     "sentences": 27
     },
     "en": {
      "titleRep": 0,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 30
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -19474,16 +19474,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.1111111111111111,
+     "titleRep": 0.08,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 27
+     "sentences": 25
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.04,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 25
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -19499,16 +19499,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.2,
+     "titleRep": 0.10714285714285714,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 30
+     "sentences": 28
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.034482758620689655,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 29
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -19549,16 +19549,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0,
+     "titleRep": 0.07407407407407407,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 39
+     "sentences": 27
     },
     "en": {
      "titleRep": 0,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 29
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -19574,16 +19574,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.02857142857142857,
+     "titleRep": 0.21428571428571427,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 35
+     "sentences": 28
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.037037037037037035,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 27
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -19599,16 +19599,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.18518518518518517,
+     "titleRep": 0.12,
+     "templateRep": 0,
+     "nearDup": 0,
+     "sentences": 25
+    },
+    "en": {
+     "titleRep": 0.037037037037037035,
      "templateRep": 0,
      "nearDup": 0,
      "sentences": 27
-    },
-    "en": {
-     "titleRep": 0,
-     "templateRep": 0,
-     "nearDup": 0,
-     "sentences": 22
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -19649,16 +19649,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.18181818181818182,
+     "titleRep": 0.3235294117647059,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 33
+     "sentences": 34
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.07142857142857142,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 28
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -19674,7 +19674,7 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.038461538461538464,
+     "titleRep": 0.15384615384615385,
      "templateRep": 0,
      "nearDup": 0,
      "sentences": 26
@@ -19699,7 +19699,7 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.034482758620689655,
+     "titleRep": 0.13793103448275862,
      "templateRep": 0,
      "nearDup": 0,
      "sentences": 29
@@ -19724,16 +19724,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.13793103448275862,
+     "titleRep": 0.06451612903225806,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 29
+     "sentences": 31
     },
     "en": {
      "titleRep": 0,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 27
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -19749,7 +19749,7 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.037037037037037035,
+     "titleRep": 0.25925925925925924,
      "templateRep": 0,
      "nearDup": 0,
      "sentences": 27
@@ -19774,7 +19774,7 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.045454545454545456,
+     "titleRep": 0.2727272727272727,
      "templateRep": 0,
      "nearDup": 0,
      "sentences": 22
@@ -19799,7 +19799,7 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.18518518518518517,
+     "titleRep": 0.14814814814814814,
      "templateRep": 0,
      "nearDup": 0,
      "sentences": 27
@@ -19808,7 +19808,7 @@
      "titleRep": 0,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 25
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -19824,16 +19824,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.0967741935483871,
+     "titleRep": 0.04,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 31
+     "sentences": 25
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.038461538461538464,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 26
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -19855,10 +19855,10 @@
      "sentences": 25
     },
     "en": {
-     "titleRep": 0.045454545454545456,
-     "templateRep": 0.045454545454545456,
+     "titleRep": 0.047619047619047616,
+     "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 21
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -19874,16 +19874,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.10344827586206896,
+     "titleRep": 0.10714285714285714,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 29
+     "sentences": 28
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.038461538461538464,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 26
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -19899,16 +19899,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.17142857142857143,
+     "titleRep": 0.25925925925925924,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 35
+     "sentences": 27
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.04,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 25
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -19974,7 +19974,7 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.038461538461538464,
+     "titleRep": 0.11538461538461539,
      "templateRep": 0,
      "nearDup": 0,
      "sentences": 26
@@ -19999,16 +19999,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.041666666666666664,
+     "titleRep": 0.20833333333333334,
      "templateRep": 0.041666666666666664,
      "nearDup": 0,
      "sentences": 24
     },
     "en": {
-     "titleRep": 0.25,
-     "templateRep": 0.041666666666666664,
+     "titleRep": 0.2608695652173913,
+     "templateRep": 0,
      "nearDup": 0,
-     "sentences": 24
+     "sentences": 23
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -20024,7 +20024,7 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.038461538461538464,
+     "titleRep": 0.19230769230769232,
      "templateRep": 0,
      "nearDup": 0,
      "sentences": 26
@@ -20049,16 +20049,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.18421052631578946,
+     "titleRep": 0.20689655172413793,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 38
+     "sentences": 29
     },
     "en": {
      "titleRep": 0,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 28
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -20074,16 +20074,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.07692307692307693,
+     "titleRep": 0.2692307692307692,
      "templateRep": 0.038461538461538464,
      "nearDup": 0,
      "sentences": 26
     },
     "en": {
-     "titleRep": 0.17391304347826086,
-     "templateRep": 0.043478260869565216,
+     "titleRep": 0.18181818181818182,
+     "templateRep": 0,
      "nearDup": 0,
-     "sentences": 23
+     "sentences": 22
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -20124,7 +20124,7 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.043478260869565216,
+     "titleRep": 0.34782608695652173,
      "templateRep": 0,
      "nearDup": 0,
      "sentences": 23
@@ -20149,16 +20149,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0,
+     "titleRep": 0.07692307692307693,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 32
+     "sentences": 26
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.034482758620689655,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 29
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -20199,16 +20199,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.1794871794871795,
+     "titleRep": 0.06451612903225806,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 39
+     "sentences": 31
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.03333333333333333,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 30
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -20224,7 +20224,7 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0,
+     "titleRep": 0.07142857142857142,
      "templateRep": 0,
      "nearDup": 0,
      "sentences": 28
@@ -20233,7 +20233,7 @@
      "titleRep": 0,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 28
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -20249,16 +20249,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.18421052631578946,
+     "titleRep": 0.24,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 38
+     "sentences": 25
     },
     "en": {
      "titleRep": 0,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 26
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -20274,16 +20274,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.1875,
+     "titleRep": 0.3448275862068966,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 32
+     "sentences": 29
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.07692307692307693,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 26
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -20299,16 +20299,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.17647058823529413,
+     "titleRep": 0.34615384615384615,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 34
+     "sentences": 26
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.13043478260869565,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 23
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -20330,10 +20330,10 @@
      "sentences": 22
     },
     "en": {
-     "titleRep": 0.045454545454545456,
-     "templateRep": 0.045454545454545456,
+     "titleRep": 0.047619047619047616,
+     "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 21
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -20349,16 +20349,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.07142857142857142,
+     "titleRep": 0.043478260869565216,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 28
+     "sentences": 23
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.05,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 20
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -20374,16 +20374,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.1875,
+     "titleRep": 0.09375,
      "templateRep": 0,
      "nearDup": 0,
      "sentences": 32
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.17857142857142858,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 28
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -20399,16 +20399,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.04,
+     "titleRep": 0.16,
      "templateRep": 0.04,
      "nearDup": 0,
      "sentences": 25
     },
     "en": {
-     "titleRep": 0.04,
-     "templateRep": 0.04,
+     "titleRep": 0.041666666666666664,
+     "templateRep": 0,
      "nearDup": 0,
-     "sentences": 25
+     "sentences": 24
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
@@ -20424,16 +20424,16 @@
    "issues": [],
    "scores": {
     "zh": {
-     "titleRep": 0.125,
+     "titleRep": 0.25925925925925924,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 32
+     "sentences": 27
     },
     "en": {
-     "titleRep": 0,
+     "titleRep": 0.04,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 22
+     "sentences": 25
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0

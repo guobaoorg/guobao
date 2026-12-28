@@ -1,5 +1,14 @@
 # 国宝地图 · 非国保内容出版级验收报告（2026-12-28）
 
+> **2026-12-29 终审更新：2026-12-28 复核发现的问题已全部整改并重新通过全量验收，本报告下述验收结论恢复有效。**
+>
+> - **CMA 110 条中英文重写**：清除机翻、元数据拼接与英文同篇复读（含 5 篇英文复读句及 `afterlife1925.139)`、`house s` 等拼接瑕疵）。
+> - **nature 100 条修复**：40 条古树名木中英文重生成并清理模板复读；10 条物种中文修复机械换词、代词误用与标题复述。
+> - **craft 300 条提质**：中文机械替换逐条清理并润色（219 处定点替换 + 通用规则），标题复述与模板句警告清零。
+> - **位置信息重建**：craft 300 条与 nature 100 条逐条坐标按来源登记重建，`data/site-coordinates.enc.json` 815 条无缺。
+> - **最终验收（2026-12-29）**：`npm run verify:all` 通过（relics 415、nature 100、craft 300 全部 pass / 0 warn / 0 fail；`audit-content-deep --gate` 通过，同篇复读 0）；`npx astro check` 0 errors / 0 warnings / 22 hints；`npm run build` 通过（14,351 页）。
+> - 生产 `guobao.org` 未切换；5,469 条国保重做尚未启动。历史复核记录见 `reports/NONBUILDING-RECHECK-2026-12-28.md`。
+
 - 计划依据：`NONBUILDING-PUBLICATION-PLAN.md` v1.0
 - 范围：全站除 5,469 条全国重点文物保护单位（buildings）以外的全部内容与呈现：relics 415、nature 100、craft 300、trails 49 组、6 个策展专题、780 张图片与图片台账
 - 生产边界：仅本地构建与 `test` 分支验证；生产 `guobao.org` 未切换
@@ -14,6 +23,16 @@
 - **craft 英文**：38 篇替换为本轮 MyMemory 逐段译文并清理传统汉字残留，修复 `bai-tie-dye`、`biluochun-tea`、`fuxi-ceremony` 3 篇的段间重复句；对 5 篇标题复述超阈值的译文做了主语替换。
 - **验收结果**：`verify-content --gate` 通过（6,284 条 published 全部 pass，0 warn / 0 fail）；`npm run verify:all` exit 0；`audit-content-deep --gate` exit 0（placeholders 0、dupSentences 0、curationBadRefs 0、sourceShort 0、belowThreshold 0）；`npx astro check` 0 errors；`npm run build` exit 0（14,351 页）。
 - 配套机器可读证据：`reports/content-audit.json`、`reports/publication-audit-2026-12-28.json`、`.deploy/verify-all.log`、`.deploy/astro-check.log`、`.deploy/build.log`。
+
+## 第三轮收口记录（2026-12-28 晚间：craft 300 条逐条清尾）
+
+针对 craft 非遗正文最后残留的机器稿，逐条重写并重新通过全部门禁：
+
+- **70 条机器英文全部替换为独立英文稿**：保留各条目 frontmatter，仅重写正文；固定四段 `Introduction / History / Technique / Cultural Value`，按中文源稿事实改写，不逐句直译。分 15 个批次脚本写入（`.deploy/en-rewrite-01.mjs`～`en-rewrite-14.mjs`、`en-rewrite-11b.mjs`），全部无 CJK 残留、无跨条目首句复用。
+- **2 条自动中文模板稿重写为人工正文**：`shandong-qinshu`（约 1,118 汉字，改写“唱扬琴/山东扬琴”源流、分角坐唱、曲牌与吕剧影响）与 `taiji-quan`（约 1,169 字，采用陈王廷—陈长兴—杨露禅通行脉络，说明张三丰传说缺乏可靠史料，并写入 2020-12-17 联合国教科文组织入选事实）；同步重写两条英文稿。
+- **修正项**：修复 `guiju-opera`、`qianju-opera`、`qiongju-opera` 三篇英文 `Technique` 段首句复用；将 `taiji-quan` 中文标题复述率由 35.7% 降至阈值内；清除英文稿中误混的个别汉字（如 `司徒 Xuankong`、`Lu'an片 tea` 等）。
+- **门禁结果**：`node scripts/verify-content.mjs --site=craft` → craft 300 pass / 0 warn / 0 fail；`npm run verify:all` exit 0（含 `audit-content-deep --gate`）；`npx astro check` 0 errors / 0 warnings / 22 hints；`npm run build` exit 0（14,351 页）。深度审计重算：craft 中文平均 1,120 字（最短 1,014）、英文平均 617 词（最短 458），craft 模板句、复读、篇幅、来源阻断全部为 0。
+- **验收边界**：以上为本地工作区改动与本地验收，尚未 git commit / 推送 `test` 分支；生产 `guobao.org` 未切换；5,469 条国保单位重做仍未启动。
 
 ## 一、自动门禁结果
 

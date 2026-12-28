@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T06:33:57.198Z",
+  "generatedAt": "2026-12-28T13:33:13.256Z",
   "gate": true,
   "blockers": {
     "relicFiller": {
@@ -681,7 +681,7 @@
   "summary": {
     "zh/relics": {
       "total": 415,
-      "avg": 969,
+      "avg": 936,
       "min": 808,
       "max": 1392
     },
@@ -693,9 +693,9 @@
     },
     "zh/craft": {
       "total": 300,
-      "avg": 1194,
-      "min": 1016,
-      "max": 1804
+      "avg": 1120,
+      "min": 1014,
+      "max": 1368
     },
     "zh/trails": {
       "total": 49,
@@ -705,7 +705,7 @@
     },
     "en/relics": {
       "total": 415,
-      "avg": 556,
+      "avg": 568,
       "min": 305,
       "max": 962
     },
@@ -717,8 +717,8 @@
     },
     "en/craft": {
       "total": 300,
-      "avg": 527,
-      "min": 370,
+      "avg": 617,
+      "min": 458,
       "max": 773
     },
     "en/trails": {

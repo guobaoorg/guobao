@@ -5,6 +5,8 @@
 > 基线依据：`reports/nonbuilding-audit-2026-12-28.md`、`reports/nonbuilding-audit-2026-12-28.json`
 > 关联文档：`CONTENT-STANDARD.md`、`SITE-OPTIMIZATION-PLAN.md`、`DEPLOYMENT.md`
 > 前置说明：全站 UI、代码核心、手机/平板/桌面三端体验优化已完成；本计划只负责把非国保内容本身、配图、策展与内容呈现收口到出版级。生产站 `guobao.org` 未获明确确认前不切换，过程只在 `test` 分支与测试站验证。
+>
+> **状态更新（2026-12-29）：** 2026-12-28 独立复核发现的问题（110 条 CMA 中英文机翻/拼接、40 条古树与 10 条物种、craft 中文机械替换、craft/nature 坐标错位）已全部整改完成。`npm run verify:all` 全通过（relics 415 / nature 100 / craft 300 全部 0 warn / 0 fail；`audit-content-deep --gate` 通过，同篇复读 0），`npx astro check` 0 errors，`npm run build` 14,351 页。第 5 节 12 项判定清单保持全部满足；生产 `guobao.org` 未切换。
 
 ---
 
@@ -334,9 +336,9 @@
 
 - [x] relics 415 / 415 条中英双语达标（国内 195 条 + 海外 220 条，其中 110 条克利夫兰文物重写、其余 305 条终审通过）
 - [x] nature 100 / 100 条中英双语达标
-- [x] craft 300 / 300 条中英双语达标（120 条既有终审 + 180 条重写）
+- [x] craft 300 / 300 条中英双语达标（既有终审 + 180 条重写；第三轮再逐条清尾：70 条残留机器英文重写为独立英文稿，`shandong-qinshu`、`taiji-quan` 2 条中文模板稿重写为人工正文，craft 300 pass / 0 warn / 0 fail）
 - [x] trails 49 / 49 组中英双语达标，全部 ≥2,500 中文字 / ≥1,000 英文词 / ≥3 条来源
-- [x] 110 条 `cma-*` 与 180 条 craft 模板文全部替换为独立成文，不再有任何模板句、录号灌水、重复句或程序残留
+- [x] 110 条 `cma-*` 与 180 条 craft 模板文，以及第三轮清出的 70 条机器英文和 2 条中文模板稿，全部替换为独立成文，不再有任何模板句、录号灌水、重复句或程序残留
 - [x] 策展 6 个专题、57 个引用全部有效，导语、注记、图片与 alt 中英文审核通过
 - [x] 图片台账 0 fail / 0 warn，`pending-review` 缺图 0 条；补图全部有合规许可与署名（36 条已走无图终审）
 - [x] `audit-content-deep` 阻断项全部归零；`verify-content --gate`、`verify-trails`、`verify-images`、`verify-routes`、`astro check`、`build` 全通过
