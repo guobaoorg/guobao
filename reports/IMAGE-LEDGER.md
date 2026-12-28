@@ -137,7 +137,7 @@
 | IMG-0121 | 吕剧（craft/lu-opera） | 同类题材参考图：吕剧所属「戏曲表演」门类（非该条目专属实拍） | Davidmcbride | Wikimedia Commons | CC0 1.0 | 可商用；无需强制署名 | low | https://commons.wikimedia.org/wiki/File:Sichuan_Opera_Performance_Chongqing_Chuanjuyuan_David_McBride_0112.jpg |
 | IMG-0122 | 泸州老窖酒酿制技艺（craft/luzhou-liquor） | 同类题材参考图：泸州老窖酒酿制技艺所属「庙会民俗」门类（非该条目专属实拍） | Xiaohuan Zhao | Wikimedia Commons | CC BY 4.0 | 可商用；需署名 | low | https://commons.wikimedia.org/wiki/File:Jiacun_Double-Fourth_Temple_Festival_in_May_2016_02.jpg |
 | IMG-0123 | 苗绣（craft/miao-embroidery） | 同类题材参考图：苗绣所属「刺绣」门类（非该条目专属实拍） | Daderot | Wikimedia Commons | CC0 1.0 | 可商用；无需强制署名 | low | https://commons.wikimedia.org/wiki/File:Peacock,_European,_1880-1890,_embroidery_and_paint_on_linen,_atop_silk_gauze,_China,_1800s_-_Leighton_House_Museum_-_London_-_DSC01820.jpg |
-| IMG-0124 | 蒙古族毡毡技艺（craft/mongol-felt） | 同类题材参考图：蒙古族毡毡技艺所属「庙会民俗」门类（非该条目专属实拍） | Tbatb | Wikimedia Commons | CC BY-SA 4.0 | 可商用；需署名；相同方式共享 | low-medium | https://commons.wikimedia.org/wiki/File:Drawing_of_dragon_on_paper_ship_for_the_Deities_at_the_Yuanjiao_Festival_of_Nanliao_Fumei_Temple.jpg |
+| IMG-0124 | 蒙古族毡艺（craft/mongol-felt） | 同类题材参考图：蒙古族毡毡技艺所属「庙会民俗」门类（非该条目专属实拍） | Tbatb | Wikimedia Commons | CC BY-SA 4.0 | 可商用；需署名；相同方式共享 | low-medium | https://commons.wikimedia.org/wiki/File:Drawing_of_dragon_on_paper_ship_for_the_Deities_at_the_Yuanjiao_Festival_of_Nanliao_Fumei_Temple.jpg |
 | IMG-0125 | 云锦织造技艺（craft/nanjing-yunjin-brocade） | 同类题材参考图：云锦织造技艺所属「织机」门类（非该条目专属实拍） | John Hill | Wikimedia Commons | CC BY-SA 3.0 | 可商用；需署名；相同方式共享 | low-medium | https://commons.wikimedia.org/wiki/File:Silk_weaving_in_Khotan.jpg |
 | IMG-0126 | 北路梆子（craft/north-road-bangzi） | 同类题材参考图：北路梆子所属「戏曲表演」门类（非该条目专属实拍） | Davidmcbride | Wikimedia Commons | CC0 1.0 | 可商用；无需强制署名 | low | https://commons.wikimedia.org/wiki/File:Sichuan_Opera_Performance_Chongqing_Chuanjuyuan_David_McBride_0141.jpg |
 | IMG-0127 | 平遥推光漆器髹饰技艺（craft/pingyao-lacquer） | 同类题材参考图：平遥推光漆器髹饰技艺所属「漆器」门类（非该条目专属实拍） | Paul Burns | Wikimedia Commons | CC BY-SA 4.0 | 可商用；需署名；相同方式共享 | low-medium | https://commons.wikimedia.org/wiki/File:China-1978_Lacquerware_Art_Factory_Paul_Burns.jpg |
@@ -875,7 +875,7 @@
 - **IMG-0111 海菜腔（haicai-qiang-commons）**：许可与来源字段完整，可按署名要求使用。
 - **IMG-0113 黄帝陵祭典（huangdi-mausoleum-ceremony-commons）**：许可与来源字段完整，可按署名要求使用。
 - **IMG-0117 胶州秧歌（jiaozhou-yangge-commons）**：许可与来源字段完整，可按署名要求使用。
-- **IMG-0124 蒙古族毡毡技艺（mongol-felt-commons）**：许可与来源字段完整，可按署名要求使用。
+- **IMG-0124 蒙古族毡艺（mongol-felt-commons）**：许可与来源字段完整，可按署名要求使用。
 - **IMG-0125 云锦织造技艺（nanjing-yunjin-brocade-commons）**：许可与来源字段完整，可按署名要求使用。
 - **IMG-0127 平遥推光漆器髹饰技艺（pingyao-lacquer-commons）**：许可与来源字段完整，可按署名要求使用。
 - **IMG-0128 莆田木雕（putian-wood-carving-commons）**：许可与来源字段完整，可按署名要求使用。

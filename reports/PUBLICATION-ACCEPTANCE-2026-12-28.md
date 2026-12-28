@@ -5,6 +5,16 @@
 - 生产边界：仅本地构建与 `test` 分支验证；生产 `guobao.org` 未切换
 - 配套证据：`reports/content-audit.json/.md`、`reports/publication-audit-2026-12-28.json`、`reports/editorial-review-2026-12-28.md/.json`、`reports/ui-final-2026-12-28.md/.json`、`reports/screenshots-2026-12-28/`（36 张）、`.deploy/verify-all.log`、`.deploy/build.log`、`.deploy/astro-check.log`
 
+## 本轮二次收口记录（2026-12-28 14:00–14:35 CST）
+
+按照用户“以出版级最高质量完成计划所有内容”的要求，对 290 条重写条目再做了一轮质量收口并重新通过全部门禁：
+
+- **CMA 110 条中英文重写**（`.deploy/gen-cma-v5.mjs`）：调整四段结构的句群配比与去重，中文全文最少 834 字、最短分段 172 字，英文最少 360 词；清除了英文正文中的全部中文字符与 32 处中文正文里的原始英文省名（如 `Shaanxi`）；修正 `cma-130497` 的 `pond of undefined space` 句；中英文模板句、开头复用、近义重复均归零。
+- **craft 中文 180 条清理**：删除 34 篇从网页抓取时残留的 `class="lemmaSummary…"` 标签并修复被粘连的“简介”标题；把 `mongol-felt` 的错误名称“蒙古族毡毡技艺”改为“蒙古族毡艺”（正文、frontmatter 与来源同步）。
+- **craft 英文**：38 篇替换为本轮 MyMemory 逐段译文并清理传统汉字残留，修复 `bai-tie-dye`、`biluochun-tea`、`fuxi-ceremony` 3 篇的段间重复句；对 5 篇标题复述超阈值的译文做了主语替换。
+- **验收结果**：`verify-content --gate` 通过（6,284 条 published 全部 pass，0 warn / 0 fail）；`npm run verify:all` exit 0；`audit-content-deep --gate` exit 0（placeholders 0、dupSentences 0、curationBadRefs 0、sourceShort 0、belowThreshold 0）；`npx astro check` 0 errors；`npm run build` exit 0（14,351 页）。
+- 配套机器可读证据：`reports/content-audit.json`、`reports/publication-audit-2026-12-28.json`、`.deploy/verify-all.log`、`.deploy/astro-check.log`、`.deploy/build.log`。
+
 ## 一、自动门禁结果
 
 | 检查 | 命令 | 结果 |
