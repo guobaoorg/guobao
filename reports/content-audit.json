@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T23:41:10.505Z",
+ "generatedAt": "2026-12-29T00:03:00.289Z",
  "gate": true,
  "summary": {
   "relics": {
@@ -3280,10 +3280,10 @@
      "sentences": 29
     },
     "en": {
-     "titleRep": 0.1,
+     "titleRep": 0.10526315789473684,
      "templateRep": 0,
      "nearDup": 0,
-     "sentences": 20
+     "sentences": 19
     },
     "openingReusedZh": 0,
     "openingReusedEn": 0
